@@ -116,7 +116,7 @@
 * `Long Blade` → **Lâmina Longa** (`Lunge` **Estocada**, `Swipe` **Varredura**, `Aggressive / Defensive / Dueling Stance` **Postura Agressiva / Defensiva / de Duelo**, `En Garde!` **En Garde!**)
 * `Multiweapon Fighting` → **Combate com Múltiplas Armas** (`Flurry` **Rajada de Golpes**)
 * `Single Weapon Fighting` → **Combate com Arma Única** (`Opportune Attacks` **Ataques Oportunos**, `Penetrating Strikes` **Golpes Penetrantes**)
-* `Persuasion` → **Persuasão** (`Menacing Stare` **Olhar Ameaçador**, `Intimidate` **Intimidar**, `Berate` **Esculachar / Repreender**, `Snake Oiler` **Lábia de Mercador**, `Proselytize` **Proselitizar**, `Inspiring Presence` **Presença Inspiradora**)
+* `Persuasion` → **Persuasão** (`Menacing Stare` **Olhar Ameaçador**, `Intimidate` **Intimidar**, `Berate` **Repreender**, `Snake Oiler` **Lábia de Mercador**, `Proselytize` **Proselitizar**, `Inspiring Presence` **Presença Inspiradora**)
 * `Physic` → **Arte Médica** (`Staunch Wounds` **Estancar Ferimentos**, `Nostrums` **Panaceias**, `Amputate Limb` **Amputar Membro**, `Apothecary` **Boticário**)
 * `Pistol` → **Pistola** (`Steady Hand` **Mão Firme**, `Akimbo` **Akimbo**, `Weak Spotter` **Olho Clínico**, `Sling and Run` **Sacar Correndo**, `Disarming Shot` **Tiro Desarmante**, `Dead Shot` **Tiro Mortal**, `Empty the Clips` **Esvaziar os Pentes**, `Fastest Gun in the Rust` **O Gatilho Mais Rápido da Ferrugem**)
 * `Self-discipline` → **Autodisciplina** (`Meditate` **Meditar**, `Fasting Way` **Senda do Jejum**, `Iron Mind` **Mente de Ferro**, `Lionheart` **Coração de Leão**, `Conatus` **Conatus**, `Mind over Body` **Mente sobre o Corpo**)
