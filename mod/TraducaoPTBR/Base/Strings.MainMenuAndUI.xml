@@ -192,7 +192,7 @@
   <string Context="CheckpointSystem RetireCharacter" ID="Retire character">Aposentar personagem</string>
   <string Context="CheckpointSystem QuitToMainMenu" ID="Quit to main menu">Sair para o menu principal</string>
 
-  <string Context="Calendar MarginaliaTime" ID="On the =time.day= of =time.month=">No dia =time.day= de =time.month=</string>
+  <string Context="Calendar MarginaliaTime" ID="On the =time.day= of =time.month=">Em =time.day= de =time.month=</string>
   <string Context="Calendar Day 15" ID="Ides">Idos</string>
   <string Context="Calendar TimeOfDay" ID="Beetle Moon Zenith">Zênite da Lua do Besouro</string>
   <string Context="Calendar TimeOfDay" ID="Waning Beetle Moon">Lua do Besouro Minguante</string>
@@ -205,4 +205,36 @@
   <string Context="Calendar TimeOfDay" ID="Jeweled Dusk">Crepúsculo Engastado</string>
   <string Context="Calendar TimeOfDay" ID="Waxing Beetle Moon">Lua do Besouro Crescente</string>
   <string Context="Calendar TimeOfDay default" ID="Zero Hour">Hora Zero</string>
+
+  <!-- HUD Principal (Barra Superior, Fome/Sede, Registro de Mensagens e Barra de Habilidades) -->
+  <string Context="PlayerStatusBar Date And Time" ID="=time= =day= of =month=">=time=, =day= de =month=</string>
+  <string Context="PlayerStatusBar XPBar Text" ID="LVL: =level= Exp: =xp= / =xpForNextLevel=">NV: =level= Exp: =xp= / =xpForNextLevel=</string>
+
+  <string Context="HydrationStage Tumescent" ID="Tumescent">Tumescente</string>
+  <string Context="HydrationStage Quenched" ID="Quenched">Saciado</string>
+  <string Context="HydrationStage Thirsty" ID="Thirsty">Sedento</string>
+  <string Context="HydrationStage Parched" ID="Parched">Ressequido</string>
+  <string Context="HydrationStage Dehydrated" ID="Dehydrated">Desidratado</string>
+
+  <string Context="NutritionStage Sated" ID="Sated">Satisfeito</string>
+  <string Context="NutritionStage Hungry" ID="Hungry">Faminto</string>
+  <string Context="NutritionStage Famished" ID="Famished">Esfomeado</string>
+
+  <string Context="Message Log Title" ID="Message log">Registro de mensagens</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Message Log">Registro de Mensagens</string>
+  <string Context="Message Log Popup Window Title" ID="Message Log">Registro de Mensagens</string>
+  <string Context="Message Log Turn Separator" ID="[--turn start--]">[--início do turno--]</string>
+
+  <string Context="Ability Bar effects line" ID="{{W|ACTIVE EFFECTS:}} =effects.commaList=">{{W|EFEITOS ATIVOS:}} =effects.commaList=</string>
+  <string Context="Ability Bar target details" ID="{{C|{{B|TARGET:}} =target.name=}}">{{C|{{B|ALVO:}} =target.name=}}</string>
+  <string Context="Ability Bar no target message" ID="{{K|TARGET: [none]}}">{{K|ALVO: [nenhum]}}</string>
+  <string Context="AbilityBar disabled tag" ID="{{K|[disabled]}}">{{K|[desativada]}}</string>
+  <string Context="AbilityBar ToggleState tag on" ID="{{K|[{{g|on}}]}}">{{K|[{{g|ativa}}]}}</string>
+  <string Context="AbilityBar ToggleState tag off" ID="{{K|[{{y|off}}]}}">{{K|[{{y|inativa}}]}}</string>
+  <string Context="Ability Bar multi page" ID="ABILITIES&#xA;page =current= of =total=" Value="HABILIDADES&#xA;pág. =current= de =total=" />
+  <string Context="Ability Bar single page" ID="ABILITIES">HABILIDADES</string>
+
+  <string Context="Missile Weapon Area fire" ID="{{W|[=commandKey:CmdFire=]}} fire">{{W|[=commandKey:CmdFire=]}} disparar</string>
+  <string Context="Missile Weapon Area reload" ID="{{W|[=commandKey:CmdReload=]}} reload">{{W|[=commandKey:CmdReload=]}} recarregar</string>
+  <string Context="Missile Weapon Area no weapon equipped" ID="{{K|You have no missile weapons equipped.}}">{{K|Nenhuma arma à distância equipada.}}</string>
 </strings>

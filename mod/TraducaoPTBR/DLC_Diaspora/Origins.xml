@@ -7,13 +7,13 @@
   <origin Name="WildsDesertCanyon">
     <displayName>ermos dos cânions desérticos</displayName>
     <title>ermos dos&#xA;{{G|cânions desérticos}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila nos cânions do deserto.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você atravessa camadas estratificadas de xisto na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você atravessa camadas estratificadas de xisto na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
       <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas. Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
   </origin>
@@ -21,13 +21,13 @@
   <origin Name="WildsHills">
     <displayName>ermos das colinas</displayName>
     <title>ermos das&#xA;{{G|colinas}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila nas colinas.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você sobe uma colina suave na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você sobe uma colina suave na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
       <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas. Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
   </origin>
@@ -35,13 +35,13 @@
   <origin Name="WildsSaltmarsh">
     <displayName>ermos do pântano salgado</displayName>
     <title>ermos do&#xA;{{G|pântano salgado}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila nos pântanos salgados.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você se recosta nos charcos de salmoura na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você se recosta nos charcos de salmoura na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
       <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas. Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
   </origin>
@@ -49,13 +49,13 @@
   <origin Name="WildsSaltdunes">
     <displayName>ermos das dunas de sal</displayName>
     <title>ermos das&#xA;{{G|dunas de sal}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila nas dunas de sal.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você descansa entre as dunas alvas na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você descansa entre as dunas alvas na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
       <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas. Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
   </origin>
@@ -63,13 +63,13 @@
   <origin Name="WildsJungle">
     <displayName>ermos da selva</displayName>
     <title>ermos da&#xA;{{G|selva}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila na selva.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você abre caminho por uma faixa verdejante de húmus na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você abre caminho por uma faixa verdejante de húmus na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
       <p>Ao seu redor, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas. Mais ao longe no horizonte, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
   </origin>

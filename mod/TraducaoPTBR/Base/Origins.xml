@@ -5,25 +5,25 @@
   </category>
   <origin Name="TutorialJoppa">
     <displayName>um caravançarai soterrado</displayName>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Você chega aos arredores de Qud.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você desce por um poço escuro à margem de uma rota mercante afundada e chega a um caravançarai. Ele está polvilhado de sal e poeira vindos de toda a fita do tempo.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você desce por um poço escuro à margem de uma rota mercante afundada e chega a um caravançarai. Ele está polvilhado de sal e poeira vindos de toda a fita do tempo.</p>
     </opening>
   </origin>
   <origin Name="Joppa">
     <displayName>Joppa</displayName>
     <title>{{Y|Joppa}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Recomendado para novos jogadores.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você chega ao vilarejo-oásis de {{green|Joppa}}, na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você chega ao vilarejo-oásis de {{green|Joppa}}, na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
       <p>Ao seu redor, lavradores de umidade cuidam de bosques de vinha-d'água viridiana. Há choupanas erguidas com sal-gema e talo-salino.</p>
       <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas. Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
@@ -31,7 +31,7 @@
   <origin Name="VillageSaltmarsh">
     <displayName>vila do pântano salgado</displayName>
     <title>vila do&#xA;{{G|pântano salgado}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Vila aleatória nos pântanos salgados.</text>
       </line>
@@ -45,8 +45,8 @@
         <text>Começa com um par de {{g|crocc{{G|a}}ssins}}.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você chega à vila de {{g|=village=}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você chega à vila de {{g|=village=}}.</p>
       <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas.</p>
       <p>Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
@@ -54,7 +54,7 @@
   <origin Name="VillageSaltdunes">
     <displayName>vila das dunas de sal</displayName>
     <title>vila das&#xA;{{Y|dunas de sal}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Vila aleatória nas dunas de sal.</text>
       </line>
@@ -68,8 +68,8 @@
         <text>Começa com um estandarte {{Y|Issach{{r|a}}ri}}.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você chega à vila de {{g|=village=}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você chega à vila de {{g|=village=}}.</p>
       <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas.</p>
       <p>Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
@@ -77,7 +77,7 @@
   <origin Name="VillageDesertCanyon">
     <displayName>vila dos cânions desérticos</displayName>
     <title>vila dos&#xA;{{W|cânions desérticos}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Vila aleatória nos cânions do deserto.</text>
       </line>
@@ -88,8 +88,8 @@
         <text>+50 de reputação com equinos, tartarugas e trepadeiras.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você chega à vila de {{g|=village=}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você chega à vila de {{g|=village=}}.</p>
       <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas.</p>
       <p>Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
@@ -97,7 +97,7 @@
   <origin Name="VillageHills">
     <displayName>vila das colinas</displayName>
     <title>vila das&#xA;{{Y|colinas}}</title>
-    <description>
+    <description Load="Replace">
       <line>
         <text>Vila aleatória nas colinas.</text>
       </line>
@@ -111,8 +111,8 @@
         <text>Começa com uma argola de pescoço {{r|manchada de sangue}}.</text>
       </line>
     </description>
-    <opening>
-      <p>No dia =day= de =month=, você chega à vila de {{g|=village=}}.</p>
+    <opening Load="Replace">
+      <p>Em =day= de =month=, você chega à vila de {{g|=village=}}.</p>
       <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas.</p>
       <p>Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
     </opening>
