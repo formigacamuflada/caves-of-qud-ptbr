@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skills Lang="pt-BR" Encoding="utf-8">
+  <skill Name="Polearm" DisplayName="Arma de Haste" Description="Você é habilidoso com armas de haste." Snippet="a arma de haste">
+    <power Name="Long Reach" DisplayName="Alcance Longo" Description="Você pode atacar criaturas a até dois quadrados de distância." Snippet="alcance longo" />
+  </skill>
+  <skill Name="Acrobatics">
+    <power Name="Pounce" DisplayName="Bote" Description="Você dá um bote até um quadrado ou criatura em alcance 3." Snippet="botes" />
+  </skill>
+  <skill Name="Wayfaring">
+    <power Name="Scrounge" DisplayName="Fuçar" Description="Você fuça os arredores em busca de comida quando está com fome." Snippet="fuçar em busca de comida" />
+  </skill>
+  <skill Name="Spear" DisplayName="Lança" Description="Você é habilidoso no uso de lanças com as duas mãos." Snippet="a lança">
+    <power Name="Proficiency" DisplayName="Proficiência com Lança" Description="Você pode desferir ataques de lança a até dois quadrados de distância." Snippet="lanças" />
+    <power Name="Phalanx" DisplayName="Falange" Description="Você pode desferir ataques de lança através de aliados adjacentes." Snippet="a formação em falange" />
+    <power Name="Swipe" DisplayName="Varredura" Description="Ativável; recarga 15. Empurra todas as criaturas adjacentes 1 quadrado para trás e tenta derrubar os oponentes." Snippet="varredura de lança" />
+    <power Name="Repel" DisplayName="Repelir" Description="Sempre que você desfere um ataque de lança contra um oponente adjacente, há 25% de chance de empurrá-lo um quadrado para trás." Snippet="repelir" />
+    <power Name="Vault" DisplayName="Salto com Vara" Description="Se você tiver uma lança equipada na mão principal, recebe +1 de alcance em Saltar e pode saltar sobre criaturas." Snippet="salto com vara" />
+    <power Name="Impale" DisplayName="Empalar" Description="Ativável; recarga 25. Ataque de lança com +2 PV. Se acertar e penetrar, você empala o oponente na sua lança. Oponentes empalados sofrem dano de sangramento cumulativo a cada rodada, e atacar um oponente com a arma que o empala acerta automaticamente e penetra 1x acima do normal. As criaturas deixam de estar empaladas se você atacar outra coisa, se mover ou se elas se moverem." Snippet="empalar" />
+    <power Name="ImprovedRepel" DisplayName="Repelir Aprimorado" Description="Sua chance de empurrar oponentes para trás aumenta para 40%." Snippet="repelir aprimorado" />
+    <power Name="Joust" DisplayName="Justa" Description="Sempre que você acerta um oponente com uma lança durante uma investida ou disparada, tenta empalá-lo automaticamente." Snippet="justa" />
+    <power Name="Hedgehog" DisplayName="O Ouriço" Description="Ativável; recarga 100. Pelas próximas 10 rodadas, Varredura e Empalar têm recarga 1. Além disso, sempre que um oponente se move para junto de você a partir de um quadrado não adjacente, você recebe um ataque gratuito contra ele com a lança da sua mão principal." Snippet="assumir a forma do Ouriço" />
+  </skill>
+</skills>

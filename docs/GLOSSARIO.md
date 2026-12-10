@@ -80,3 +80,80 @@
 
 * **Mantidos como nomes próprios (com epítetos traduzidos):** `Nephilim Girsh` (*sing. nefal*: `Agolgot`, `Bethsaida`, `Rermadon`, `Qas`, `Qon`, `Ehalcodon`, `Shug'ruith, o Escavador`), `galgal`, `0lam`, `mopango`, `svardym`, `unimax`, `glittermensch`, `dreamcrungle`, `Oboroqoru`, `Pax Klanq`, `Saad Amus, o Urso-Celeste`, `Aoyg-Não-Mais`, `Slog da Cloaca`, `Jotun, Quem Parte Membros`, `Fjorn-Kosef, Quem Tece a Treliça Gélida`, `Haggabah, Quem Trilha a Vereda Umbral`.
 * **Traduzidos:** `pirâmide de cromo` (*Chrome Pyramid*), `espreitador escarnecedor` (*Leering Stalker*), `mecha do templo Mk II` (*Temple Mecha Mk II*), `kraken estelar` (*Star Kraken*), `kraken do sal` (*Salt Kraken*), `querubim / querubins` (*Cherub / Cherubim*), `arquidervixe da Senda sem Vista` (*Arch Dervish of the Sightless Way*), `Grão-Novopai` (*Grand Newfather*), `esfinge lunar / da selva / do mar / da neve / do deserto` (*Sphinxes — DLC Diaspora*), `geleia-zero` (*Zero Jell*), `mariposa-gama` (*Gamma Moth*), `malhado astral` (*Astral Tabby*), `inseto-espelho` (*Mirror Bug*), `devorador de memórias` (*Memory Eater*), `lampreia duplicadora / triplicadora` (*Twinning / Trining Lamprey*), `caleidolesma` (*Kaleidoslug*), `caracol-enigma` (*Enigma Snail*), `casco-estelar n-dimensional` (*n-Dimensional Starshell*), `tirano-língua` (*Tongue Tyrant*), `grande dorso-salino` (*Great Saltback*), `símio da alvorada` (*Dawning Ape*), `corruíra-dos-sonhos` (*Dream Wren*), `litofex` (*Lithofex*), `vantaflor` (*Vantabloom*), `espectro do Giro` (*Gyre Wight*).
+
+
+---
+
+## 5. Mutações, Perícias, Habilidades e Cibernética (Etapa 2)
+
+### Mutações e Conceitos Psíquicos
+* `Morphotypes` → **Morfotipos**: `Chimera` (**Quimera**), `Esper` (**Esper**), `Unstable Genome` (**Genoma Instável**)
+* `Physical Mutations / Physical Defects` → **Mutações Físicas / Defeitos Físicos**
+* `Mental Mutations / Mental Defects` → **Mutações Mentais / Defeitos Mentais**
+* `Psychic Glimmer` → **Cintilação Psíquica**
+* **Mutações Icônicas:**
+  * `Sunder Mind` → **Dilacerar Mente**
+  * `Beguiling` → **Encantamento**
+  * `Burgeoning` → **Desabrochar**
+  * `Light Manipulation` → **Manipulação de Luz** (`Lase` → **Disparar Laser**)
+  * `Temporal Fugue` → **Fuga Temporal** | `Time Dilation` → **Dilatação Temporal**
+  * `Precognition` → **Precognição** | `Clairvoyance` → **Clarividência**
+  * `Syphon Vim` → **Sifonar Vitalidade** | `Disintegration` → **Desintegração**
+  * `Pyrokinesis / Cryokinesis` → **Pirocinese / Criocinese**
+  * `Electrical Generation` → **Geração Elétrica** | `Freezing Ray / Flaming Ray` → **Raio Congelante / Raio Flamejante**
+  * `Carapace` → **Carapaça** | `Quills` → **Espinhos** | `Thick Bark` → **Casca Espessa**
+  * `Photosynthesis` → **Fotossíntese** | `Regeneration` → **Regeneração**
+
+### Árvores de Perícias (*Skills*)
+* `Acrobatics` → **Acrobacia** (`Jump` **Saltar**, `Tumble` **Cambalhota**, `Spry` **Ligeiro**, `Swift Reflexes` **Reflexos Velozes**)
+* `Axe` → **Machado** (`Cleave` **Fender**, `Dismember` **Desmembrar**, `Hook and Drag` **Fisgar e Arrastar**, `Decapitate` **Decapitar**, `Berserk!` **Berserk!**)
+* `Bow and Rifle` → **Arco e Fuzil** (`Draw a Bead` **Mirar Alvo**, `Suppressive Fire` **Fogo de Supressão**, `Flattening Fire` **Fogo Arrasador**, `Wounding Fire` **Fogo Dilacerante**, `Disorienting Fire` **Fogo Desorientador**, `Sure Fire` **Tiro Certeiro**, `Beacon Fire` **Fogo Sinalizador**, `Ultra Fire` **Ultrafogo**)
+* `Cooking and Gathering` → **Culinária e Coleta** (`Meal Preparation` **Preparo de Refeições**, `Harvestry` **Colheita**, `Butchery` **Açougue**, `Spicer` **Temperador**, `Carbide Chef` **Chef de Carboneto**)
+* `Cudgel` → **Clava** (`Bludgeon` **Espancar**, `Conk` **Pancada**, `Backswing` **Golpe de Retorno**, `Slam` **Esmagar**, `Demolish` **Demolir**)
+* `Customs and Folklore` → **Costumes e Folclore** (`Tactful` **Tato Diplomático**, `Trash Divining` **Adivinhação no Lixo**)
+* `Endurance` → **Resistência** (`Shake It Off` **Sacudir a Poeira**, `Swimming` **Natação**, `Poison Tolerance` **Tolerância a Veneno**, `Weathered` **Calejado pelo Clima**, `Juicer` **Tolerância a Tônicos**, `Calloused` **Pele Calosa**, `Longstrider` **Passada Longa**)
+* `Heavy Weapon` → **Arma Pesada** (`Strapping Shoulders` **Ombros Robustos**, `Tank` **Tanque**, `Sweep` **Rajada em Arco**)
+* `Long Blade` → **Lâmina Longa** (`Lunge` **Estocada**, `Swipe` **Varredura**, `Aggressive / Defensive / Dueling Stance` **Postura Agressiva / Defensiva / de Duelo**, `En Garde!` **En Garde!**)
+* `Multiweapon Fighting` → **Combate com Múltiplas Armas** (`Flurry` **Rajada de Golpes**)
+* `Single Weapon Fighting` → **Combate com Arma Única** (`Opportune Attacks` **Ataques Oportunos**, `Penetrating Strikes` **Golpes Penetrantes**)
+* `Persuasion` → **Persuasão** (`Menacing Stare` **Olhar Ameaçador**, `Intimidate` **Intimidar**, `Berate` **Esculachar / Repreender**, `Snake Oiler` **Lábia de Mercador**, `Proselytize` **Proselitizar**, `Inspiring Presence` **Presença Inspiradora**)
+* `Physic` → **Arte Médica** (`Staunch Wounds` **Estancar Ferimentos**, `Nostrums` **Panaceias**, `Amputate Limb` **Amputar Membro**, `Apothecary` **Boticário**)
+* `Pistol` → **Pistola** (`Steady Hand` **Mão Firme**, `Akimbo` **Akimbo**, `Weak Spotter` **Olho Clínico**, `Sling and Run` **Sacar Correndo**, `Disarming Shot` **Tiro Desarmante**, `Dead Shot` **Tiro Mortal**, `Empty the Clips` **Esvaziar os Pentes**, `Fastest Gun in the Rust` **O Gatilho Mais Rápido da Ferrugem**)
+* `Self-discipline` → **Autodisciplina** (`Meditate` **Meditar**, `Fasting Way` **Senda do Jejum**, `Iron Mind` **Mente de Ferro**, `Lionheart` **Coração de Leão**, `Conatus` **Conatus**, `Mind over Body` **Mente sobre o Corpo**)
+* `Shield` → **Escudo** (`Block` **Bloquear**, `Shield Slam` **Golpe de Escudo**, `Deft Blocking` **Bloqueio Hábil**, `Swift Blocking` **Bloqueio Veloz**, `Staggering Block` **Bloqueio Atordoante**, `Shield Wall` **Parede de Escudos**)
+* `Short Blade` → **Lâmina Curta** (`Bloodletter` **Sangria**, `Jab` **Golpe Rápido**, `Hobble` **Jarretar**, `Pointed Circle` **Círculo Afiado**, `Rejoinder` **Réplica**, `Shank` **Estocar**)
+* `Tactics` → **Táticas** (`Hurdle` **Transpor**, `Deft Throwing` **Arremesso Hábil**, `Charge` **Investida**, `Kickback` **Coice de Recuo**, `Juke` **Finta**)
+* `Tinkering` → **Artefataria** (`Bits` mantido como **Bits** / **bits**; `Gadget Inspector` **Inspetor de Engenhocas**, `Disassemble` **Desmontar**, `Reverse Engineer` **Engenharia Reversa**, `Scavenger` **Sucateiro**, `Repair` **Reparar**, `Deploy Turret` **Implantar Torreta**, `Lay Mine / Set Bomb` **Armar Mina / Bomba**, `Tinker I / II / III` **Artífice I / II / III**)
+* `Wayfaring` → **Peregrinação** (`Make Camp` **Acampar**, `Mind's Compass` **Bússola Mental**, `Wilderness Lore` **Conhecimento dos Ermos**)
+* **Novas Perícias do DLC *Diaspora*:**
+  * `Spear` → **Lança** (`Phalanx` **Falange**, `Impale` **Empalar**, `Brace` **Firmar Lança**, `Repel` **Repelir**, `Skewer` **Espetar**)
+  * `Polearm` → **Arma de Haste**
+  * `Pounce` → **Bote**
+  * `Scrounge` → **Fuçar**
+
+### Cibernética (*Sangues-Puros*) e Habilidades Gerais
+* `Becoming Nook` → **Nicho da Ascensão** | `Recoming Nook` → **Nicho da Reascensão** | `Recoming Reliquary` → **Relicário da Reascensão**
+* `Credit Wedge` → **Cunha de Crédito** | `License Tier / License Points` → **Nível de Licença / Pontos de Licença**
+* `Sprint` → **Disparada** | `Rebuke Robot` → **Repreender Robô**
+
+### Mutações (lista completa — Base, Ocultas e *Diaspora*)
+* **Físicas:** `Adrenal Control` **Controle Adrenal** | `Beak` **Bico** | `Burrowing Claws` **Garras Escavadoras** | `Corrosive Gas Generation` **Geração de Gás Corrosivo** | `Double-muscled` **Musculatura Dupla** | `Electromagnetic Pulse` **Pulso Eletromagnético** | `Heightened Hearing` **Audição Aguçada** | `Heightened Quickness` **Rapidez Elevada** | `Horns` **Chifres** | `Metamorphosis` **Metamorfose** | `Multiple Arms / Legs` **Braços Múltiplos / Pernas Múltiplas** | `Phasing` **Faseamento** (habilidade `Phase` **Defasar**) | `Photosynthetic Skin` **Pele Fotossintética** | `Sleep Gas Generation` **Geração de Gás Sonífero** | `Slime Glands` **Glândulas de Gosma** | `Spinnerets` **Fiandeiras** | `Stinger` **Ferrão** (habilidade `Sting` **Ferroar**) | `Triple-jointed` **Articulações Triplas** | `Two-headed` **Duas Cabeças** | `Two-hearted` **Dois Corações**
+* **Defeitos Físicos:** `Albino` **Albino** | `Brittle Bones` **Ossos Frágeis** | `Nerve Poppy` **Papoula dos Nervos** *(antiga "Analgesia": papoula = anestesia, não "nervosa")* | `Carnivorous` **Carnívoro** | `Cold-Blooded` **Sangue-Frio** | `Electromagnetic Impulse` **Impulso Eletromagnético** | `Hooks for Feet` **Pés de Gancho** | `Irritable Genome` **Genoma Irritável** | `Myopic` **Míope** | `Spontaneous Combustion` **Combustão Espontânea** | `Tonic Allergy` **Alergia a Tônicos**
+* **Mentais:** `Confusion` **Confusão** | `Domination` **Dominação** | `Ego Projection` **Projeção do Ego** | `Force Bubble` **Bolha de Força** | `Force Wall` **Muralha de Força** | `Kindle` **Atear Fogo** | `Mass Mind` **Mente Coletiva** | `Mental Mirror` **Espelho Mental** | `Psionic Hand` **Mão Psiônica** | `Psychometry` **Psicometria** | `Sense Psychic` **Sentir Psíquicos** | `Spacetime Vortex` **Vórtice Espaço-Temporal** | `Stunning Force` **Força Atordoante** | `Telepathy` **Telepatia** | `Teleportation` **Teletransporte** | `Teleport Other` **Teletransportar Outro** *(≠ `Teleport Others` do Diaspora: **Teletransportar Outros**)*
+* **Defeitos Mentais:** `Amnesia` **Amnésia** | `Blinking Tic` **Tique de Teletransporte** *("blink" = teletransporte curto)* | `Dystechnia` **Distecnia** | `Evil Twin` **Gêmeo Maligno** | `Narcolepsy` **Narcolepsia** | `Psionic Migraines` **Enxaquecas Psiônicas** | `Quantum Jitters` **Tremores Quânticos** | `Socially Repugnant` **Socialmente Repugnante**
+* **Ocultas (criaturas):** `Dark Vision` **Visão no Escuro** | `Heightened Smell` **Olfato Aguçado** | `Gills` **Guelras** | `Heat Absorption` **Absorção de Calor** | `Wall Climber` **Escalador de Paredes** | `Spider / Frost Webs` **Teias de Aranha / de Gelo** | `Sticky Tongue` **Língua Pegajosa** | `Spore Puff` **Baforada de Esporos** | `Magnetic Pulse` **Pulso Magnético** | `Urchin Belching` **Arroto de Ouriços** | `Waveform` **Forma de Onda** | `Decarbonizer` **Descarbonizador** | `Lithifying Gaze` **Olhar Petrificante** | `Crungling Gaze` **Olhar Crunglante** *(do dreamcrungle)* | `Irisdual Beam` **Raio Irisdual** *(dos Girsh)* | `Bilge Sphincter` **Esfíncter de Sentina** *(da Cloaca Surprise / Slog)* | `Ley Shifting` **Deslocamento Ley** *(assinatura de 0lam)* | `Quantum Fugue` **Fuga Quântica** | `Fear Aura` **Aura de Medo** | `Burrowing` **Escavação** | `Freezing Ultraray` **Ultrarraio Congelante** | `Defensive Chromatophores` **Cromatóforos Defensivos** | `X Breath` **Sopro de X** (Fogo, Gelo, Normalidade, Corrosivo, Desnorteante, Atordoante, Venenoso, Sonífero) | `Glitter Dust` **Pó Cintilante** | `Sea Breath` **Hálito Marinho**
+* **Diaspora:** `Muzzle` **Focinho** | `Broad Paws / Fists` **Patas / Punhos Largos** | `Giant Claw` **Pinça Gigante** | `Hooves` **Cascos** | `Prehensile Tail` **Cauda Preênsil** | `Cloning` **Clonagem** | `Explosive Berries` **Bagas Explosivas** | `Intoxicating Fragrance` **Fragrância Inebriante** | `Seed Spitter` **Cuspidor de Sementes** | `Digestive Juices` **Sucos Digestivos**
+* **Grupos citados:** `Seekers of the Sightless Way` **Buscadores da Senda sem Vista** | `Esper hunters` **caçadores de espers**
+
+### Perícias do *Diaspora* (complemento)
+* `Spear Proficiency` **Proficiência com Lança** | `Pole Vault` **Salto com Vara** | `Improved Repel` **Repelir Aprimorado** | `Joust` **Justa** | `The Hedgehog` **O Ouriço** | `Long Reach` **Alcance Longo** | `Swipe` (Lança) **Varredura**
+
+### Rótulos de Regras (statlines) e Unidades
+* `Cooldown` **Recarga** | `Duration` **Duração** | `Range` **Alcance** | `Area` **Área** | `Radius` **Raio** | `Damage` **Dano** | `Damage increment` **Incremento de dano** | `Cone length / angle` **Comprimento / Ângulo do cone** | `X save` **Teste contra X** | `warmup` **preparação**
+* Unidades (sempre no singular no XML; o motor pluraliza): `round` **rodada** | `turn` **turno** | `square / tile / space` **quadrado** | `degree` **grau** | `day` **dia** | `serving` **porção** | `rank` **nível**
+
+### Interface, Artefataria e Cibernética
+* `Activated Abilities` **Habilidades Ativáveis** | `Maneuvers / Stances / Onboard Systems / Tonics` **Manobras / Posturas / Sistemas Embarcados / Tônicos** | `Toggled on/off` **Ligada / Desligada**
+* `Equipment Set (loadout)` **Conjunto de Equipamento** | `schematic` **esquema** | `Bit Locker` **Cofre de Bits** | `Compute Power (CP)` **Poder de Computação (CP)** | `Grand Unification` **Grande Unificação**
+* `domecast astrolabe` **astrolábio de redoma** *(coerente com as Redomas de Iber)* | `Holographic Decoy` **Chamariz Holográfico** | `Social Coprocessor` **Coprocessador Social** | `smart / homing bow` **arco inteligente / teleguiado**
+* **Mantidos como nomes próprios (provisório, rever na Etapa 3):** `Stopsvalinn`, `Flume-Flier` (*do Urso-Celeste*)

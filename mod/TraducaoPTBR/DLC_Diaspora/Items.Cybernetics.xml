@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="DomecastAstrolabe" Load="Merge">
+    <part Name="Description" Short="Um oloide craniano projeta uma sobreposição no céu noturno cravejado de joias, permitindo que os timoneiros estelares conduzam as redomas para longe das feras lamuriosas da costa, rumo à escuridão do mar, para comungar com os zaratans." />
+    <part Name="Render" DisplayName="{{Y|astrolábio de redoma}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Alternável entre leste/oeste e norte/sul. Sempre que você se move no mapa-múndi, além do quadrado para o qual se move, você tenta descobrir locais no quadrado refletido a partir da sua posição atual ao longo do eixo selecionado." />
+    <tag Name="SpecialArcologyText" Value="{{B|[Apenas Grandes Redomas]}}" />
+  </object>
+</objects>

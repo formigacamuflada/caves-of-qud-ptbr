@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<activatedabilities Lang="pt-BR" Encoding="utf-8">
+  <!-- CyberneticsAbilities.xml -->
+  <ability Command="CommandActivateDomecast">
+    <description>
+      <p>Altera a orientação do seu astrolábio de redoma.</p>
+      <br />
+      <switch Name="EastWestMode">
+        <case Value="true"><p>Orientação atual: Leste/Oeste</p></case>
+        <default><p>Orientação atual: Norte/Sul</p></default>
+      </switch>
+    </description>
+  </ability>
+  <!-- GenotypeAbilities.xml -->
+  <ability Command="CommandMutatedDogGrowl">
+    <description>
+      <p>Você subjuga um cão ou snapjaw, fazendo-o se juntar a você.</p>
+      <br />
+      <p>Ataque de Ego + nível do personagem contra MA + nível do personagem</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandMutatedEquineKick">
+    <description>
+      <p>Você dá um coice com todos os seus membros traseiros.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandTakeRoot">
+    <description>
+      <p>Você se enraíza.</p>
+      <br />
+      <statline Name="MovementSave" DisplayName="Resistência a empurrões" />
+      <statline Name="BonusAV" DisplayName="AV" />
+      <statline Name="BonusStrength" DisplayName="Bônus de Força" />
+      <statline Name="BonusAgility" DisplayName="Bônus de Agilidade" />
+      <statline Name="BonusWillpower" DisplayName="Bônus de Vontade" />
+    </description>
+  </ability>
+  <ability Command="CommandGasBagsPuff">
+    <description>
+      <p>Você dá um sopro com suas bolsas de gás, movendo-se até 4 quadrados.</p>
+    </description>
+  </ability>
+  <ability Command="CommandMutatedBushTrim">
+    <description>
+      <p>Você se poda numa forma que agrada a uma facção, ganhando reputação bônus.</p>
+      <p>Reputação bônus: 200 + 10*nível</p>
+    </description>
+  </ability>
+  <ability Command="CommandMutatedChameleonCamo">
+    <description>
+      <p>Camufle-se.</p>
+    </description>
+  </ability>
+  <ability Command="CommandMutatedApeTaunt">
+    <description>
+      <p>Você bate no peito e provoca os oponentes que podem vê-lo.</p>
+    </description>
+  </ability>
+  <ability Command="CommandMutatedBearRoar">
+    <description>
+      <p>Você tenta derrubar os oponentes adjacentes com seu rugido feroz.</p>
+    </description>
+  </ability>
+  <!-- ItemAbilities.xml -->
+  <ability Command="CommandToggleSmartNock">
+    <description>
+      <p>Quando ativado, as flechas disparadas pelo seu arco inteligente tentam traçar um caminho até o alvo hostil mais próximo.</p>
+    </description>
+  </ability>
+  <ability Command="CommandToggleHomingNock">
+    <description>
+      <p>Quando ativado, você mantém a visibilidade do seu alvo mesmo sem linha de visão.
+Quando ativado, as flechas disparadas pelo seu arco teleguiado tentam traçar um caminho até o seu alvo.</p>
+    </description>
+  </ability>
+  <ability Command="CommandToggleSeekingNock">
+    <description>
+      <p>Quando ativado, você mantém a visibilidade do seu alvo mesmo sem linha de visão.
+Quando ativado, as flechas disparadas pelo seu arco teleguiado tentam traçar um caminho até o seu alvo.
+      </p>
+    </description>
+  </ability>
+  <!-- MutationAbilities.xml -->
+  <ability Command="CommandEmitFragrance">
+    <description>
+      <p>Você libera uma fragrância que atrai temporariamente as criaturas próximas até você.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSpitDigestiveAcid">
+    <description>
+      <p>Você cospe uma poça de ácido digestivo.</p>
+      <br />
+      <p>Cobre a área com ácido salobro.</p>
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandTogglePsionicHandMelee">
+    <description>
+      <p>Sua mão psiônica realiza ataques automáticos secundários.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <!-- SkillAbilities.xml -->
+  <ability Command="CommandSurvivalScrounge">
+    <description>
+      <p>Você fuça os arredores em busca de comida.</p>
+    </description>
+  </ability>
+  <ability Command="CommandSpearReach">
+    <description>
+      <p>Quando ativado, você ataca automaticamente hostis a dois quadrados de distância com uma lança, em vez de avançar para o espaço vazio.</p>
+    </description>
+  </ability>
+  <ability Command="CommandSpearSwipe">
+    <description>
+      <p>Empurra todas as criaturas adjacentes 1 quadrado para trás e tenta derrubar os oponentes (teste de Força/Agilidade; dificuldade 30)</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSpearImpale">
+    <description>
+      <p>Você desfere um ataque de lança contra um oponente com +2 PV. Se acertar e penetrar, você empala o oponente na sua lança.</p>
+      <p>Oponentes empalados sofrem 1-2 de dano de sangramento cumulativo a cada rodada. (Teste de Vigor; dificuldade 35)</p>
+      <p>Atacar um oponente com a arma que o empala acerta automaticamente e penetra 1x acima do normal.</p>
+      <p>As criaturas deixam de estar empaladas se você atacar outra coisa, se mover ou se elas se moverem.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSpearHedgehog">
+    <description>
+      <p>Pelas próximas 10 rodadas, Varredura e Empalar têm recarga 1.</p>
+      <p>Além disso, sempre que um oponente se move para junto de você a partir de um quadrado não adjacente, você recebe um ataque gratuito contra ele com a lança da sua mão principal.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandAcrobaticsPounce">
+    <description>
+      <p>Dê um bote em um espaço vazio ou sobre uma criatura.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandAcrobaticsPouncePlay">
+    <description>
+      <p>Dê um bote brincalhão em um espaço vazio ou sobre uma criatura.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandPolearmReach">
+    <description>
+      <p>Empunhando uma arma de haste, você pode atacar criaturas a dois quadrados de distância.</p>
+    </description>
+  </ability>
+</activatedabilities>

@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="utf-8"?>
+<activatedabilities Lang="pt-BR" Encoding="utf-8">
+  <ability Command="CommandMassiveCharge">
+    <description>
+      <p>Após uma preparação de uma rodada, você parte numa investida destruidora, derrubando paredes e empurrando as criaturas em seu caminho.</p>
+      <br />
+      <statline Name="Distance" DisplayName="Distância da investida" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSlog">
+    <description>
+      <p>Você expele uma poça de líquido do seu espaço para uma área próxima.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="KnockdownChance" DisplayName="Chance de derrubar oponentes" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSpinWeb">
+    <description>
+      <p>Você tece teias de seda pegajosa.</p>
+      <br />
+      <p>Enquanto tece, você deixa teias pelo caminho ao se mover.</p>
+      <br />
+      <statline Name="SpinDuration" Unit="ação de movimento" DisplayName="Duração da tecelagem" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSpinSimpleWeb">
+    <description>
+      <p>Você tece teias de seda pegajosa.</p>
+      <br />
+      <p>Enquanto tece, você deixa teias pelo caminho ao se mover.</p>
+      <br />
+      <statline Name="SpinDuration" Unit="ação de movimento" DisplayName="Duração da tecelagem" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandStickyTongue">
+    <description>
+      <p>Após uma preparação de uma rodada, você puxa com a língua a criatura mais próxima em sua direção.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandWaveformWorm">
+    <description>
+      <p>Você dispara numa direção, causando dano às criaturas que atravessar.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Damage" DisplayName="Dano" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBreathe_ConfusionBreather">
+    <description>
+      <p>Você exala gás de confusão.</p>
+      <br />
+      <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+      <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBreathe_CorrosiveBreather">
+    <description>
+      <p>Você exala gás corrosivo.</p>
+      <br />
+      <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+      <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBreathe_FireBreather">
+    <description>
+      <p>Você cospe fogo.</p>
+      <br />
+      <statline Name="Damage" DisplayName="Dano" />
+      <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+      <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBreathe_IceBreather">
+    <description>
+      <p>Você exala gelo.</p>
+      <br />
+      <statline Name="Damage" DisplayName="Dano" />
+      <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+      <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBreathe_NormalityBreather">
+    <description>
+      <p>Você exala gás de normalidade.</p>
+      <br />
+      <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+      <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBreathe_PoisonBreather">
+    <description>
+      <p>Você exala gás venenoso.</p>
+      <br />
+      <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+      <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBreathe_SleepBreather">
+    <description>
+      <p>Você exala gás sonífero.</p>
+      <br />
+      <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+      <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBreathe_StunBreather">
+    <description>
+      <p>Você exala gás atordoante.</p>
+      <br />
+      <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+      <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandSeaBreathGas">
+    <description>
+      <p>Você libera uma lufada de hálito marinho ao seu redor.</p>
+      <br />
+      <p>Libera hálito marinho por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandReleaseAdrenaline">
+    <description>
+      <p>Você aumenta o fluxo de adrenalina do seu corpo por <stat Name="Duration" />.</p>
+      <p>Enquanto a adrenalina flui, você recebe +<stat Name="QuicknessBonus" /> de Rapidez e suas outras mutações físicas recebem +<stat Name="MutationBonus" /> de nível.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandDigUp">
+    <description>Você cava uma passagem para cima.</description>
+  </ability>
+  <ability Command="CommandDigDown">
+    <description>Você cava uma passagem para baixo.</description>
+  </ability>
+  <ability Command="CommandToggleBurrowingClaws">
+    <description>
+      <p>Você possui garras em forma de pá capazes de escavar a terra.</p>
+      <br />
+      <statline Name="WallPenetration" DisplayName="Penetração das garras contra paredes" />
+      <p>As garras destroem paredes após 4 acertos que penetrem.</p>
+    </description>
+  </ability>
+  <ability Command="CommandTightenCarapace">
+    <description>Você pode enrijecer sua <stat Name="CarapaceName" /> para dobrar o bônus de AV dela, com penalidade de -2 DV, enquanto permanecer imóvel.</description>
+  </ability>
+  <ability Command="CommandDischarge">
+    <description>
+      <p>Descarrega toda a carga elétrica acumulada, causando 1d4 de dano a cada <stat Name="DischargeChunk" /> de carga.</p>
+      <p>A descarga pode saltar em arco para alvos adjacentes, causando dano reduzido, até 1 alvo a cada <stat Name="DischargeChunk" /> de carga.</p>
+      <p>É preciso ter pelo menos <stat Name="DischargeChunk" /> de carga para ativar.</p>
+      <statline Name="CurrentCharge" DisplayName="Carga atual" />
+    </description>
+  </ability>
+  <ability Command="CommandToggleProvideCharge">
+    <description>Você alimenta os dispositivos equipados que possuem energia integrada.</description>
+  </ability>
+  <ability Command="CommandElectromagneticPulse">
+    <description>
+      <p>Você gera um pulso eletromagnético que desativa artefatos e máquinas próximos.</p>
+      <br />
+      <p>Área: <stat Name="Area" /> centrada em você</p>
+      <statline Name="Duration" DisplayName="Duração da desativação" Unit="rodada" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandFlamingRay">
+    <description>
+      <p><stat Name="EmitText" /></p>
+      <br />
+      <p>Emite um raio de chamas de <stat Name="Range" /> quadrados na direção que você escolher.</p>
+      <statline Name="Damage" DisplayName="Dano" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandFrostWebs">
+    <description>
+      <p>Você cobre uma área próxima com teias gélidas.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandSleepGas">
+    <description>
+      <p>Você libera uma lufada de <stat Name="GasName" /> ao seu redor.</p>
+      <br />
+      <p>Libera gás sonífero por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandNormalityGas">
+    <description>
+      <p>Você libera uma lufada de <stat Name="GasName" /> ao seu redor.</p>
+      <br />
+      <p>Libera gás de normalidade por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandAcidGas">
+    <description>
+      <p>Você libera uma lufada de <stat Name="GasName" /> ao seu redor.</p>
+      <br />
+      <p>Libera gás corrosivo por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandPlasma">
+    <description>
+      <p>Você libera uma lufada de <stat Name="GasName" /> ao seu redor.</p>
+      <br />
+      <p>Libera plasma por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandDefoliantGas">
+    <description>
+      <p>Você libera uma lufada de <stat Name="GasName" /> ao seu redor.</p>
+      <br />
+      <p>Libera desfolhante por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandPoisonGas">
+    <description>
+      <p>Você libera uma lufada de <stat Name="GasName" /> ao seu redor.</p>
+      <br />
+      <p>Libera gás venenoso por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandFungicideGas">
+    <description>
+      <p>Você libera uma lufada de <stat Name="GasName" /> ao seu redor.</p>
+      <br />
+      <p>Libera fungicida por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandConfusionGas">
+    <description>
+      <p>Você libera uma lufada de <stat Name="GasName" /> ao seu redor.</p>
+      <br />
+      <p>Libera gás de confusão por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="GasGenerationCommandGlitterGas">
+    <description>
+      <p>Você libera uma lufada de <stat Name="GasName" /> ao seu redor.</p>
+      <br />
+      <p>Libera pó cintilante por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSpitLiquid">
+    <description>
+      <p>Você cospe uma poça de <stat Name="Liquid" />.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandMetamorphosis">
+    <description>
+      <p>Você assume a forma de qualquer criatura que tocar.</p>
+      <br />
+      <p>Só é possível assumir a forma de criaturas de nível <stat Name="MaxLevel" /> ou inferior.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandEndMetamorphosis">
+    <description>Você deixa de assumir a forma desta criatura.</description>
+  </ability>
+  <ability Command="CommandTogglePhase">
+    <description>
+      <p>Você pode atravessar objetos sólidos em fase por breves períodos.</p>
+      <br />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBask">
+    <description>
+      <p>Você se aquece ao sol e absorve seus raios nutritivos em vez de fazer uma refeição.</p>
+      <br />
+      <p>Você recebe um efeito metabólico especial por <stat Name="DurationDay" Unit="dia" />.</p>
+      <br />
+      <statline Name="BonusRegen" DisplayName="Bônus na taxa de cura natural" />
+      <statline Name="BonusQuickness" DisplayName="Bônus de Rapidez" />
+    </description>
+  </ability>
+  <ability Command="CommandQuillFling">
+    <description>
+      <p>Você expele 10% de seus <stat Name="Quills" /> numa explosão ao seu redor.</p>
+      <p>Você regenera <stat Name="Quills" /> a uma taxa aproximada de <stat Name="RegenRate" /> por rodada.</p>
+      <p>Se ficar com menos da metade de seus <stat Name="Quills" />, você perde <stat Name="AVPenalty" /> de AV.</p>
+      <br />
+      <p><gametext>=quill|capitalize= — penetração:</gametext> <stat Name="QuillPen" /></p>
+      <p><gametext>=quill|capitalize= — dano:</gametext> <stat Name="QuillDamage" /></p>
+    </description>
+  </ability>
+  <ability Command="CommandSpitSlime">
+    <description>
+      <p>Você produz uma gosma viscosa que pode cuspir nas coisas.</p>
+      <br />
+      <p>Cobre uma área com gosma.</p>
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSting">
+    <description>
+      <p>Você golpeia com seu ferrão, acertando e penetrando automaticamente, e aplica seu veneno <stat Name="VenomType" />.</p>
+      <br />
+      <statline Name="StingerPen" DisplayName="Penetração do ferrão" />
+      <statline Name="StingerDamage" DisplayName="Dano do ferrão" />
+      <switch Name="VenomType">
+        <case Value="paralyzing"><p>O veneno paralisa os oponentes por <stat Name="Duration" />.</p></case>
+        <case Value="confusing"><p>O veneno confunde os oponentes por <stat Name="Duration" />.</p></case>
+        <case Value="poisonous"><p>O veneno envenena os oponentes por <stat Name="Duration" />.</p></case>
+      </switch>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandRepellingForce">
+    <description>
+      <p>Você invoca uma força repulsora na área ao redor, arremessando os inimigos para trás.</p>
+      <br />
+      <p>As criaturas são empurradas para longe do centro da explosão.</p>
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandFreezingRay">
+    <description>
+      <p><stat Name="EmitText" /></p>
+      <br />
+      <p>Emite um raio de gelo de <stat Name="Range" /> quadrados na direção que você escolher.</p>
+      <statline Name="Damage" DisplayName="Dano" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandPowerSwitch">
+    <description>
+      <stat Name="ItemDescription" />
+    </description>
+  </ability>
+  <ability Command="CommandFreezeBreath">
+    <description>
+      <p><stat Name="EmitText" /></p>
+      <br />
+      <p>Emite um raio de gelo de <stat Name="Range" /> quadrados na direção que você escolher.</p>
+      <statline Name="Damage" DisplayName="Dano" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandDig">
+    <description>Cava automaticamente da sua posição até um local-alvo.</description>
+  </ability>
+  <ability Command="CommandToggleRunning">
+    <description>
+      <p>Você se move rapidamente <switch Name="PowerSkate"><case Value="true">e deixa para trás um rastro de exaustão flamejante</case><default>por um curto período</default></switch>.</p>
+      <br />
+      <p>Sua velocidade de movimento <switch Name="Multipler"><case Value="100">dobra</case><case Value="200">triplica</case><default>aumenta em +<stat Name="Multiplier" />%</default></switch> <switch Name="PowerSkate"><case Value="true">até o combustível acabar</case><default>por <stat Name="Duration" /></default></switch>.</p>
+      <switch Name="DV"><case Value="0" /><default><p><stat Name="DV" /> DV</p></default></switch>
+      <p>-10 para acertar em combate corpo a corpo.</p>
+      <switch Name="MissileAccuracy">
+        <case Value="Pistol"><p>Precisão reduzida com armas de longo alcance, exceto pistolas.</p></case>
+        <case Value=""><p>Precisão reduzida com armas de longo alcance.</p></case>
+      </switch>
+      <p>A Disparada termina antes do tempo se você realizar qualquer ação física que não seja se mover ou passar o turno.</p>
+      <switch Name="Gallop">
+        <case Value="true">
+          <p>Enquanto galopa, você pode avançar sobre o espaço de uma criatura hostil e empurrá-la para o lado.</p>
+        </case>
+      </switch>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandToggleTrashRifling">
+    <description>
+      <p>Você vasculha o lixo, com <switch Name="RiflingSkills">
+      <case Value="TrashDivining"><stat Name="Chance" />% de chance de juntar pistas e descobrir um segredo aleatório</case>
+      <case Value="Scavenger">chance de recolher sucata da pilha</case>
+      <case Value="Scavenger,TrashDivining">chance de recolher sucata da pilha e <stat Name="Chance" />% de chance de juntar pistas e descobrir um segredo aleatório</case>
+      </switch>.</p>
+    </description>
+  </ability>
+  <ability Command="CommandAcrobaticsJump">
+    <description>
+      <switch Name="IsRangeIncreased">
+        <case Value="true"><p>Você salta<switch Name="Rocket"><case Value="true"> com propulsão de foguete</case></switch> para um espaço desocupado num alcance de <stat Name="MinimumRange" />-<stat Name="Range" />.</p></case>
+        <default><p>Você salta<switch Name="Rocket"><case Value="true"> com propulsão de foguete</case></switch> para um espaço desocupado a <stat Name="Range" /> quadrados de distância.</p></default>
+      </switch>
+      <switch Name="CanJumpOverCreatures">
+        <case Value="true"><p>Você pode saltar sobre criaturas.</p></case>
+        <default><p>Você não pode saltar sobre criaturas.</p></default>
+      </switch>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandAxeBerserk">
+    <description>
+      <p>Você entra em frenesi sanguinário e, por <stat Name="Duration" />, sua chance de desmembrar com ataques de machado passa a ser 100%.</p>
+      <p>Não pode ser usado se Desmembrar estiver em recarga, e usar Berserk! coloca Desmembrar em recarga.</p>
+      <p>É preciso empunhar um machado para ativar.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandToggleDecapitate">
+    <description>
+      <p>Cabeças passam a fazer parte da lista de membros que você pode desmembrar.</p>
+      <p>Decepar a única cabeça de uma criatura a mata instantaneamente.</p>
+      <p>Se a criatura tiver múltiplas cabeças, ela começa a sangrar profusamente (2-3 de dano por turno; teste de Vigor, dificuldade 35).</p>
+    </description>
+  </ability>
+  <ability Command="CommandDismember">
+    <description>
+      <p>Você desfere um ataque com machado contra um oponente. Se acertar e penetrar, você decepa aleatoriamente um dos membros dele, e ele começa a sangrar.</p>
+      <br />
+      <statline Name="BleedDamage" DisplayName="Dano de sangramento" Unit="por rodada" />
+      <p>Teste contra sangramento: <gametext>=statistics[Toughness].title=</gametext> <stat Name="BleedSave" /></p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandAxeHookAndDrag">
+    <description>
+      <p>Você engancha o membro de um oponente com o talão do seu machado.</p>
+      <p>Em caso de sucesso, sempre que você se move, puxa o oponente consigo e realiza um ataque gratuito com seu machado.</p>
+      <p>O oponente tem uma chance de resistir ao puxão e uma chance de se soltar no início do turno dele.</p>
+      <br />
+      <p>Duração: 9 rodadas ou até o oponente ser desmembrado</p>
+      <p>Teste para resistir ao puxão / se soltar: <gametext>=statistics[Strength].title=</gametext> <stat Name="ResistSave" /></p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandButcherToggle">
+    <description>Você carneia os cadáveres pelos quais passa.</description>
+  </ability>
+  <ability Command="CommandHarvestToggle">
+    <description>Você colhe as plantas pelas quais passa.</description>
+  </ability>
+  <ability Command="CommandFloorSmash">
+    <description>
+      <p>Após uma preparação de 3 rodadas, você arremessa uma laje de fulcreto contra o chão, causando dano e abrindo um buraco no quadrado-alvo, com chance de abrir buracos adicionais nos quadrados adjacentes.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Damage" DisplayName="Dano" />
+      <statline Name="AdditionalDirectHitDamage" DisplayName="Dano adicional por acerto direto" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSnapjawHowl">
+    <description>
+      <p>Você uiva e leva os snapjaws próximos ao frenesi.</p>
+      <br />
+      <statline Name="Radius" DisplayName="Raio de efeito" />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSubmerge">
+    <description>Você submerge num corpo d'água.</description>
+  </ability>
+  <ability Command="CommandConk">
+    <description>
+      <p>Você golpeia um oponente adjacente com uma clava. Se acertar, você o estonteia automaticamente por 3-4 rodadas.</p>
+      <p>Estontear um oponente já estonteado o atordoa.</p>
+      <p>Acertar Pancada num oponente atordoado o deixa inconsciente por 30-40 rodadas (oponentes inconscientes despertam estonteados ao sofrer dano).</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandCudgelSlam">
+    <description>
+      <p>Você ataca um oponente adjacente com uma clava, recebendo +1 na rolagem de penetração.</p>
+      <p>Se acertar, você arremessa o oponente até <stat Name="Distance" /> quadrados para trás, empurrando outras criaturas e atravessando paredes cujo AV seja inferior a 5 vezes seu modificador de Força.</p>
+      <p>Oponentes empurrados ficam atordoados por 1 rodada, mais 1 rodada adicional por quadrado percorrido.</p>
+      <p>Oponentes empurrados através de paredes ou contra elas sofrem dano adicional da arma para cada parede.</p>
+      <p>Oponentes gigantescos não são empurrados, mas ainda ficam atordoados por 1 rodada.</p>
+      <p>Destrói uma parede ou porta se o AV dela for inferior a 5 vezes seu modificador de Força.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSmashUp">
+    <description>
+      <p>Por <stat Name="Duration" />, sua chance de estontear com ataques de clava passa a ser 100% e Esmagar não tem tempo de recarga.</p>
+      <p>Não pode ser usado se Esmagar estiver em recarga, e usar Demolir coloca Esmagar em recarga.</p>
+      <p>É preciso empunhar uma clava para ativar.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandFlurry">
+    <description>
+      <p>Você desfere um ataque com cada membro que esteja empunhando uma arma, incluindo membros extras concedidos por mutações ou tecnologia.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSingleWeaponFighting">
+    <description>Você abre mão de ataques com a mão secundária em troca de maestria com uma única arma.</description>
+  </ability>
+  <ability Command="CommandHeavyWeaponsSweep">
+    <description>
+      <p>Você dispara <stat Name="Shots" /> tiros com sua arma pesada, varrendo um cone de <stat Name="ConeWidth" /> graus. Sua arma pesada é recarregada antes de cada disparo.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandAggressiveStance">
+    <description>
+      <p>Enquanto empunhar uma lâmina longa na mão principal, você recebe +<stat Name="PenBonus" /> nas rolagens de penetração, mas -<stat Name="HitPenalty" /> para acertar.</p>
+      <br />
+      <p>As posturas também podem afetar outras perícias.</p>
+    </description>
+  </ability>
+  <ability Command="CommandDefensiveStance">
+    <description>
+      <p>Enquanto empunhar uma lâmina longa na mão principal, você recebe +<stat Name="DVBonus" /> DV.</p>
+      <br />
+      <p>As posturas também podem afetar outras perícias.</p>
+    </description>
+  </ability>
+  <ability Command="CommandDeathblow">
+    <description>
+      <p>Pelas próximas <stat Name="Duration" />, Estocada e Varredura não têm tempo de recarga.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandDuelingStance">
+    <description>
+      <p>Enquanto empunhar uma lâmina longa na mão principal, você recebe +<stat Name="HitBonus" /> para acertar.</p>
+      <br />
+      <p>As posturas também podem afetar outras perícias.</p>
+    </description>
+  </ability>
+  <ability Command="CommandLunge">
+    <description>
+      <p>{{W|Postura agressiva}}: Avança através de um espaço vazio contra um oponente e ataca com +2 na rolagem de penetração. É obrigatório atravessar o espaço vazio.</p>
+      <br />
+      <p>{{W|Postura defensiva}}: Ataca um oponente e então salta 2 quadrados para trás.</p>
+      <br />
+      <p>{{W|Postura de duelo}}: Ataca um oponente com +1 na rolagem de penetração. O ataque acerta e penetra pelo menos uma vez garantidamente.</p>
+      <br />
+      <p>É preciso empunhar uma lâmina longa na mão principal para usar Estocada.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSwipe">
+    <description>
+      <p>{{W|Postura agressiva}}: Ataca todos os oponentes adjacentes.</p>
+      <br />
+      <p>{{W|Postura defensiva}}: Empurra todas as criaturas adjacentes 1 quadrado para trás e tenta derrubar os oponentes. (Teste de Força / Agilidade; dificuldade 30)</p>
+      <br />
+      <p>{{W|Postura de duelo}}: Ataca um oponente e tenta desarmá-lo (teste de Força; dificuldade 25 + modificador de Agilidade). O ataque acerta e penetra pelo menos uma vez garantidamente.</p>
+      <br />
+      <p>É preciso empunhar uma lâmina longa na mão principal para usar Varredura.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandPersuasionBerate">
+    <description>
+      <p>Você envergonha uma criatura próxima, impondo -4 em DV, acerto, Ego e Vontade, além de -10% em Rapidez.</p>
+      <br />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandIntimidate">
+    <description>
+      <p>Você aterroriza as criaturas hostis adjacentes, fazendo-as fugir de você por <stat Name="Duration" />.</p>
+      <br />
+      <p>Ataque mental contra criaturas dotadas de mente.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandPersuasionMenacingStare">
+    <description>
+      <p>Você encara um oponente e o faz fugir apavorado.</p>
+      <br />
+      <p>Ataque mental contra criaturas dotadas de mente.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandProselytize">
+    <description>
+      <p>Você persuade uma criatura inteligente a se juntar a você.</p>
+      <br />
+      <p>Ataque de Ego + nível do personagem contra MA + nível do personagem</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandRebukeRobot">
+    <description>
+      <p>Você repreende um robô, fazendo-o se afastar ou se juntar a você.</p>
+      <br />
+      <p>Ataque baseado em Ego contra um robô.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandToggleAkimbo">
+    <description>Sempre que você realiza um ataque à distância empunhando múltiplas armas de fogo, dispara com cada uma delas.</description>
+  </ability>
+  <ability Command="CommandPistolEmptyTheClips">
+    <description>
+      <p>Disparar uma pistola leva apenas meia rodada em vez de uma rodada inteira.</p>
+      <br />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandMarkTarget">
+    <description>
+      <p>Você gasta um turno fazendo mira num alvo e marcando-o.</p>
+      <br />
+      <p>Sempre que disparar contra um alvo marcado com arco ou fuzil, sua Agilidade é tratada como se fosse 2 pontos maior para fins de precisão.</p>
+      <br />
+      <p>Você só pode manter um alvo marcado por vez.</p>
+      <br />
+      <p>A marca se perde se você perder o alvo de vista.</p>
+    </description>
+  </ability>
+  <ability Command="CommandDisciplineMeditate">
+    <description>
+      <p>Enquanto medita, você regenera três vezes mais rápido, e efeitos negativos de status se dissipam três vezes mais depressa.</p>
+      <br />
+      <p>A única ação permitida durante a meditação é Esperar.</p>
+      <br />
+      <p>A meditação é interrompida se você sofrer, numa única rodada, dano superior a <stat Name="DamageThreshold" />.</p>
+      <br />
+      <p>Ao descansar por 10 ou mais turnos, você entra em meditação automaticamente.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandShieldWall">
+    <description>
+      <p>Pelas próximas três rodadas, você bloqueia automaticamente todos os ataques corpo a corpo recebidos.</p>
+      <br />
+      <p>Não pode ser usado com broquéis.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandShieldSlam">
+    <description>
+      <p>Você derruba um oponente com seu escudo e lhe causa dano.</p>
+      <br />
+      <p>Sempre que investir contra um oponente com um escudo equipado, você desfere um Golpe de Escudo gratuito contra ele.</p>
+      <br />
+      <statline Name="Damage" DisplayName="Dano" />
+      <statline Name="KnockdownSave" DisplayName="Teste contra derrubada" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandHobble">
+    <description>
+      <p>Você ataca com uma lâmina curta na mão principal, buscando uma brecha na armadura do oponente. Se acertar, penetra exatamente uma vez e jarreta o alvo.</p>
+      <br />
+      <statline Name="HobbleEffect" DisplayName="Efeito de Jarretar" />
+      <statline Name="HobbleDuration" DisplayName="Duração de Jarretar" Unit="rodada" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandToggleRejoinder">
+    <description>Uma vez por rodada, quando um oponente erra um ataque corpo a corpo contra você, há 40% de chance de você contra-atacar gratuitamente com uma lâmina curta empunhada.</description>
+  </ability>
+  <ability Command="CommandShank">
+    <description>
+      <p>Você ataca corpo a corpo com uma lâmina curta na mão principal (preferencialmente) ou na mão secundária. Se acertar, o ataque recebe +2 nas rolagens de penetração para cada efeito negativo de status que o oponente estiver sofrendo.</p>
+      <br />
+      <statline Name="PrimaryHandCooldown" DisplayName="Recarga (mão principal)" Unit="rodada" />
+      <statline Name="OffhandCooldown" DisplayName="Recarga (mão secundária)" Unit="rodada" />
+    </description>
+  </ability>
+  <ability Command="CommandSurvivalCamp">
+    <description>
+      <p>Você acende uma fogueira para preparar refeições e conservar alimentos.</p>
+      <br />
+      <p>Não é possível acampar durante um combate.</p>
+    </description>
+  </ability>
+  <ability Command="CommandMeleeCharge">
+    <description>
+      <p>Você avança e desfere um ataque corpo a corpo com +1 na rolagem de penetração.</p>
+      <br />
+      <statline Name="Range" Unit="quadrado" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandTacticsJuke">
+    <description>
+      <p>Você se move um quadrado sem custo de ação, trocando de lugar se houver uma criatura no quadrado-alvo.</p>
+      <br />
+      <p>Você pode trocar de lugar com criaturas hostis.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandDeployTurret">
+    <description>Você instala uma arma de longo alcance como torreta fixa e a abastece com munição.</description>
+  </ability>
+  <ability Command="CommandLayMine">
+    <description>Você posiciona uma granada como mina.</description>
+  </ability>
+  <ability Command="CommandLayMineTimed">
+    <description>Você posiciona uma granada como bomba com temporizador.</description>
+  </ability>
+  <ability Command="CommandRechargeObject">
+    <description>Você recarrega uma célula de energia ou um capacitor com bits de artefataria.</description>
+  </ability>
+  <ability Command="CommandReleaseVehicle">
+    <description>Você deixa o assento de piloto do veículo em que está.</description>
+  </ability>
+  <ability Command="CommandSeatEject">
+    <description>Você e seus companheiros sentados são ejetados à força do veículo em que estão.</description>
+  </ability>
+  <ability Command="CommandPickLoadout">
+    <description>
+      <p>Escolha seu conjunto de equipamento ativo e/ou gerencie seus conjuntos de equipamento.</p>
+      <br />
+      <p>Os conjuntos de equipamento permitem vestir várias peças de equipamento de uma só vez e alternar rapidamente entre conjuntos.</p>
+      <br />
+      <p>Você pode criar conjuntos de equipamento e adicionar itens a eles na tela de Equipamento.</p>
+    </description>
+  </ability>
+</activatedabilities>

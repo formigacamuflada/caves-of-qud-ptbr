@@ -55,7 +55,7 @@ caves-of-qud-ptbr/
 ## 🗺️ Progresso das Etapas
 
 - [x] **Etapa 1**: Fundação do Mod, Seletor de Idioma `pt-BR`, Motor `TranslatorPortuguese` + Harmony inicial, Menu Principal, Opções e Criação de Personagem completa (Jogo Base + DLC *Diaspora*).
-- [ ] **Etapa 2**: Mutações (Base + *Diaspora*), Árvores de Habilidades (*Skills*), Habilidades Ativáveis, Cibernética e Interface Geral.
+- [x] **Etapa 2**: Mutações (Base, Ocultas + *Diaspora*), Árvores de Perícias (*Skills*, Base + *Diaspora*), Habilidades Ativáveis (Base + *Diaspora*), Implantes Cibernéticos, Efeitos, Tipos de Dano, Ações de Inventário e Interface (ficha, gerenciador de habilidades, artefataria, cibernética). *Pendências*: tokens de verbo (`=verb:...=`, `=subject.is=`) seguem para a Etapa 4; os implantes ficam em `Items.Cybernetics.xml` e devem ser excluídos ao traduzir `Items` na Etapa 3.
 - [ ] **Etapa 3**: Mundo Material (`Items`, `Creatures`, `Foods`, `Furniture`, `Liquids`, `Terrain` + *PetsPack1*) com metadados `<xtagGrammar>`.
 - [ ] **Etapa 4**: Conjugação Verbal Completa (`=verb:...=`) e Logs de Combate/Física.
 - [ ] **Etapa 5**: Diálogos (`Strings.Conversations`), Missões (`Quests`), Livros Canônicos (`Books`) e Manual.

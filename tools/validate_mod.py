@@ -14,7 +14,9 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-TOKEN_RE = re.compile(r"=([A-Za-z0-9_.:!\-]+)=")
+# Captura a chave do token (antes do primeiro ':'); o argumento após ':' é texto exibível
+# e pode ser traduzido (ex.: =number.pluralize:square= -> =number.pluralize:quadrado=).
+TOKEN_RE = re.compile(r"=([A-Za-z][A-Za-z0-9_.!|\-\[\]]*)(?::[^=<>\n]*)?=")
 
 
 def check_shader_balance(text: str) -> str | None:
@@ -83,8 +85,11 @@ def validate() -> int:
             # Verificar nós de texto e atributos
             for elem in tree.iter():
                 texts_to_check: list[str] = []
-                if elem.text and elem.text.strip():
-                    texts_to_check.append(elem.text)
+                # Texto completo do elemento (incluindo filhos e textos após eles), para aceitar
+                # padrões do jogo como {{rules|Aumento de <stat Name="X" />}}.
+                full_text = "".join(elem.itertext())
+                if full_text.strip():
+                    texts_to_check.append(full_text)
                 for attr_name, attr_val in elem.attrib.items():
                     if attr_name != "ID" and attr_val:
                         texts_to_check.append(attr_val)

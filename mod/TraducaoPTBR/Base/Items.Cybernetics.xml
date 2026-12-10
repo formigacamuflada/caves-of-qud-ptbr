@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="BaseCyberneticsEquipment" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|implante cibernético}}" />
+    <xtagGrammar adjunctNoun="implante" adjunctNounPost="true" />
+  </object>
+  <object Name="BiologicalIndexer" Load="Merge">
+    <part Name="Description" Short="Uma minúscula matriz de grafeno que confronta dados ópticos com um repositório de formas de vida orgânicas." />
+    <part Name="Render" DisplayName="{{Y|bioescâner óptico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você obtém acesso aos valores exatos de pontos de vida, armadura e esquiva das criaturas biológicas." />
+  </object>
+  <object Name="TechnologicalIndexer" Load="Merge">
+    <part Name="Description" Short="Uma minúscula matriz de grafeno que confronta dados ópticos com um repositório de formas de vida robóticas e de artefatos." />
+    <part Name="Render" DisplayName="{{Y|tecnoescâner óptico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você obtém acesso aos valores exatos de pontos de vida, armadura e esquiva das criaturas robóticas e identifica artefatos automaticamente." />
+  </object>
+  <object Name="ForceModulator" Load="Merge">
+    <part Name="Description" Short="As frequências emitidas pelas suas partículas mais ínfimas são sincronizadas com a banda padronizada de emissão de força." />
+    <part Name="Render" DisplayName="{{Y|modulador de força}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode atravessar campos de força." />
+  </object>
+  <object Name="CherubicVisage" Load="Merge">
+    <part Name="Description" Short="Instruções carnais ditam a reforma da estrutura óssea do rosto e da roliça massa de tecido num semblante suave e angelical. Por meio de tal taumaturgia, o povo da vetusta Ibul, aninhada no seio de uma plataforma de gelo desmoronada, vagueia por suas ruas iluminadas a lampião com um desinteresse de faces rosadas." />
+    <part Name="Render" DisplayName="{{Y|semblante querubínico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+1 Ego" />
+  </object>
+  <object Name="ElectromagneticSensor" Load="Merge">
+    <part Name="Description" Short="Pequenas distorções no campo eletromagnético causadas pelo povo-máquina são visíveis a este sensor." />
+    <part Name="Render" DisplayName="{{Y|sensor eletromagnético}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você detecta robôs próximos sem precisar vê-los." />
+  </object>
+  <object Name="NavigationSystem" Load="Merge">
+    <part Name="Description" Short="Dados de localização geossocial são pintados sobre a lúnula de vidro, tendo por fundo representações da marga viva que se deslocou sobre a terra para tomar seu lugar." />
+    <part Name="Render" DisplayName="{{Y|sistema de navegação}}" />
+    <part Name="MultiNavigationBonus" NameForStatus="Módulo de Navegação" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Sua chance de se perder em ruínas é reduzida em 30%.&#10;Sua chance de se perder em outros terrenos é reduzida em 10%.&#10;Esses efeitos não se acumulam com os bônus de um bracelete-bússola." />
+  </object>
+  <object Name="TibularHydrojets" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|hidrojatos tibiais}}" />
+    <part Name="Description" Short="Calhas planas conduzem a força mioelétrica e impulsionam o corpo pela água." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+200 de velocidade de movimento ao nadar" />
+  </object>
+  <object Name="SkinGlitter1" Load="Merge">
+    <part Name="Description" Short="Uma rede fractal de aplique dérmico conduz o brilho interior ao mundo exterior." />
+    <part Name="Render" DisplayName="{{Y|purpurina dérmica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+8% de chance de refratar ataques baseados em luz" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="SingleSkillsoft1" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma perícia específica." />
+    <part Name="Render" DisplayName="{{Y|chip de perícia}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você adquire uma perícia cujo custo está entre 0 e 50 SP." />
+  </object>
+  <object Name="DermalInsulation" Load="Merge">
+    <part Name="Description" Short="Escamas almofadadas de fibra de vidro se retesam em torno de um eixo de sustentação. Uma vez instaladas, elas se desenrolam e inflam sob a pele." />
+    <part Name="Render" DisplayName="{{Y|isolamento dérmico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+6 Resistência a Calor&#10;+6 Resistência a Frio&#10;+6 Resistência Elétrica&#10;+6 Resistência a Ácido" />
+  </object>
+  <object Name="NightVision" Load="Merge">
+    <part Name="Description" Short="Uma retina repleta de nervos dispersa a radiação incidente e curva a luz, tingindo as íris de jade." />
+    <part Name="Render" DisplayName="{{Y|visão noturna}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você adquire a capacidade de enxergar no escuro." />
+  </object>
+  <object Name="HyperElasticAnkleTendons" Load="Merge">
+    <part Name="Description" Short="Cordas cintadas de hidrogel são enfeixadas numa só." />
+    <part Name="Render" DisplayName="{{Y|tendões hiperelásticos do tornozelo}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+6 de velocidade de movimento" />
+  </object>
+  <object Name="ParabolicMuscularSubroutine" Load="Merge">
+    <part Name="Description" Short="Feixes nervosos dispostos de modo a estimular os músculos do braço ao longo de uma régua de cálculo parabólica." />
+    <part Name="Render" DisplayName="{{Y|sub-rotina muscular parabólica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Seu alcance de arremesso aumenta em 2.&#10;Quando você arremessa algo contra um alvo dentro do seu alcance de arremesso, sua precisão de arremesso é de 100%." />
+  </object>
+  <object Name="TranslucentSkin" Load="Merge">
+    <part Name="Description" Short="A derme diáfana põe em relevo a silhueta das redes circulatória, muscular e nervosa." />
+    <part Name="Render" DisplayName="{{Y|pele translúcida}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 DV" />
+  </object>
+  <object Name="StabilizerArmLocks" Load="Merge">
+    <part Name="Description" Short="Fechos de cromo prendem as articulações do braço para emular a quietude da não vida." />
+    <part Name="Render" DisplayName="{{Y|travas estabilizadoras de braço}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Para determinar sua precisão com ataques à distância, sua Agilidade é tratada como se fosse 6 pontos maior." />
+  </object>
+  <object Name="RapidReleaseFingerFlexors" Load="Merge">
+    <part Name="Description" Short="Bainhas de tecido com carga neurônica transmitem a vontade mais depressa do que a biologia celular jamais conseguira." />
+    <part Name="Render" DisplayName="{{Y|flexores digitais de liberação rápida}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você dispara pistolas 25% mais rápido." />
+  </object>
+  <object Name="CarbideHandBones" Load="Merge">
+    <part Name="Description" Short="O carboneto azul apenas amassa onde o frágil colágeno seria reduzido a pedaços." />
+    <part Name="Render" DisplayName="{{Y|ossos manuais de carboneto}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Seus punhos causam 2d3 de dano." />
+  </object>
+  <object Name="Pentaceps" Load="Merge">
+    <part Name="Description" Short="O quarteto de extensores da articulação do joelho ganha a assistência de um quinto, sintético." />
+    <part Name="Render" DisplayName="{{Y|pentáceps}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="O alcance da sua Investida aumenta em 4 quadrados." />
+  </object>
+  <object Name="CommunicationsInterlock" Load="Merge">
+    <part Name="Description" Short="Entre o bastão-ferramenta multidentado e a caixa de cifras, é possível interfacear com todas as portas robóticas disponíveis." />
+    <part Name="Render" DisplayName="{{Y|intertravamento de comunicações}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você repreende robôs como se estivesse 5 níveis acima." />
+  </object>
+  <object Name="InflatableAxons" Load="Merge">
+    <part Name="Description" Short="Stents nanoscópicos inflam os diáfanos fios cerebrais que restringem a condução da vontade." />
+    <part Name="Render" DisplayName="{{Y|axônios infláveis}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativável. Recarga 100.&#10;Você recebe +40 de Rapidez por 10 rodadas e depois fica letárgico por 10 rodadas (-10 de Rapidez)." />
+  </object>
+  <object Name="NocturnalApex" Load="Merge">
+    <part Name="Description" Short="Os ritmos metabólicos dos habitantes da Cidade Sagrada são sincronizados com seus rituais diurnos: durante o dia, repousam em oração à sombra de um zigurate canelado; durante a noite, rondam os arboretos tóxicos em busca de sacrifícios." />
+    <part Name="Render" DisplayName="{{Y|ápice noturno}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+10% na taxa de cura natural durante o dia.&#10;Uma vez por noite, você pode Rondar, recebendo +6 de Agilidade e +10 de velocidade de movimento por 100 rodadas." />
+  </object>
+  <object Name="AirCurrentMicrosensor" Load="Merge">
+    <part Name="Description" Short="Perto do Mar do Deus Fumegante, onde a água do mar se choca contra a rocha-solar e irrompe em vapor mefítico, um labirinto de grutas vulcânicas forma um espaço sem dimensões em que a utilidade da visão míngua. Para os filhos das profundezas, novos sentidos crescem em seu lugar." />
+    <part Name="Render" DisplayName="{{Y|microssensor de correntes de ar}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Escadarias e outras transições de mapa para cima/baixo são sempre reveladas a você." />
+  </object>
+  <object Name="PneumaticPistons" Load="Merge">
+    <part Name="Description" Short="Gás comprimido impele hastes de pistão contra uma musculatura polvilhada de pó de grafite e lança o saltador aos ares." />
+    <part Name="Render" DisplayName="{{Y|pistões pneumáticos}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="O alcance de Saltar aumenta em 4 quadrados." />
+  </object>
+  <object Name="ReactiveCranialPlating" Load="Merge">
+    <part Name="Description" Short="Placas de carboneto são moldadas no formato do crânio e ligadas a uma espuma que infla com o impacto." />
+    <part Name="Render" DisplayName="{{Y|blindagem craniana reativa}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você não pode ser estonteado nem atordoado por efeitos cinéticos." />
+  </object>
+  <object Name="PhaseHarmonicModulator" Load="Merge">
+    <part Name="Description" Short="Piões invertidos equilibram a microestrutura de uma unidade de controle alojada num disco biônico. Em seu interior, as fases da realidade são sobrepostas e projetadas para fora." />
+    <part Name="Render" DisplayName="{{Y|modulador harmônico de fase}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode interagir com objetos e criaturas tanto em fase quanto fora de fase." />
+  </object>
+  <object Name="FireSuppressionSystem" Load="Merge">
+    <part Name="Description" Short="Um gel ativado pelo calor é armazenado numa cápsula biônica e dispensado por mangueiras de borracha subcutâneas." />
+    <part Name="Render" DisplayName="{{Y|sistema de supressão de incêndio}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Descarrega automaticamente gel retardante de chamas a cada turno em que você estiver pegando fogo." />
+  </object>
+  <object Name="AnchorSpikes" Load="Merge">
+    <part Name="Description" Short="Cravos com pontas de cristaço são suturados ao esqueleto e, quando tensionados, disparam através da pele e do chão." />
+    <part Name="Render" DisplayName="{{Y|cravos de ancoragem}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você não pode ser forçado a se mover por meios físicos." />
+  </object>
+  <object Name="SkinGlitter2" Load="Merge">
+    <part Name="Description" Short="Uma rede fractal de aplique dérmico conduz o brilho interior ao mundo exterior." />
+    <part Name="Render" DisplayName="{{Y|purpurina dérmica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+16% de chance de refratar ataques baseados em luz" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="SingleSkillsoft2" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma perícia específica." />
+    <part Name="Render" DisplayName="{{Y|chip de perícia}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você adquire uma perícia cujo custo está entre 51 e 150 SP." />
+  </object>
+  <object Name="Schemasoft2" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os esquemas de toda uma classe de artefatos de baixo nível." />
+    <part Name="Render" DisplayName="{{Y|Chip de Esquemas}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você obtém acesso a todos os esquemas de uma única classe de artefatos." />
+  </object>
+  <object Name="GroundingShunts" Load="Merge">
+    <part Name="Description" Short="Fibras de carbono brotam de duas placas de contato eletrodérmicas." />
+    <part Name="Render" DisplayName="{{Y|derivações de aterramento}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+50 Resistência Elétrica" />
+  </object>
+  <object Name="DermalPlating" Load="Merge">
+    <part Name="Description" Short="Placas interligadas de carboneto delgado se tesselam numa lâmina subcutânea." />
+    <part Name="Render" DisplayName="{{Y|blindagem dérmica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+1 AV" />
+  </object>
+  <object Name="TransparentSkin" Load="Merge">
+    <part Name="Description" Short="A nova carne é como uma película fantasma, que nada oculta do maquinário da vida." />
+    <part Name="Render" DisplayName="{{Y|pele transparente}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+3 DV" />
+  </object>
+  <object Name="BionicHands" Load="Merge">
+    <part Name="Description" Short="Um par de mãos inteiramente novo, fabricado em grafeno e neutraespuma. Seus pilones aguardam o acoplamento." />
+    <part Name="Render" DisplayName="{{Y|mãos biônicas}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Agilidade" />
+  </object>
+  <object Name="BionicArm" Load="Merge">
+    <part Name="Description" Short="Um braço inteiramente novo, fabricado em grafeno e neutraespuma. Seu pilone aguarda o acoplamento." />
+    <part Name="Render" DisplayName="{{Y|braço biônico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Força" />
+  </object>
+  <object Name="UltraElasticAnkleTendons" Load="Merge">
+    <part Name="Description" Short="Cordas de neutraespuma são cintadas e enfeixadas numa coluna canelada." />
+    <part Name="Render" DisplayName="{{Y|tendões ultraelásticos do tornozelo}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+10 de velocidade de movimento" />
+  </object>
+  <object Name="BeautifulVisage" Load="Merge">
+    <part Name="Description" Short="Instruções ditam a reforma do rosto num semblante que desperta desejos latentes em quem o contempla." />
+    <part Name="Render" DisplayName="{{Y|semblante formoso}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Ego" />
+  </object>
+  <object Name="DopamineSynth" Load="Merge">
+    <part Name="Description" Short="O cartucho microscópico sintetiza dopamina em ritmo acelerado e inunda as vias neurais num êxtase motivacional." />
+    <part Name="Render" DisplayName="{{Y|sintetizador de dopamina}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Vontade" />
+  </object>
+  <object Name="BionicHeart" Load="Merge">
+    <part Name="Description" Short="Um aparato-em-cromo que bombeia sangue em ondas suaves, em vez do bater frenético de um tecido muscular cultivado em carcaça." />
+    <part Name="Render" DisplayName="{{Y|coração biônico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 Vigor" />
+  </object>
+  <object Name="GiantHands" Load="Merge">
+    <part Name="Description" Short="Por eras sonharam: 'as mãos hão de crescer'. No brilho suave de um laboratório, o sonho se realizou." />
+    <part Name="Render" DisplayName="{{Y|mãos gigantes}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode empunhar armas de duas mãos com uma só mão." />
+  </object>
+  <object Name="MedassistModule" Load="Merge">
+    <part Name="Description" Short="Stents e aplicadores pneumáticos são ligados diretamente a uma unidade de controle inteligente que dita a injeção de tinturas proteiformes nas veias." />
+    <part Name="Render" DisplayName="{{Y|módulo medassistente}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Reduz em 80% o custo de ação de aplicar injetores.&#10;Pode ser carregado com até 8 injetores, que a IA do módulo medassistente aplicará automaticamente quando apropriado (a seu próprio critério), sem custo de ação." />
+    <part Name="ReduceEnergyCosts" NameForStatus="Sistema Manual de Stents" />
+  </object>
+  <object Name="PalladiumElectrodeposits" Load="Merge">
+    <part Name="Description" Short="Poeira iônica dissolvida do paládio facilita a transferência da corrente de computação." />
+    <part Name="Render" DisplayName="{{Y|eletrodepósitos de paládio}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Fornece 20 unidades de poder de computação na treliça local.&#10;+2 Inteligência se implantado em uma cabeça." />
+  </object>
+  <object Name="SecurityInterlock" Load="Merge">
+    <part Name="Description" Short="Chaves caneladas para cada comprimento de onda ao longo de cada espectro permitem a entrada por todo e qualquer portal." />
+    <part Name="Render" DisplayName="{{Y|intertravamento de segurança}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode destrancar qualquer porta." />
+  </object>
+  <object Name="IntravenousPort" Load="Merge">
+    <part Name="Description" Short="Três cateteres marcam a pele por baixo." />
+    <part Name="Render" DisplayName="{{Y|porta intravenosa}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Os efeitos dos tônicos duram o dobro do tempo." />
+  </object>
+  <object Name="HighGradeDermalInsulation" Load="Merge">
+    <part Name="Description" Short="Escamas almofadadas de neutraespuma se retesam em torno de um eixo de sustentação. Uma vez instaladas, elas se desenrolam e inflam sob a pele." />
+    <part Name="Render" DisplayName="{{Y|isolamento dérmico de alto grau}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+9 Resistência a Calor&#10;+9 Resistência a Frio&#10;+9 Resistência Elétrica&#10;+9 Resistência a Ácido" />
+  </object>
+  <object Name="MatterRecompositer" Load="Merge">
+    <part Name="Description" Short="O fluxo dentro deste barrilete milioscópico consegue dobrar o espaço numa escala apenas grande o bastante para deslocar um chassi humano até um ponto próximo." />
+    <part Name="Render" DisplayName="{{Y|recompositor de matéria}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativável. Recarga 100.&#10;Você se teletransporta para um quadrado aleatório já explorado do mapa." />
+  </object>
+  <object Name="CustomVisage" Load="Merge">
+    <part Name="Description" Short="Um software de modelagem meticulosamente detalhado e instruções de reforma facial permitem ao hospedeiro assumir o semblante que desejar, tornando as máscaras obsoletas para sempre." />
+    <part Name="Render" DisplayName="{{Y|semblante personalizado}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+300 de reputação com uma facção escolhida por você no momento da instalação" />
+  </object>
+  <object Name="EquipmentRack" Load="Merge">
+    <part Name="Description" Short="Hastes de montagem de carboneto sustentam uma prateleira giroscópica projetada para bagagem extra." />
+    <part Name="Render" DisplayName="{{Y|suporte de equipamento}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você recebe um espaço de equipamento adicional de Costas." />
+  </object>
+  <object Name="BionicLiver" Load="Merge">
+    <part Name="Description" Short="Bile digestiva e álcali se agitam em câmaras de vidro, enquanto tecido sintético filtra as biotoxinas." />
+    <part Name="Render" DisplayName="{{Y|fígado biônico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você é imune a venenos e doenças." />
+  </object>
+  <object Name="AnomalyFumigator" Load="Merge">
+    <part Name="Description" Short="Circuitos paracausais excitam a estrutura do espaço-tempo, convertendo-a num particulado normotrópico." />
+    <part Name="Render" DisplayName="{{Y|fumigador de anomalias}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você emite nuvens de gás de normalidade a cada turno." />
+  </object>
+  <object Name="SingleSkillsoft3" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma perícia específica." />
+    <part Name="Render" DisplayName="{{Y|chip de perícia}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você adquire uma perícia cujo custo é superior a 151 SP." />
+  </object>
+  <object Name="Schemasoft3" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os esquemas de toda uma classe de artefatos de nível médio." />
+    <part Name="Render" DisplayName="{{Y|Chip de Esquemas}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você obtém acesso a todos os esquemas de uma única classe de artefatos." />
+  </object>
+  <object Name="FulleriteHandBones" Load="Merge">
+    <part Name="Description" Short="A fulerita negra apenas amassa onde o frágil colágeno seria reduzido a pedaços." />
+    <part Name="Render" DisplayName="{{Y|ossos manuais de fulerita}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Seus punhos causam 2d4+1 de dano." />
+  </object>
+  <object Name="MotorizedTreads" Load="Merge">
+    <part Name="Description" Short="Esteiras triangulares envolvem os dentes de engrenagens gigantes que giram para a locomoção. Seu humano escapou dos confins do movimento bípede." />
+    <part Name="Render" DisplayName="{{Y|esteiras motorizadas}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+150 de velocidade de movimento&#10;+4 nos testes contra movimento forçado, derrubada e imobilização&#10;Você não pode usar calçados.&#10;Este implante não pode ser desinstalado." />
+    <part Name="SaveModifier" NameForStatus="Trem de Força" />
+  </object>
+  <object Name="ReactiveTraumaPlate" Load="Merge">
+    <part Name="Description" Short="Uma placa corporal anatômica de plastaço absorve o choque do impacto e se desintegra na corrente sanguínea." />
+    <part Name="Render" DisplayName="{{Y|placa de trauma reativa}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Neutraliza uma fonte de dano que causaria uma quantidade letal de dano ou pelo menos 50% do seu HP máximo. Este implante é destruído no processo." />
+    <part Name="LifeSaver" LethalMessage="=subject.Name's= =object.name= se rompe para fora, destruindo-se para impedir um dano potencialmente letal." MaxHitpointsThresholdMessage="=subject.Name's= =object.name= se rompe para fora, destruindo-se para impedir um dano catastrófico." NameForStatus="Sistema de Intervenção em Traumas" />
+  </object>
+  <object Name="GunRack" Load="Merge">
+    <part Name="Description" Short="O suporte de armas de cromo polido, montado nas costas, tem dois encaixes para pistolas, uma sobre cada ombro, ou para um único fuzil sobre o ombro de sua escolha." />
+    <part Name="Render" DisplayName="{{Y|suporte de armas}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você recebe espaços adicionais de arma de projéteis à esquerda e à direita.&#10;Você não pode usar equipamento nas costas." />
+  </object>
+  <object Name="OnboardRecoiler" Load="Merge">
+    <part Name="Description" Short="Um núcleo geoespacial é equipado com uma amarra biônica." />
+    <part Name="Render" DisplayName="{{Y|retornador embutido}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode gravar um local neste implante (recarga 100) e retornar a ele (recarga 50)." />
+  </object>
+  <object Name="MagneticCore" Load="Merge">
+    <part Name="Description" Short="Metal laminado é unido em esferas concêntricas, amortecendo os redemoinhos magnéticos e alimentando órbitas de campo próximo." />
+    <part Name="Render" DisplayName="{{Y|núcleo magnético}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você recebe um espaço de equipamento adicional de Flutuando por Perto." />
+  </object>
+  <object Name="Phase-Adaptive Scope" Load="Merge">
+    <part Name="Description" Short="Uma pequena lúnula de tetraxenonovidro é curvada em raio Q para compensar a paralaxe interdimensional." />
+    <part Name="Render" DisplayName="{{Y|luneta adaptativa de fase}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Quando você dispara uma arma de projéteis ou arremessa algo, o projétil muda de fase para atravessar obstáculos e alcançar o alvo." />
+  </object>
+  <object Name="Schemasoft4" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os esquemas de toda uma classe de artefatos de alto nível." />
+    <part Name="Render" DisplayName="{{Y|Chip de Esquemas}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você obtém acesso a todos os esquemas de uma única classe de artefatos." />
+  </object>
+  <object Name="PrecisionForceLathe" Load="Merge">
+    <part Name="Description" Short="Um cabeçote com blindagem magnética mantém o espaço em suspensão cinética enquanto um fuso de força o gira e o afia até formar uma ponta." />
+    <part Name="Render" DisplayName="{{Y|torno de força de precisão}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você fabrica facas de força nos espaços de mão desocupados ou de arma de arremesso.&#10;Se você arremessar uma faca de força, outra se materializa imediatamente no seu espaço de arma de arremesso.&#10;Facas de força causam 1d8 de dano, têm valor de penetração igual ao valor de armadura do alvo e +6 de alcance de arremesso.&#10;Facas de força desaparecem ao perder contato com você ou ao serem desequipadas.&#10;Se você tiver um implante modulador de força instalado, as facas de força podem ser arremessadas através de campos de força.&#10;" />
+  </object>
+  <object Name="GraftedMirrorArm" Load="Merge">
+    <part Name="Description" Short="Um braço de plastífero se bifurca a partir da escápula e copia, em seu gêmeo cultivado, as instruções enviadas do nervo ao músculo." />
+    <part Name="Render" DisplayName="{{Y|braço-espelho enxertado}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você recebe um espaço adicional de arma de arremesso.&#10;Quando você realiza um arremesso, arremessa de todos os seus espaços de arma de arremesso ao mesmo tempo." />
+  </object>
+  <object Name="MicromanipulatorArray" Load="Merge">
+    <part Name="Description" Short="Uma dúzia de hastes articuladas e manipuladores se abre em leque a partir de uma braçadeira metálica que se funde aos metacarpos." />
+    <part Name="Render" DisplayName="{{Y|conjunto de micromanipuladores}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode fabricar e reparar em combate ao custo de ação de um turno.&#10;Reduz em 40% o custo de ação das outras perícias de Artefataria.&#10;Concede um bônus para identificar artefatos como se sua Inteligência fosse 8 pontos maior.&#10;+10% de chance de recuperar bits ao desmontar artefatos." />
+    <part Name="Toolbox" NameForStatus="Sensores de Diagnóstico" />
+  </object>
+  <object Name="PenetratingRadar" Load="Merge">
+    <part Name="Description" Short="Matrizes de transceptores picofásicos montam um modelo primorosamente detalhado dos arredores." />
+    <part Name="Render" DisplayName="{{Y|radar penetrante}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você obtém visibilidade total num raio de 10 quadrados ao seu redor, bloqueada apenas por campos de força e anomalias espaço-temporais." />
+  </object>
+  <object Name="BiodynamicPowerPlant" Load="Merge">
+    <part Name="Description" Short="Uma microturbina extrai hemopotência da circulação do sangue e das reações químicas que nela ocorrem." />
+    <part Name="Render" DisplayName="{{Y|usina biodinâmica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Fornece continuamente 5000 unidades de carga por turno aos itens equipados que possam acessar sistemas de energia embarcados, como itens com a modificação Plugado." />
+  </object>
+  <object Name="StasisProjector" Load="Merge">
+    <part Name="Description" Short="Cristais se involuem ao longo de ângulos de quietude." />
+    <part Name="Render" DisplayName="{{Y|projetor de estase}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativável. Recarga 100.&#10;Cria até 6 quadrados contíguos de campo de estase que duram cerca de 5 rodadas." />
+  </object>
+  <object Name="HolographicVisage" Load="Merge">
+    <part Name="Description" Short="Películas de emulsão sobre a face e a luz de laser evocam um calor pareidólico." />
+    <part Name="Render" DisplayName="{{Y|semblante holográfico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+200 de reputação com uma facção escolhida por você ao instalar este implante&#10;Você pode ativar este implante para mudar a facção escolhida." />
+  </object>
+  <object Name="OpticalMultiscanner" Load="Merge">
+    <part Name="Description" Short="Uma minúscula matriz de grafeno que confronta dados ópticos com o derradeiro registro ontológico e fenomenológico." />
+    <part Name="Render" DisplayName="{{Y|multiescâner óptico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você obtém acesso aos valores exatos de pontos de vida, armadura e esquiva de criaturas robóticas, criaturas biológicas e estruturas.&#10;Você identifica artefatos automaticamente.&#10;Escadarias e outras transições de mapa para cima/baixo são sempre reveladas a você." />
+  </object>
+  <object Name="SocialCoprocessor" Load="Merge">
+    <part Name="Description" Short="Ao redor de um processador central, enxertos neurais se ligam aos lobos cerebrais responsáveis pela sensação de calor social." />
+    <part Name="Render" DisplayName="{{Y|coprocessador social}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Sempre que você realiza o ritual da água com uma nova criatura, recebe 25 de reputação extra. Se instalar este implante depois de já ter tratado com uma criatura pela primeira vez, você recebe 25 de reputação na próxima vez em que tratar com ela.&#10;Os custos de reputação no ritual da água são reduzidos em 20%.&#10;Você pode Proselitizar uma criatura adicional.&#10;O poder de computação na treliça local aumenta a eficácia deste implante." />
+  </object>
+  <object Name="StasisEntangler" Load="Merge">
+    <part Name="Description" Short="Faces de cristal lapidadas são dispostas em matriz e anguladas para canalizar a quietude através de um grafo de vértices vivos." />
+    <part Name="Render" DisplayName="{{Y|entrelaçador de estase}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativável. Recarga 200.&#10;Você escolhe uma criatura em sua linha de visão. Todas as outras criaturas são aprisionadas em campos de estase por 15 rodadas." />
+  </object>
+  <object Name="CrysteelHandBones" Load="Merge">
+    <part Name="Description" Short="O cristaço mosqueado apenas amassa onde o frágil colágeno seria reduzido a pedaços." />
+    <part Name="Render" DisplayName="{{Y|ossos manuais de cristaço}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Seus punhos causam 3d4 de dano." />
+  </object>
+  <object Name="HighFidelityMatterRecompositer" Load="Merge">
+    <part Name="Description" Short="O fluxo dentro deste barrilete milioscópico consegue dobrar o espaço numa escala apenas grande o bastante para deslocar um chassi humano até um ponto próximo. Circuitos não lineares calculam todos os resultados possíveis e descartam aqueles que deixariam o hospedeiro fora da área-alvo." />
+    <part Name="Render" DisplayName="{{Y|recompositor de matéria de alta fidelidade}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativável. Recarga 50.&#10;Você se teletransporta para qualquer quadrado explorado do mapa." />
+  </object>
+  <object Name="TreeSkillsoft" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma árvore de perícias específica." />
+    <part Name="Render" DisplayName="{{Y|chip de perícia}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você obtém acesso a uma árvore de perícias inteira." />
+  </object>
+  <object Name="CathedraSapphire" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra com rendilhado de safira}}" />
+    <part Name="Description" Short="Reticulados em torno do quadrifólio de um espaldar elefantino estão os glifos limados da cegueira, mensagens do mistério irmanado do outro lado do Golfo. Asas e balaústres se ordenam nas dimensões perfeitas de algum tipo de estranha hierarquia." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 de velocidade de movimento&#10;+50 de pontos de vida&#10;+100 de capacidade de carga&#10;+3 Ego&#10;Você adquire a capacidade de voar.&#10;&#10;Ativável. Recarga 100.&#10;Você invoca uma força concussiva na área ao redor, arremessando os inimigos para trás e atordoando-os.&#10;&#10;Você não pode usar equipamento nas costas.&#10;Este implante não pode ser desinstalado." />
+  </object>
+  <object Name="CathedraRuby" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra com rendilhado de rubi}}" />
+    <part Name="Description" Short="Cristas de escória interrompem a geometria plana do assento gigantesco, cicatrizes que indexam o momento em que os mistas rolaram para fora da terra suína o pedregulho de rubi do qual ele foi esculpido. Os espaldares e os pés em garra estão queimados e desarranjados; o ritual da transformação nunca termina." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 de velocidade de movimento&#10;+50 de pontos de vida&#10;+100 de capacidade de carga&#10;+3 Ego&#10;Você adquire a capacidade de voar.&#10;&#10;Ativável. Recarga 100.&#10;Você gera um campo pirocinético ao seu redor.&#10;&#10;Você não pode usar equipamento nas costas.&#10;Este implante não pode ser desinstalado." />
+  </object>
+  <object Name="CathedraWhiteOpal" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra com rendilhado de opala branca}}" />
+    <part Name="Description" Short="Quilíadas de ouropel estão grudadas ao povo nu esculpido em relevo no assento áureo. Eles povoam aquela colina dourada, seus corpos conjugados uns aos outros de todas as maneiras que a geometria permite, transbordando da crista e descendo pelos braços em voluta que outrora sustentaram os membros trêmulos de um sumo sacerdote da luxúria." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 de velocidade de movimento&#10;+50 de pontos de vida&#10;+100 de capacidade de carga&#10;+3 Ego&#10;Você adquire a capacidade de voar.&#10;&#10;Ativável. Recarga 100.&#10;Você libera uma explosão de pó cintilante ao seu redor.&#10;&#10;Você não pode usar equipamento nas costas.&#10;Este implante não pode ser desinstalado." />
+  </object>
+  <object Name="CathedraBlackOpal" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra com rendilhado de opala negra}}" />
+    <part Name="Description" Short="Por toda a extensão de seu largo espaldar e de seus braços planos, linhas finas como fios de cabelo dividem a cadeira e suas pedras vibrantes em aglomerados de galáxias. Seus padrões fractais em microescala os colocam além da perícia de carpinteiros hoje fossilizados; devem ser cicatrizes de linhas ley." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 de velocidade de movimento&#10;+50 de pontos de vida&#10;+100 de capacidade de carga&#10;+3 Ego&#10;Você adquire a capacidade de voar.&#10;&#10;Ativável. Recarga 100.&#10;Você dilacera o espaço-tempo e se teletransporta para um local aleatório de Qud.&#10;&#10;Você não pode usar equipamento nas costas.&#10;Este implante não pode ser desinstalado." />
+  </object>
+  <object Name="BaseCyberneticsCreditWedge" Load="Merge">
+    <part Name="Render" DisplayName="{{C|cunha de crédito cibernético}}" />
+    <part Name="Description" Short="Uma minúscula cunha de plástico." />
+  </object>
+</objects>

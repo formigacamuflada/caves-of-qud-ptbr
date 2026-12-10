@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<damageTypes Lang="pt-BR" Encoding="utf-8">
+  <damage Name="AcidEating">
+    <message>=target.Does:sofre= =amount= de dano de {{G|ácido}}!</message>
+  </damage>
+  <damage Name="AcidGas">
+    <message>=target.Does:sofre= =amount= de dano do {{G|ácido}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do {{G|ácido}}!</messageWithOrigin>
+  </damage>
+  <damage Name="AcidTrap">
+    <message>=target.Does:sofre= =amount= de dano de um jato de ácido!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano de um jato de ácido!</messageWithOrigin>
+  </damage>
+  <damage Name="AcidWeapon">
+    <message>=target.Does:sofre= =amount= de dano ácido.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano ácido de =origin.the.name's.item#source=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:sofre= =amount= de dano ácido do ataque de =origin.the.name=.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="AshPoison">
+    <message>=target.Does:sofre= =amount= de dano da {{W|cinza sufocante}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano da {{W|cinza sufocante}} de =origin.the.name=!</messageWithOrigin>
+  </damage>
+  <damage Name="Burning">
+    <message>=target.Does:sofre= =amount= de dano do fogo!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do fogo =origin.startedBy=!</messageWithOrigin>
+  </damage>
+  <damage Name="ColdWeapon">
+    <message>=target.Does:sofre= =amount= de dano de frio.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano de frio de =origin.the.name's.item#source=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:sofre= =amount= de dano de frio do ataque de =origin.the.name=.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="CosmicWeapon">
+    <message>=target.Does:sofre= =amount= de dano cósmico.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano cósmico de =origin.the.name's.item#source=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:sofre= =amount= de dano cósmico do ataque de =origin.the.name=.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="DefoliantGas">
+    <message>=target.Does:sofre= =amount= de dano do {{y|desfolhante}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do {{y|desfolhante}}!</messageWithOrigin>
+  </damage>
+  <damage Name="Disintegration">
+    <message>=target.Does:sofre= =amount= de dano da desintegração!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano da desintegração de =origin.the.name=!</messageWithOrigin>
+  </damage>
+  <damage Name="ElectricWeapon">
+    <message>=target.Does:sofre= =amount= de dano elétrico.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano elétrico de =origin.the.name's.item#source=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:sofre= =amount= de dano elétrico do ataque de =origin.the.name=.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="Falling">
+    <message>=target.Does:sofre= =amount= de dano com a queda.</message>
+  </damage>
+  <damage Name="FireTrap">
+    <message>=target.Does:sofre= =amount= de dano de um {{fiery|jato de chamas}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano de um {{fiery|jato de chamas}}!</messageWithOrigin>
+  </damage>
+  <damage Name="FreezingRay">
+    <message>=target.Does:sofre= =amount= de dano do congelamento!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do efeito congelante de =origin.the.name=!</messageWithOrigin>
+  </damage>
+  <damage Name="FungicideGas">
+    <message>=target.Does:sofre= =amount= de dano do {{y|fungicida}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do {{y|fungicida}}!</messageWithOrigin>
+  </damage>
+  <damage Name="GasAsh">
+    <message>=target.Does:sofre= =amount= de dano da {{W|cinza sufocante}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano da {{W|cinza sufocante}} de =origin.the.name=!</messageWithOrigin>
+  </damage>
+  <damage Name="GasCryo">
+    <message>=target.Does:sofre= =amount= de dano da {{icy|névoa criogênica}}.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano da {{icy|névoa criogênica}}.</messageWithOrigin>
+  </damage>
+  <damage Name="GasPoison">
+    <message>=target.Does:sofre= =amount= de dano do {{g|veneno}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do {{g|veneno}} de =origin.the.name=!</messageWithOrigin>
+  </damage>
+  <damage Name="GeomagneticDisc">
+    <message>=target.Does:sofre= =amount= de dano.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano de =origin.the.name's.item#source=.</messageWithOrigin>
+  </damage>
+  <damage Name="HeatWeapon">
+    <message>=target.Does:sofre= =amount= de dano de calor.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano de calor de =origin.the.name's.item#source=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:sofre= =amount= de dano de calor do ataque de =origin.the.name=.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="LifeDrain">
+    <message>=target.Does:sofre= =amount= de dano.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano da drenagem vital de =origin.the.name=.</messageWithOrigin>
+  </damage>
+  <damage Name="LightManipulation">
+    <message>=target.Does:sofre= =amount= de dano do feixe de laser! =penetrations.penetrations=</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do feixe de laser de =origin.the.name=! =penetrations.penetrations=</messageWithOrigin>
+  </damage>
+  <damage Name="NormalityGas">
+    <message>=target.Does:sofre= =amount= de dano do {{y|gás de normalidade}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do {{y|gás de normalidade}}!</messageWithOrigin>
+  </damage>
+  <damage Name="PistonPress">
+    <message>=target.Does:sofre= =amount= de dano ao ser esmagado por uma prensa mecânica.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano ao ser esmagado por uma prensa mecânica.</messageWithOrigin>
+  </damage>
+  <damage Name="Plasma">
+    <message>=target.Does:sofre= =amount= de dano do {{W|plasma}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do {{W|plasma}}!</messageWithOrigin>
+  </damage>
+  <damage Name="Quills">
+    <message>=target.Does:sofre= =amount= de dano de {{W|=quillsName=}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano de {{W|=quillsName=}} de =origin.the.name=!</messageWithOrigin>
+  </damage>
+  <damage Name="SeaBreath">
+    <message>=target.Does:sofre= =amount= de dano do {{B|hálito marinho}}!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do {{B|hálito marinho}}!</messageWithOrigin>
+  </damage>
+  <damage Name="ShieldSlam">
+    <message>=target.Does:sofre= =amount= de dano do golpe de escudo!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do golpe de escudo!</messageWithOrigin>
+  </damage>
+  <damage Name="Sheyd_Claw">
+    <message>=target.Does:sofre= =amount= de dano de laser vorpal onírico umbral.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano de laser vorpal onírico umbral de =origin.the.name's.item#source=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:sofre= =amount= de dano de laser vorpal onírico umbral do ataque de =origin.the.name=.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="Slam">
+    <message>=target.Does:sofre= =amount= de dano de um esmagamento!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano do esmagamento!</messageWithOrigin>
+  </damage>
+  <damage Name="SlamWalls">
+    <message>=target.Does:sofre= =amount= de dano colidindo =intoWalls#totalWalls=!</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano colidindo =intoWalls#totalWalls=!</messageWithOrigin>
+  </damage>
+  <damage Name="UmbralWeapon">
+    <message>=target.Does:sofre= =amount= de dano umbral.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano umbral de =origin.the.name's.item#source=.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.Does:sofre= =amount= de dano umbral do ataque de =origin.the.name=.</terseMessageWithOrigin>
+  </damage>
+  <deathCategory Name="Default">
+    <deathMessage>=target.Subjective= =accidental.if:acidentalmente= morreu =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= morto(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Acid">
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= dissolvido(a) em ácido =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= dissolvido(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Asphyxiation">
+    <deathMessage>=target.Subjective= =accidental.if:acidentalmente= morreu de asfixia =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= =accidental.if:acidentalmente= morreu de asfixia =reflected.if:por dano refletido= causada por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Cold">
+    <deathMessage>=target.Subjective= =accidental.if:acidentalmente= congelou até a morte =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= congelado(a) até a morte =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Disintegration">
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= desintegrado(a) =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= desintegrado(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Drain">
+    <deathMessage>A essência vital de =target.the.name= foi drenada até a extinção =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>A essência vital de =target.the.name= foi drenada até a extinção =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Electric">
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= eletrocutado(a) =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= eletrocutado(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Falling">
+    <deathMessage>=target.Subjective= despencou de uma grande altura.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= caiu dentro de =origin.a.name=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Heat">
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= imolado(a) =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= imolado(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="HeatNoBurn">
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= cozido(a) vivo(a) =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= cozido(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Laser">
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= fulminado(a) a laser =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= fulminado(a) a laser =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Poison">
+    <deathMessage>=target.Subjective= =accidental.if:acidentalmente= morreu envenenado(a) =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= =accidental.if:acidentalmente= morreu envenenado(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Plasma">
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= carbonizado(a) por plasma =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= carbonizado(a) por plasma =reflected.if:por dano refletido= por =responsible.a.damage.source:withTitles=.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Slam">
+    <deathMessage>=target.Subjective= foi esmagado(a) =intoWalls#totalWalls= por =attacker.a.name:single=.</deathMessage>
+  </deathCategory>
+  <deathCategory Name="SlamWithWeapon">
+    <deathMessage>=target.Subjective= foi esmagado(a) =intoWalls#totalWalls= por =attacker.a.name:single= com =weapon.a.name:single=.</deathMessage>
+  </deathCategory>
+</damageTypes>

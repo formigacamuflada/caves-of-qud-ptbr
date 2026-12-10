@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Gerenciador de Habilidades -->
+  <string Context="AbilityManagerLine Category and Collapse" ID="=collapsed.collapsed= =category=">=collapsed.collapsed= =category=</string>
+  <string Context="AbilityManagerLine no quickkey available for =key= for this ability" ID="none">nenhuma</string>
+  <string Context="AbilityManagerLine NotEnabled IsAttack" ID="=key=) =ability.name= [attack] [disabled]">=key=) =ability.name= [ataque] [desativada]</string>
+  <string Context="AbilityManagerLine NotEnabled NotAttack" ID="=key=) =ability.name= [disabled]">=key=) =ability.name= [desativada]</string>
+  <string Context="AbilityManagerLine RealityDistortion IsAttack" ID="=key=) =ability.name= [attack] [astrally tethered]">=key=) =ability.name= [ataque] [ancorada astralmente]</string>
+  <string Context="AbilityManagerLine RealityDistortion NotAttack" ID="=key=) =ability.name= [astrally tethered]">=key=) =ability.name= [ancorada astralmente]</string>
+  <string Context="AbilityManagerLine Ready IsAttack" ID="=key=) =ability.name= [{{W|attack}}]">=key=) =ability.name= [{{W|ataque}}]</string>
+  <string Context="AbilityManagerLine Ready NotAttack" ID="=key=) =ability.name=">=key=) =ability.name=</string>
+  <string Context="AbilityManagerLine CoolingDown AstrallyTethered" ID="{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} round cooldown, astrally tethered]">{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} rodadas de recarga, ancorada astralmente]</string>
+  <string Context="AbilityManagerLine CoolingDown" ID="{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} round cooldown]">{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} rodadas de recarga]</string>
+  <string Context="AbilityManagerLine ToggleState On" ID="{{K|[{{g|Toggled on}}]}}">{{K|[{{g|Ligada}}]}}</string>
+  <string Context="AbilityManagerLine ToggleState Off" ID="{{K|[{{y|Toggled off}}]}}">{{K|[{{y|Desligada}}]}}</string>
+  <string Context="AbilityManagerLine HotkeyDescription" ID="&lt;{{w|=desc=}}&gt;">&lt;{{w|=desc=}}&gt;</string>
+  <string Context="AbilityManagerScreen sort name Custom" ID="Custom">Personalizada</string>
+  <string Context="AbilityManagerScreen sort name By Class" ID="By Class">Por Classe</string>
+  <string Context="AbilityManagerScreen sort mode setting" ID="Sort: =modes.textSelector:w#selected=">Ordenação: =modes.textSelector:w#selected=</string>
+  <string Context="AbilityManagerScreen MenuOption ActivateSelectedAbility" ID="Activate Selected Ability">Ativar Habilidade Selecionada</string>
+  <string Context="AbilityManagerScreen no activated abilities" ID="You have no activated abilities.">Você não tem habilidades ativáveis.</string>
+  <string Context="AbilityManagerScreen choose sort mode" ID="Choose Sort Mode">Escolher Modo de Ordenação</string>
+  <string Context="AbilityManagerScreen SearchText Prompt" ID="Search text:">Texto da busca:</string>
+  <string Context="AbilityManagerScreen Search No Match" ID="No activated abilities found for '=searchtext='.">Nenhuma habilidade ativável encontrada para '=searchtext='.</string>
+  <string Context="AbilityManagerScreen MenuOption Search w/ Text" ID="Search: =searchtext|color:w=">Busca: =searchtext|color:w=</string>
+  <string Context="AbilityManagerScreen Type: ClassDisplayName" ID="{{y|Type:}} =ability.class=">{{y|Tipo:}} =ability.class=</string>
+  <string Context="AbilityManagerScreen Cooldown Remaining" ID="{{C|Cooldown Remaining Rounds:}} =ability.cooldown=">{{C|Rodadas Restantes de Recarga:}} =ability.cooldown=</string>
+  <string Context="AbilityManagerScreen HandleRebind PressTheKeyToBind" ID="Press the keyboard key to bind to =ability.name|color:w=">Pressione a tecla do teclado a ser vinculada a =ability.name|color:w=</string>
+  <string Context="AbilityManagerScreen HandleRebind AlreadySystemMenu" ID="=bindingKey= is already bound to the system menu.">=bindingKey= já está vinculada ao menu do sistema.</string>
+  <string Context="AbilityManagerScreen HandleRebind AlreadyAbilityPicker" ID="=bindingKey= is already bound to the ability picker.">=bindingKey= já está vinculada ao seletor de habilidades.</string>
+  <string Context="AbilityManagerScreen HandleRemoveBindAsync AreYouSure" ID="Are you sure you wish to remove the binding for =ability.name=?">Tem certeza de que deseja remover o atalho de =ability.name=?</string>
+
+  <!-- Ficha do Personagem: Atributos e Poderes -->
+  <string Context="Character Status Screen Tab Name (Short)" ID="Attributes">Atributos</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Attributes &amp;&amp; Powers">Atributos &amp;&amp; Poderes</string>
+  <string ID="Psychic Glimmer">Cintilação Psíquica</string>
+  <string Context="CharacterStatusScreen mutationsTerm" ID="=term|pluralize|title=">=term|pluralize|title=</string>
+  <string Context="CharacterStatusScreen mutationTermCapital" ID="=term|title=">=term|title=</string>
+  <string Context="CharacterStatusScreen mutationTermText (header, from mutationsTerm)" ID="=term|upper=">=term|upper=</string>
+  <string Context="CharacterStatusScreen classtext line" ID="=subject.genotypeSubtype=">=subject.genotypeSubtype=</string>
+  <string Context="CharacterStatusScreen stats line level hp xp weight" ID="Level: =level= » HP: =hp=/=hpfull= » XP: =xp=/=xpnextlevel= » Weight: =weight=#">Nível: =level= » HP: =hp=/=hpfull= » XP: =xp=/=xpnextlevel= » Peso: =weight=#</string>
+  <string Context="CharacterStatusScreen attribute points" ID="Attribute Points: {{=color=|=ap=}}">Pontos de Atributo: {{=color=|=ap=}}</string>
+  <string Context="CharacterStatusScreen mutation points short" ID="MP: {{=color=|=mp=}}">MP: {{=color=|=mp=}}</string>
+  <string Context="CharacterStatusScreen mutation points long" ID="=subject.mutationTerm|initUpper= Points: {{=color=|=mp=}}">Pontos de =subject.mutationTerm|initUpper=: {{=color=|=mp=}}</string>
+  <string Context="CharacterStatusScreen highlight cp" ID="Your {{W|Compute Power (CP)}} scales the bonuses of certain compute-enabled items and cybernetic implants. Your base compute power is 0.">Seu {{W|Poder de Computação (CP)}} amplia os bônus de certos itens com capacidade de computação e de implantes cibernéticos. Seu poder de computação base é 0.</string>
+  <string Context="CharacterStatusScreen Statistic HelpText BaseValue" ID="Your base =statName= is =statValue=.">O valor base de =statName= é =statValue=.</string>
+  <string Context="CharacterStatusScreen Show Effects description" ID="Show Effects">Mostrar Efeitos</string>
+  <string Context="CharacterStatusScreen Buy Mutation description" ID="Buy =subject.MutationTerm=">Adquirir =subject.MutationTerm=</string>
+  <string Context="CharacterStatusScreen Attributes Short" ID="ATTRIBUTES">ATRIBUTOS</string>
+  <string Context="CharacterStatusScreen Attributes Long" ID="MAIN ATTRIBUTES">ATRIBUTOS PRINCIPAIS</string>
+
+  <!-- Ficha do Personagem: Reputação -->
+  <string Context="Character Status Screen Tab Name (Short)" ID="Reputation">Reputação</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Reputation">Reputação</string>
+  <string Context="FactionStatusScreen SortMode Title" ID="Sort by">Ordenar por</string>
+  <string Context="FactionsStatusScreen sort options" ID="Sort Options">Opções de Ordenação</string>
+  <string Context="FactionStatusScreen sort mode name highrep" ID="Highest Reputation">Maior Reputação</string>
+  <string Context="FactionStatusScreen sort mode name lowrep" ID="Lowest Reputation">Menor Reputação</string>
+  <string Context="FactionStatusScreen sort mode name alphabetical" ID="Alphabetical">Alfabética</string>
+
+  <!-- Ficha do Personagem: Equipamento e Inventário -->
+  <string Context="Character Status Screen Tab Name (Short)" ID="Eq">Eq</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Equipment">Equipamento</string>
+  <string Context="InventoryAndEquipmentStatusScreen show equipment" ID="=commandKey:Toggle= show equipment">=commandKey:Toggle= mostrar equipamento</string>
+  <string Context="InventoryAndEquipmentStatusScreen show cybernetics" ID="=commandKey:Toggle= show cybernetics">=commandKey:Toggle= mostrar cibernéticos</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment view setting" ID="Equipment View: =modes.textSelector:W#selected=">Exibição do Equipamento: =modes.textSelector:W#selected=</string>
+  <string Context="InventoryAndEquipmentStatusScreen search mode setting" ID="Search Mode: =modes.textSelector:W#selected=">Modo de Busca: =modes.textSelector:W#selected=</string>
+  <string Context="InventoryAndEquipmentStatusScreen sort mode setting" ID="Sort Mode: =modes.textSelector:W#selected=">Modo de Ordenação: =modes.textSelector:W#selected=</string>
+  <string Context="InventoryAndEquipmentStatusScreen choose sort mode" ID="Choose Inventory Sort Mode">Escolher Ordenação do Inventário</string>
+  <string Context="InventoryAndEquipmentStatusScreen A-Z sort mode name" ID="A-Z">A-Z</string>
+  <string Context="InventoryAndEquipmentStatusScreen Category sort mode name" ID="Category">Categoria</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment view setting paperdoll" ID="Paperdoll">Boneco</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment view setting list" ID="List">Lista</string>
+  <string Context="InventoryAndEquipmentStatusScreen search mode setting strict" ID="Strict">Estrita</string>
+  <string Context="InventoryAndEquipmentStatusScreen search mode setting fuzzy" ID="Fuzzy">Aproximada</string>
+  <string Context="InventoryAndEquipmentStatusScreen toggle cybernetics command description" ID="Toggle Cybernetics">Alternar Cibernéticos</string>
+  <string Context="InventoryAndEquipmentStatusScreen display options command description" ID="Display Options">Opções de Exibição</string>
+  <string Context="InventoryAndEquipmentStatusScreen set primary limb command description" ID="Set Primary Limb">Definir Membro Principal</string>
+  <string Context="InventoryAndEquipmentStatusScreen show tooltip command description" ID="Show Tooltip">Mostrar Dica</string>
+  <string Context="InventoryAndEquipmentStatusScreen quick drop command description" ID="Quick Drop">Largar Rápido</string>
+  <string Context="InventoryAndEquipmentStatusScreen quick eat command description" ID="Quick Eat">Comer Rápido</string>
+  <string Context="InventoryAndEquipmentStatusScreen quick drink command description" ID="Quick Drink">Beber Rápido</string>
+  <string Context="InventoryAndEquipmentStatusScreen quick apply command description" ID="Quick Apply">Aplicar Rápido</string>
+
+  <!-- Ficha do Personagem: Diário -->
+  <string Context="Character Status Screen Tab Name (Short)" ID="Journal">Diário</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Journal">Diário</string>
+  <string Context="JournalStatusScreen History Of Sultan Category Label" ID="{{W|HISTORY OF =sultan|upper=}}">{{W|HISTÓRIA DE =sultan|upper=}}</string>
+  <string Context="JournalStatusScreen SortModeRecentlyLearned Selected" ID="{{W|Most recently learned}}">{{W|Aprendidas mais recentemente}}</string>
+  <string Context="JournalStatusScreen SortModeRecentlyLearned NotSelected" ID="{{y|Most recently learned}}">{{y|Aprendidas mais recentemente}}</string>
+  <string Context="JournalStatusScreen SortModeFrequentlyCooked Selected" ID="{{W|Most frequently cooked}}">{{W|Mais cozinhadas}}</string>
+  <string Context="JournalStatusScreen SortModeFrequentlyCooked NotSelected" ID="{{y|Most frequently cooked}}">{{y|Mais cozinhadas}}</string>
+  <string Context="JournalStatusScreen SortModeFavoritesFirst Selected" ID="{{W|Alphabetical, favorites first}}">{{W|Alfabética, favoritas primeiro}}</string>
+  <string Context="JournalStatusScreen SortModeFavoritesFirst NotSelected" ID="{{y|Alphabetical, favorites first}}">{{y|Alfabética, favoritas primeiro}}</string>
+  <string Context="JournalStatusScreen SortModeAlphabetical Selected" ID="{{W|Alphabetical}}">{{W|Alfabética}}</string>
+  <string Context="JournalStatusScreen SortModeAlphabetical NotSelected" ID="{{y|Alphabetical}}">{{y|Alfabética}}</string>
+  <string Context="JournalStatusScreen Recipe Unfavorite" ID="Remove from favorites">Remover dos favoritos</string>
+  <string Context="JournalStatusScreen Recipe Favorite" ID="Add to favorites">Adicionar aos favoritos</string>
+  <string Context="JournalStatusScreen Recipe Rename" ID="Rename recipe">Renomear receita</string>
+  <string Context="JournalStatusScreen Recipe Forget" ID="Forget recipe">Esquecer receita</string>
+  <string Context="JournslStatusScreen no entries text" ID=" No entries found." Value=" Nenhuma entrada encontrada." />
+  <string Context="JournalStatusScreen CMD_INSERT Button Add" ID="Add">Adicionar</string>
+  <string Context="JournalStatusScreen CMD_FORGET Button Forget" ID="Forget">Esquecer</string>
+  <string Context="JournalStatusScreen CMD_RENAME Button Rename" ID="Rename">Renomear</string>
+  <string Context="JournalStatusScreen CMD_SORT Button Sort" ID="Sort Options">Opções de Ordenação</string>
+  <string Context="JournalStatusScreen CMD_FAVORITE Button Favorite" ID="Toggle Favorite">Alternar Favorito</string>
+
+  <!-- Ficha do Personagem: Registro, Missões e Perícias -->
+  <string Context="Character Status Screen Tab Name (Short)" ID="Log">Registro</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Quests">Missões</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Quests">Missões</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Skills">Perícias</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Skills">Perícias</string>
+  <string Context="SkillsAndPowersStatusScreen a skill that has not been learned" ID="{{R|[Unlearned]}}">{{R|[Não aprendida]}}</string>
+  <string Context="SkillsAndPowersStatusScreen a power is known but not the base skill" ID="{{W|[Unlearned]}}">{{W|[Não aprendida]}}</string>
+  <string Context="SkillsAndPowersStatusScreen a known power and skill" ID="{{G|[Learned]}}">{{G|[Aprendida]}}</string>
+
+  <!-- Ficha do Personagem: Artefataria -->
+  <string Context="TinkeringDetailsLine Cost" ID="=tinkerable.cost=">=tinkerable.cost=</string>
+  <string Context="TinkeringDetails ModCostRules" ID="{{rules|=description=}}">{{rules|=description=}}</string>
+  <string Context="TinkeringLine NoSchematics" ID="{{K|You don't have any schematics.}}">{{K|Você não tem nenhum esquema.}}</string>
+  <string Context="TinkeringLine Category and Expander" ID="=expand.expanded= =category= [=count=]">=expand.expanded= =category= [=count=]</string>
+  <string Context="TinkeringLine BuildDisplayNameAndCost" ID="=name= [=coststring=]">=name= [=coststring=]</string>
+  <string Context="TinkeringLine Mods NoApplicableItems" ID="&lt;no applicable items&gt;">&lt;nenhum item aplicável&gt;</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Tinkering">Artefataria</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Tinkering">Artefataria</string>
+  <string Context="TinkeringStatusScreen SwitchToMods" ID="{{hotkey||[=commandKey:Toggle|strip=]}} switch to modifications">{{hotkey||[=commandKey:Toggle|strip=]}} alternar para modificações</string>
+  <string Context="TinkeringStatusScreen SwitchToBuild" ID="{{hotkey||[=commandKey:Toggle|strip=]}} switch to build">{{hotkey||[=commandKey:Toggle|strip=]}} alternar para construção</string>
+
+  <!-- Cibernética na Criação de Personagem -->
+  <string Context="Chargen Cybernetics Description" ID="=blueprint.displayName= (=slot=)">=blueprint.displayName= (=slot=)</string>
+  <string Context="Chargen Cybernetics Long Description" ID="=blueprint.description.very.short=&#10;&#10;{{rules|=blueprint.part:CyberneticsBaseItem:BehaviorDescription=}}" Value="=blueprint.description.very.short=&#xA;&#xA;{{rules|=blueprint.part:CyberneticsBaseItem:BehaviorDescription=}}" />
+  <string Context="Chargen Cybernetics PrefixMenuOption checkbox" ID="=selected.checkbox.basic=">=selected.checkbox.basic=</string>
+
+  <!-- Cintilação Psíquica -->
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Your psychic glimmer represents how noticeable you are in the vast psychic aether. As your mental mutations increase in level, so does your psychic glimmer and the frequency, strength, and number of those who desire to absorb your mind.">Sua cintilação psíquica representa o quanto você se destaca no vasto éter psíquico. À medida que suas mutações mentais sobem de nível, aumentam também sua cintilação psíquica e a frequência, a força e o número daqueles que desejam absorver sua mente.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by ospreys, Ptoh's servants and birds of psychic prey who pluck larval espers from their egg sacs.">Atualmente, você está sob a vigilância e a perseguição de águias-pescadoras, servas de Ptoh e aves de rapina psíquica que arrancam espers larvais de seus sacos de ovos.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by harriers, Ptoh's servants and birds of psychic prey who pluck fledgling espers from the shallows.">Atualmente, você está sob a vigilância e a perseguição de tartaranhões, servos de Ptoh e aves de rapina psíquica que apanham espers recém-emplumados nas águas rasas.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by owls, Ptoh's servants and birds of psychic prey who snatch espers from the nighted weald.">Atualmente, você está sob a vigilância e a perseguição de corujas, servas de Ptoh e aves de rapina psíquica que arrebatam espers do bosque noturno.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by condors, Ptoh's servants and birds of psychic prey who snatch thriving espers from the vast wood.">Atualmente, você está sob a vigilância e a perseguição de condores, servos de Ptoh e aves de rapina psíquica que arrebatam espers prósperos da vasta floresta.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by strixes, Ptoh's servants and birds of psychic prey who drink the blood of mature espers.">Atualmente, você está sob a vigilância e a perseguição de estriges, servas de Ptoh e aves de rapina psíquica que bebem o sangue de espers maduros.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by eagles, Ptoh's servants and birds of psychic prey who seize powerful espers from their roosts.">Atualmente, você está sob a vigilância e a perseguição de águias, servas de Ptoh e aves de rapina psíquica que capturam espers poderosos em seus poleiros.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by rukhs, Ptoh's most powerful servants and birds of psychic prey who seize masterful espers from their belfries.">Atualmente, você está sob a vigilância e a perseguição de rocas, as servas mais poderosas de Ptoh e aves de rapina psíquica que capturam espers magistrais em seus campanários.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="You are also visible to psychic beings from other dimensions.">Você também está visível para seres psíquicos de outras dimensões.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription" ID="=fragments.join:&#10;&#10;=" Value="=fragments.join:&#xA;&#xA;=" />
+
+  <!-- Seleção de Alvo -->
+  <string Context="PickTarget Radius Bar EntireMap" ID="entire map">mapa inteiro</string>
+  <string Context="PickTarget Radius Bar Radius" ID="radius =radius|color:C=">raio =radius|color:C=</string>
+  <string Context="PickTarget ShowPicker Control Bar SelectButton" ID="=commandKey:Accept=-Select">=commandKey:Accept=-Selecionar</string>
+  <string Context="PickTarget Radius Bar Resize" ID="=commandKey:V Negative= smaller  =commandKey:V Positive= larger">=commandKey:V Negative= menor  =commandKey:V Positive= maior</string>
+  <string Context="PickTarget Pick Line Top Bar Cant Start" ID="{{K|[Space]/[5]}} Start =what= - =number= =number.pluralize:square= left - {{W|Escape}}-Cancel">{{K|[Espaço]/[5]}} Iniciar =what= - restam =number= =number.pluralize:quadrado= - {{W|Esc}}-Cancelar</string>
+  <string Context="PickTarget Pick Line Top Bar Can Start" ID="{{W|[Space]/[5]}} Start =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Cancel">{{W|[Espaço]/[5]}} Iniciar =what= - restam =number|color:C= =number.pluralize:quadrado= - {{W|Esc}}-Cancelar</string>
+  <string Context="PickTarget Pick Line Top Bar Started" ID="{{W|[Space]/[5]}} End =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Clear">{{W|[Espaço]/[5]}} Finalizar =what= - restam =number|color:C= =number.pluralize:quadrado= - {{W|Esc}}-Limpar</string>
+  <string Context="PickTarget ShowPicker Control Bar UnlockButton" ID="Unlock (=commandKey:CmdLockUnlock=)">Destravar (=commandKey:CmdLockUnlock=)</string>
+  <string Context="PickTarget ConsoleUI Select" ID="=commandKeyConsole:Accept=-Select">=commandKeyConsole:Accept=-Selecionar</string>
+  <string Context="PickTarget ConsoleUI Lock" ID="=locked.if:Unlock:Lock= (=commandKeyConsole:CmdLockUnlock=)">=locked.if:Destravar:Travar= (=commandKeyConsole:CmdLockUnlock=)</string>
+  <string Context="UI PickTarget Fail Out Of Range" ID="You must select a location within =range.things:tile=!">Você precisa selecionar um local a no máximo =range.things:quadrado= de distância!</string>
+  <string Context="UI PickTarget Fail Not Visible" ID="You may only select a visible square!">Você só pode selecionar um quadrado visível!</string>
+  <string Context="UI PickTarget Fail Not Explored" ID="You may only select an explored square!">Você só pode selecionar um quadrado explorado!</string>
+
+  <!-- Artefataria: Interface de Console e Mensagens -->
+  <string Context="Tinkering ConsoleUI ScrollText" ID="&lt; =commandKeyConsole:Page Left|color:W= Journal | Skills =commandKeyConsole:Page Right|color:W= &gt;">&lt; =commandKeyConsole:Page Left|color:W= Diário | Perícias =commandKeyConsole:Page Right|color:W= &gt;</string>
+  <string Context="Tinkering ConsoleUI Header" ID="[ {{W|Tinkering}} ]">[ {{W|Artefataria}} ]</string>
+  <string Context="Tinkering ConsoleUI HostilesNearby" ID="{{R|hostiles nearby}}">{{R|hostis por perto}}</string>
+  <string Context="Tinkering ConsoleUI Build/Mod picker BuildSelected" ID="{{Y|&gt;}} {{W|Build}}    {{w|Mod}}">{{Y|&gt;}} {{W|Construir}}    {{w|Modificar}}</string>
+  <string Context="Tinkering ConsoleUI Build/Mod picker ModSelected" ID="{{w|Build}}  {{Y|&gt;}} {{W|Mod}}">{{w|Construir}}  {{Y|&gt;}} {{W|Modificar}}</string>
+  <string Context="Tinkering ConsoleUI DontHaveSkill" ID="You don't have the Tinkering skill.">Você não tem a perícia Artefataria.</string>
+  <string Context="Tinkering ConsoleUI NoModSchematics" ID="You don't have any modification schematics.">Você não tem nenhum esquema de modificação.</string>
+  <string Context="Tinkering ConsoleUI NoModdableItems" ID="You don't have any moddable items.">Você não tem nenhum item modificável.</string>
+  <string Context="Tinkering ConsoleUI Mod and Cost" ID="=modname= &lt;=cost=&gt;">=modname= &lt;=cost=&gt;</string>
+  <string Context="Tinkering ConsoleUI ListOfCommandsAndKeybinds" ID="=commandKeyConsole:Accept= Mod Item  =commandKeyConsole:CmdInsert= List Mods  =commandKeyConsole:Cancel= Exit">=commandKeyConsole:Accept= Modificar Item  =commandKeyConsole:CmdInsert= Listar Modificações  =commandKeyConsole:Cancel= Sair</string>
+  <string Context="Tinkering ConsoleUI NoItemSchematics" ID="You don't have any item schematics.">Você não tem nenhum esquema de item.</string>
+  <string Context="Tinkering ConsoleUI Keybinds &amp; Commands line" ID="=commandKeyConsole:Accept= Build  =commandKeyConsole:V Positive=/=commandKeyConsole:V Negative= Scroll  =commandKeyConsole:Cancel= Exit">=commandKeyConsole:Accept= Construir  =commandKeyConsole:V Positive=/=commandKeyConsole:V Negative= Rolar  =commandKeyConsole:Cancel= Sair</string>
+  <string Context="Tinkering ConsoleUI Bit Locker" ID="Bit Locker">Cofre de Bits</string>
+  <string Context="Tinkering ConsoleUI Bitcost" ID="=bit= =description=">=bit= =description=</string>
+  <string Context="Tinkering ConsoleUI -or-" ID="-or-">-ou-</string>
+  <string Context="Tinkering FakeIngredient" ID="You can't craft with that =object=.">Não é possível fabricar com =object=.</string>
+  <string Context="Tinkering MissingIngredient" ID="You don't have the required ingredient: =ingredients.orList=!">Você não tem o ingrediente necessário: =ingredients.orList=!</string>
+  <string Context="Tinkering MissingLiquid" ID="=required.Cardinal.things:dram= of =liquid.name= =required.isplural:are:is= required, but you =amount.sign:::only= have =amount=!">=required.Cardinal.things:dracma= de =liquid.name= =required.isplural:são necessárias:é necessária=, mas você =amount.sign:::só= tem =amount=!</string>
+  <string Context="Tinkering CantTinkerWithHostiles" ID="You can't tinker with hostiles nearby!">Você não pode praticar artefataria com hostis por perto!</string>
+  <string Context="Tinkering Can'tUnequip" ID="You can't unequip =object.the.name=.">Você não pode desequipar =object.the.name=.</string>
+  <string Context="Tinkering Can'tUseTheIngredient" ID="You cannot use the ingredient!">Você não pode usar o ingrediente!</string>
+  <string Context="Tinkering Snapshot =oldname=" ID="=item.the.name|strip=">=item.the.name|strip=</string>
+  <string Context="Tinkering YouModXToBeY" ID="You mod =oldname= to be =modtype|color:C=.">Você aplica a modificação =modtype|color:C= em =oldname=.</string>
+  <string Context="Tinkering TookOnNewQualities" ID="=subject.Does:seem= to have taken on new qualities.">=subject.Does:seem= ter adquirido novas qualidades.</string>
+  <string Context="Tinkering Don'tHaveRequiredSkill" ID="You don't have the required skill: =skill=!">Você não tem a perícia necessária: =skill=!</string>
+  <string Context="Tinkering YouTinkerUp" ID="You tinker up =num.a.or.x.things#object=!">Você fabrica =num.a.or.x.things#object=!</string>
+
+  <!-- Nichos da Ascensão e Instalação de Cibernéticos -->
+  <string Context="JournalMapNote Forgotten Ruins with Becoming Nooks Reveal" ID="You note the location of some forgotten ruins in the {{W|=locationPath= &gt; Ruins with Becoming Nooks}} section of your journal.">Você anota a localização de algumas ruínas esquecidas na seção {{W|=locationPath= &gt; Ruínas com Nichos da Ascensão}} do seu diário.</string>
+  <string Context="JournalMapNote Ruins with Becoming Nooks Reveal" ID="You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= &gt; Ruins with Becoming Nooks}} section of your journal.">Você anota a localização de =note.text.plain|title|initLowerIfArticle= na seção {{W|=locationPath= &gt; Ruínas com Nichos da Ascensão}} do seu diário.</string>
+  <string Context="BodyPart Cybernetics Install Message" ID="You installed =cybernetic.isPlural:some:a= cybernetic =cybernetic.basename= and came one step closer to the Grand Unification.">Você instalou =cybernetic.isPlural:uns:um= =cybernetic.basename= =cybernetic.isPlural:cibernéticos:cibernético= e deu mais um passo rumo à Grande Unificação.</string>
+  <string Context="BodyPart Cybernetics Install Mural" ID="Gaze upon the sublime body of =name=! See the glistening =cybernetic.basename=!">Contemplem o corpo sublime de =name=! Vejam o brilho de =cybernetic.basename=!</string>
+  <string Context="BodyPart Cybernetics Install Gospel" ID="While wandering around =player.terrain.t=, =name= stumbled upon a clan of machine folk. Because of =player.name's|strip= =spice:elements.$element.quality.!random=, they accepted =player.objective= into their fold and helped =player.objective= Become by installing =cybernetic.a.name|strip=.">Enquanto vagava por =player.terrain.t=, =name= topou com um clã de gente-máquina. Graças a =spice:elements.$element.quality.!random= de =player.name|strip=, eles acolheram =player.objective= em seu meio e contribuíram para sua Ascensão instalando =cybernetic.a.name|strip=.</string>
+  <string Context="Cybernetics Chargen LP cost" ID="{{rules|=blueprint.intpart:CyberneticsBaseItem:Cost=}}">{{rules|=blueprint.intpart:CyberneticsBaseItem:Cost=}}</string>
+  <string Context="Cybernetics Debug Wish 'implant'" ID="No blueprint by the name '=name=' could be found.">Nenhum blueprint com o nome '=name=' foi encontrado.</string>
+  <string Context="Cybernetics Debug Wish 'implant'" ID="The blueprint '=blueprint.name=' is not a cybernetic.">O blueprint '=blueprint.name=' não é um implante cibernético.</string>
+  <string Context="Cybernetics Debug Wish 'implant'" ID="No body part by the name '=slot=' could be found.">Nenhuma parte do corpo com o nome '=slot=' foi encontrada.</string>
+  <string Context="Cybernetics Debug Wish 'implant'" ID="Your =part.ordinalName= =part.isPlural:are:is= implanted with =cybernetic.name=!">Parte do corpo =part.ordinalName= =part.isPlural:estão:está= implantada com =cybernetic.name=!</string>
+
+  <!-- Diversos -->
+  <string Context="Saving Throw Vs Tinkering" ID="Tinkering effects">Efeitos de artefataria</string>
+  <string Context="Burrowed Effect End Ability Name" ID="Stop Burrowing">Parar de Escavar</string>
+
+  <!-- Classes de Habilidades Ativáveis -->
+  <string Context="activated ability classes" ID="Abilities">Habilidades</string>
+  <string Context="activated ability classes" ID="Cybernetics">Cibernética</string>
+  <string Context="activated ability classes" ID="Items">Itens</string>
+  <string Context="activated ability classes" ID="Maneuvers">Manobras</string>
+  <string Context="activated ability classes" ID="Mental Mutations">Mutações Mentais</string>
+  <string Context="activated ability classes" ID="Onboard Systems">Sistemas Embarcados</string>
+  <string Context="activated ability classes" ID="Physical Mutations">Mutações Físicas</string>
+  <string Context="activated ability classes" ID="Skills">Perícias</string>
+  <string Context="activated ability classes" ID="Stances">Posturas</string>
+  <string Context="activated ability classes" ID="Tinkering">Artefataria</string>
+  <string Context="activated ability classes" ID="Tonics">Tônicos</string>
+  <string Context="activated ability classes" ID="Vehicle">Veículo</string>
+
+  <!-- Uso de Habilidades Ativáveis -->
+  <string Context="ActivatedAbilityEntry cant be used" ID="{{C|=ability.name=}} can't be used at this time.">{{C|=ability.name=}} não pode ser usada no momento.</string>
+  <string Context="ActivatedAbilityEntry cant be used - cooldown" ID="You must wait {{C|=ability.cooldown.rounds=}} before using {{C|=ability.name=}}.">Você precisa esperar {{C|=ability.cooldown.rounds=}} antes de usar {{C|=ability.name=}}.</string>
+  <string Context="mutation sea breath ability name" ID="Release Sea Breath">Liberar Hálito Marinho</string>
+
+  <!-- Conjuntos de Equipamento (Loadouts) -->
+  <string Context="EquipmentLoadoutManager no equipment set default name" ID="No Equipment Set">Nenhum Conjunto de Equipamento</string>
+  <string Context="EquipmentLoadoutManager new equipment set default name" ID="New Equipment Set">Novo Conjunto de Equipamento</string>
+  <string Context="EquipmentLoadoutSystem TooConfused" ID="You are too confused to remember what was what among your equipment.">Na sua confusão, você não consegue lembrar o que era o quê no seu equipamento.</string>
+  <string Context="EquipmentLoadoutSystem LoadoutPart missing body part" ID="{{Y|NO =partName=}}">{{Y|SEM =partName=}}</string>
+  <string Context="EquipmentLoadoutSystem LoadoutPart missing equipment" ID="{{R|MISSING =equipmentName=}}">{{R|AUSENTE: =equipmentName=}}</string>
+  <string Context="EquipmentLoadoutSystem LoadoutPart unintentionally empty" ID="{{W|=bodypart.cardinal=: Empty}}">{{W|=bodypart.cardinal=: Vazio}}</string>
+  <string Context="EquipmentLoadoutSystem LoadoutPart has incorrect equipment" ID="{{W|=bodypart.cardinal=: =equipmentName=}}">{{W|=bodypart.cardinal=: =equipmentName=}}</string>
+  <string Context="EquipmentLoadoutSystem LoadoutPart intentionally empty" ID="{{G|=bodypart.cardinal=: {{y|Empty}}}}">{{G|=bodypart.cardinal=: {{y|Vazio}}}}</string>
+  <string Context="EquipmentLoadoutSystem LoadoutPart has correct equipment" ID="{{G|=bodypart.cardinal=: {{y|=equipmentName=}}}}">{{G|=bodypart.cardinal=: {{y|=equipmentName=}}}}</string>
+  <string Context="EquipmentLoadoutSystem loadout name and description" ID="{{=color=|=name=}} - (=listequipment=)">{{=color=|=name=}} - (=listequipment=)</string>
+  <string Context="EquipmentLoadoutSystem choice to switch to using no loadout at all" ID="No Equipment Set">Nenhum Conjunto de Equipamento</string>
+  <string Context="EquipmentLoadoutSystem choice to create a new equipment set" ID="Create new Equipment Set">Criar novo Conjunto de Equipamento</string>
+  <string Context="EquipmentLoadoutSystem choice to manage loadouts" ID="Manage Equipment Sets">Gerenciar Conjuntos de Equipamento</string>
+  <string Context="EquipmentLoadoutSystem pick a loadout to activate" ID="Switch to which equipment set">Trocar para qual conjunto de equipamento</string>
+  <string Context="EquipmentLoadoutManager Update a loadout" ID="{{G|Update{{y|: =loadoutname=}}}}">{{G|Atualizar{{y|: =loadoutname=}}}}</string>
+  <string Context="EquipmentLoadoutSystem create a new loadout create" ID="Create a new loadout set">Criar um novo conjunto</string>
+  <string Context="EquipmentLoadoutSystem header" ID="{{P|Manage Equipment Sets}}">{{P|Gerenciar Conjuntos de Equipamento}}</string>
+  <string Context="EquipmentLoadoutSystem create a new loadout equip" ID="Equip">Equipar</string>
+  <string Context="EquipmentLoadoutSystem create a new loadout edit" ID="Edit">Editar</string>
+  <string Context="EquipmentLoadoutSystem delete a loadout" ID="Delete">Excluir</string>
+  <string Context="EquipmentLoadoutManager Equipment Set Delete Confirmation" ID="Are you sure you want to delete =loadoutname=?">Tem certeza de que deseja excluir =loadoutname=?</string>
+  <string Context="EquipmentLoadoutManager Popup loadout deleted" ID="=loadoutname= equipment set deleted.">Conjunto de equipamento =loadoutname= excluído.</string>
+  <string Context="EquipmentLoadoutManager Save Loadout" ID="Save Equipment Set">Salvar Conjunto de Equipamento</string>
+  <string Context="EquipmentLoadoutSystem EditLoadout slot selection line" ID="=selected.checkbox.color= =choiceforpart=">=selected.checkbox.color= =choiceforpart=</string>
+  <string Context="EquipmentLoadoutSystem edit loadout - header" ID="Edit Equipment Set: pick which body parts to equip when this set is chosen.">Editar Conjunto de Equipamento: escolha quais partes do corpo equipar quando este conjunto for selecionado.</string>
+  <string Context="EquipmentLoadoutSystem edit loadout intro" ID="Currently saved =number= parts&#10;=listofparts=" Value="Partes salvas atualmente: =number=&#xA;=listofparts=" />
+  <string Context="EquipmentLoadoutSystem UpdateLoadout Popup enter name for loadout" ID="Enter a name for your equipment set:">Digite um nome para seu conjunto de equipamento:</string>
+  <string Context="EquipmentLoadoutSystem UpdateLoadout Message created new loadout" ID="{{c|==== Created new equipment set: {{C|=loadoutname=}} ====}}">{{c|==== Novo conjunto de equipamento criado: {{C|=loadoutname=}} ====}}</string>
+  <string Context="EquipmentLoadoutSystem UpdateLoadout Message updated loadout - feel free to localize w/o the possessive" ID="{{c|==== Updated your {{C|=loadoutname=}} equipment set ====}}">{{c|==== Conjunto de equipamento {{C|=loadoutname=}} atualizado ====}}</string>
+  <string Context="EquipmentLoadoutSystem EquipLoadout Message switch to specific loadout" ID="{{c|==== You switch to your {{C|=loadoutname=}} equipment set. ====}}">{{c|==== Você troca para o conjunto de equipamento {{C|=loadoutname=}}. ====}}</string>
+  <string Context="EquipmentLoadoutSystem EquipLoadout Message missing body part" ID="{{R|[Equipment Set] Missing Body Part: {{y|=partName=}}}}">{{R|[Conjunto de Equipamento] Parte do Corpo Ausente: {{y|=partName=}}}}</string>
+  <string Context="EquipmentLoadoutSystem EquipLoadout Message missing equipment for bodypart" ID="{{R|[Equipment Set] Missing Equipment for {{W|=bodypart.cardinal=}}}}">{{R|[Conjunto de Equipamento] Equipamento Ausente em {{W|=bodypart.cardinal=}}}}</string>
+  <string Context="EquipmentLoadoutManager Equipment Display Name" ID="=subject.shortsingle|strip=">=subject.shortsingle|strip=</string>
+  <string Context="EquipmentLoadoutSystem equipment choice for body part" ID="=bodypart.cardinal=: =equipped.shortsingle|strip=">=bodypart.cardinal=: =equipped.shortsingle|strip=</string>
+  <string Context="EquipmentLoadoutSystem equipment choice for body part is explicitly not to have any equipment" ID="{{K|=bodypart.cardinal=: Empty}}">{{K|=bodypart.cardinal=: Vazio}}</string>
+
+  <!-- Habilidades Personalizadas de Itens -->
+  <string Context="InventoryAbilitySystem Edit Ability w/ Ability Name (Original Object Name)" ID="Edit custom ability: =abilityname= (=originalname=)">Editar habilidade personalizada: =abilityname= (=originalname=)</string>
+  <string Context="InventoryAbilitySystem Edit Ability w/ Ability Name only" ID="Edit custom ability: =abilityname=">Editar habilidade personalizada: =abilityname=</string>
+
+  <!-- Implantes Cibernéticos -->
+  <string Context="Cybernetics Cursed" ID="You can't remove =object.the.name:notAsPossessed=.">Você não pode remover =object.the.name:notAsPossessed=.</string>
+  <string Context="Cybernetics Compute Power Rules Text" ID="Compute power on the local lattice increases this item's effectiveness.">O poder de computação na treliça local aumenta a eficácia deste item.</string>
+  <string Context="Cybernetics AnomalyFumigator Activated Ability Name" ID="Anomaly Fumigator">Fumigador de Anomalias</string>
+  <string Context="Cybernetics Base Item - DisplayName Adjective" ID="[{{W|Implant}}] -" OrderAdjust="40">[{{W|Implante}}] -</string>
+  <string Context="Cybernetics Base Item - Short Description Rules" ID="Destroyed when uninstalled.">Destruído ao ser desinstalado.</string>
+  <string Context="Cybernetics Base Item - Short Description Rules" ID="Target body parts: =slots.commaList=">Partes do corpo-alvo: =slots.commaList=</string>
+  <string Context="Cybernetics Base Item - Short Description Rules" ID="License points: =cost=">Pontos de licença: =cost=</string>
+  <string Context="Cybernetics Base Item - Short Description Rules" ID="Only compatible with True Kin genotypes">Compatível apenas com genótipos Sangue-Puro</string>
+  <string Context="CyberneticsDomecast ActiveAbility Name" ID="Change Domecast Orientation">Mudar Orientação do Astrolábio de Redoma</string>
+  <string Context="CyberneticsDomecast Short Description Postfix" ID="The antenna is oriented for =eastWestMode.if:east/west:north/south= scanning.">A antena está orientada para varredura =eastWestMode.if:leste/oeste:norte/sul=.</string>
+  <string Context="CyberneticsDomecast Location Revealed" ID="By astronomical calculation, you discover =mapNote.text= =dir.to.the.direction=!">Por cálculo astronômico, você descobre =mapNote.text= =dir.to.the.direction=!</string>
+  <string Context="CyberneticsDomecast Select Orientation Popup Title" ID="Select Orientation">Selecionar Orientação</string>
+  <string Context="CyberneticsDomecast Select Orientation Popup Description" ID="Choose an orientation for the Domecast antenna">Escolha uma orientação para a antena do astrolábio de redoma</string>
+  <string Context="CyberneticsDomecast Select Orientation Option" ID="North/South">Norte/Sul</string>
+  <string Context="CyberneticsDomecast Select Orientation Option" ID="East/West">Leste/Oeste</string>
+  <string Context="Cybernetics RandomCyberImplant" ID="{{implanted|implanted}}" OrderAdjust="0">{{implanted|implantado}}</string>
+  <string Context="CyberneticsSocialCoprocessor Tech-Scanning Status Name" ID="SocialCoprocessor">Coprocessador Social</string>
+  <string Context="CyberneticsSocialCoprocessor GetCyberneticsBehaviorDescriptionEvent Description" ID="Whenever you perform the water ritual with a new creature, you gain an extra =repBonus= reputation. If you install this implant after you treat with a creature for the first time, you gain =repBonus= reputation the next time you treat with them.&#10;Reputation costs in the water ritual are reduced by =ritualCostReduction=%.&#10;You may Proselytize =proselytizeLimitBonus.things:additional creature=.&#10;Compute power on the local lattice increases this implant's effectiveness." Value="Sempre que você realiza o ritual da água com uma nova criatura, recebe =repBonus= de reputação extra. Se instalar este implante depois de já ter tratado com uma criatura pela primeira vez, você recebe =repBonus= de reputação na próxima vez em que tratar com ela.&#xA;Os custos de reputação no ritual da água são reduzidos em =ritualCostReduction=%.&#xA;Você pode Proselitizar =proselytizeLimitBonus.things:criatura adicional=.&#xA;O poder de computação na treliça local aumenta a eficácia deste implante." />
+
+  <!-- Placa da Reascensão -->
+  <string Context="RecomingPlaque Text" ID="&quot;Unwrap thyself of thy grave clothes, and go.&quot;">"Despe-te de tuas mortalhas e vai."</string>
+  <string Context="RecomingPlaque Inscribed" ID="=text|recomingPlaque=">=text|recomingPlaque=</string>
+
+  <!-- Habilidades de Itens, Partes e Criaturas -->
+  <string Context="Growl Target Picker Title" ID="Growl">Rosnar</string>
+  <string Context="MutatedEquine GetRunningBehavior Ability Name" ID="Gallop">Galopar</string>
+  <string Context="Kick Target Picker Title" ID="Kick">Chutar</string>
+  <string Context="AnimateObject TargetPicker Label" ID="Animate">Animar</string>
+  <string Context="CyberneticsCreditWedge DisplayName Base" ID="=credits==glyph.strip:Credits=" OrderAdjust="20">=credits==glyph.strip:Credits=</string>
+  <string Context="CyberneticsCreditWedge RulesPostfix" ID="Credits remaining: {{C|=credits==glyph.strip:Credits=}}">Créditos restantes: {{C|=credits==glyph.strip:Credits=}}</string>
+  <string Context="DecoyHologramEmitter Target Picker Label" ID="Summon Decoy">Invocar Chamariz</string>
+  <string Context="DecoyHologramEmitter ActivatedAbilityName Deactivate" ID="Deactivate Holographic Decoy">Desativar Chamariz Holográfico</string>
+  <string Context="DecoyHologramEmitter ActivatedAbilityName Deactivate With BaseName" ID="Deactivate =subject.basename|strip|title=">Desativar =subject.basename|strip|title=</string>
+  <string Context="DecoyHologramEmitter ActivatedAbilityName Activate" ID="Activate Holographic Decoy">Ativar Chamariz Holográfico</string>
+  <string Context="DecoyHologramEmitter ActivatedAbilityName Activate With BaseName" ID="Activate =subject.basename|strip|title=">Ativar =subject.basename|strip|title=</string>
+  <string Context="DeployableInfrastructure TargetPicker Label (no Noun)" ID="=deployVerb|initUpper=">=deployVerb|initUpper=</string>
+  <string Context="DeployableInfrastructure TargetPicker Label (with Noun)" ID="=deployVerb|initUpper= =deployNoun|initUpper=">=deployVerb|initUpper= =deployNoun|initUpper=</string>
+  <string Context="DeployableInfrastructure TargetPicker Multi (with Noun)" ID="=deployNoun|initUpper=">=deployNoun|initUpper=</string>
+  <string Context="GenocideCurio PickTargetFaction Title" ID="Obliterate all nearby members of what faction?">Obliterar todos os membros próximos de qual facção?</string>
+  <string Context="GlimmerAlteration Increases" ID="Increases psychic glimmer by =amount=.">Aumenta a cintilação psíquica em =amount=.</string>
+  <string Context="GlimmerAlteration Decreases" ID="Reduces psychic glimmer by =amount=.">Reduz a cintilação psíquica em =amount=.</string>
+  <string Context="QuickenMind Ability Name" ID="Quicken Mind">Acelerar Mente</string>
+  <string Context="RocketSkates GetRunningBehavior Ability Name" ID="Power Skate">Patinação a Jato</string>
+  <string Context="SkybearShroud ActivatedAbility Name" ID="Activate Flume-Flier">Ativar Flume-Flier</string>
+  <string Context="Stopsvaalinn ActivatedAbility Name" ID="Activate Stopsvalinn">Ativar Stopsvalinn</string>
+  <string Context="SummoningCurio TargetPicker Label" ID="Fabricate =creature.displayNameOnlyDirect|strip=">Fabricar =creature.displayNameOnlyDirect|strip=</string>
+  <string Context="TemperatureController Ability Name" ID="Set Target Temperature">Definir Temperatura-Alvo</string>
+  <string Context="Toolbox WarnTinkeringBonus UnpoweredBonusAvailable" ID="=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= full benefits?">=subject.The.name= =subject.is= sem energia. Deseja continuar sem aproveitar =subject.its= bônus por completo?</string>
+  <string Context="Toolbox WarnTinkeringBonus UnpoweredBonusNotAvailable" ID="=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= benefits?">=subject.The.name= =subject.is= sem energia. Deseja continuar sem =subject.its= bônus?</string>
+  <string Context="Toolbox WarnTinkeringBonus BootingBonusAvailable" ID="=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= full benefits?">=subject.The.name= ainda =subject.is= inicializando. Deseja continuar sem aproveitar =subject.its= bônus por completo?</string>
+  <string Context="Toolbox WarnTinkeringBonus BootingBonusNotAvailable" ID="=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= benefits?">=subject.The.name= ainda =subject.is= inicializando. Deseja continuar sem =subject.its= bônus?</string>
+  <string Context="Toolbox WarnTinkeringBonus InoperativeBonusAvailable" ID="=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= full benefits?">=subject.The.name= =subject.is= inoperante. Deseja continuar sem aproveitar =subject.its= bônus por completo?</string>
+  <string Context="Toolbox WarnTinkeringBonus InoperativeBonusNotAvailable" ID="=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= benefits?">=subject.The.name= =subject.is= inoperante. Deseja continuar sem =subject.its= bônus?</string>
+  <string Context="BandageMedication TargetPicker Label" ID="Bandage whom?">Enfaixar quem?</string>
+  <string Context="GripChange ActivatedAbility Name" ID="Change Grip">Mudar Empunhadura</string>
+  <string Context="ModSmartNock Ability Name" ID="Smart Nock">Entalhe Inteligente</string>
+  <string Context="ModHomingNock Ability Name" ID="Homing Nock">Entalhe Teleguiado</string>
+  <string Context="ModSeekingNock Ability Name" ID="Seeking Nock">Entalhe Rastreador</string>
+
+  <!-- Mutações Mentais: Nomes de Habilidades -->
+  <string Context="Beguiling Active Ability Name" ID="Beguile Creature">Encantar Criatura</string>
+  <string Context="Burgeoning Target Picker Title" ID="Burgeoning">Desabrochar</string>
+  <string Context="Burgeoning activated ability name" ID="Burgeoning">Desabrochar</string>
+  <string Context="Clairvoyance target picker title" ID="Clairvoyance">Clarividência</string>
+  <string Context="Clairvoyance activated ability name" ID="Clairvoyance">Clarividência</string>
+  <string Context="Confusion TargetPicker Label" ID="Confusion">Confusão</string>
+  <string Context="Confusion ActivatedAbility Name" ID="Confusion">Confusão</string>
+  <string Context="Cryokinesis TargetPicker Label" ID="Chill">Resfriar</string>
+  <string Context="Cryokinesis ActivatedAbility Name" ID="Chill">Resfriar</string>
+  <string Context="Disintegration ActivatedAbility Name" ID="Disintegration">Desintegração</string>
+  <string Context="Dominate Ability Name" ID="Dominate Creature">Dominar Criatura</string>
+  <string Context="Domination Target Picker Label" ID="Dominate">Dominar</string>
+  <string Context="ForceBubble ActivatedAbility Name" ID="Force Bubble">Bolha de Força</string>
+  <string Context="ForceWall ActivatedAbility Name" ID="Force Wall">Muro de Força</string>
+  <string Context="Kindle TargetPicker Label" ID="Kindle">Atear Fogo</string>
+  <string Context="Kindle ActivatedAbility Name" ID="Kindle">Atear Fogo</string>
+  <string Context="LeyShifting Ability Name" ID="Ley Shift">Deslocamento Ley</string>
+  <string Context="LifeDrain TargetPicker Label" ID="Syphon Vim">Sifonar Vitalidade</string>
+  <string Context="LifeDrain ActivatedAbility Name" ID="Syphon Vim">Sifonar Vitalidade</string>
+  <string Context="LightManip Lase TargetPicker Label" ID="Lase">Disparar Laser</string>
+  <string Context="LightManip Lase ActivatedAbility Button" ID="Lase (=radius.things:charge=)">Disparar Laser (=radius.things:carga=)</string>
+  <string Context="LightManip ActivatedAbility Lase" ID="Lase">Disparar Laser</string>
+  <string Context="LightManip ActivatedAbility AmbientLight" ID="Ambient Light">Luz Ambiente</string>
+  <string Context="MassMind ActivatedAbility Tap" ID="Tap the Mass Mind">Recorrer à Mente Coletiva</string>
+  <string Context="MentalMirror ActivatedAbility" ID="Mental Mirror">Espelho Mental</string>
+  <string Context="Precognition ActivatedAbility Start" ID="Precognition - Start vision">Precognição - Iniciar visão</string>
+  <string Context="Precognition ActivatedAbility End" ID="Precognition - End vision">Precognição - Encerrar visão</string>
+  <string Context="PsionicHand toggle ability name" ID="Psionic Hand Autoattack">Ataque Automático da Mão Psiônica</string>
+  <string Context="Psychometry Activated Ability Name" ID="Psychometry">Psicometria</string>
+  <string Context="Pyrokinesis TargetPicker Label" ID="Toast">Tostar</string>
+  <string Context="Pyrokinesis ActivatedAbility Name" ID="Toast">Tostar</string>
+  <string Context="SpaceTimeVortex TargetPicker Label" ID="Space-Time Vortex">Vórtice Espaço-Temporal</string>
+  <string Context="SpaceTimeVortex ActivatedAbility" ID="Spacetime Vortex">Vórtice Espaço-Temporal</string>
+  <string Context="StunningForce TargetPicker Label" ID="Stunning Force">Força Atordoante</string>
+  <string Context="StunningForce ActivatedAbility Name" ID="Stunning Force">Força Atordoante</string>
+  <string Context="SunderMind Target Picker Title" ID="Sunder Mind">Dilacerar Mente</string>
+  <string Context="SunderMind Ability Name" ID="Sunder Mind">Dilacerar Mente</string>
+  <string Context="Telepathy Activated Ability Name" ID="Telepathy">Telepatia</string>
+  <string Context="Teleportation TargetPicker Label" ID="Teleport">Teletransportar</string>
+  <string Context="Teleportation ActivatedAbility Name" ID="Teleport">Teletransportar</string>
+  <string Context="TeleportOther TargetPicker Label" ID="Teleport Other">Teletransportar Outro</string>
+  <string Context="TeleportOther ActivatedAbility Name" ID="Teleport Other">Teletransportar Outro</string>
+  <string Context="TeleportOthers TargetPicker Label" ID="Teleport Others">Teletransportar Outros</string>
+  <string Context="TeleportOthers ActivatedAbility Name" ID="Teleport Others">Teletransportar Outros</string>
+  <string Context="TimeDilation ActivatedAbility Name" ID="Time Dilation">Dilatação Temporal</string>
+
+  <!-- Mutações Físicas: Nomes de Habilidades -->
+  <string Context="AcidSlimeGlands PickTarget Label" ID="Spit Acid">Cuspir Ácido</string>
+  <string Context="AcidSlimeGlands Ability Name" ID="Spit Acid">Cuspir Ácido</string>
+  <string Context="BreatherBase PickTarget Label (default)" ID="Breathe">Exalar</string>
+  <string Context="ConfusionBreather PickTarget Label" ID="Breathe Confusion Gas">Exalar Gás de Confusão</string>
+  <string Context="CorrosiveBreather PickTarget Label" ID="Breathe Corrosive Gas">Exalar Gás Corrosivo</string>
+  <string Context="FireBreather PickTarget Label" ID="Breathe Fire">Exalar Fogo</string>
+  <string Context="IceBreather PickTarget Label" ID="Breathe Ice">Exalar Gelo</string>
+  <string Context="NormalityBreather PickTarget Label" ID="Breathe Normality Gas">Exalar Gás de Normalidade</string>
+  <string Context="PoisonBreather PickTarget Label" ID="Breathe Poison Gas">Exalar Gás Venenoso</string>
+  <string Context="SleepBreather PickTarget Label" ID="Breathe Sleep Gas">Exalar Gás do Sono</string>
+  <string Context="StunBreather PickTarget Label" ID="Breathe Stun Gas">Exalar Gás Atordoante</string>
+  <string Context="Burrowing Ability Name" ID="Burrow">Escavar</string>
+  <string Context="DefensiveChromatophores Ability Name" ID="Scintillate">Cintilar</string>
+  <string Context="FearAura Ability Name" ID="Fear Aura">Aura de Medo</string>
+  <string Context="Infiltrate Target Picker Title" ID="Infiltrate">Infiltrar</string>
+  <string Context="MagneticPulse Ability Name" ID="Magnetic Pulse">Pulso Magnético</string>
+  <string Context="SpiderWebs Activated Ability Name" ID="Spin Webs">Tecer Teias</string>
+  <string Context="StickyTongue Ability Name" ID="Tongue">Língua</string>
+  <string Context="Waveform PickTarget Label" ID="Waveform Dash">Arrancada Ondulatória</string>
+  <string Context="Waveform Ability Name" ID="Waveform Dash">Arrancada Ondulatória</string>
+  <string ID="Release Adrenaline">Liberar Adrenalina</string>
+  <string Context="Carapace Ability Name" ID="Tighten =carapace.name=">Contrair =carapace.name=</string>
+  <string Context="Elec Gen Discharge Target Picker Label" ID="Discharge">Descarregar</string>
+  <string Context="Elec Gen ActivatedAbilityName Discharge" ID="Discharge">Descarregar</string>
+  <string Context="Elec Gen ActivatedAbilityName Power" ID="Power Devices">Energizar Dispositivos</string>
+  <string Context="EMP Ability Name" ID="Emit Pulse">Emitir Pulso</string>
+  <string Context="Flaming Ray Ability Name" ID="Flaming Ray">Raio Flamejante</string>
+  <string Context="FreezeBreath PickTarget Label" ID="Freezing Ultraray">Ultrarraio Congelante</string>
+  <string Context="FreezeBreath Ability Name" ID="Freezing Ultraray">Ultrarraio Congelante</string>
+  <string Context="FreezingRay TargetPicker Label" ID="Freezing Ray">Raio Congelante</string>
+  <string Context="Freezing Ray Ability Name" ID="Freezing Ray">Raio Congelante</string>
+  <string Context="FrostWebs PickTarget Label" ID="Knit Frosty Webs">Tecer Teias Gélidas</string>
+  <string Context="FrostWebs Activated Ability Name" ID="Knit Frosty Webs">Tecer Teias Gélidas</string>
+  <string Context="mutation sleep gas ability name" ID="Release Sleep Gas">Liberar Gás do Sono</string>
+  <string Context="mutation corrosive gas ability name" ID="Release Corrosive Gas">Liberar Gás Corrosivo</string>
+  <string Context="mutation plasma gas ability name" ID="Release Plasma">Liberar Plasma</string>
+  <string Context="mutation poison gas ability name" ID="Release Poison Gas">Liberar Gás Venenoso</string>
+  <string Context="mutation defoliant gas ability name" ID="Release Defoliant">Liberar Desfolhante</string>
+  <string Context="mutation fungicide gas ability name" ID="Release Fungicide">Liberar Fungicida</string>
+  <string Context="mutation confusion gas ability name" ID="Release Confusion Gas">Liberar Gás de Confusão</string>
+  <string Context="mutation normality gas ability name" ID="Release Normality Gas">Liberar Gás de Normalidade</string>
+  <string Context="mutation glitter dust ability name" ID="Release Glitter Dust">Liberar Pó Cintilante</string>
+  <string Context="mutation gas generation ability name" ID="Gas Generation">Geração de Gás</string>
+  <string Context="LiquidSpitter PickTarget Label" ID="Spit">Cuspir</string>
+  <string Context="LiquidSpitter Ability Name" ID="Spit Liquid">Cuspir Líquido</string>
+  <string Context="Metamorphed Effect ActiveAbility Name" ID="End Metamorphosis">Encerrar Metamorfose</string>
+  <string Context="Metamorphosis Target Picker Title" ID="Metamorphosis">Metamorfose</string>
+  <string Context="Metamorphosis ActivatedAbility Name" ID="Metamorphosis">Metamorfose</string>
+  <string Context="Phasing Activated Ability Name" ID="Phase">Defasar</string>
+  <string Context="Photosynthetic Skin ActivatedAbility Name" ID="Bask">Banhar-se ao Sol</string>
+  <string Context="Quills ActivatedAbility Name" ID="=abilityName= [=quillsAmount.things#quillsSingular#quillsName= left]">=abilityName= [=quillsAmount.things#quillsSingular#quillsName= restantes]</string>
+  <string Context="SlimeGlands Ability Name" ID="Spit Slime">Cuspir Gosma</string>
+  <string Context="Spinnerets Activated Ability Name" ID="Spin Webs">Tecer Teias</string>
+  <string Context="Stinger Target Picker Label" ID="Sting">Ferroar</string>
+  <string Context="Stinger Activated Ability Name" ID="Sting">Ferroar</string>
+  <string Context="FruitMutation Expose Ability Name" ID="=blueprint.tag:FruitExposeAbility:Expose Fruit=">=blueprint.tag:FruitExposeAbility:Expor Fruto=</string>
+  <string Context="IntoxicatingFragrance ability name" ID="Emit Fragrance">Emitir Fragrância</string>
+  <string Context="SeedSpitter Ability Name" ID="Seed Spitter: =mode=">Cuspidor de Sementes: =mode=</string>
+  <string Context="SeedSpitter Ability Name Initial" ID="Seed Spitter: spray">Cuspidor de Sementes: borrifo</string>
+
+  <!-- Perícias: Nomes de Habilidades -->
+  <string Context="ErosTeleportation Ability Name" ID="Teleport">Teletransportar</string>
+  <string Context="Jump TargetPicker Label" ID="Jump where?">Saltar para onde?</string>
+  <string Context="Decapitate ActivatedAbility Name" ID="Decapitate">Decapitar</string>
+  <string Context="Dismember TargetPicker Label" ID="Dismember">Desmembrar</string>
+  <string Context="Dismember ActivatedAbility Name" ID="Dismember">Desmembrar</string>
+  <string Context="Hook and Drag ability name" ID="Hook and Drag">Fisgar e Arrastar</string>
+  <string Context="Butchery ActivatedAbility Name" ID="Butcher Corpses">Carnear Cadáveres</string>
+  <string Context="Harvestry Ability Name" ID="Harvest Plants">Colher Plantas</string>
+  <string Context="Smash_Floor Ability Name" ID="Catapult">Catapultar</string>
+  <string Context="Snapjaw_Howl Ability Name" ID="Howl">Uivar</string>
+  <string Context="Submersion Ability Name" ID="Submerge">Submergir</string>
+  <string Context="Cudgel Conk Ability Name" ID="Conk">Pancada</string>
+  <string Context="Cudgel Slam Ability Name" ID="Slam">Esmagar</string>
+  <string Context="Cudgel SmashUp Ability Name" ID="Demolish">Demolir</string>
+  <string Context="Digging Ability Name" ID="Dig">Cavar</string>
+  <string Context="Sweep ability name" ID="Sweep">Rajada em Arco</string>
+  <string Context="Multiweapon_Flurry TargetPicker Label" ID="Flurry">Rajada de Golpes</string>
+  <string Context="Multiweapon_Flurry ActivatedAbility Name" ID="Flurry">Rajada de Golpes</string>
+  <string Context="Berate Ability Name" ID="Berate">Repreender</string>
+  <string Context="Intimidate Ability Name" ID="Intimidate">Intimidar</string>
+  <string Context="MenacingStare Ability Name" ID="Menacing Stare">Olhar Ameaçador</string>
+  <string Context="Proselytize Ability Name" ID="Proselytize">Proselitizar</string>
+  <string Context="Proselytize Target Picker Title" ID="Proselytize">Proselitizar</string>
+  <string Context="Rebuke Robot Ability Name" ID="Rebuke Robot">Repreender Robô</string>
+  <string Context="AmputateLimb Activated Ability Name" ID="Amputate Limb">Amputar Membro</string>
+  <string Context="Akimbo skill ability name" ID="Akimbo">Akimbo</string>
+  <string Context="EmptyTheClips Ability Name" ID="Empty the Clips">Esvaziar os Pentes</string>
+  <string Context="LongReach Ability Name" ID="Long Reach">Alcance Longo</string>
+  <string Context="DrawABead Ability Name" ID="Mark Target">Marcar Alvo</string>
+  <string Context="Meditate Ability Name" ID="Meditate">Meditar</string>
+  <string Context="ShieldWall Ability Name" ID="Shield Wall">Parede de Escudos</string>
+  <string Context="Shield Slam Ability Name" ID="Shield Slam">Golpe de Escudo</string>
+  <string Context="Hobble Ability Name" ID="Hobble">Jarretar</string>
+  <string Context="Rejoinder Ability Name" ID="Rejoinder">Réplica</string>
+  <string Context="Shank Ability Name" ID="Shank">Estocar</string>
+  <string Context="Single Weapon Fighting Ability Name" ID="Single Weapon Fighting">Combate com Arma Única</string>
+  <string Context="Spear Hedgehog Ability Name" ID="The Hedgehog">O Ouriço</string>
+  <string Context="Spear Impale Ability Name" ID="Impale">Empalar</string>
+  <string Context="Spear Swipe Ability Name" ID="Swipe">Varredura</string>
+  <string Context="Camp TargetPicker Label" ID="Make Camp">Acampar</string>
+  <string Context="Camp ActivatedAbility Name" ID="Make Camp">Acampar</string>
+  <string Context="Charge ActivatedAbility Name" ID="Charge">Investida</string>
+  <string Context="Juke ActivatedAbility Name" ID="Juke">Finta</string>
+  <string Context="Sprint ActivatedAbility Name" ID="Sprint">Disparada</string>
+  <string Context="Tinker Recharge Ability Name" ID="Recharge">Recarregar</string>
+  <string Context="Tinkering ChooseSchematic" ID="Choose a schematic.">Escolha um esquema.</string>
+  <string Context="Tinkering Learn FlashOfInsight" ID="You have a flash of insight and scribe =object.a.name:long=.">Você tem um lampejo de inspiração e registra =object.a.name:long=.</string>
+  <string Context="TrashRifling Ability Name" ID="Rifle through Trash">Vasculhar o Lixo</string>
+
+  <!-- Veículos -->
+  <string Context="EjectionSeat Ability Name" ID="Eject">Ejetar</string>
+  <string Context="Vehicle Ability Name" ID="Exit pilot seat">Sair do assento do piloto</string>
+
+  <!-- Artefataria: Custos de Fabricação -->
+  <string Context="Replacer =ActivatedAbilityEntry.cooldown.rounds=" ID="=cooldown.things:round=">=cooldown.things:rodada=</string>
+  <string Context="DelegatesTinkering Cost BitCost" ID="{{K|| Bit Cost |}}&#10;=coststring=" Value="{{K|| Custo em Bits |}}&#xA;=coststring=" />
+  <string Context="DelegatesTinkering Cost  Ingredients" ID="{{K|| Ingredients |}}">{{K|| Ingredientes |}}</string>
+  <string Context="DelegatesTinkering Cost  IngredientsOr" ID="-or-">-ou-</string>
+  <string Context="DelegatesTinkering Cost  Ingredients Item" ID="{{R|X}} =tinkereditem=">{{R|X}} =tinkereditem=</string>
+  <string Context="DelegatesTinkering Cost Liquid" ID="{{K|| Liquid |}}">{{K|| Líquido |}}</string>
+
+  <!-- Locais -->
+  <string ID="Recoming nook at Gyl">Nicho da Reascensão em Gyl</string>
+</strings>

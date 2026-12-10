@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="utf-8"?>
+<activatedabilities Lang="pt-BR" Encoding="utf-8">
+  <ability Command="CommandAmputateLimb">
+    <description>Você amputa um dos seus próprios membros ou o membro de um companheiro infectado.</description>
+  </ability>
+  <ability Command="CommandFlyToggle">
+    <description>
+      <p>Você passa por cima do terreno e não pode ser atacado corpo a corpo por criaturas terrestres.</p>
+      <br />
+      <p>A cada rodada, há <stat Name="CrashChance" />% de chance de você despencar no chão.</p>
+      <br />
+      <p>Você só pode voar acima da superfície.</p>
+    </description>
+  </ability>
+  <ability Command="CommandSwoopAttack">
+    <description>
+      <p>Você mergulha para atacar um alvo no chão, usando um turno para atacar e outro para voltar ao ar.</p>
+      <br />
+      <p>Há <stat Name="SwoopCrashChance" />% de chance de você despencar no chão (o dobro se seu ataque for bloqueado por um escudo).</p>
+    </description>
+  </ability>
+  <ability Command="CommandEndBurrowing">
+    <description>Você sai da sua toca.</description>
+  </ability>
+  <ability Command="CommandEndDomination">
+    <description>Você para de dominar esta criatura.</description>
+  </ability>
+  <ability Command="ShadeOilPhase">
+    <description>
+      <p>Você pode atravessar objetos sólidos por breves períodos.</p>
+      <br />
+      <statline Name="Duration" DisplayName="Duração" />
+    </description>
+  </ability>
+  <ability Command="CommandEndSubmerged">
+    <description>Você sai do seu esconderijo.</description>
+  </ability>
+  <ability Command="ActivateFabricateFromSelf">
+    <description>
+      <switch Name="BatchSize">
+        <case Value="1"><p><gametext>Você =fabricateVerb= =sample.a.name:single:asIfKnown= a partir de =fabricateSource=.</gametext></p></case>
+        <default><p><gametext>Você =fabricateVerb= =sample.name:single:asIfKnown|pluralize= a partir de =fabricateSource=.</gametext></p></default>
+      </switch>
+      <br />
+      <statline Name="BatchSize" DisplayName="Tamanho do lote" />
+      <statline Name="HitpointsPer" DisplayName="Pontos de vida por lote" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandPlaceMine">
+    <description>
+      <p>Você arma <stat Name="MineAn" /> <stat Name="MineDisplayName" /> como mina.</p>
+      <br />
+      <statline Name="MineTimer" DisplayName="Temporizador" Unit="rodada" HideValue="-1" />
+      <statline Name="Cooldown" Unit="rodada" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandRunOver">
+    <description>
+      <p>Você avança em linha reta e atropela as criaturas no seu caminho.</p>
+      <br />
+      <statline Name="Damage" DisplayName="Dano" />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Knockdown" DisplayName="Teste contra derrubada" />
+      <statline Name="Daze" DisplayName="Teste contra estonteamento" />
+    </description>
+  </ability>
+  <ability Command="CommandClone">
+    <description>Você clona uma criatura orgânica.</description>
+  </ability>
+  <ability Command="CommandTinkerTurret">
+    <description>
+      <p>Você monta <stat Name="An" /> <stat Name="TurretName" /> num quadrado adjacente.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandEngulf">
+    <description>Você engolfa uma criatura adjacente, consumindo-a viva, entre outros efeitos possíveis.</description>
+  </ability>
+  <ability Command="CommandToggleAnchorSpikes">
+    <description>Você não pode ser forçado a se mover por meios físicos.</description>
+  </ability>
+  <ability Command="CommandToggleAnomalyFumigator">
+    <description>Você emite nuvens de gás de normalidade a cada turno.</description>
+  </ability>
+  <ability Command="CommandToggleExposeFruit">
+    <description>
+      <p>Expõe seus <stat Name="Fruits" /> aos ataques corpo a corpo recebidos.</p>
+    </description>
+  </ability>
+  <ability Command="CommandCathedraBlackOpal">
+    <description>
+      <p>Você dilacera o espaço-tempo e se teletransporta para um local aleatório de Qud.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandCathedraRuby">
+    <description>
+      <p>Você gera um campo pirocinético ao seu redor, causando dano e incendiando coisas por 3 rodadas.</p>
+      <br />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="DamageRound1" DisplayName="Dano na rodada 1" />
+      <statline Name="DamageRound2" DisplayName="Dano na rodada 2" />
+      <statline Name="DamageRound3" DisplayName="Dano na rodada 3" />
+      <statline Name="Cooldown" Unit="rodada" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandCathedraSapphire">
+    <description>
+      <p>Você invoca uma força concussiva ao seu redor. As criaturas são empurradas para longe do centro da explosão, atordoadas e sofrem dano de esmagamento em até 3 incrementos.</p>
+      <br />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="DamageIncrement" DisplayName="Incremento de dano" />
+      <statline Name="Cooldown" Unit="rodada" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandCathedraWhiteOpal">
+    <description>
+      <p>Você libera uma explosão de pó cintilante ao seu redor.</p>
+      <br />
+      <statline Name="Duration" Unit="turno" DisplayName="Duração" />
+      <statline Name="Cooldown" Unit="rodada" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandToggleFireSuppressionSystem">
+    <description>Descarrega automaticamente gel retardante de chamas a cada rodada em que você estiver pegando fogo.</description>
+  </ability>
+  <ability Command="CommandRecomposite">
+    <description>
+      <p>Você se teletransporta para qualquer quadrado explorado do mapa.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandInflateAxons">
+    <description>
+      <p>Você recebe +<stat Name="QuicknessBonus" /> de Rapidez por <stat Name="QuicknessDuration" /> rodadas e depois fica letárgico por 10 rodadas.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandEmergencyRecomposite">
+    <description>
+      <p>Você se teletransporta para um quadrado aleatório já explorado do mapa.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandToggleMedassistModule">
+    <description>
+      <p>Aplica automaticamente até 8 injetores carregados quando apropriado.</p>
+      <br />
+      <statline Name="Loadout" DisplayName="Carregamento" />
+    </description>
+  </ability>
+  <ability Command="CommandToggleCyberNightVision">
+    <description>Você enxerga no escuro.</description>
+  </ability>
+  <ability Command="CommandToggleNocturnalApex">
+    <description>
+      <p>Você recebe +<stat Name="AgilityBonus" /> de Agilidade e +<stat Name="MovespeedBonus" /> de velocidade de movimento por <stat Name="Duration" /> rodadas.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandActivateOnboardRecoilerImprinting">
+    <description>
+      <p>Grava no retornador embutido um local para o qual retornar.</p>
+      <br />
+      <statline Name="Location" DisplayName="Local atual" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandActivateOnboardRecoilerTeleporter">
+    <description>
+      <p>Você se teletransporta de volta ao local programado.</p>
+      <br />
+      <statline Name="Location" DisplayName="Local atual" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandTogglePenetratingRadar">
+    <description>
+      <p>Você obtém visibilidade total num raio de <stat Name="Radius" /> ao seu redor, bloqueada apenas por campos de força e anomalias espaço-temporais.</p>
+      <br />
+    </description>
+  </ability>
+  <ability Command="CommandTogglePhaseHarmonicModulator">
+    <description>Você pode interagir com objetos e criaturas tanto em fase quanto fora de fase.</description>
+  </ability>
+  <ability Command="AlterHolographicVisage">
+    <description>Você altera sua aparência e recebe +200 de reputação com a facção escolhida.</description>
+  </ability>
+  <ability Command="CommandStasisEntangler">
+    <description>
+      <p>Você escolhe uma criatura em sua linha de visão. Todas as outras criaturas são aprisionadas em campos de estase por <stat Name="Duration" />.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandTogglePhaseAdaptiveScope">
+    <description>Quando você dispara uma arma de projéteis ou arremessa algo, o projétil muda de fase para atravessar obstáculos e alcançar o alvo.</description>
+  </ability>
+  <ability Command="CommandFabricateForceKnife">
+    <description>Você fabrica uma faca de força que causa 1d8 de dano, tem valor de penetração igual ao valor de armadura do alvo e +6 de alcance de arremesso.</description>
+  </ability>
+  <ability Command="ProjectStasisField">
+    <description>
+      <p>Cria até <stat Name="Coverage" /> quadrados de campo de estase que duram <stat Name="Duration" />.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandActivateTetheredRecoilerTeleporter">
+    <description>
+      <p>Você se teletransporta para o local vinculado.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+      <statline Name="Destination" DisplayName="Destino" />
+      <statline Name="TetherStatus" DisplayName="Estado do vínculo" />
+    </description>
+  </ability>
+  <ability Command="ActivateAjiConch">
+    <description>
+      <p>Você sopra a concha e produz um cone de gás aleatório.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandRecoil">
+    <description>Você se teletransporta de volta a um local programado.</description>
+  </ability>
+  <ability Command="ToggleHologramEmitter">
+    <description>
+      <p>Você gera <gametext>=maxDecoys.a.or.x.things:chamariz holográfico=</gametext> de si mesmo.</p>
+      <br />
+      <p>Os chamarizes se movem espelhando você e atraem a atenção dos inimigos.</p>
+      <statline Name="Range" DisplayName="Alcance" />
+      <p><stat Name="ChargeDraw" /> de consumo de carga por rodada.</p>
+    </description>
+  </ability>
+  <ability Command="ToggleForceEmitter">
+    <description>
+      <p>Você gera um campo de força ao seu redor.</p>
+      <br />
+      <p>Cria um campo de força 3x3 centrado em você.</p>
+      <p>Você pode disparar armas de projéteis através do campo de força.</p>
+      <p>Alto consumo de carga por rodada.</p>
+    </description>
+  </ability>
+  <ability Command="CommandQuickenMind">
+    <description>
+      <p>Você é acelerado por energia criativa.</p>
+      <br />
+      <switch Name="AbilityAmount">
+        <case Value="1"><p>Zera uma recarga aleatória.</p></case>
+        <default><p>Zera todas as suas recargas.</p></default>
+      </switch>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="ActivateTeleprojector">
+    <description>
+      <p>Você projeta sua mente num robô adjacente e controla as ações dele enquanto seu próprio corpo fica dormente.</p>
+      <br />
+      <p>Ataque tecnológico contra um robô.</p>
+      <p>Rolagem de ataque: <stat Name="Attack" /> contra MA + nível do defensor</p>
+      <p>Alto consumo de carga ao ativar.</p>
+      <p>Baixo consumo de carga por rodada.</p>
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="ConfigureTemperatureController">
+    <description>
+      <p>Você define uma temperatura-alvo e é aquecido ou resfriado a cada rodada até alcançá-la.</p>
+      <br />
+      <p>Variação de temperatura por rodada: aproximadamente <stat Name="TemperatureChange" />%</p>
+      <p>Consumo de carga por rodada: variação de temperatura x<gametext>=chargeuse:0.??=</gametext></p>
+    </description>
+  </ability>
+  <ability Command="ActivatePaxInfection">
+    <description>
+      <p>Você sopra esporos e espalha Klanq.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="ActivateSkyshroud">
+    <description>
+      <p>Você começa a arremeter envolto numa nuvem de chamas e fumaça.</p>
+      <br />
+      <p>Enquanto estiver arremetendo, sempre que se mover numa direção, você arremete rumo ao inimigo ou obstáculo mais próximo e realiza um ataque.</p>
+      <br />
+      <p>A cada três quadrados percorridos na arremetida, você recebe +2 de bônus para acertar e +2 de bônus na rolagem de penetração do seu ataque de arremetida.</p>
+      <br />
+      <p>Se não encontrar um inimigo ou obstáculo após vinte quadrados, você para de se mover.</p>
+      <br />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="ActivateStopsvalinn">
+    <description>
+      <p>Você gera uma parede de força que impede o movimento de robôs.</p>
+      <br />
+      <p>Cria 3 quadrados contíguos de campo de força móvel.</p>
+      <p>Teste de movimento dos robôs: Vontade 18</p>
+      <p>Alto consumo de carga por rodada.</p>
+    </description>
+  </ability>
+  <ability Command="CommandChangeGrip">
+    <description>
+      <p>Você muda a empunhadura da sua arma e passa a usá-la como outro tipo de arma.</p>
+    </description>
+  </ability>
+  <ability Command="CommandBeguileCreature">
+    <description>
+      <p>Você encanta uma criatura adjacente para que ela o sirva lealmente.</p>
+      <br />
+      <p>Ataque mental contra uma criatura dotada de mente.</p>
+      <p>Rolagem de ataque: <stat Name="Attack" /> contra MA + nível do defensor</p>
+      <p>Criaturas encantadas recebem <stat Name="BonusHP" /> pontos de vida adicionais.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBurgeoning">
+    <description>
+      <p>Você faz plantas brotarem espontaneamente numa área próxima, atrapalhando seus inimigos.</p>
+      <br />
+      <p>As plantas variam conforme o nível da mutação.</p>
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandClairvoyance">
+    <description>
+      <p>Você obtém, por um breve período, a visão de uma área próxima.</p>
+      <br />
+      <statline Name="VisionRadius" DisplayName="Raio de visão" />
+      <statline Name="VisionDuration" DisplayName="Duração da visão" Unit="rodada" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandConfuse">
+    <description>
+      <p>Você confunde os inimigos próximos.</p>
+      <br />
+      <p>As criaturas afetadas agem de forma semialeatória e recebem <stat Name="Penalty" /> de penalidade em suas habilidades mentais.</p>
+      <statline Name="ConeAngle" DisplayName="Ângulo do cone" />
+      <statline Name="ConeLength" DisplayName="Comprimento do cone" />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandCryokinesis">
+    <description>
+      <p>Você resfria uma área próxima com a mente, causando dano e congelando coisas por 3 rodadas.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="DamageRound1" DisplayName="Dano na rodada 1" />
+      <statline Name="DamageRound2" DisplayName="Dano na rodada 2" />
+      <statline Name="DamageRound3" DisplayName="Dano na rodada 3" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandDisintegration">
+    <description>
+      <p>Você desintegra a matéria ao redor.</p>
+      <br />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="DamageNonStructural" DisplayName="Dano a objetos não estruturais" />
+      <statline Name="DamageStructural" DisplayName="Dano a objetos estruturais" />
+      <p>Você fica exausto por 3 rodadas após usar este poder.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandDominateCreature">
+    <description>
+      <p>Você estrangula a mente de uma criatura adjacente e controla as ações dela enquanto seu próprio corpo fica dormente.</p>
+      <br />
+      <p>Ataque mental contra uma criatura dotada de mente.</p>
+      <p>Rolagem de ataque: <stat Name="Attack" /> contra MA + nível do defensor</p>
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandForceBubble">
+    <description>
+      <p>Você gera um campo de força ao seu redor.</p>
+      <br />
+      <p>Cria um campo de força 3x3 centrado em você.</p>
+      <p>Você pode disparar armas de projéteis através do campo de força.</p>
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandForceWall">
+    <description>
+      <p>Você gera uma parede de força que o protege dos inimigos.</p>
+      <br />
+      <p>Cria 9 quadrados contíguos de campo de força imóvel.</p>
+      <p>Você pode disparar armas de projéteis através do campo de força.</p>
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandKindle">
+    <description>
+      <p>Você acende um pequeno fogo com a mente.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandLeyShift">
+    <description>
+      <p>Você desloca o espaço-tempo na região local.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandLifeDrain">
+    <description>
+      <p>Você se vincula a uma criatura orgânica próxima e suga a força vital dela.</p>
+      <br />
+      <p>Ataque mental contra uma criatura dotada de mente.</p>
+      <p>Drena <stat Name="HP" /> por rodada.</p>
+      <p>A cada rodada, o alvo faz um teste mental para resistir ao dano.</p>
+      <br />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandLase">
+    <description>
+      <p>Você concentra sua luz ambiente num feixe de laser.</p>
+      <p>Reduz temporariamente o raio da sua luz ambiente em 1.</p>
+      <br />
+      <statline Name="LaserDamageInc" DisplayName="Incremento de dano do laser" />
+      <statline Name="LaserPen" DisplayName="Penetração do laser" />
+    </description>
+  </ability>
+  <ability Command="CommandAmbientLight">
+    <description>
+      <p>Você produz luz ambiente num raio de <stat Name="Radius" />.</p>
+      <p>Você pode concentrar a luz num feixe de laser, reduzindo temporariamente o raio em 1.</p>
+      <br />
+      <p>Taxa de recarga da luz ambiente: 1 a cada <stat Name="AmbientRegrowthDuration" Unit="rodada" /></p>
+    </description>
+  </ability>
+  <ability Command="CommandMassMind">
+    <description>
+      <p>Zera a recarga de todas as mutações mentais.</p>
+      <p>Cada uso atrai um pouco mais a atenção de intrusos psíquicos.</p>
+      <br />
+      <statline Name="CooldownNoWillpower" DisplayName="Recarga" />
+      <p>A recarga não é afetada pela Vontade.</p>
+    </description>
+  </ability>
+  <ability Command="CommandMentalMirror">
+    <description>
+      <p>Quando você sofre um ataque mental enquanto Espelho Mental está fora de recarga, você recebe +<stat Name="BonusMA" /> de MA. Se o ataque então não penetrar sua MA, ele é refletido de volta ao atacante.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandPrecognition">
+    <description>
+      <p>Você vislumbra seu futuro próximo.</p>
+      <br />
+      <p>Você pode ativar este poder e, mais tarde, reverter ao momento em que o ativou.</p>
+      <br />
+      <statline Name="Duration" DisplayName="Duração entre o uso e a reversão" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandPrecognitionRevert">
+    <description>
+      <p>Reverte uma visão precognitiva ativa ao momento em que ela começou.</p>
+    </description>
+  </ability>
+  <ability Command="CommandPsychometryMenu">
+    <description>
+      <p>Você lê a história dos artefatos ao tocá-los, aprendendo o que fazem e como foram feitos.</p>
+      <br />
+      <p>Identifica sem erro artefatos até o nível de complexidade <stat Name="IdentifyComplexity" />.</p>
+      <p>Aprende a construir artefatos identificados até o nível de complexidade <stat Name="ConstructComplexity" />.</p>
+      <br />
+      <p>Para usar Psicometria, interaja com um artefato e escolha "ler história com Psicometria".</p>
+    </description>
+  </ability>
+  <ability Command="CommandPyrokinesis">
+    <description>
+      <p>Você aquece uma área próxima com a mente, causando dano e incendiando coisas por 3 rodadas.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="DamageRound1" DisplayName="Dano na rodada 1" />
+      <statline Name="DamageRound2" DisplayName="Dano na rodada 2" />
+      <statline Name="DamageRound3" DisplayName="Dano na rodada 3" />
+      <statline Name="Cooldown" Unit="rodada" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSpaceTimeVortex">
+    <description>
+      <p>Você dilacera o espaço-tempo, lançando tudo ao redor num rasgo do tecido cósmico.</p>
+      <br />
+      <p>Invoca um vórtice que engole tudo em seu caminho.</p>
+      <p>Você pode entrar no vórtice para se teletransportar para um local aleatório de Qud.</p>
+      <switch Name="BonusDuration">
+        <case Value="0" />
+        <default><br /><statline Name="BonusDuration" DisplayName="Duração adicional" Unit="rodada" /></default>
+      </switch>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandStunningForce">
+    <description>
+      <p>Você invoca uma força concussiva numa área próxima. As criaturas são empurradas para longe do centro da explosão, atordoadas e sofrem dano de esmagamento em até 3 incrementos.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="DamageIncrement" DisplayName="Incremento de dano" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSunderMind">
+    <description>
+      <p>Você dilacera a mente de um inimigo, deixando-o cambaleante de dor.</p>
+      <br />
+      <p>Por até 10 rodadas, você trava combate psíquico com um oponente, causando dano a cada rodada.</p>
+      <p>Realizar qualquer ação além de passar o turno rompe a conexão.</p>
+      <p>A cada rodada, você realiza um ataque mental contra a MA.</p>
+      <p>Após a décima rodada, você causa dano adicional igual ao total de dano causado até então.</p>
+      <br />
+      <statline Name="DamageIncrement" DisplayName="Incremento de dano" />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandTelepathy">
+    <description>
+      <p>Você pode se comunicar com outros através do éter psíquico.</p>
+      <br />
+      <p>Converse com qualquer um em seu campo de visão.</p>
+      <p>Você leva muito menos tempo para dar ordens aos companheiros.</p>
+    </description>
+  </ability>
+  <ability Command="CommandTeleport">
+    <description>
+      <p>Você se teletransporta para um local próximo.</p>
+      <br />
+      <p>Teletransporta para um local aleatório dentro de uma área designada.</p>
+      <statline Name="UncertaintyRadius" DisplayName="Raio de incerteza" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandLeaderTeleport">
+    <description>
+      <p>Você se teletransporta para um local próximo ao seu líder.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandTeleportOther">
+    <description>
+      <p>Você teletransporta uma criatura adjacente para um local aleatório próximo.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandTemporalFugue">
+    <description>
+      <p>Você vai e volta rapidamente através do tempo, criando várias cópias de si mesmo.</p>
+      <br />
+      <statline Name="Copies" DisplayName="Cópias" />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandQuantumFugue">
+    <description>
+      <p>Você vai e volta rapidamente através do tempo, criando várias cópias de si mesmo.</p>
+      <br />
+      <p>Quando o efeito termina, você habita o corpo da cópia mais saudável.</p>
+      <statline Name="Copies" DisplayName="Cópias" />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandTimeDilation">
+    <description>
+      <p>Você distorce o tempo ao redor de si para desacelerar seus inimigos.</p>
+      <br />
+      <p>Criaturas a até <stat Name="Range" /> quadrados são desaceleradas conforme a proximidade em relação a você.</p>
+      <p>Distância 1: as criaturas recebem <stat Name="QuicknessPenalty1" />% de penalidade em Rapidez</p>
+      <p>Distância 4: as criaturas recebem <stat Name="QuicknessPenalty4" />% de penalidade em Rapidez</p>
+      <p>Distância 7: as criaturas recebem <stat Name="QuicknessPenalty7" />% de penalidade em Rapidez</p>
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandWillForceStrength">
+    <description>
+      <p>Por pura força de vontade, você realiza proezas físicas sobrenaturais.</p>
+      <br />
+      <p>Aumenta sua Força em um valor igual ao dobro do seu bônus de Ego.</p>
+      <br />
+      <statline Name="Bonus" DisplayName="Bônus de Força" />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandWillForceAgility">
+    <description>
+      <p>Por pura força de vontade, você realiza proezas físicas sobrenaturais.</p>
+      <br />
+      <p>Aumenta sua Agilidade em um valor igual ao dobro do seu bônus de Ego.</p>
+      <br />
+      <statline Name="Bonus" DisplayName="Bônus de Agilidade" />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandWillForceToughness">
+    <description>
+      <p>Por pura força de vontade, você realiza proezas físicas sobrenaturais.</p>
+      <br />
+      <p>Aumenta seu Vigor em um valor igual ao dobro do seu bônus de Ego.</p>
+      <br />
+      <statline Name="Bonus" DisplayName="Bônus de Vigor" />
+      <statline Name="Duration" DisplayName="Duração" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandSpitAcid">
+    <description>
+      <p>Você cospe uma poça de ácido corrosivo.</p>
+      <br />
+      <p>Cobre a área com gosma ácida.</p>
+      <statline Name="Area" DisplayName="Área" />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBelchUrchins">
+    <description>
+      <p>Você arrota ouriços variados numa área próxima.</p>
+      <br />
+      <statline Name="Amount" DisplayName="Número de ouriços" />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Radius" DisplayName="Raio" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandBurrow">
+    <description>
+      <p>Você pode viajar pelo subsolo escavando túneis.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandDecarbonizer">
+    <description>
+      <p>Você extrai carbono de matéria viva.</p>
+      <br />
+      <p>Após 3 rodadas de preparação, dispara um feixe que desmembra os membros dos alvos.</p>
+      <br />
+      <statline Name="BeamDistance" DisplayName="Distância do feixe" Unit="quadrado" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandScintillate">
+    <description>
+      <p>Você confunde as criaturas hostis próximas como Confusão de nível <stat Name="ConfusionRank" />.</p>
+      <br />
+      <p>Você não pode agir enquanto cintila.</p>
+      <br />
+      <statline Name="ConfusionRank" DisplayName="Nível de Confusão" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandFearAura">
+    <description>
+      <p>Você assusta as criaturas ao seu redor.</p>
+      <br />
+      <p>Você faz as criaturas adjacentes fugirem aterrorizadas.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandStoneGaze">
+    <description>
+      <p>Você transforma coisas em pedra com o olhar.</p>
+      <br />
+      <p>Após 3 rodadas de preparação, dispara um feixe que transforma o alvo em pedra.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandCrungleGaze">
+    <description>
+      <p>Você provoca sonhos despertos com o olhar.</p>
+      <br />
+      <p>Após 3 rodadas de preparação, dispara um feixe que mergulha o alvo num sonho desperto.</p>
+      <br />
+      <statline Name="Range" DisplayName="Alcance" />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandIrisdualBeam">
+    <description>
+      <p>Você expele feixes de energia por todo o espectro da luz e da matéria.</p>
+      <br />
+      <p>Dispara <stat Name="Beams" /> feixes contra inimigos aleatórios a cada rodada por <stat Name="Duration" />.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandInfiltrate">
+    <description>
+      <p>Você se teletransporta para um local próximo e leva consigo todos num raio de <stat Name="TeleportRadius" /></p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandMagneticPulse">
+    <description>
+      <p>Após uma rodada de preparação, você emite um pulso de raio <stat Name="Radius" /> que tenta puxar objetos metálicos em sua direção, incluindo equipamentos usados por criaturas.</p>
+      <br />
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+</activatedabilities>

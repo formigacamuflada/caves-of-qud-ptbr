@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mutations Lang="pt-BR" Encoding="utf-8">
+  <category Name="Mental">
+    <mutation Name="Teleport Others" DisplayName="Teletransportar Outros" BearerDescription="os que teletransportam outros">
+      <description>
+        <p>Você teletransporta as criaturas próximas para locais aleatórios nas redondezas.</p>
+      </description>
+      <leveltext>
+        <p>Todas as criaturas e itens dentro do raio ao seu redor são teletransportados para um espaço aleatório dentro do raio.</p>
+        <statline Name="Radius" DisplayName="Raio" />
+        <statline Name="Cooldown" DisplayName="Recarga" Unit="rodada" />
+      </leveltext>
+    </mutation>
+  </category>
+  <category Name="Physical">
+    <mutation Name="Muzzle" DisplayName="Focinho" BearerDescription="os de focinho">
+      <description>
+        <p>Seu rosto ostenta um focinho.</p>
+      </description>
+      <leveltext>
+        <statline Name="Damage" DisplayName="Incremento de dano" />
+      </leveltext>
+    </mutation>
+    <mutation Name="Broad Paws" DisplayName="Patas Largas" BearerDescription="os de patas largas">
+      <description>
+        <p>Suas patas são largas, dotadas de garras e ótimas para espancar.</p>
+        <p>Pode alternar para atacar como Clava ou Lâmina Curta.</p>
+      </description>
+      <leveltext>
+        <statline Name="Damage" DisplayName="Incremento de dano" />
+      </leveltext>
+    </mutation>
+    <mutation Name="Broad Fists" DisplayName="Punhos Largos" BearerDescription="os de punhos largos">
+      <description>
+        <p>Seus punhos são largos e ótimos para espancar.</p>
+      </description>
+      <leveltext>
+        <statline Name="Damage" DisplayName="Incremento de dano" />
+      </leveltext>
+    </mutation>
+    <mutation Name="Giant Claw" DisplayName="Pinça Gigante" BearerDescription="os de pinças gigantes">
+      <description>
+        <p>Você tem uma pinça gigante.</p>
+        <p>Pode alternar para atacar como Machado ou Clava.</p>
+      </description>
+      <leveltext>
+        <statline Name="Damage" DisplayName="Incremento de dano" />
+      </leveltext>
+    </mutation>
+    <mutation Name="Claws" DisplayName="Garras" BearerDescription="os de garras afiadas">
+      <description>
+        <p>Suas <stat Name="ClawsName" /> são afiadas e retalham com eficiência.</p>
+      </description>
+      <leveltext>
+        <statline Name="Damage" DisplayName="Incremento de dano" />
+      </leveltext>
+    </mutation>
+    <mutation Name="Hooves" DisplayName="Cascos" BearerDescription="os de cascos">
+      <description>
+        <p>Você tem cascos.</p>
+      </description>
+      <leveltext>
+        <statline Name="Damage" DisplayName="Incremento de dano" />
+      </leveltext>
+    </mutation>
+    <mutation Name="Tail" DisplayName="Cauda" BearerDescription="os de cauda">
+      <description>
+        <p>Você tem uma cauda ágil.</p>
+      </description>
+      <leveltext>
+        <switch Name="Agility">
+          <case Value="0" />
+          <default><p><stat Name="Agility" Filters="signed" /> Agilidade</p></default>
+        </switch>
+        <switch Name="DV">
+          <case Value="0" />
+          <default><p><stat Name="DV" Filters="signed" /> DV</p></default>
+        </switch>
+        <saveline Name="MoveSave" HideValue="0" />
+      </leveltext>
+    </mutation>
+    <mutation Name="Prehensile Tail" DisplayName="Cauda Preênsil" BearerDescription="os de cauda preênsil">
+      <description>
+        <p>Você pode manipular objetos com a cauda.</p>
+        <p>Funciona como uma mão.</p>
+        <p>Concede um espaço para arma de projétil.</p>
+      </description>
+      <leveltext>
+        <p><stat Name="AttackChance" />% de chance de sua cauda preênsil desferir um ataque corpo a corpo adicional sempre que você realizar um ataque corpo a corpo</p>
+      </leveltext>
+    </mutation>
+    <mutation Name="Cloning" DisplayName="Clonagem" BearerDescription="os propagadores">
+      <description>
+        <p>Você brota clones de si mesmo que o seguem por toda parte.</p>
+      </description>
+      <leveltext>
+        <switch Name="LevelMatch">
+          <case Value="raise">
+            <p>{{rules|Você brota mais um clone permanente de si mesmo.}}</p>
+          </case>
+          <default>
+            <p>Você cria um clone permanente de si mesmo sempre que aumenta o nível desta mutação.</p>
+            <p>Só pode ter o nível aumentado uma vez por nível de personagem e não pode ser evoluída rapidamente.</p>
+          </default>
+        </switch>
+      </leveltext>
+    </mutation>
+    <mutation Name="Explosive Berries" DisplayName="Bagas Explosivas" BearerDescription="os portadores de bagas">
+      <description>
+        <p>Você dá frutos explosivos que pode arremessar nos inimigos ou usar para se proteger.</p>
+      </description>
+      <leveltext>
+        <p>Bagas explosivas crescem em seu corpo e podem ser arremessadas. Elas causam dano e repelem seus inimigos.</p>
+        <p>Dano da baga: <stat Name="FruitDamage" /></p>
+        <p>Força de repulsão da baga: <stat Name="FruitForce" /></p>
+        <p>Você arremessa bagas como se sua Força e sua Agilidade fossem, cada uma, <stat Name="ThrowBonus" /> pontos maiores.</p>
+        <p>Número máximo de bagas: <stat Name="MaxFruit" /></p>
+        <p>Ritmo de crescimento das bagas: 1 a cada <stat Name="GrowthRounds" Unit="rodada" /></p>
+        <p>Quando expostas, ataques corpo a corpo que acertam você têm <stat Name="CrushChance" />% de chance de explodir uma baga, causando dano às criaturas ao seu redor e repelindo-as. Você pode esconder suas bagas para evitar essa chance.</p>
+      </leveltext>
+    </mutation>
+    <mutation Name="Intoxicating Fragrance" DisplayName="Fragrância Inebriante" BearerDescription="os perfumados">
+      <description>
+        <p>Você exala uma fragrância sedutora que atrai temporariamente as criaturas próximas.</p>
+      </description>
+      <leveltext>
+        <p>As criaturas afetadas lutam por você, mas não é possível negociar com elas.</p>
+        <p>A fragrância emana de você e se espalha mais longe a cada rodada.</p>
+        <p>Duração: <stat Name="Duration" /></p>
+        <p>Alcance: raio de <stat Name="Radius" /> ao seu redor</p>
+        <p>Dificuldade do teste: Vontade <stat Name="Save" /></p>
+        <statline Name="Cooldown" DisplayName="Recarga" />
+      </leveltext>
+    </mutation>
+    <mutation Name="Seed Spitter" DisplayName="Cuspidor de Sementes" BearerDescription="os cuspidores de sementes">
+      <description>
+        <p>Você cospe matéria de sementes compactada em seus inimigos.</p>
+      </description>
+      <leveltext>
+        <p>Você recebe um espaço adicional para arma de projétil, ocupado pelo seu cuspidor de sementes.</p>
+        <p>O cuspe de sementes pode ser ajustado para 'dispersão', disparando uma rajada de projéteis, ou 'projétil único', disparando um só projétil com +2 de penetração.</p>
+        <p>PV: <stat Name="PV" /></p>
+        <p>Dano da semente: <stat Name="SeedDamage" /></p>
+        <p>Disparo em dispersão: <stat Name="SpraySeeds" Unit="semente" /></p>
+        <p>Dano do projétil único: <stat Name="SlugDamage" /></p>
+        <p>Ritmo de acúmulo de sementes: <stat Name="SpraySeeds" /> a cada <stat Name="AccrualRounds" Unit="rodada" /></p>
+        <p>Número máximo de sementes: <stat Name="MaxSeeds" /></p>
+        <p>O Cuspidor de Sementes conta como um fuzil.</p>
+        <p>Precisão da arma: <stat Name="Accuracy" /></p>
+        <p>Se você não disparar nenhuma outra arma de projétil ao disparar seu cuspidor de sementes, suas sementes recebem +2 adicional de penetração.</p>
+      </leveltext>
+    </mutation>
+    <mutation Name="Thick Bark" DisplayName="Casca Espessa" BearerDescription="os de casca grossa">
+      <description>
+        <p>Você é protegido por uma casca espessa.</p>
+      </description>
+      <leveltext>
+        <p><stat Name="AV" Filters="signed" /> AV</p>
+        <p><stat Name="AcidResist" Filters="signed" /> Resistência a Ácido</p>
+        <p><stat Name="ElectricResist" Filters="signed" /> Resistência Elétrica</p>
+        <p>Não pode usar armadura corporal.</p>
+      </leveltext>
+    </mutation>
+    <mutation Name="Digestive Juices" DisplayName="Sucos Digestivos" BearerDescription="os de sucos digestivos">
+      <description>
+        <p>Você produz sucos digestivos que lhe permitem comer, cuspir ácido e ferir seus inimigos em ataques corpo a corpo.</p>
+      </description>
+      <leveltext>
+        <switch Name="LevelMatch">
+          <case Value="raise"><p>Volume de ácido cuspido aumentado.</p></case>
+        </switch>
+        <p>Você pode comer.</p>
+        <p>A fotossíntese produz amido e lignina que podem ser usados como ingredientes em refeições cozidas.</p>
+        <p>Seus ataques corpo a corpo causam <stat Name="LowDamage" /> a <stat Name="HighDamage" /> de dano ácido adicional ao acertar.</p>
+        <p>Você cospe pequenas poças de ácido salobro.</p>
+        <statline Name="Area" DisplayName="Área" />
+        <statline Name="Range" DisplayName="Alcance" />
+        <statline Name="Cooldown" DisplayName="Recarga" />
+      </leveltext>
+    </mutation>
+    <mutation Name="Photosynthesis" DisplayName="Fotossíntese" BearerDescription="os de pele verde">
+      <description>
+        <p>Você se revigora absorvendo a luz do sol.</p>
+      </description>
+      <leveltext>
+        <p>Você pode se aquecer ao sol em vez de fazer uma refeição para obter um efeito metabolizante especial por <stat Name="DurationDay" Unit="dia" />.</p>
+        <switch Name="BonusPhysical">
+          <case Value="0" />
+          <default>
+            <p><stat Name="BonusPhysical" Filters="signed" /> Força</p>
+            <p><stat Name="BonusPhysical" Filters="signed" /> Agilidade</p>
+            <p><stat Name="BonusPhysical" Filters="signed" /> Vigor</p>
+          </default>
+        </switch>
+        <switch Name="BonusMental">
+          <case Value="0" />
+          <default>
+            <p><stat Name="BonusMental" Filters="signed" /> Inteligência</p>
+            <p><stat Name="BonusMental" Filters="signed" /> Vontade</p>
+            <p><stat Name="BonusMental" Filters="signed" /> Ego</p>
+          </default>
+        </switch>
+        <switch Name="BonusResist">
+          <case Value="0" />
+          <default>
+            <p><stat Name="BonusResist" Filters="signed" /> Resistência a Calor</p>
+            <p><stat Name="BonusResist" Filters="signed" /> Resistência a Frio</p>
+            <p><stat Name="BonusResist" Filters="signed" /> Resistência a Ácido</p>
+            <p><stat Name="BonusResist" Filters="signed" /> Resistência Elétrica</p>
+          </default>
+        </switch>
+        <switch Name="StarchServings">
+          <case Value="0" />
+          <default><p>Enquanto estiver sob a luz do sol, você acumula amido e lignina que pode usar como ingredientes nas refeições que cozinhar (máximo de <stat Name="StarchServings" Unit="porção" /> de cada).</p></default>
+        </switch>
+        <p><stat Name="BonusCamoflage" Filters="signed" /> DV enquanto ocupar o mesmo espaço que folhagens</p>
+      </leveltext>
+    </mutation>
+    <mutation Name="Motile Roots" DisplayName="Raízes Móveis" BearerDescription="os de raízes móveis">
+      <description>
+        <p>Você possui raízes móveis capazes de locomoção.</p>
+      </description>
+      <leveltext></leveltext>
+    </mutation>
+    <mutation Name="Gas Bags" DisplayName="Bolsas de Gás" BearerDescription="os de bolsas de gás">
+      <description>
+        <p>Você flutua sobre bolsas de gás.</p>
+      </description>
+      <leveltext></leveltext>
+    </mutation>
+  </category>
+</mutations>
