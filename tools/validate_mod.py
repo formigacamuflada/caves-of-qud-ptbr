@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""
+Validador técnico do mod TraducaoPTBR (Caves of Qud + DLC Diaspora).
+Verifica:
+  1. Codificação UTF-8 válida e ausência de marcadores residuais '▶' do ExampleLanguage;
+  2. Sintaxe XML e JSON bem-formada;
+  3. Balanceamento de tags de shader/cor {{...|...}};
+  4. Preservação de tokens dinâmicos (=variavel=) entre ID original e tradução em tabelas <strings>.
+"""
+
+import json
+import re
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+TOKEN_RE = re.compile(r"=([A-Za-z0-9_.:!\-]+)=")
+
+
+def check_shader_balance(text: str) -> str | None:
+    depth = 0
+    i = 0
+    n = len(text)
+    while i < n - 1:
+        two = text[i : i + 2]
+        if two == "{{":
+            depth += 1
+            i += 2
+            continue
+        if two == "}}":
+            depth -= 1
+            if depth < 0:
+                return "Fechamento '}}' sem abertura '{{' correspondente"
+            i += 2
+            continue
+        i += 1
+    if depth != 0:
+        return f"Tags '{{{{...|...}}}}' desbalanceadas (saldo={depth})"
+    return None
+
+
+def validate() -> int:
+    repo_root = Path(__file__).resolve().parent.parent
+    mod_dir = repo_root / "mod" / "TraducaoPTBR"
+    if not mod_dir.exists():
+        print(f"[ERRO] Diretório do mod não encontrado: {mod_dir}")
+        return 1
+
+    errors: list[str] = []
+    warnings: list[str] = []
+    xml_count = 0
+    json_count = 0
+    string_entries = 0
+
+    for path in sorted(mod_dir.rglob("*")):
+        if not path.is_file():
+            continue
+        rel = path.relative_to(mod_dir)
+        try:
+            raw_text = path.read_text(encoding="utf-8")
+        except UnicodeDecodeError as exc:
+            errors.append(f"{rel}: Erro de codificação UTF-8 ({exc})")
+            continue
+
+        if "▶" in raw_text:
+            errors.append(f"{rel}: Contém marcador residual '▶' de ExampleLanguage!")
+
+        if path.suffix.lower() == ".json":
+            json_count += 1
+            try:
+                json.loads(raw_text)
+            except json.JSONDecodeError as exc:
+                errors.append(f"{rel}: JSON inválido ({exc})")
+
+        elif path.suffix.lower() == ".xml":
+            xml_count += 1
+            try:
+                tree = ET.fromstring(raw_text)
+            except ET.ParseError as exc:
+                errors.append(f"{rel}: XML malformado ({exc})")
+                continue
+
+            # Verificar nós de texto e atributos
+            for elem in tree.iter():
+                texts_to_check: list[str] = []
+                if elem.text and elem.text.strip():
+                    texts_to_check.append(elem.text)
+                for attr_name, attr_val in elem.attrib.items():
+                    if attr_name != "ID" and attr_val:
+                        texts_to_check.append(attr_val)
+
+                for txt in texts_to_check:
+                    bal_err = check_shader_balance(txt)
+                    if bal_err:
+                        errors.append(f"{rel} (<{elem.tag}>): {bal_err} em: {txt[:80]!r}")
+
+                if elem.tag == "string":
+                    string_entries += 1
+                    orig_id = elem.attrib.get("ID", "")
+                    trans_val = elem.attrib.get("Value")
+                    if trans_val is None:
+                        trans_val = elem.text or ""
+                    orig_tokens = set(TOKEN_RE.findall(orig_id))
+                    trans_tokens = set(TOKEN_RE.findall(trans_val))
+                    missing = orig_tokens - trans_tokens
+                    extra = trans_tokens - orig_tokens
+                    if missing:
+                        errors.append(
+                            f"{rel}: Tokens ausentes {sorted(missing)} na tradução de ID={orig_id[:60]!r}"
+                        )
+                    if extra:
+                        warnings.append(
+                            f"{rel}: Tokens extras {sorted(extra)} na tradução de ID={orig_id[:60]!r}"
+                        )
+
+    print(
+        f"[VALIDAÇÃO] {json_count} JSON(s), {xml_count} XML(s), {string_entries} entradas <string> verificadas."
+    )
+    for w in warnings:
+        print(f"  [AVISO] {w}")
+    if errors:
+        for e in errors:
+            print(f"  [ERRO]  {e}")
+        print(f"[FALHA] {len(errors)} erro(s) encontrado(s).")
+        return 1
+
+    print("[SUCESSO] Todos os arquivos do mod passaram na validação sem erros!")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(validate())

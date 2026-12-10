@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<subtypes Lang="pt-BR" Encoding="utf-8">
+  <class ID="Animal Callings" ChargenTitle="escolha a vocação" SingularTitle="vocação">
+    <subtype Name="Escaped Pet" DisplayName="Mascote Fugitivo" CombinedName="=genotype= Fugitivo" />
+    <subtype Name="Wild Animal" DisplayName="Animal Selvagem" CombinedName="=genotype= Selvagem" />
+  </class>
+
+  <class ID="Plant Callings" ChargenTitle="escolha a vocação" SingularTitle="vocação">
+    <subtype Name="Escaped Houseplant" DisplayName="Planta de Vaso Fugitiva" CombinedName="=genotype= de Vaso" />
+    <subtype Name="Wild Plant" DisplayName="Planta Selvagem" CombinedName="=genotype= Selvagem" />
+  </class>
+
+  <class ID="Castes" ChargenTitle="escolha a casta" SingularTitle="casta" Load="Merge">
+    <category Name="Iber" DisplayName="{{B|As Grandes Redomas no Oceano de Iber}}">
+      <subtype Name="Propeller" DisplayName="Propulsor" />
+      <subtype Name="Starsteer" DisplayName="Timoneiro Estelar" />
+      <subtype Name="Man of Kelp" DisplayName="Homem-Alga" />
+      <subtype Name="Delphine" DisplayName="Delfino" />
+    </category>
+  </class>
+</subtypes>

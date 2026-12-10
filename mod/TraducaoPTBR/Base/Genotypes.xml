@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<genotypes Lang="pt-BR" Encoding="utf-8">
+  <genotype Name="Mutated Human" DisplayName="Humano Mutante" />
+  <genotype Name="True Kin" DisplayName="Sangue-Puro" />
+</genotypes>

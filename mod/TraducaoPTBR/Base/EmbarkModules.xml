@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<embarkmodules Lang="pt-BR" Encoding="utf-8">
+  <module Class="XRL.CharacterBuilds.Qud.QudGamemodeModule">
+    <window ID="Chargen/Modes">
+      <title>:escolha o modo de jogo:</title>
+      <name>Modos de Jogo</name>
+    </window>
+    <modes>
+      <mode ID="Tutorial" Title="Tutorial">
+        <description>
+          Aprenda o básico de Caves of Qud.
+        </description>
+      </mode>
+      <mode ID="Classic" Title="Clássico">
+        <description>
+          Morte permanente: você perde seu personagem quando morre.
+        </description>
+      </mode>
+      <mode ID="Roleplay" Title="Interpretação">
+        <description>
+          Pontos de retorno (checkpoints) nos assentamentos.
+        </description>
+      </mode>
+      <mode ID="Wander" Title="Andarilho">
+        <description>
+          {{c|∙}} A maioria das criaturas começa neutra em relação a você.
+          {{c|∙}} Sem XP por matar.
+          {{c|∙}} Mais XP por descobertas e por realizar o ritual da água.
+          {{c|∙}} Pontos de retorno nos assentamentos.
+        </description>
+      </mode>
+      <mode ID="Daily" Title="Diário">
+        <description>
+          {{c|∙}} Uma única chance com um personagem e semente de mundo fixos.
+          {{c|∙}} Atualmente no dia {{W|=now.dayOfYear=}} de {{W|=now.year=}}.
+        </description>
+      </mode>
+    </modes>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudChartypeModule">
+    <window ID="Chargen/CharType">
+      <name>Tipos de Personagem</name>
+      <title>:escolha o tipo de personagem:</title>
+    </window>
+    <types>
+      <type ID="Pregen" Title="Prontos">
+        <description>
+          Escolha entre vários personagens predefinidos. Quando se sentir à vontade, você poderá personalizá-los.
+        </description>
+      </type>
+      <type ID="New" Title="Novo">
+        <description>
+          Crie um novo personagem do zero.
+        </description>
+      </type>
+      <type ID="Random" Title="Aleatório">
+        <description>
+          Sorteie um personagem aleatório.
+        </description>
+      </type>
+      <type ID="Library" Title="Biblioteca">
+        <description>
+          Escolha um personagem da sua biblioteca de builds.
+        </description>
+      </type>
+      <type ID="Last" Title="Último">
+        <description>
+          Jogue novamente com o último personagem utilizado.
+        </description>
+      </type>
+    </types>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudBuildLibraryModule">
+    <window ID="Chargen/BuildLibrary">
+      <name>Biblioteca de Builds</name>
+      <title>:biblioteca de builds:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudGenotypeCategoryModule">
+    <window ID="Chargen/ChooseGenotypeCategories">
+      <name>Genótipos</name>
+      <title>:escolha o genótipo:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudGenotypeModule">
+    <window ID="Chargen/ChooseGenotypes">
+      <name>Genótipos</name>
+      <title>:escolha o genótipo:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudPregenModule">
+    <window ID="Chargen/Pregens">
+      <name>Prontos</name>
+      <title>:escolha um personagem pronto:</title>
+    </window>
+    <pregens>
+      <pregen ID="Praetorian Prime" Name="Pretoriano Primaz">
+        <description>
+{{c|∙}} Combatente corpo a corpo focado em investida
+{{c|∙}} Começa com visão noturna
+{{c|∙}} Build inicial com {{W|altíssima sobrevivência}}
+        </description>
+      </pregen>
+      <pregen ID="First Gardener" Name="Primeiro Jardineiro">
+        <description>
+{{c|∙}} Combatente híbrido corpo a corpo e à distância
+{{c|∙}} Começa com culinária e coleta
+{{c|∙}} Build inicial com {{W|alta sobrevivência}}
+        </description>
+      </pregen>
+      <pregen ID="First Child of the Hearth" Name="Primeiro Filho da Fornalha">
+        <description>
+{{c|∙}} Combatente corpo a corpo de força bruta extrema
+{{c|∙}} Começa com ossos das mãos de carboneto
+{{c|∙}} Build inicial com {{W|alta sobrevivência}}
+        </description>
+      </pregen>
+      <pregen ID="Marsh Taur" Name="Tauro do Pântano">
+        <description>
+{{c|∙}} Combatente corpo a corpo focado em investida
+{{c|∙}} Habilidade de congelar inimigos
+{{c|∙}} Alta mobilidade
+{{c|∙}} Build inicial com {{W|altíssima sobrevivência}}
+        </description>
+      </pregen>
+      <pregen ID="Dream Tortoise" Name="Jabuti-dos-Sonhos">
+        <description>
+{{c|∙}} Combatente corpo a corpo
+{{c|∙}} Fortemente blindado
+{{c|∙}} Emite gás sonífero para incapacitar inimigos
+{{c|∙}} Build inicial com {{W|alta sobrevivência}}
+        </description>
+      </pregen>
+      <pregen ID="Gunwing" Name="Asa-de-Chumbo">
+        <description>
+{{c|∙}} Combatente focado em ataques à distância
+{{c|∙}} Ágil e manobrável
+{{c|∙}} Voa
+{{c|∙}} Build inicial com {{W|alta sobrevivência}}
+        </description>
+      </pregen>
+      <pregen ID="Star-Eye Esper" Name="Esper Olho-Estelar">
+        <description>
+{{c|∙}} Combatente psíquico à distância
+{{c|∙}} Controle de grupo eficaz e visão do mapa
+{{c|∙}} Build inicial com {{W|sobrevivência média}}
+        </description>
+      </pregen>
+      <pregen ID="Firefrond" Name="Fronde-de-Fogo">
+        <description>
+{{c|∙}} Híbrido de combate corpo a corpo e conjuração mental
+{{c|∙}} Habilidade de incendiar inimigos
+{{c|∙}} Faz brotar plantas coletáveis ao redor
+{{c|∙}} Build inicial {{W|desafiadora}}
+        </description>
+      </pregen>
+      <pregen ID="bzzzt" Name="bzzzt">
+        <description>
+{{c|∙}} Híbrido corpo a corpo e atacante elétrico
+{{c|∙}} Escavador e armador de armadilhas
+{{c|∙}} Começa com visão noturna
+{{c|∙}} Build inicial {{W|desafiadora}}
+        </description>
+      </pregen>
+    </pregens>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudSubtypeModule">
+    <window ID="Chargen/ChooseSubtypes">
+      <name>Subtipos</name>
+      <title>:escolha o subtipo:</title>
+    </window>
+    <window ID="Chargen/ChooseSubtypesCategory">
+      <name>Subtipos por Categoria</name>
+      <title>:escolha o subtipo:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudLocomotionModule">
+    <window ID="Chargen/Locomotions">
+      <name>Locomoção</name>
+      <title>:escolha o modo de locomoção:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudMutationsModule">
+    <window ID="Chargen/Mutations">
+      <name>Mutações</name>
+      <title>:escolha as mutações:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudAttributesModule">
+    <window ID="Chargen/PickAttributes">
+      <title>:distribua os atributos:</title>
+      <name>Atributos</name>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudCyberneticsModule">
+    <window ID="Chargen/Cybernetic">
+      <name>Cibernética</name>
+      <title>:escolha o implante cibernético:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudBuildSummaryModule">
+    <window ID="Chargen/BuildSummary">
+      <name>Resumo</name>
+      <title>:resumo da build:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudCustomizeCharacterModule">
+    <window ID="Chargen/Customize">
+      <name>Personalizar</name>
+      <title>:personalize o personagem:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudChooseStartingLocationModule">
+    <window ID="Chargen/ChooseStartingLocation">
+      <name>Local Inicial</name>
+      <title>:escolha o local inicial:</title>
+    </window>
+  </module>
+</embarkmodules>

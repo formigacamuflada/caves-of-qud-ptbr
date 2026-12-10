@@ -1,0 +1,269 @@
+using System;
+using System.Collections.Generic;
+using System.Text.RegularExpressions;
+using HarmonyLib;
+using HistoryKit;
+using XRL.Language;
+
+namespace TraducaoPTBR.Language
+{
+    /// <summary>
+    /// Patches Harmony complementares para regras morfológicas e sintáticas do Português Brasileiro
+    /// (pluralização nominal, contrações obrigatórias em textos procedurais do HistorySpice e logs).
+    /// Todos os patches verificam se ActiveLanguage == "pt-BR" antes de atuar.
+    /// </summary>
+    public static class PortugueseGrammarHelper
+    {
+        public static bool IsPortugueseActive =>
+            string.Equals(LanguageLoader.ActiveLanguage, "pt-BR", StringComparison.OrdinalIgnoreCase);
+
+        private static readonly Dictionary<string, string> IrregularPlurals = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            { "mão", "mãos" },
+            { "cão", "cães" },
+            { "pão", "pães" },
+            { "alemão", "alemães" },
+            { "charlatão", "charlatães" },
+            { "capitão", "capitães" },
+            { "guardião", "guardiões" },
+            { "cidadão", "cidadãos" },
+            { "cristão", "cristãos" },
+            { "irmão", "irmãos" },
+            { "órfão", "órfãos" },
+            { "órgão", "órgãos" },
+            { "sótão", "sótãos" },
+            { "bênção", "bênçãos" },
+            { "grão", "grãos" },
+            { "mal", "males" },
+            { "cônsul", "cônsules" },
+            { "mel", "méis" },
+            { "fel", "féis" },
+            { "cal", "cais" },
+            { "aval", "avais" },
+            { "fóssil", "fósseis" },
+            { "réptil", "répteis" },
+            { "projétil", "projéteis" },
+            { "míssil", "mísseis" },
+            { "fuzil", "fuzis" },
+            { "barril", "barris" },
+            { "funil", "funis" },
+            { "sangue-puro", "sangues-puros" },
+            { "querubim", "querubins" },
+            { "nefal", "nefilim" },
+            { "galgal", "galgalim" },
+            { "snapjaw", "snapjaws" },
+            { "lápis", "lápis" },
+            { "atlas", "atlas" },
+            { "vírus", "vírus" },
+            { "oásis", "oásis" },
+            { "cais", "cais" },
+            { "simples", "simples" }
+        };
+
+        // Contrações obrigatórias de preposição + artigo na língua portuguesa
+        private static readonly (Regex Pattern, string Replacement)[] MandatoryContractions = new (Regex, string)[]
+        {
+            (new Regex(@"\bde os\b", RegexOptions.Compiled), "dos"),
+            (new Regex(@"\bde as\b", RegexOptions.Compiled), "das"),
+            (new Regex(@"\bde o\b", RegexOptions.Compiled), "do"),
+            (new Regex(@"\bde a\b", RegexOptions.Compiled), "da"),
+            (new Regex(@"\bDe os\b", RegexOptions.Compiled), "Dos"),
+            (new Regex(@"\bDe as\b", RegexOptions.Compiled), "Das"),
+            (new Regex(@"\bDe o\b", RegexOptions.Compiled), "Do"),
+            (new Regex(@"\bDe a\b", RegexOptions.Compiled), "Da"),
+
+            (new Regex(@"\bem os\b", RegexOptions.Compiled), "nos"),
+            (new Regex(@"\bem as\b", RegexOptions.Compiled), "nas"),
+            (new Regex(@"\bem o\b", RegexOptions.Compiled), "no"),
+            (new Regex(@"\bem a\b", RegexOptions.Compiled), "na"),
+            (new Regex(@"\bEm os\b", RegexOptions.Compiled), "Nos"),
+            (new Regex(@"\bEm as\b", RegexOptions.Compiled), "Nas"),
+            (new Regex(@"\bEm o\b", RegexOptions.Compiled), "No"),
+            (new Regex(@"\bEm a\b", RegexOptions.Compiled), "Na"),
+
+            (new Regex(@"\bpor os\b", RegexOptions.Compiled), "pelos"),
+            (new Regex(@"\bpor as\b", RegexOptions.Compiled), "pelas"),
+            (new Regex(@"\bpor o\b", RegexOptions.Compiled), "pelo"),
+            (new Regex(@"\bpor a\b", RegexOptions.Compiled), "pela"),
+            (new Regex(@"\bPor os\b", RegexOptions.Compiled), "Pelos"),
+            (new Regex(@"\bPor as\b", RegexOptions.Compiled), "Pelas"),
+            (new Regex(@"\bPor o\b", RegexOptions.Compiled), "Pelo"),
+            (new Regex(@"\bPor a\b", RegexOptions.Compiled), "Pela")
+        };
+
+        public static string ApplyContractions(string text)
+        {
+            if (string.IsNullOrEmpty(text) || text.Length < 4)
+            {
+                return text;
+            }
+
+            string result = text;
+            for (int i = 0; i < MandatoryContractions.Length; i++)
+            {
+                result = MandatoryContractions[i].Pattern.Replace(result, MandatoryContractions[i].Replacement);
+            }
+            return result;
+        }
+
+        public static string PluralizePortuguese(string word)
+        {
+            if (string.IsNullOrEmpty(word))
+            {
+                return word;
+            }
+
+            // Preservar tags de cor externas ex: {{W|espada}} -> {{W|espadas}}
+            if (word.StartsWith("{{") && word.EndsWith("}}"))
+            {
+                int pipe = word.IndexOf('|');
+                if (pipe > 2 && pipe < word.Length - 2)
+                {
+                    string prefix = word.Substring(0, pipe + 1);
+                    string inner = word.Substring(pipe + 1, word.Length - pipe - 3);
+                    if (!inner.Contains("{{"))
+                    {
+                        return prefix + PluralizePortuguese(inner) + "}}";
+                    }
+                }
+            }
+
+            // Se for sintagma nominal com preposição ("espada de bronze", "lavrador de vinha-d'água"), pluralizar só o núcleo antes de " de/do/da "
+            string[] prepSplits = new string[] { " de ", " do ", " da ", " dos ", " das ", " com ", " sem " };
+            for (int i = 0; i < prepSplits.Length; i++)
+            {
+                int idx = word.IndexOf(prepSplits[i], StringComparison.OrdinalIgnoreCase);
+                if (idx > 0)
+                {
+                    string head = word.Substring(0, idx);
+                    string tail = word.Substring(idx);
+                    return PluralizePortuguesePhrase(head) + tail;
+                }
+            }
+
+            return PluralizePortuguesePhrase(word);
+        }
+
+        private static string PluralizePortuguesePhrase(string phrase)
+        {
+            if (IrregularPlurals.TryGetValue(phrase, out string irregularPhrase))
+            {
+                return MatchInitialCase(phrase, irregularPhrase);
+            }
+
+            if (phrase.Contains(" "))
+            {
+                string[] parts = phrase.Split(' ');
+                for (int i = 0; i < parts.Length; i++)
+                {
+                    parts[i] = PluralizeSingleWord(parts[i]);
+                }
+                return string.Join(" ", parts);
+            }
+
+            return PluralizeSingleWord(phrase);
+        }
+
+        private static string PluralizeSingleWord(string w)
+        {
+            if (string.IsNullOrEmpty(w) || w.Length <= 1)
+            {
+                return w;
+            }
+
+            if (IrregularPlurals.TryGetValue(w, out string irr))
+            {
+                return MatchInitialCase(w, irr);
+            }
+
+            string lower = w.ToLowerInvariant();
+
+            if (lower.EndsWith("ão"))
+            {
+                return w.Substring(0, w.Length - 2) + "ões";
+            }
+            if (lower.EndsWith("r") || lower.EndsWith("z"))
+            {
+                return w + "es";
+            }
+            if (lower.EndsWith("m"))
+            {
+                return w.Substring(0, w.Length - 1) + "ns";
+            }
+            if (lower.EndsWith("al") || lower.EndsWith("ol") || lower.EndsWith("ul"))
+            {
+                return w.Substring(0, w.Length - 1) + "is";
+            }
+            if (lower.EndsWith("el"))
+            {
+                return w.Substring(0, w.Length - 2) + "éis";
+            }
+            if (lower.EndsWith("il"))
+            {
+                return w.Substring(0, w.Length - 2) + "is";
+            }
+            if (lower.EndsWith("ês"))
+            {
+                return w.Substring(0, w.Length - 2) + "eses";
+            }
+            if (lower.EndsWith("s") || lower.EndsWith("x"))
+            {
+                return w;
+            }
+
+            return w + "s";
+        }
+
+        private static string MatchInitialCase(string source, string target)
+        {
+            if (string.IsNullOrEmpty(source) || string.IsNullOrEmpty(target))
+            {
+                return target;
+            }
+            if (char.IsUpper(source[0]))
+            {
+                return char.ToUpperInvariant(target[0]) + target.Substring(1);
+            }
+            return target;
+        }
+    }
+
+    [HarmonyPatch(typeof(Grammar), nameof(Grammar.Pluralize))]
+    public static class GrammarPluralizePatch
+    {
+        public static bool Prefix(string word, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive)
+            {
+                return true;
+            }
+
+            __result = PortugueseGrammarHelper.PluralizePortuguese(word);
+            return false;
+        }
+    }
+
+    [HarmonyPatch(
+        typeof(HistoricStringExpander),
+        nameof(HistoricStringExpander.ExpandString),
+        new Type[]
+        {
+            typeof(string),
+            typeof(HistoricEntitySnapshot),
+            typeof(History),
+            typeof(Dictionary<string, string>),
+            typeof(Random)
+        })]
+    public static class HistoricStringExpanderContractionPatch
+    {
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+            {
+                return;
+            }
+
+            __result = PortugueseGrammarHelper.ApplyContractions(__result);
+        }
+    }
+}

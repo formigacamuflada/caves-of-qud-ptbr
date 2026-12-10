@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<locomotions Lang="pt-BR" Encoding="utf-8">
+  <category Name="Mutated Plant">
+    <locomotion Name="Gas Bags">
+      <displayName>Bolsas de Gás</displayName>
+      <extra>Imune a tropeços, escorregões e efeitos adversos de terreno no solo</extra>
+      <extra>Habilidade ativável "Sopro", move até 4 quadrados em linha reta. Recarga: 30.</extra>
+      <extra>+2 níveis extras em todas as mutações de geração de gás</extra>
+    </locomotion>
+    <locomotion Name="Motile Roots">
+      <displayName>Raízes Móveis</displayName>
+      <extra>Habilidade ativável "Enraizar" concede +20 de resistência a empurrões, +2 AV e +20% de Força/Agilidade/Vontade.</extra>
+      <extra>Leva um turno para desenraizar quando você tentar se mover novamente.</extra>
+    </locomotion>
+    <locomotion Name="Wheeled Pot">
+      <displayName>Vaso com Rodas</displayName>
+      <extra>Corre em disparada com 3x a velocidade</extra>
+      <extra>+1 de distância de investida</extra>
+      <extra>Propenso a escorregar mais longe que o normal</extra>
+      <extra>Não é possível desequipar o vaso do espaço de raízes</extra>
+    </locomotion>
+  </category>
+</locomotions>

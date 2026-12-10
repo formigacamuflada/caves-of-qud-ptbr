@@ -1,0 +1,26 @@
+{
+  "ID": "TraducaoPTBR",
+  "Title": "Tradução Português (Brasil)",
+  "Description": "Localização completa para Português Brasileiro (PT-BR) de Caves of Qud, incluindo motor gramatical procedural e suporte automático ao DLC Diaspora.",
+  "Version": "0.1.0",
+  "Author": "formigacamuflada",
+  "Tags": "Translation,Localization,PT-BR,Portugues,Brasil",
+  "LoadAfter": [
+    "Diaspora",
+    "PetsPack1"
+  ],
+  "Directories": [
+    {
+      "Path": "Core"
+    },
+    {
+      "Path": "Base",
+      "Lang": "pt-BR"
+    },
+    {
+      "Path": "DLC_Diaspora",
+      "Lang": "pt-BR",
+      "Dependency": "Diaspora"
+    }
+  ]
+}

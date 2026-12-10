@@ -1,0 +1,24 @@
+# Compilação C# e artefatos temporários
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema Operacional / Editor
+.DS_Store
+Thumbs.db
+
+# Segurança: Nunca versionar cópias dos binários ou assets originais do jogo/DLC
+Caves of Qud/
+*.dll
+*.pdb
+*.exe
+*.rpm
+LibraryCorpus.json

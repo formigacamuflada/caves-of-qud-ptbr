@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<origins Lang="pt-BR" Encoding="utf-8">
+  <category Name="Standard">
+    <displayName>Vilas</displayName>
+  </category>
+  <origin Name="TutorialJoppa">
+    <displayName>um caravançarai soterrado</displayName>
+    <description>
+      <line>
+        <text>Você chega aos arredores de Qud.</text>
+      </line>
+    </description>
+    <opening>
+      <p>No dia =day= de =month=, você desce por um poço escuro à margem de uma rota mercante afundada e chega a um caravançarai. Ele está polvilhado de sal e poeira vindos de toda a fita do tempo.</p>
+    </opening>
+  </origin>
+  <origin Name="Joppa">
+    <displayName>Joppa</displayName>
+    <title>{{Y|Joppa}}</title>
+    <description>
+      <line>
+        <text>Recomendado para novos jogadores.</text>
+      </line>
+    </description>
+    <opening>
+      <p>No dia =day= de =month=, você chega ao vilarejo-oásis de {{green|Joppa}}, na borda distante de {{Y|Moghra'yi, o Grande Deserto de Sal}}.</p>
+      <p>Ao seu redor, lavradores de umidade cuidam de bosques de vinha-d'água viridiana. Há choupanas erguidas com sal-gema e talo-salino.</p>
+      <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas. Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
+    </opening>
+  </origin>
+  <origin Name="VillageSaltmarsh">
+    <displayName>vila do pântano salgado</displayName>
+    <title>vila do&#xA;{{G|pântano salgado}}</title>
+    <description>
+      <line>
+        <text>Vila aleatória nos pântanos salgados.</text>
+      </line>
+      <line Section="Skill">
+        <text>A vila ensina Colheita.</text>
+      </line>
+      <line Section="Reputation">
+        <text>+50 de reputação com insetos e peixes.</text>
+      </line>
+      <line Section="Gear">
+        <text>Começa com um par de {{g|crocc{{G|a}}ssins}}.</text>
+      </line>
+    </description>
+    <opening>
+      <p>No dia =day= de =month=, você chega à vila de {{g|=village=}}.</p>
+      <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas.</p>
+      <p>Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
+    </opening>
+  </origin>
+  <origin Name="VillageSaltdunes">
+    <displayName>vila das dunas de sal</displayName>
+    <title>vila das&#xA;{{Y|dunas de sal}}</title>
+    <description>
+      <line>
+        <text>Vila aleatória nas dunas de sal.</text>
+      </line>
+      <line Section="Skill">
+        <text>A vila ensina Senda do Jejum.</text>
+      </line>
+      <line Section="Reputation">
+        <text>+100 de reputação com répteis.</text>
+      </line>
+      <line Section="Gear">
+        <text>Começa com um estandarte {{Y|Issach{{r|a}}ri}}.</text>
+      </line>
+    </description>
+    <opening>
+      <p>No dia =day= de =month=, você chega à vila de {{g|=village=}}.</p>
+      <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas.</p>
+      <p>Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
+    </opening>
+  </origin>
+  <origin Name="VillageDesertCanyon">
+    <displayName>vila dos cânions desérticos</displayName>
+    <title>vila dos&#xA;{{W|cânions desérticos}}</title>
+    <description>
+      <line>
+        <text>Vila aleatória nos cânions do deserto.</text>
+      </line>
+      <line Section="Skill">
+        <text>A vila ensina Peregrinação.</text>
+      </line>
+      <line Section="Reputation">
+        <text>+50 de reputação com equinos, tartarugas e trepadeiras.</text>
+      </line>
+    </description>
+    <opening>
+      <p>No dia =day= de =month=, você chega à vila de {{g|=village=}}.</p>
+      <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas.</p>
+      <p>Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
+    </opening>
+  </origin>
+  <origin Name="VillageHills">
+    <displayName>vila das colinas</displayName>
+    <title>vila das&#xA;{{Y|colinas}}</title>
+    <description>
+      <line>
+        <text>Vila aleatória nas colinas.</text>
+      </line>
+      <line Section="Skill">
+        <text>A vila ensina Açougue.</text>
+      </line>
+      <line Section="Reputation">
+        <text>+100 de reputação com eremitas.</text>
+      </line>
+      <line Section="Gear">
+        <text>Começa com uma argola de pescoço {{r|manchada de sangue}}.</text>
+      </line>
+    </description>
+    <opening>
+      <p>No dia =day= de =month=, você chega à vila de {{g|=village=}}.</p>
+      <p>No horizonte, as selvas de {{r|Qud}} estrangulam contra a terra pináculos de cromo e arcadas enferrujadas.</p>
+      <p>Mais além, o lendário {{C|Fuso}} ergue-se acima do emaranhado e perfura o céu enfeitado de nuvens.</p>
+    </opening>
+  </origin>
+</origins>

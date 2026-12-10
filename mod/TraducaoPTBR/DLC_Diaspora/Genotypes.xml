@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<genotypes Lang="pt-BR" Encoding="utf-8">
+  <category Name="Mutated Animal" DisplayName="Animal Mutante" GenotypeDisplayName="Linhagem Animal" GenotypeNoun="linhagem" />
+  <category Name="Mutated Plant" DisplayName="Planta Mutante" GenotypeDisplayName="Linhagem Vegetal" GenotypeNoun="linhagem" />
+
+  <genotype Name="Mutated Ape" DisplayName="Símio Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides">
+      <subtype Name="Apostle" DisplayName="Sacerdote" />
+    </subtypes>
+  </genotype>
+  <genotype Name="Mutated Bear" DisplayName="Urso Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides" />
+  </genotype>
+  <genotype Name="Mutated Beetle" DisplayName="Besouro Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides" />
+  </genotype>
+  <genotype Name="Mutated Bird" DisplayName="Ave Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides" />
+  </genotype>
+  <genotype Name="Mutated Bush" DisplayName="Arbusto Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides">
+      <subtype Name="Apostle" DisplayName="Profeta" />
+      <subtype Name="Nomad" DisplayName="Arbusto-Rolante" />
+    </subtypes>
+  </genotype>
+  <genotype Name="Mutated Cat" DisplayName="Gato Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides" />
+  </genotype>
+  <genotype Name="Mutated Chameleon" DisplayName="Camaleão Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides" />
+  </genotype>
+  <genotype Name="Mutated Crab" DisplayName="Caranguejo Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides" />
+  </genotype>
+  <genotype Name="Mutated Dog" DisplayName="Cão Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides">
+      <subtype Name="Greybeard" DisplayName="Latido-Cinza" />
+    </subtypes>
+  </genotype>
+  <genotype Name="Mutated Equine" DisplayName="Equino Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides" />
+  </genotype>
+  <genotype Name="Mutated Flower" DisplayName="Flor Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides">
+      <subtype Name="Warden" DisplayName="Flor-de-Guarda" />
+      <subtype Name="Water Merchant" DisplayName="Mercador de Orvalho" />
+    </subtypes>
+  </genotype>
+  <genotype Name="Mutated Frog" DisplayName="Sapo Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides" />
+  </genotype>
+  <genotype Name="Mutated Tree" DisplayName="Árvore Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides">
+      <subtype Name="Apostle" DisplayName="Deus-Árvore" />
+      <subtype Name="Greybeard" DisplayName="Casca-Cinza" />
+    </subtypes>
+  </genotype>
+  <genotype Name="Mutated Vine" DisplayName="Trepadeira Mutante">
+    <subtypes Name="Callings" Title="Vocações Humanoides">
+      <subtype Name="Nomad" DisplayName="Alastradora" />
+      <subtype Name="Watervine Farmer" DisplayName="Traidora" />
+    </subtypes>
+  </genotype>
+</genotypes>

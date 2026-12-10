@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Saudação Global -->
+  <string ID="Live and drink.">Viva e beba.</string>
+  <string ID="&lt;more...&gt;">&lt;mais...&gt;</string>
+  <string Context="Popup ConsoleUI PickOption More" ID="{{W|&lt;More...&gt;}}">{{W|&lt;Mais...&gt;}}</string>
+
+  <!-- Menu Principal -->
+  <string Context="MainMenu Main" ID="New Game">Novo Jogo</string>
+  <string Context="MainMenu Main" ID="Continue">Continuar</string>
+  <string Context="MainMenu Main" ID="Records">Registros</string>
+  <string Context="MainMenu Main" ID="Options">Opções</string>
+  <string Context="MainMenu Main" ID="Mods">Mods</string>
+  <string Context="MainMenu Other" ID="Redeem Code">Resgatar Código</string>
+  <string Context="MainMenu Other" ID="Modding Toolkit">Ferramentas de Mod</string>
+  <string Context="MainMenu Other" ID="Credits">Créditos</string>
+  <string Context="MainMenu Other" ID="Help">Ajuda</string>
+  <string Context="MainMenu Language" ID="Language (=currentLanguage=)">Idioma (=currentLanguage=)</string>
+  <string Context="MainMenu Language Select Popup" ID="Select Language">Selecionar Idioma</string>
+  <string Context="MainMenu Language Select Popup Intro" ID="Note: Playing a saved game in a language other than that game's original language will result in partial and incomplete translations.&#xA;&#xA;Changing language requires restart." Value="Nota: Jogar um jogo salvo criado originalmente em outro idioma resultará em traduções parciais nos objetos já gerados.&#xA;&#xA;Alterar o idioma exige reiniciar o jogo." />
+  <string Context="MainMenu Continue Menu Popup older save" ID="That save file looks like it's from an older save format revision (=gameVersion=). Sorry!&#xA;&#xA;You can probably change to a previous branch in your game client and get it to load if you want to finish it off." Value="Este arquivo salvo parece ser de uma revisão antiga do formato de salvamento (=gameVersion=). Desculpe!&#xA;&#xA;Você provavelmente pode alternar para uma versão anterior no seu cliente da Steam para carregá-lo caso queira concluir essa jornada." />
+  <string Context="MainMenu Quit Popup" ID="Are you sure you want to quit?">Tem certeza de que deseja sair?</string>
+
+  <!-- Status de Inicialização / Resgate de Código -->
+  <string Context="GameManager - Restart status bar" ID="Restarting application...">Reiniciando aplicativo...</string>
+  <string Context="GameMain Loading Game message" ID="Loading game">Carregando jogo</string>
+  <string Context="Loading Status Bar" ID="Loading Colors.xml">Carregando Colors.xml</string>
+  <string Context="Naming.xml Loading Status Bar" ID="Loading Naming.xml">Carregando Naming.xml</string>
+  <string Context="Compat Loading Status Bar" ID="Loading Compat.xml">Carregando Compat.xml</string>
+  <string Context="Factions Loading Status Bar" ID="Loading Factions.xml">Carregando Factions.xml</string>
+  <string Context="Bodies Loading Status Bar" ID="Loading Bodies.xml">Carregando Bodies.xml</string>
+  <string Context="Baetyl Loading Status Bar" ID="Loading SparkingBaetyls.xml">Carregando SparkingBaetyls.xml</string>
+  <string Context="Mods factory - Loading Status Bar" ID="Loading Mods.xml">Carregando Mods.xml</string>
+  <string Context="PopulationManager - Loading Status Bar" ID="Loading PopulationTables.xml">Carregando PopulationTables.xml</string>
+  <string ID="Loading Conversations.xml">Carregando Conversations.xml</string>
+  <string ID="Loading Relics.xml">Carregando Relics.xml</string>
+  <string ID="The Diaspora DLC needs to be installed to use this early access version of Caves of Qud.">O DLC Diaspora precisa estar instalado para usar esta versão de acesso antecipado de Caves of Qud.</string>
+  <string Context="Redeem Code - Invalid code" ID="That code is invalid.">Esse código é inválido.</string>
+  <string Context="Redeem Code" ID="Redeeming code...">Resgatando código...</string>
+  <string Context="Redeem Code" ID="Downloading pet...">Baixando mascote...</string>
+  <string Context="Redeem Code - Error" ID="Error downloading pet: =exception=">Erro ao baixar mascote: =exception=</string>
+  <string Context="Redeem Code" ID="Installing pet...">Instalando mascote...</string>
+  <string Context="Redeem Code" ID="Reloading configuration...">Recarregando configuração...</string>
+  <string Context="Redeem Code" ID="Your new pet is ready to love.">Seu novo mascote está pronto para receber carinho.</string>
+  <string Context="Redeem Code" ID="The pet finished downloading!">Download do mascote concluído!</string>
+
+  <!-- Gerenciador de Mods & ModToolkit -->
+  <string Context="ModManagerUI Disable All Keyboard" ID="{{W|[v]}} {{y|Disable all}}">{{W|[v]}} {{y|Desativar todos}}</string>
+  <string Context="ModManagerUI Enable All Keyboard" ID="{{W|[v]}} {{y|Enable all}}">{{W|[v]}} {{y|Ativar todos}}</string>
+  <string Context="ModManagerUI Disable All Joystick" ID="{{y|Disable all}}">{{y|Desativar todos}}</string>
+  <string Context="ModManagerUI Enable All Joystick" ID="{{y|Enable all}}">{{y|Ativar todos}}</string>
+  <string Context="ModManagerUI EnableMod Keyboard" ID="{{W|[space]}} {{y|Enable mod}}">{{W|[espaço]}} {{y|Ativar mod}}</string>
+  <string Context="ModManagerUI MissingDependency Keyboard" ID="{{W|[space]}} {{y|View dependencies}}">{{W|[espaço]}} {{y|Ver dependências}}</string>
+  <string Context="ModManagerUI DisableMod Keyboard" ID="{{W|[space]}} {{y|Disable mod}}">{{W|[espaço]}} {{y|Desativar mod}}</string>
+  <string Context="ModManagerUI RecompileMod Keyboard" ID="{{W|[space]}} {{y|Recompile mod}}">{{W|[espaço]}} {{y|Recompilar mod}}</string>
+  <string Context="ModManagerUI EnableMod Gamepad" ID="{{W|[=commandKey:Accept=]}} {{y|Enable mod}}">{{W|[=commandKey:Accept=]}} {{y|Ativar mod}}</string>
+  <string Context="ModManagerUI MissingDependency Gamepad" ID="{{W|[=commandKey:Accept=]}} {{y|View dependencies}}">{{W|[=commandKey:Accept=]}} {{y|Ver dependências}}</string>
+  <string Context="ModManagerUI DisableMod Gamepad" ID="{{W|[=commandKey:Accept=]}} {{y|Disable mod}}">{{W|[=commandKey:Accept=]}} {{y|Desativar mod}}</string>
+  <string Context="ModManagerUI RecompileMod Gamepad" ID="{{W|[=commandKey:Accept=]}} {{y|Recompile mod}}">{{W|[=commandKey:Accept=]}} {{y|Recompilar mod}}</string>
+  <string Context="ModManagerUI PromptScripting Title" ID="{{W|Unapproved Scripting}}">{{W|Scripts Não Aprovados}}</string>
+  <string Context="ModManagerUI PromptScripting Text" ID="Scripting mods are currently disabled. Do you want to enable them?&#xA;&#xA;Scripts may contain malicious code with unfettered access to your computer.&#xA;You can change this option again later in =options[OptionAllowCSMods].path=." Value="Mods com scripts C# estão desativados no momento. Deseja habilitá-los?&#xA;&#xA;Scripts de terceiros podem conter código irrestrito no seu computador.&#xA;Você pode alterar essa opção novamente depois em =options[OptionAllowCSMods].path=." />
+  <string Context="ModManagerUI ByAuthor" ID="by =author=">por =author=</string>
+  <string Context="ModManagerUI Update PressButtonGamepad" ID="{{W|[=commandKey:Accept=]}} {{y|Press Button}}">{{W|[=commandKey:Accept=]}} {{y|Pressionar}}</string>
+  <string Context="ModManagerUI Update PressButton" ID="{{W|[space]}} {{y|Press Button}}">{{W|[espaço]}} {{y|Pressionar}}</string>
+  <string Context="ModManagerUI OnCancel ApplyAndRestart" ID="Your mod configuration has changed, do you want to apply your changes and restart the game?">Sua configuração de mods foi alterada. Deseja aplicar as mudanças e reiniciar o jogo?</string>
+  <string Context="ModInfo ConfirmFailure RetryButton" ID="{{W|[R]}} {{y|Retry}}">{{W|[R]}} {{y|Tentar novamente}}</string>
+  <string Context="ModInfo ConfirmFailure WorkshopButton" ID="{{W|[W]}} {{y|Workshop}}">{{W|[W]}} {{y|Oficina Steam}}</string>
+  <string Context="ModInfo ConfirmFailure TitleLine" ID="=modname= - {{R|Errors}}">=modname= - {{R|Erros}}</string>
+  <string Context="ModInfo ConfirmDependencies PopupTitle" ID="{{W|Dependencies}}">{{W|Dependências}}</string>
+  <string Context="ModInfo ConfirmUpdate UpdateAvailableTitle" ID="{{W|Update Available}}">{{W|Atualização Disponível}}</string>
+  <string Context="ModInfo ErrorList MoreThan3" ID="(... {{R|=number=}} more)">(... mais {{R|=number=}})</string>
+  <string Context="ModInfo ErrorList ClipboardKnownModAuthor" ID="Automatically on your clipboard should you wish to forward it to =author=.">Copiado automaticamente para sua área de transferência caso deseje encaminhar para =author=.</string>
+  <string Context="ModInfo ClipboardUnknownModAuthor" ID="Automatically on your clipboard should you wish to forward it to the mod author.">Copiado automaticamente para sua área de transferência caso deseje encaminhar ao autor do mod.</string>
+  <string Context="ModDependencies OptionalHeader" ID="{{W|=== Optional ===}}">{{W|=== Opcionais ===}}</string>
+  <string Context="ModInfo ModLogToClipboard TitleWithVersion" ID="=== =modtitle= =version= Errors ===">=== Erros de =modtitle= =version= ===</string>
+  <string Context="ModInfo ModLogToClipboard TitleNoVersion" ID="=== =modtitle= Errors ===">=== Erros de =modtitle= ===</string>
+  <string Context="ModInfo ModLogToClipboard No Errors" ID="None">Nenhum</string>
+  <string Context="ModInfo ModLogToClipboard WarningsHeader" ID="== Warnings ==">== Avisos ==</string>
+  <string Context="ModInfo ModLogToClipboard No Warnings" ID="None">Nenhum</string>
+  <string Context="ModToolkit - titleText" ID="Modding Toolkit">Ferramentas de Mod</string>
+  <string Context="ModToolkit - cancelText" ID="Back to Main Menu">Voltar ao Menu Principal</string>
+  <string Context="ModToolkit menu item text" ID="Mod Manager">Gerenciador de Mods</string>
+  <string Context="ModToolkit menu item text" ID="Workshop Uploader">Publicador da Oficina Steam</string>
+  <string Context="ModToolkit menu item text" ID="Map Editor">Editor de Mapas</string>
+  <string Context="ModToolkit menu item text" ID="Mod Wiki Website">Wiki Oficial de Modding</string>
+  <string Context="ModToolkit menu item text" ID="Blueprint Browser">Navegador de Blueprints</string>
+  <string Context="ModToolkit menu item text" ID="Open Save Folder">Abrir Pasta de Saves</string>
+  <string Context="ModToolkit menu item text" ID="Write Mods.csproj File">Gerar Arquivo Mods.csproj</string>
+  <string Context="ModToolkit menu item text" ID="Histographicnomicon">Historiograficonomicom</string>
+  <string Context="ModToolkit menu item text" ID="Waveform Collapse Map Generator">Gerador de Mapas por Colapso de Onda</string>
+
+  <!-- Botões Comuns e Popups -->
+  <string Context="CommonUIStrings MenuOption Navigate" ID="Navigate">Navegar</string>
+  <string Context="CommonUIStrings MenuOption Select" ID="Select">Selecionar</string>
+  <string Context="CommonUIStrings MenuOption Quit" ID="Quit">Sair</string>
+  <string Context="CommonUIStrings MenuOption Accept" ID="Accept">Aceitar</string>
+  <string Context="CommonUIStrings MenuOption Filter" ID="Filter">Filtrar</string>
+  <string Context="CommonUIStrings MenuOption Search" ID="Search">Buscar</string>
+  <string Context="CommonUIStrings MenuOption Collapse" ID="Collapse">Recolher</string>
+  <string Context="CommonUIStrings MenuOption Expand" ID="Expand">Expandir</string>
+  <string Context="CommonUIStrings MenuOption CollapseAll" ID="Collapse All">Recolher Tudo</string>
+  <string Context="CommonUIStrings MenuOption ExpandAll" ID="Expand All">Expandir Tudo</string>
+  <string Context="CommonUIStrings MenuOption ToggleVisibility" ID="Toggle Visibility">Alternar Visibilidade</string>
+  <string Context="CommonUIStrings MenuOption CloseMenu" ID="Close Menu">Fechar Menu</string>
+  <string Context="CommonUIStrings MenuOption ToggleSort" ID="Toggle Sort">Alternar Ordenação</string>
+  <string Context="CommonUIStrings MenuOption Delete" ID="Delete">Excluir</string>
+  <string Context="CommonUIStrings MenuOption MoveUp" ID="Move Up">Mover Acima</string>
+  <string Context="CommonUIStrings MenuOption MoveDown" ID="Move Down">Mover Abaixo</string>
+  <string Context="CommonUIStrings MenuOption Bind" ID="Bind">Vincular</string>
+  <string Context="CommonUIStrings MenuOption Unbind" ID="Unbind">Desvincular</string>
+  <string Context="CommonUIStrings MenuOption BindKey" ID="Bind Key">Vincular Tecla</string>
+  <string Context="CommonUIStrings MenuOption UnbindKey" ID="Unbind Key">Desvincular Tecla</string>
+  <string Context="PopupMessage UI Cancel Button Text" ID="{{W|[=commandKey:Cancel=]}} {{y|Cancel}}">{{W|[=commandKey:Cancel=]}} {{y|Cancelar}}</string>
+  <string Context="PopupMessage UI Copy Button Text (gamepad)" ID="{{y|Copy}}">{{y|Copiar}}</string>
+  <string Context="PopupMessage UI Copy Button Text (kbm)" ID="{{W|[C]}} {{y|Copy}}">{{W|[C]}} {{y|Copiar}}</string>
+  <string Context="PopupMessage UI Look Button Text" ID="{{W|[L]}} {{y|Look}}">{{W|[L]}} {{y|Olhar}}</string>
+  <string Context="PopupMessage UI Single Button Text (gamepad)" ID="{{W|press =commandKey:Accept=}}">{{W|pressione =commandKey:Accept=}}</string>
+  <string Context="PopupMessage UI Single Button Text (kbm)" ID="{{W|[=commandKey:Accept=]}} {{y|Continue}}">{{W|[=commandKey:Accept=]}} {{y|Continuar}}</string>
+  <string Context="PopupMessage UI Yes Button Text (gamepad)" ID="{{W|[=commandKey:Accept=]}} {{y|Yes}}">{{W|[=commandKey:Accept=]}} {{y|Sim}}</string>
+  <string Context="PopupMessage UI Yes Button Text (kbm)" ID="{{W|[y]}} {{y|Yes}}">{{W|[y]}} {{y|Sim}}</string>
+  <string Context="PopupMessage UI No Button Text (gamepad)" ID="{{W|[=commandKey:V Negative=]}} {{y|No}}">{{W|[=commandKey:V Negative=]}} {{y|Não}}</string>
+  <string Context="PopupMessage UI No Button Text (kbm)" ID="{{W|[n]}} {{y|No}}">{{W|[n]}} {{y|Não}}</string>
+  <string Context="PopupMessage UI Accept Button Text" ID="[{{W|=commandKey:Accept=}}] Accept">[{{W|=commandKey:Accept=}}] Aceitar</string>
+  <string Context="PopupMessage Button Text (without hotkey)" ID="{{y|Accept}}">{{y|Aceitar}}</string>
+  <string Context="PopupMessage Button Text (without hotkey)" ID="{{y|Cancel}}">{{y|Cancelar}}</string>
+  <string Context="PopupMessage UI Color Button Text" ID="{{W|[=commandKey:CmdHelp=]}} {{y|Color}}">{{W|[=commandKey:CmdHelp=]}} {{y|Cor}}</string>
+  <string Context="PopupMessage UI Submit Button Text (gamepad)" ID="{{W|[=commandKey:Submit=]}} {{y|Submit}}">{{W|[=commandKey:Submit=]}} {{y|Confirmar}}</string>
+  <string Context="PopupMessage UI Submit Button Text (kbm)" ID="{{y|Submit}}">{{y|Confirmar}}</string>
+  <string Context="PopupMessage UI Hold Button Text" ID="{{W|[=commandKey:CmdOptions=]}} {{y|Hold to Accept}}">{{W|[=commandKey:CmdOptions=]}} {{y|Segure para Aceitar}}</string>
+  <string Context="PopupMessage UI Trade Button Text" ID="[{{W|=commandKey:CmdStartTrade=}}] {{y|Trade}}">[{{W|=commandKey:CmdStartTrade=}}] {{y|Negociar}}</string>
+
+  <!-- Opções, Atalhos, Saves e Registros -->
+  <string Context="OptionsCheckboxControl Toggle Option" ID="Toggle Option">Alternar Opção</string>
+  <string Context="OptionsScreen PopupTitle" ID="Option: =selectedoptiontitlefield=">Opção: =selectedoptiontitlefield=</string>
+  <string Context="OptionsScreen Help" ID="Help">Ajuda</string>
+  <string Context="OptionsSliderControl Change Value" ID="Change Value">Alterar Valor</string>
+  <string Context="OptionsSliderControl Arrows Change Value" ID="Change Value">Alterar Valor</string>
+  <string Context="OptionsSliderControl Save Value" ID="Save">Salvar</string>
+  <string Context="OptionsSliderControl Cancel Value" ID="Cancel">Cancelar</string>
+  <string Context="Options Menu - Resolution Setting Option" ID="Screen">Tela</string>
+  <string Context="Options Menu - Resolution Setting Option" ID="Unset">Padrão</string>
+  <string Context="Options Menu - Restart notice" ID="This option requires a game restart to take effect.">Esta opção exige reiniciar o jogo para entrar em vigor.</string>
+  <string Context="Options Path Delegate Start" ID="Options">Opções</string>
+  <string Context="MouseBlocker - Clicking when mouse disabled popup" ID="Mouse input is disabled but you clicked on the screen several times. Would you like to enable mouse input?">O uso do mouse está desativado, mas você clicou na tela várias vezes. Deseja ativar o uso do mouse?</string>
+
+  <string Context="Keybind Screen Box - no key bound" ID="{{c|None}}">{{c|Nenhum}}</string>
+  <string Context="Keybind Screen Box - waiting press" ID="{{R|press key...}}">{{R|pressione uma tecla...}}</string>
+  <string Context="KeybindRow No Bind" ID="{{K|None}}">{{K|Nenhum}}</string>
+  <string Context="KeybindsScreen Exit SaveYourChanges" ID="Would you like to save your changes?">Deseja salvar suas alterações?</string>
+  <string Context="KeybindsScreen HandleMenuOption RestoreDefaults Confirm" ID="Are you sure you want to override your bindings with the default?">Tem certeza de que deseja restaurar todos os atalhos para o padrão?</string>
+  <string Context="KeybindsScreen HandleMenuOption RemoveBind Not Allowed" ID="Cannot remove the last binding for =commandText|color:C=.">Não é possível remover o último atalho de =commandText|color:C=.</string>
+  <string Context="KeybindsScreen HandleMenuOption RemoveBind Confirm" ID="Are you sure you want to clear the binding for =description|color:C=?">Tem certeza de que deseja limpar o atalho de =description|color:C=?</string>
+  <string Context="KeybindsScreen MenuOption RemoveBind" ID="Remove Keybind">Remover Atalho</string>
+  <string Context="KeybindsScreen MenuOption RestoreDefaults" ID="Restore Defaults">Restaurar Padrões</string>
+  <string Context="KeybindsScreen InputDevice Keyboard" ID="Keyboard &amp;&amp; Mouse">Teclado &amp;&amp; Mouse</string>
+  <string Context="KeybindsScreen InputDevice Gamepad" ID="Gamepad">Controle</string>
+  <string Context="KeybindsScreen Select Controller" ID="Select Controller">Selecionar Controle</string>
+  <string Context="KeybindsScreen ConfirmConflictBind" ID="=description|color:W= is already bound to =conflicting.andList=.&#xA;&#xA;Do you want to bind it to =newcommand|color:C= instead?" Value="=description|color:W= já está vinculado a =conflicting.andList=.&#xA;&#xA;Deseja vinculá-lo a =newcommand|color:C= em vez disso?" />
+  <string Context="KeybindsScreen ConfirmDynamicConflictBind" ID="=description|color:W= is already bound to =conflicting.andList=.&#xA;&#xA;Do you want to bind it to =newcommand|color:C= anyway?" Value="=description|color:W= já está vinculado a =conflicting.andList=.&#xA;&#xA;Deseja vinculá-lo a =newcommand|color:C= mesmo assim?" />
+  <string Context="KeybindsScreen RequiredConflictBind" ID="=description|color:W= is already bound to =commandname|color:C=.  This is a required bind and can't be removed.&#xA;&#xA;Choose a new bind for =commandname|color:C= first, and then rebind =description|color:W=." Value="=description|color:W= já está vinculado a =commandname|color:C=. Este é um atalho obrigatório e não pode ficar vazio.&#xA;&#xA;Escolha primeiro um novo atalho para =commandname|color:C= e depois reatribua =description|color:W=." />
+  <string Context="KeybindsScreen QueryKeyBinds Configuring Keyboard-and-Mouse" ID="{{C|Configuring Controller:}} {{c|Keyboard &amp;&amp; Mouse}}">{{C|Configurando Dispositivo:}} {{c|Teclado &amp;&amp; Mouse}}</string>
+  <string Context="KeybindsScreen QueryKeyBinds Configuring Controller" ID="{{C|Configuring Controller:}} {{c|=gamepadname=}}">{{C|Configurando Controle:}} {{c|=gamepadname=}}</string>
+  <string Context="KeybindsScreen QueryKeyBinds Controller (none)" ID="&lt;no controller detected&gt;">&lt;nenhum controle detectado&gt;</string>
+  <string Context="keybind" ID="unknown key">tecla desconhecida</string>
+
+  <string Context="SaveManagement Screen Title" ID="{{W|LOAD GAME}}">{{W|CARREGAR JOGO}}</string>
+  <string Context="SaveManagment - Pre-Diaspora Upgrade Warning" ID="This saved game appears to be from a pre-Diaspora version of the base game (=gameVersion=). Before you upgrade it, {{W|we recommend manually backing your original copy first.}} To get all the Diaspora features, you will need to start a new game.&#xA;&#xA;Would you like to continue with the upgrade anyway?" Value="Este jogo salvo parece ser de uma versão anterior ao Diaspora (=gameVersion=). Antes de atualizá-lo, {{W|recomendamos fazer uma cópia manual de segurança.}} Para aproveitar todos os recursos do Diaspora, será necessário iniciar um novo jogo.&#xA;&#xA;Deseja prosseguir com a atualização mesmo assim?" />
+  <string Context="SaveManagementRow - Line 2" ID="{{C|Location:}} =location=">{{C|Localização:}} =location=</string>
+  <string Context="SaveManagementRow - Line 3" ID="{{C|Last saved:}} =saveTime=">{{C|Último salvamento:}} =saveTime=</string>
+
+  <string Context="HighScoresRow - Top Line" ID="=score.name= :: Level =score.level= :: =score.gameMode=">=score.name= :: Nível =score.level= :: =score.gameMode=</string>
+  <string Context="HighScoresScreen MenuOption Achievements" ID="Achievements">Conquistas</string>
+  <string Context="HighScoresScreen MenuOption EndedRuns" ID="Ended Runs">Jornadas Encerradas</string>
+  <string Context="HighScoresScreen MenuOption Global(Daily)" ID="Daily (global)">Diário (global)</string>
+  <string Context="HighScoresScreen MenuOption Friends(daily)" ID="Daily (friends)">Diário (amigos)</string>
+  <string Context="HighScoresScreen MenuOption Previous Day" ID="Previous Day">Dia Anterior</string>
+  <string Context="HighScoresScreen MenuOption NextDay" ID="Next Day">Próximo Dia</string>
+  <string Context="HighScoresScreen Achievements Title" ID="{{W|ACHIEVEMENTS}}">{{W|CONQUISTAS}}</string>
+  <string Context="HighScoresScreen Ended Runs Title" ID="{{W|ENDED RUNS}}">{{W|JORNADAS ENCERRADAS}}</string>
+  <string Context="HighScoresScreen Fetching Leaderboard" ID="Fetching leaderboard">Buscando placar</string>
+  <string Context="HighScoresScreen FetchLeaderboard GameRunningOffline" ID="{{R|The game is currently running offline.}}">{{R|O jogo está sendo executado offline no momento.}}</string>
+  <string Context="HighScoresScreen FetchLeaderboard ErrorRetry" ID="An error has occurred, would you like to try again?">Ocorreu um erro. Deseja tentar novamente?</string>
+  <string Context="HighScoresScreen FetchLeaderboard Empty Leaderboard" ID="Empty leaderboard">Placar vazio</string>
+  <string Context="HighScoreScreen FetchLoaderboard ErrorWithStacktrace" ID="{{R|Error: &#xA;=stacktrace=}}" Value="{{R|Erro: &#xA;=stacktrace=}}" />
+  <string Context="HighScoresScreen FetchLeaderboard ErrorOccurred" ID="{{R|An error has occurred.}}">{{R|Ocorreu um erro.}}</string>
+  <string Context="HighScoresScreen FetchLoaderboard ErrorTryAgain" ID="An error has occurred, would you like to try again?">Ocorreu um erro. Deseja tentar novamente?</string>
+  <string Context="HighScoresScreen HandleDelete AreYouSure" ID="Are you sure you want to delete this?&#xA;&#xA;=highscore=" Value="Tem certeza de que deseja excluir este registro?&#xA;&#xA;=highscore=" />
+
+  <!-- Checkpoints & Calendário de Qud -->
+  <string Context="CheckpointSystem ViewFinalMessages" ID="View final messages">Ver mensagens finais</string>
+  <string Context="CheckpointSystem ReloadFromCheckpoint" ID="Reload from checkpoint">Recarregar do ponto de retorno</string>
+  <string Context="CheckpointSystem RetireCharacter" ID="Retire character">Aposentar personagem</string>
+  <string Context="CheckpointSystem QuitToMainMenu" ID="Quit to main menu">Sair para o menu principal</string>
+
+  <string Context="Calendar MarginaliaTime" ID="On the =time.day= of =time.month=">No dia =time.day= de =time.month=</string>
+  <string Context="Calendar Day 15" ID="Ides">Idos</string>
+  <string Context="Calendar TimeOfDay" ID="Beetle Moon Zenith">Zênite da Lua do Besouro</string>
+  <string Context="Calendar TimeOfDay" ID="Waning Beetle Moon">Lua do Besouro Minguante</string>
+  <string Context="Calendar TimeOfDay" ID="The Shallows">As Rasas</string>
+  <string Context="Calendar TimeOfDay" ID="Harvest Dawn">Alvorada da Colheita</string>
+  <string Context="Calendar TimeOfDay" ID="Waxing Salt Sun">Sol de Sal Crescente</string>
+  <string Context="Calendar TimeOfDay" ID="High Salt Sun">Sol de Sal a Pino</string>
+  <string Context="Calendar TimeOfDay" ID="Waning Salt Sun">Sol de Sal Poente</string>
+  <string Context="Calendar TimeOfDay" ID="Hindsun">Pós-Sol</string>
+  <string Context="Calendar TimeOfDay" ID="Jeweled Dusk">Crepúsculo Engastado</string>
+  <string Context="Calendar TimeOfDay" ID="Waxing Beetle Moon">Lua do Besouro Crescente</string>
+  <string Context="Calendar TimeOfDay default" ID="Zero Hour">Hora Zero</string>
+</strings>

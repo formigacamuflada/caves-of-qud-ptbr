@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Criação de Personagem (EmbarkBuilder / Chargen) -->
+  <string ID="{{W|character creation}}">{{W|criação de personagem}}</string>
+  <string Context="Chargen EmbarkBuilder BigHeader" ID="{{W|character creation}}">{{W|criação de personagem}}</string>
+  <string ID="Choose Genotype">Escolher Genótipo</string>
+  <string ID="Minimum =minimum= from {{important|=genotype=}} =noun=">Mínimo =minimum= pela =noun= {{important|=genotype=}}</string>
+  <string Context="Chargen Genotype Stat Bonus Source Description" ID="{{important|=genotype=}} =noun=">=noun= {{important|=genotype=}}</string>
+  <string Context="Chargen Genotype Breadcrumb" ID="Choose =genotype=">Escolher =genotype=</string>
+  <string ID=":choose =genotype|lower=:">:escolha =genotype|lower=:</string>
+  <string ID="choose locomotive mode">escolha o modo de locomoção</string>
+  <string ID="locomotion">locomoção</string>
+
+  <string Context="Embark Builder - Default No Selection Error Message" ID="You must make a selection before advancing.">Você precisa fazer uma seleção antes de avançar.</string>
+  <string Context="EmbarkBuilder CodeCompressor - Missing Mod Decoding" ID="Error decoding build code - Required Mod '=requiredMod=' not found.">Erro ao decodificar código de build — Mod obrigatório '=requiredMod=' não encontrado.</string>
+  <string Context="Chargen EmbarkBuilder Error Popup Title" ID="{{r|Error!}}">{{r|Erro!}}</string>
+  <string Context="Chargen EmbarkBuilder Warnings Popup Message" ID="=warnings=&#xA;&#xA;Continue anyway?" Value="=warnings=&#xA;&#xA;Continuar mesmo assim?" />
+  <string Context="Chargen EmbarkBuilder Warnings Popup Title" ID="{{W|Warning!}}">{{W|Aviso!}}</string>
+  <string Context="Chargen EmbarkBuilder MenuOption Randomize" ID="Randomize Selection">Sortear Seleção</string>
+  <string Context="Chargen EmbarkBuilder MenuOption Reset" ID="Reset Selection">Redefinir Seleção</string>
+  <string Context="Chargen EmbarkBuilder MenuOption Back" ID="Back">Voltar</string>
+  <string Context="Chargen EmbarkBuilder MenuOption Next" ID="Next">Avançar</string>
+
+  <string Context="Chargen Attributes DataWarning Unspent" ID="You have unspent attribute points.">Você possui pontos de atributo não distribuídos.</string>
+  <string Context="Chargen Attributes DataError Overspent" ID="You have spent too many attribute points!">Você gastou pontos de atributo demais!</string>
+  <string Context="Chargen Attributes SummaryBlockData Title" ID="Attributes">Atributos</string>
+  <string Context="Chargen Attributes Points Remaining" ID="Points Remaining: =ap=">Pontos Restantes: =ap=</string>
+  <string Context="Chargen Attributes Breadcrumb" ID="Attributes">Atributos</string>
+  <string Context="Chargen Attributes Stat Bonus Line" ID="=bonus.signed= from =source=">=bonus.signed= de =source=</string>
+  <string Context="Chargen Attribute Selection Title" ID="[=apToRaise=pts]">[=apToRaise=pts]</string>
+
+  <string Context="Chargen BuildLibrary Title add new" ID="Add a new build code">Adicionar novo código de build</string>
+  <string Context="Chargen BuildLibrary Popup paste build code" ID="Paste build code:">Cole o código da build:</string>
+  <string Context="Chargen BuildLibrary Popup invalid code" ID="That code appears to be invalid.">Esse código parece ser inválido.</string>
+  <string Context="Chargen BuildLibrary Popup code exists" ID="That code is already in your library. It's named =buildname=.">Esse código já está na sua biblioteca com o nome =buildname=.</string>
+  <string Context="Chargen BuildLibrary Popup name build" ID="Name this build:">Dê um nome a esta build:</string>
+  <string Context="Chargen BuildLibrary Build Popup manage build" ID="Manage Build: =buildname=">Gerenciar Build: =buildname=</string>
+  <string Context="Chargen BuildLibrary Build Option delete" ID="Delete Build">Excluir Build</string>
+  <string Context="Chargen BuildLibrary Build Option rename" ID="Rename Build">Renomear Build</string>
+  <string Context="Chargen BuildLibrary Popup Rename" ID="Name this build:">Dê um nome a esta build:</string>
+  <string Context="Chargen BuildLibrary MenuOption Options" ID="Options">Opções</string>
+  <string Context="Chargen BuildLibrary Breadcrumb" ID="Build Library">Biblioteca de Builds</string>
+
+  <string Context="Chargen BuildSummary Breadcrumb" ID="Summary">Resumo</string>
+  <string Context="Chargen BuildSummary MenuOption Re-Randomize" ID="Re-Randomize Selections">Resortear Seleções</string>
+  <string Context="Chargen BuildSummary MenuOption Export Code" ID="Export Code to Clipboard">Copiar Código da Build</string>
+  <string Context="Chargen BuildSummary MenuOption Save Build" ID="Save Build To Library">Salvar Build na Biblioteca</string>
+  <string Context="Chargen BuildSummary Popup build copied" ID="Build code copied to clipboard.">Código da build copiado para a área de transferência.</string>
+  <string Context="Chargen no last character to use popup" ID="There is no valid last character to use.">Não há último personagem válido para reutilizar.</string>
+
+  <string Context="Chargen Chartype Breadcrumb" ID="Select Character Option">Opção de Personagem</string>
+  <string Context="Chargen ChooseStartingLocation Breadcrumb" ID="Select Starting Location">Escolher Local Inicial</string>
+  <string Context="Chargen Pregen Breadcrumb" ID="Pregens">Prontos</string>
+
+  <string Context="Chargen CustomizeCharacter Option Gender nonspecific" ID="nonspecific">não especificado</string>
+  <string Context="Chargen CustomizeCharacter Option PronounSet from gender" ID="&lt;from gender&gt;">&lt;do gênero&gt;</string>
+  <string Context="Chargen CustomizeCharacter Option random" ID="&lt;random&gt;">&lt;aleatório&gt;</string>
+  <string Context="Chargen CustomizeCharacter Option none" ID="&lt;none&gt;">&lt;nenhum&gt;</string>
+  <string Context="Chargen CustomizeCharacter Option create new" ID="&lt;create new&gt;">&lt;criar novo&gt;</string>
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption Name" ID="Name: " Value="Nome: " />
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption Gender" ID="Gender: " Value="Gênero: " />
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption PronounSet" ID="Pronoun Set: " Value="Pronomes: " />
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption Pet" ID="Pet: " Value="Mascote: " />
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption" ID="World Seed: " Value="Semente do Mundo: " />
+  <string Context="Chargen CustomizeCharacter Popup Name" ID="Enter name:">Digite o nome:</string>
+  <string Context="Chargen Popup Input Seed Title" ID="Enter world seed:">Digite a semente do mundo:</string>
+  <string Context="Chargen CustomizeCharacter Gender Popup" ID="Choose Gender">Escolher Gênero</string>
+  <string Context="Chargen CustomizeCharacter Gender Popup Base" ID="Select Base Gender">Selecionar Gênero Base</string>
+  <string Context="Chargen CustomizeCharacter PronounSet Popup" ID="Choose Pronoun Set">Escolher Conjunto de Pronomes</string>
+  <string Context="Chargen CustomizeCharacter PronounSet Popup Base" ID="Select Base Set">Selecionar Conjunto Base</string>
+  <string Context="Chargen CustomizeCharacter Pet Popup" ID="Choose Pet">Escolher Mascote</string>
+  <string Context="Chargen CustomizeCharacter Breadcrumb" ID="Customize">Personalizar</string>
+
+  <string Context="Chargen Cybernetics Long Description Default" ID="{{C|-2 License Tier&#xA;+1 Toughness}}" Value="{{C|-2 Níveis de Licença&#xA;+1 Vigor}}" />
+  <string Context="Chargen Cybernetics DataError Invalid" ID="Invalid choice selected">Escolha selecionada inválida</string>
+  <string Context="Chargen Cybernetics SummaryBlockData Title" ID="Cybernetics">Cibernética</string>
+  <string Context="Chargen Cybernetics Menu Title" ID="Cybernetics">Cibernética</string>
+  <string Context="Chargen Cybernetics Breadcrumb" ID="Cybernetics">Cibernética</string>
+  <string Context="Cybernetics Chargen uninstall warning" ID="{{rules|Destroyed when uninstalled}}">{{rules|Destruído ao ser desinstalado}}</string>
+  <string Context="Cybernetics Chargen no cyber line one" ID="{{rules|+1 Toughness}}">{{rules|+1 Vigor}}</string>
+  <string Context="Cybernetics Chargen no cyber line two" ID="{{R|-2 License Tier (down to 0)}}">{{R|-2 Níveis de Licença (mínimo 0)}}</string>
+
+  <string Context="Chargen Worldgen Title" ID="{{W|Creating World}}">{{W|Criando Mundo}}</string>
+  <string Context="Chargen GameBoot Player Short Description" ID="It's you.">É você.</string>
+  <string Context="Chargen GameBoot Progress" ID="Initializing protocols...">Inicializando protocolos...</string>
+  <string Context="Chargen GameBoot Progress" ID="Hardening math...">Temperando a matemática...</string>
+  <string Context="Chargen GameBoot Progress" ID="Planting world seeds...">Plantando sementes do mundo...</string>
+  <string Context="Chargen GameBoot Progress" ID="Generating topography...">Gerando topografia...</string>
+  <string Context="Chargen GameBoot Progress" ID="Resolving faction relationships...">Resolvendo relações entre facções...</string>
+  <string Context="Chargen GameBoot Progress" ID="Adding player to world...">Inserindo personagem no mundo...</string>
+  <string Context="Chargen GameBoot Progress" ID="Starting game!">Iniciando jogo!</string>
+  <string ID="Generating lairs...">Gerando covis...</string>
+  <string ID="Building forts...">Erguendo fortes...</string>
+  <string ID="Fencing pigs...">Cercando porcos...</string>
+  <string ID="Generating village history...">Gerando história das vilas...</string>
+  <string ID="Generating deep history...">Gerando história profunda...</string>
+  <string ID="Generating historical sites...">Gerando sítios históricos...</string>
+  <string Context="Chargen Boot Popup" ID="You embark for the caves of Qud.">Você parte rumo às cavernas de Qud.</string>
+
+  <string Context="Chargen Gamemode DataError Unselected" ID="No game mode selected.">Nenhum modo de jogo selecionado.</string>
+  <string Context="Chargen Gamemode Quickstart Description" ID="Start a new game with one button.">Inicia um novo jogo com um único botão.</string>
+  <string Context="Chargen Gamemode Quickstart Title" ID="Quickstart">Início Rápido</string>
+  <string Context="Chargen Gamemode Breadcrumb" ID="Choose Game Mode">Escolher Modo de Jogo</string>
+  <string Context="Chargen Gamemode MenuOption Quickstart" ID="[Debug] Quickstart">[Depuração] Início Rápido</string>
+
+  <string Context="Chargen Mutations DataWarning Unspent" ID="You have unspent mutation points.">Você possui pontos de mutação não utilizados.</string>
+  <string Context="Chargen Mutations DataError Overspent" ID="You have spent too many mutation points.">Você gastou pontos de mutação demais.</string>
+  <string Context="Chargen Mutations SummaryBlockData empty" ID="none">nenhuma</string>
+  <string Context="Chargen Mutations Display Title" ID="Mutations">Mutações</string>
+  <string Context="Chargen Mutations Points Remaining" ID="Points Remaining: =mp=">Pontos Restantes: =mp=</string>
+  <string Context="Chargen Mutations MenuOption Variant" ID="Choose Variant">Escolher Variante</string>
+
+  <string Context="Chargen Subtype Stat Bonus Source Description" ID="{{important|=subtype=}} =singularname=">=singularname= {{important|=subtype=}}</string>
+  <string Context="Chargen Subtype SingularTitle Default" ID="subtype">subtipo</string>
+  <string Context="Chargen Subtype Title Default" ID="choose subtype">escolha o subtipo</string>
+  <string Context="Chargen Subtype Faction Info Item" ID="=glyph:ChargenBullet= =reputation.signed= reputation with =faction.formattedName=">=glyph:ChargenBullet= =reputation.signed= de reputação com =faction.formattedName=</string>
+  <string Context="Chargen Subtype Stat Minimum Info" ID="=glyph:ChargenBullet= minimum =min= =stat.Title=">=glyph:ChargenBullet= mínimo =min= de =stat.Title=</string>
+  <string Context="Chargen Subtype Stat Maximum Info" ID="=glyph:ChargenBullet= maximum =max= =stat.Title=">=glyph:ChargenBullet= máximo =max= de =stat.Title=</string>
+
+  <string Context="Scholar Custom Chargen - ChargenInfo Line (shown twice)" ID="Wilderness Lore: Random">Conhecimento dos Ermos: Aleatório</string>
+  <string Context="Trait Forelegged" ID="=glyph:ChargenBullet= Forelegged: Armor worn on the forefeet averages its AV and DV separately from armor worn on the hindfeet.">=glyph:ChargenBullet= Quadrúpede: Armaduras usadas nas patas dianteiras calculam a média de AV e DV separadamente das patas traseiras.</string>
+
+  <!-- Strings.appendix (Jogo Base) -->
+  <string Context="genotype.Mutated Human.extrainfo" ID="Mutations">Mutações</string>
+  <string Context="genotype.Mutated Human.extrainfo" ID="Moderate starting attributes">Atributos iniciais moderados</string>
+  <string Context="genotype.Mutated Human.extrainfo" ID="-600 reputation with {{C|the Putus Templar}}">-600 de reputação com {{C|os Templários de Putus}}</string>
+  <string Context="genotype.True Kin.extrainfo" ID="High starting attributes">Atributos iniciais elevados</string>
+  <string Context="genotype.True Kin.extrainfo" ID="Access to cybernetics">Acesso a implantes cibernéticos</string>
+  <string Context="genotype.True Kin.extrainfo" ID="{{C|20}} bonus skill points each level">{{C|20}} pontos de perícia extras por nível</string>
+  <string Context="genotype.True Kin.extrainfo" ID="Bonus resistances based on arcology of origin">Resistências extras conforme a arcologia de origem</string>
+  <string Context="genotype.True Kin.extrainfo" ID="May rebuke robots">Pode repreender e subjugar robôs</string>
+  <string Context="subtype.Arconaut.extrainfo" ID="Starts with random junk and artifacts">Começa com sucatas e artefatos aleatórios</string>
+  <string Context="subtype.Nomad.extrainfo" ID="Starts with a {{B|recycling suit}}">Começa com um {{B|traje de reciclagem}}</string>
+  <string Context="subtype.Tinker.extrainfo" ID="Begins with a number of random artifacts and scrap">Começa com diversos artefatos aleatórios e sucata</string>
+  <string Context="subtype.Water Merchant.extrainfo" ID="Allowed entrance to many settlements for purposes of trade">Entrada permitida em diversos assentamentos para fins comerciais</string>
+  <string Context="subtype.Water Merchant.extrainfo" ID="Starts with trade goods">Começa com mercadorias de comércio</string>
+  <string Context="subtype.Watervine Farmer.extrainfo" ID="Starts with random cooking ingredients">Começa com ingredientes culinários aleatórios</string>
+</strings>

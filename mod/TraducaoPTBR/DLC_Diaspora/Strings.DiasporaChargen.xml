@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Categorias de Genótipo do DLC Diaspora -->
+  <string ID="Mutations. Starting mutation points vary.">Mutações. Os pontos iniciais de mutação variam.</string>
+  <string ID="Different species traits based on animal stock">Traços de espécie distintos conforme a linhagem animal</string>
+  <string ID="Trait rankup instead of mutation point every 4th level">Evolução de traço em vez de ponto de mutação a cada 4 níveis</string>
+  <string ID="Moderate starting attributes">Atributos iniciais moderados</string>
+  <string ID="Slanted attribute progression based on animal stock">Progressão de atributos inclinada conforme a linhagem animal</string>
+  <string ID="500 starting reputation with species faction">+500 de reputação inicial com a facção da própria espécie</string>
+  <string ID="-600 reputation with {{C|the Putus Templar}}">-600 de reputação com {{C|os Templários de Putus}}</string>
+
+  <string ID="Unique locomotion method of choice">Modo exclusivo de locomoção à sua escolha</string>
+  <string ID="Species traits: Photosynthesis and Regeneration">Traços de espécie: Fotossíntese e Regeneração</string>
+  <string ID="More species traits based on plant stock">Traços adicionais conforme a linhagem vegetal</string>
+  <string ID="Slanted attribute progression based on plant stock">Progressão de atributos inclinada conforme a linhagem vegetal</string>
+  <string ID="Puts out new limb growth every 6 levels">Brota um novo membro corporal a cada 6 níveis</string>
+  <string ID="Bonus reputation with species faction and Consortium of Phyta">Reputação bônus com a facção da espécie e o Consórcio de Phyta</string>
+
+  <!-- Extrainfo dos 14 Genótipos Animais e Vegetais (Diaspora) -->
+  <string ID="Species trait: Broad Fists rank 2 with fast progression.">Traço de espécie: Punhos Largos nível 2 com progressão rápida.</string>
+  <string ID="10 mutation points">10 pontos de mutação</string>
+  <string ID="+2 Strength">+2 Força</string>
+  <string ID="Strength-tilted attribute progression.">Progressão de atributos inclinada para Força.</string>
+  <string ID="Can taunt enemies into melee.">Pode provocar inimigos para o combate corpo a corpo.</string>
+  <string ID="+15 hitpoints">+15 pontos de vida</string>
+
+  <string ID="Species trait: Broad Paws rank 2 with fast progression.">Traço de espécie: Patas Largas nível 2 com progressão rápida.</string>
+  <string ID="Species trait: Muzzle rank 2 with medium progression.">Traço de espécie: Focinho nível 2 com progressão média.</string>
+  <string ID="Species traits: Tail, Night Vision, and Thick Fur.">Traços de espécie: Cauda, Visão Noturna e Pelagem Espessa.</string>
+  <string ID="6 mutation points">6 pontos de mutação</string>
+  <string ID="+1 Toughness">+1 Vigor</string>
+  <string ID="+1 AV">+1 AV</string>
+  <string ID="+20 hitpoints">+20 pontos de vida</string>
+
+  <string ID="+2 Agility">+2 Agilidade</string>
+  <string ID="Balanced attribute progression.">Progressão equilibrada de atributos.</string>
+  <string ID="Starts with muzzle. Rank increases every 3 levels.">Começa com Focinho. O nível aumenta a cada 3 níveis.</string>
+  <string ID="May growl to subdue another dog or snapjaw into joining your party. Can subdue an extra canine every 5 levels.">Pode rosnar para subjugar outro cão ou snapjaw e recrutá-lo ao seu grupo (+1 canídeo a cada 5 níveis).</string>
+  <string ID="+5 movespeed">+5 velocidade de movimento</string>
+
+  <string ID="Species trait: Wings rank 6 with medium progression.">Traço de espécie: Asas nível 6 com progressão média.</string>
+  <string ID="Species trait: Talons with fast progression.">Traço de espécie: Garras de Rapina com progressão rápida.</string>
+  <string ID="Species trait: Beak with fast progression.">Traço de espécie: Bico com progressão rápida.</string>
+  <string ID="Species trait: Tail with medium progression.">Traço de espécie: Cauda com progressão média.</string>
+  <string ID="Species trait: Night Vision.">Traço de espécie: Visão Noturna.</string>
+  <string ID="Ego-tilted attribute progression.">Progressão de atributos inclinada para Ego.</string>
+  <string ID="Starts knowing ten pieces of gossip.">Começa conhecendo dez fofocas do mundo.</string>
+
+  <string ID="Species trait: Photosynthesis rank 2 with slow progression.">Traço de espécie: Fotossíntese nível 2 com progressão lenta.</string>
+  <string ID="Species trait: Regeneration with slow progression.">Traço de espécie: Regeneração com progressão lenta.</string>
+  <string ID="Can trim self to look like other factions.">Pode podar a si mesmo para imitar a aparência de outras facções.</string>
+  <string ID="Can pass turns to disengage from hostile creatures who lose line of sight.">Pode aguardar turnos fora da linha de visão para despistar criaturas hostis.</string>
+
+  <string ID="Species trait: Claws rank 2 with fast progression.">Traço de espécie: Garras nível 2 com progressão rápida.</string>
+  <string ID="Species trait: Muzzle with fast progression.">Traço de espécie: Focinho com progressão rápida.</string>
+  <string ID="Species trait: Tail rank 2 with fast progression.">Traço de espécie: Cauda nível 2 com progressão rápida.</string>
+  <string ID="Species traits: Night Vision and Thick Fur.">Traços de espécie: Visão Noturna e Pelagem Espessa.</string>
+  <string ID="8 mutation points">8 pontos de mutação</string>
+  <string ID="Agility-tilted attribute progression.">Progressão de atributos inclinada para Agilidade.</string>
+  <string ID="Can pounce over creatures and attack on landing.">Pode saltar por cima de criaturas e atacar ao aterrissar.</string>
+
+  <string ID="Species trait: Tail rank 3 with fast progression.">Traço de espécie: Cauda nível 3 com progressão rápida.</string>
+  <string ID="Species trait: Sticky Tongue with medium progression.">Traço de espécie: Língua Pegajosa com progressão média.</string>
+  <string ID="Species trait: Rostrum with medium progression.">Traço de espécie: Rostro com progressão média.</string>
+  <string ID="Can camoflouge to avoid detection by hostile creatures.">Pode camuflar-se para evitar ser detectado por criaturas hostis.</string>
+
+  <string ID="Species trait: Giant Claw with fast progression.">Traço de espécie: Pinça Gigante com progressão rápida.</string>
+  <string ID="Species trait: Carapace with medium progression.">Traço de espécie: Carapaça com progressão média.</string>
+  <string ID="4 mutation points">4 pontos de mutação</string>
+  <string ID="Has many limbs.">Possui múltiplos membros.</string>
+  <string ID="Can rifle through trash for a chance at a random item.">Pode revirar pilhas de lixo com chance de encontrar itens aleatórios.</string>
+
+  <string ID="Species trait: Muzzle rank 2 with fast progression.">Traço de espécie: Focinho nível 2 com progressão rápida.</string>
+  <string ID="+1 Agility">+1 Agilidade</string>
+  <string ID="+10 movespeed">+10 velocidade de movimento</string>
+
+  <string ID="Species trait: Hooves rank 2 with fast progression.">Traço de espécie: Cascos nível 2 com progressão rápida.</string>
+  <string ID="+1 Strength">+1 Força</string>
+  <string ID="Can deliver a powerful kick.">Pode desferir um coice poderoso.</string>
+  <string ID="Can shove enemies aside while sprinting.">Pode empurrar inimigos para o lado durante a disparada.</string>
+  <string ID="+20 move speed">+20 velocidade de movimento</string>
+
+  <string ID="Species trait: Intoxicating Fragrance with medium progression.">Traço de espécie: Fragrância Inebriante com progressão média.</string>
+  <string ID="+2 Ego">+2 Ego</string>
+  <string ID="Extreme Ego-tilted attribute progression with Strength regression.">Progressão fortemente inclinada para Ego com regressão de Força.</string>
+
+  <string ID="Mutated Frog">Sapo Mutante</string>
+  <string ID="Species trait: Sticky Tongue rank 4 with fast progression.">Traço de espécie: Língua Pegajosa nível 4 com progressão rápida.</string>
+  <string ID="Species trait: Snout with medium progression.">Traço de espécie: Focinho Anfíbio com progressão média.</string>
+  <string ID="Species defect: Amphibious.">Defeito de espécie: Anfíbio.</string>
+  <string ID="Greatly reduced Jump cooldown and can jump over creatures.">Recarga de Salto muito reduzida e capacidade de saltar sobre criaturas.</string>
+  <string ID="+2 Jump range and additional +1 every 8 levels.">+2 de alcance de Salto e +1 adicional a cada 8 níveis.</string>
+
+  <string ID="Species trait: Thick Bark with medium progression.">Traço de espécie: Casca Espessa com progressão média.</string>
+  <string ID="+2 Toughness">+2 Vigor</string>
+  <string ID="Strength and Toughness-tilted attribute progression.">Progressão de atributos inclinada para Força e Vigor.</string>
+  <string ID="+50 hitpoints and an additional +5 per level">+50 pontos de vida e +5 adicionais por nível</string>
+  <string ID="-30 movespeed">-30 velocidade de movimento</string>
+
+  <string ID="Can walk on walls as long as they remain adjacent to at least one open space.">Pode caminhar pelas paredes desde que permaneça adjacente a pelo menos um espaço aberto.</string>
+  <string ID="100 base movespeed when wallwalking">100 de velocidade base de movimento ao caminhar em paredes</string>
+
+  <!-- Vocações e Castas do DLC Diaspora -->
+  <string ID="+1 Attribute Point">+1 Ponto de Atributo</string>
+  <string ID="+2 Attribute Points">+2 Pontos de Atributo</string>
+  <string ID="+1 Mutation Point">+1 Ponto de Mutação</string>
+  <string ID="+100 Skill Points">+100 Pontos de Perícia</string>
+  <string ID="Starts with random junk">Começa com sucatas aleatórias</string>
+  <string ID="Must start in the wilds">Deve iniciar nos ermos selvagens</string>
+  <string Context="ApplyIberTraits Custom Chargen - Swimming" ID="Suffers no movement penalty for swimming">Não sofre penalidade de movimento ao nadar</string>
+  <string Context="ApplyIberTraits Custom Chargen - Maneuvers" ID="Can sprint and charge in deep water">Pode correr em disparada e investir em águas profundas</string>
+  <string ID="Algae colony symbiote occupies back">Colônia simbiótica de algas ocupa as costas</string>
+  <string ID="Algae colony can puff sea breath and absorb melee attacks">A colônia de algas sopra hálito marinho e absorve ataques corpo a corpo</string>
+</strings>
