@@ -47,9 +47,8 @@ O jogo tem dois sistemas, e ambos aparecem em mensagens, descrições e diálogo
   (jogador, neopronomes) é traduzido pelo XML. Coisas "it" recebem ele/ela pelo gênero da palavra.
 - `PronounSets.xml`: ze/zir → el/del (sie → elu, xe → ilu, mantidos).
 - `Core/CSharp/PortugueseConcordReplacer.cs`: token de concordância `=x.gen:o:a:e=` (ferido/ferida/feride; plural opcional
-  `=x.gen:o:a:e:os:as=`). **Ainda não usar nos textos**: falta confirmar que o jogo registra tokens (`[HasVariableReplacer]`)
-  de DLLs de mods (ver `VariableReplacers.LoadReplacers` na `.decomp/`, ou testar no jogo). Depois, revisar os particípios e
-  adjetivos que ficaram no masculino nas Etapas 2 e 4 e aplicar o token.
+  `=x.gen:o:a:e:os:as=`). **Confirmado no código** que o jogo registra tokens de mods. Pronto para uso nos textos; falta a
+  revisão que troca os particípios/adjetivos que ficaram no masculino nas Etapas 2 e 4 por esse token.
 
 **Pesquisa (2026-12-11) — linguagem neutra em PT-BR, para decidir os pronomes:**
 - Não há norma oficial. O **sistema elu** (elu/delu/nelu; artigo le/ume; possessivo sue; terminação -e: amigue, cansade) é o mais
@@ -62,6 +61,15 @@ O jogo tem dois sistemas, e ambos aparecem em mensagens, descrições e diálogo
   neopronomes aparecem quando o jogador os escolhe ou por opção/mod. O impacto maior está em "they" singular, hindren e elverson.
 - Fontes: altagram.com (localização inclusiva de BG3 em PT-BR); uwm.edu (guia de Cristiane Soares, Harvard, 2021);
   simple.wikipedia.org "Elu (Portuguese pronoun)"; manual de linguagem neutra da USP (edisciplinas.usp.br).
+
+### Tokens próprios do mod e substituição de tokens do jogo (descoberto em 2026-12-11)
+
+`VariableReplacers.LoadReplacers` percorre `ModManager.ActiveTypes`: o mod pode criar tokens com
+`[HasVariableReplacer(Lang = "pt-BR")]` + `[VariableReplacer("chave")]` em métodos `public static string X(VariableContext, GameObject)`
+(namespace `XRL.World.Text.Delegates`). Com `Lang`, o token só existe em pt-BR. Com `[HasVariableReplacer(Lang = "pt-BR", Override = true)]`
+o mod **substitui um token do jogo** só em português. Caminho recomendado para eliminar os tokens que hoje geram inglês
+(`=x.is=`, `=x.its=`, `=x.name's=`, `=x.indicativeDistal=`, `=x.this=`, `=x.it.does=`, direções...), em vez de reescrever
+texto a texto. Chave duplicada sem Override só gera aviso no log (não quebra).
 
 ### Ferramentas de depuração do jogo
 `Options.xml` do jogo tem `OptionDebugTranslations` e `OptionDebugStringTableMisses`: ligadas, gravam no `Player.log`

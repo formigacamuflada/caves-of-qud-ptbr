@@ -12,7 +12,7 @@ namespace TraducaoPTBR.Language
     /// Ex.: "=subject.The.name= está ferid=subject.gen:o:a:e=." → ferido / ferida / feride.
     /// O gênero vem do provedor de pronomes do jogo (ver PortugueseGender.Classify e GLOSSARIO.md, seção 6).
     /// </summary>
-    [HasVariableReplacer]
+    [HasVariableReplacer(Lang = "pt-BR")]
     public static class PortugueseConcordReplacer
     {
         [VariableReplacer(new string[] { "gen", "genero" })]
