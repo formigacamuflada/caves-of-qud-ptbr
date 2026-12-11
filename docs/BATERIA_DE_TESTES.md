@@ -94,6 +94,24 @@ Comece **Novo Jogo → Mutante → Personalizar**.
 - **Reteste:** acariciar o mascote (ação "Acariciar" no menu do mascote) e matar algo; no `Player.log`, procurar
   `Context="DidX"` para ver frases montadas que ainda faltam na tabela.
 
+**Criação Diaspora (Animal/Planta Mutante) — ❌→🔧 quebrada pelo mod (2026-12-11)**
+- Com o mod: vocações de planta repetidas (Planta de Vaso Fugitiva / Planta Selvagem duas vezes) com **quadrados brancos**
+  no lugar do ícone; vocações humanoides misturadas na mesma tela com ícone de humano; "Humanoid Callings" em inglês.
+- **Referência vanilla (mod desligado, prints do usuário):** a tela "escolha a vocação" mostra só **3 opções** com ícone da
+  espécie — Mascote Fugitivo / Animal Selvagem (ou Planta de Vaso Fugitiva / Planta Selvagem) + **Vocações Humanoides**.
+  Escolhendo Vocações Humanoides, abre a lista humanoide com ícones da espécie (gato, flor...) e, no fim, a opção de voltar
+  (**Vocações Animais** / **Vocações Vegetais**). Plantas: em seguida vem a tela **Locomoção** (Bolsas de Gás, Raízes Móveis,
+  Vaso com Rodas). Nomes próprios por espécie: Flor → Flor-de-Guarda (Wallflower), Mercador de Orvalho (Dew Merchant).
+- Causa: `DLC_Diaspora/Genotypes.xml` declarava `<subtypes>` (arquivo de idioma é lido como dado e duplicava os blocos).
+  Correção: blocos removidos + `PortugueseChargenPatches.cs` traduz os nomes depois da carga.
+- **Reteste:** Novo Jogo → Animal Mutante → Gato e Planta Mutante → Flor: comparar com a referência acima (ícones, 3 opções,
+  nomes em português, tela de Locomoção nas plantas).
+- ✅ **Reteste aprovado (Trepadeira Mutante → Vocações Humanoides):** ícones de trepadeira, nomes próprios da espécie
+  (**Alastradora**, **Traidora**), demais vocações traduzidas, opção de voltar **"Vocações Vegetais"** e etapa **Locomoção**
+  na barra.
+- ✅ **Reteste aprovado (Gato Mutante → Vocações Humanoides):** ícones de gato, vocações traduzidas e opção de voltar
+  **"Vocações Animais"**. Criação do Diaspora corrigida.
+
 ---
 
 ## 2. Primeiros passos e registro de mensagens (10 min)

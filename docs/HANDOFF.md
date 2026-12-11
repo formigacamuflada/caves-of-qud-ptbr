@@ -139,8 +139,12 @@ nos prints são a principal fonte de correções.
    - Mutações com variante (Chifres, Bico, Ferrão, Garras Escavadoras) mostram o DisplayName/`VariantName` de objetos
      do bloco "Mutation equipment" do `Items` → `Base/Items.MutationEquipment.xml`.
    - Gerações de gás usam a tag `GasGenerationName` do gás → `Base/PhysicalPhenomena.xml`.
-   - No Diaspora, cada genótipo redeclara suas vocações sem DisplayName, e por isso a tradução do jogo base não chega a elas.
-     `DLC_Diaspora/Genotypes.xml` lista todas as vocações de cada genótipo.
+   - No Diaspora, cada genótipo redeclara suas vocações (`<subtypes>` com ícone próprio) e o jogo preenche o nome com o
+     identificador inglês ("Apostle") ou com um nome próprio ("Prophet", "Wallflower"). **Não declare `<subtypes>` em
+     arquivos de idioma**: eles são lidos como dado e criam blocos de vocação duplicados, sem ícone (quebrou a criação de
+     Animal/Planta Mutante até 2026-12-11). A tradução é feita por `Core/CSharp/PortugueseChargenPatches.cs` depois da
+     carga: nome da vocação base traduzida ou tabela `DLC_Diaspora/Strings.DiasporaChargen.xml`
+     (contextos `Chargen Subtype Override` "Genótipo:Vocação", `Chargen Subtype Selection Title`, `Chargen Subtype Class`).
 3. **`DisplayName` implícito:** o gerador do `.example` cria `DisplayName` a partir do `Name` (ex.: todo `<statline>`).
    Nos arquivos crus do Diaspora, inclua `DisplayName` traduzido mesmo quando a origem não o tem.
 4. **Tokens `=...=`:** a chave (antes do primeiro `:`) não muda; o argumento depois do `:` é texto exibível e DEVE ser

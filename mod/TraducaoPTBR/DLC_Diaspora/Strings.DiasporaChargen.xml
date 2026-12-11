@@ -118,4 +118,20 @@
   <string ID="12 mutation points">12 pontos de mutação</string>
   <string ID="Species traits: Night Vision, Thick Fur, and Carnivorous.">Traços de espécie: Visão Noturna, Pelagem Espessa e Carnívoro.</string>
   <string ID="Can camouflage to avoid detection by hostile creatures.">Pode se camuflar para escapar da detecção de criaturas hostis.</string>
+
+  <!-- Vocações com nome próprio por genótipo e títulos de grupo (Core/CSharp/PortugueseChargenPatches.cs).
+       ID = "Genótipo:Vocação". As vocações sem nome próprio usam o nome traduzido da vocação base. -->
+  <string Context="Chargen Subtype Override" ID="Mutated Ape:Apostle">Sacerdote</string>
+  <string Context="Chargen Subtype Override" ID="Mutated Bush:Apostle">Profeta</string>
+  <string Context="Chargen Subtype Override" ID="Mutated Bush:Nomad">Arbusto-Rolante</string>
+  <string Context="Chargen Subtype Override" ID="Mutated Dog:Greybeard">Latido-Cinza</string>
+  <string Context="Chargen Subtype Override" ID="Mutated Flower:Warden">Flor-de-Guarda</string>
+  <string Context="Chargen Subtype Override" ID="Mutated Flower:Water Merchant">Mercador de Orvalho</string>
+  <string Context="Chargen Subtype Override" ID="Mutated Tree:Apostle">Deus-Árvore</string>
+  <string Context="Chargen Subtype Override" ID="Mutated Tree:Greybeard">Casca-Cinza</string>
+  <string Context="Chargen Subtype Override" ID="Mutated Vine:Nomad">Alastradora</string>
+  <string Context="Chargen Subtype Override" ID="Mutated Vine:Watervine Farmer">Traidora</string>
+  <string Context="Chargen Subtype Selection Title" ID="Humanoid Callings">Vocações Humanoides</string>
+  <string Context="Chargen Subtype Class" ID="Plant Callings">Vocações Vegetais</string>
+  <string Context="Chargen Subtype Class" ID="Animal Callings">Vocações Animais</string>
 </strings>
