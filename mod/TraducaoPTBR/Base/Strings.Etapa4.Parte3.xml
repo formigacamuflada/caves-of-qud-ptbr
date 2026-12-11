@@ -1,0 +1,715 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Gases, mensagens genéricas e curiosidades -->
+  <string Context="GasTumbler RulesPostfix Less Dense" ID="Gases you release are =density.abs=% less dense.">Os gases que você libera são =density.abs=% menos densos.</string>
+  <string Context="GenerateFriendOrFoe" ID="=spice:friendOrFoe.$spiceKey.hateReasons.!random=">=spice:friendOrFoe.$spiceKey.hateReasons.!random=</string>
+  <string Context="GenerateFriendOrFoe" ID="=spice:friendOrFoe.$spiceKey.likeReasons.!random=">=spice:friendOrFoe.$spiceKey.likeReasons.!random=</string>
+  <string Context="GenerateFriendOrFoe HEB" ID="=spice:friendOrFoe.$spiceKey.hateReasons.!random=">=spice:friendOrFoe.$spiceKey.hateReasons.!random=</string>
+  <string Context="GenerateFriendOrFoe HEB" ID="=spice:friendOrFoe.$spiceKey.likeReasons.!random=">=spice:friendOrFoe.$spiceKey.likeReasons.!random=</string>
+  <string Context="Generic nothing error popup message" ID="Nothing happens.">Nada acontece.</string>
+  <string Context="Generic out of range error popup message" ID="That is out of range! (=range.things:square=)">Está fora de alcance! (=range.things:quadrado=)</string>
+  <string Context="GenericCheckbox UI element box" ID="=checked.checkbox.basic=">=checked.checkbox.basic=</string>
+  <string Context="GenocideCurio Activation Message" ID="You activate =object.the.name= and toss it into the air.">Você ativa =object.the.name= e joga para o alto.</string>
+  <string Context="GenocideCurio RulesPostfix" ID="On activation, this item obliterates all nearby members of a faction chosen from among those that existed during the time of the sultanate.">Ao ser ativado, este item aniquila todos os membros próximos de uma facção escolhida entre as que existiam na época do sultanato.</string>
+  <string Context="Genotype Category Chargen Info" ID="=glyph:ChargenBullet= =line=">=glyph:ChargenBullet= =line=</string>
+  <string Context="Genotype Chargen Info" ID="=glyph:ChargenBullet= =extraInfo=">=glyph:ChargenBullet= =extraInfo=</string>
+
+  <!-- Disco geomagnético -->
+  <string Context="GeomagneticDisc BeforeThrown Collides With Other Disc" ID="=subject.The.name= and =object.the.name= collide and fall to the ground.">=subject.The.name= e =object.the.name= colidem e caem no chão.</string>
+  <string Context="GeomagneticDisc DoThrow PassThrough" ID="=subject.Does:pass= through =object.the.name=!">=subject.Does:atravessa= =object.the.name=!</string>
+  <string Context="GeomagneticDisc DoThrow Target Flinches" ID="=subject.Does:flinch= out of the way of =attacker.the.name's.item#object=!">=subject.Does:se esquiva= de =object.the.name= de =attacker.the.name=!</string>
+  <string Context="GeomagneticDisc SignalFailure" ID="A loud buzz is emitted. The failure glyph flashes on the side of =object.the.name=.">Um zumbido alto é emitido. O glifo de falha pisca na lateral de =object.the.name=.</string>
+  <string Context="GeomagneticDisc SignalLowPower" ID="A loud buzz is emitted. The low power glyph flashes on the side of =object.the.name=.">Um zumbido alto é emitido. O glifo de energia baixa pisca na lateral de =object.the.name=.</string>
+
+  <!-- Eventos diversos (cura, salto, mutação) -->
+  <string Context="GeometricHeal Effect DisplayName" ID="healing">curando</string>
+  <string Context="GetCompanionStatusEvent - Join multiple status" ID="=status.commaList=">=status.commaList=</string>
+  <string Context="GetCooldownEvent Willpower Adjustment Reason" ID="=isHigh.if:high:low= =willpower.Name=">=willpower.Name= =isHigh.if:alta:baixa=</string>
+  <string Context="GetJumpingBehaviorEvent - Default AbilityName" ID="Jump">Saltar</string>
+  <string Context="GetJumpingBehaviorEvent - Default Verb" ID="jump">salta</string>
+  <string Context="GetMutationTermEvent - Default Term" ID="mutation">mutação</string>
+  <string Context="GirshLairMaker - Member Of Social Role Display Name" ID="member of the =cultName=">membro do =cultName=</string>
+
+  <!-- Reputação, ritual da água e murais -->
+  <string Context="GivesRep Death Accomplishment" ID="You slew =object.refname:withIndefiniteArticle:withTitles=.">Você matou =object.refname:withIndefiniteArticle:withTitles=.</string>
+  <string Context="GivesRep Death Curse (fragment, appends PlayerReputation Modify Fragments)" ID="You violated the covenant of the water ritual and killed your bonded kith. You are cursed.&#10;&#10;" Value="Você violou o pacto do ritual da água e matou seu parente de água. Você está sob uma maldição.&#10;&#10;" />
+  <string Context="GivesRep Death Mural Text" ID="In the month of =month= of =year=, brave =name= slew =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= in single combat.">No mês de =month= do ano =year=, =name=, com bravura, matou =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= em combate singular.</string>
+  <string Context="GivesRep DeathCurse Accomplishment" ID="You slew your bonded kith =object.refname:withIndefiniteArticle:withTitles=, violating the covenant of the water ritual and earning the enmity of all.">Você matou seu parente de água =object.refname:withIndefiniteArticle:withTitles=, violando o pacto do ritual da água e conquistando a inimizade de todos.</string>
+  <string Context="GivesRep DeathCurse Mural Text" ID="Blasphemously, the traitor =object.refname:withIndefiniteArticle:withTitles= attacked =name=, =object.its= water-sib, and =name= was forced to slay =object.them=. Deep in grief, =name= wept for one year.">Numa blasfêmia, =object.refname:withIndefiniteArticle:withTitles=, traindo o vínculo, atacou =name=, seu irmão de água, e =name= não teve escolha senão tirar-lhe a vida. Em profundo luto, =name= chorou por um ano.</string>
+  <string Context="GivesRep Description Suffix" ID="Loved by {{C|=faction.factionName=}}=repDebugOption= for =reason=">Amado por {{C|=faction.factionName=}}=repDebugOption= por =reason=</string>
+  <string Context="GivesRep Description Suffix" ID="Admired by {{C|=faction.factionName=}}=repDebugOption= for =reason=">Admirado por {{C|=faction.factionName=}}=repDebugOption= por =reason=</string>
+  <string Context="GivesRep Description Suffix" ID="Disliked by {{C|=faction.factionName=}}=repDebugOption= for =reason=">Malvisto por {{C|=faction.factionName=}}=repDebugOption= por =reason=</string>
+  <string Context="GivesRep Description Suffix" ID="Hated by {{C|=faction.factionName=}}=repDebugOption= for =reason=">Odiado por {{C|=faction.factionName=}}=repDebugOption= por =reason=</string>
+  <string Context="GivesRep Description Suffix Loved List" ID="Loved by =list.andList=.">Amado por =list.andList=.</string>
+  <string Context="GivesRep Description Suffix Loved List (fragment)" ID="{{C|=faction.factionName=}}">{{C|=faction.factionName=}}</string>
+  <string Context="GivesRep Description Suffix Loved List (fragment) (shows current rep debug option)" ID="{{C|=faction.factionName=}}{{K|(=rep=)}}">{{C|=faction.factionName=}}{{K|(=rep=)}}</string>
+  <string Context="GivesRep Water-sib Description Postfix" ID="You are water-bonded with =object.objective=.">Vocês estão vinculados pela água.</string>
+
+  <!-- Doença: língua-podre -->
+  <string Context="Glotrot Effect Apply Accomplishment" ID="You contracted glotrot.">Você contraiu língua-podre.</string>
+  <string Context="Glotrot Effect Apply Accomplishment Mural" ID="Woe to the scoundrels and dastards who conspired to have =name= contract the rotting tongue!">Ai dos canalhas e covardes que conspiraram para que =name= contraísse a língua apodrecida!</string>
+  <string Context="Glotrot Effect Apply Player Popup" ID="You have contracted glotrot! Your tongue begins to bleed as the muscle rots away.">Você contraiu língua-podre! Sua língua começa a sangrar enquanto o músculo apodrece.</string>
+  <string Context="Glotrot Effect Description" ID="{{glotrot|glotrot}}">{{glotrot|língua-podre}}</string>
+  <string Context="Glotrot Effect Display Name" ID="glotrot">língua-podre</string>
+  <string Context="Glotrot Effect Eating/Drinking Player Popup" ID="You tear open the tender muscle fibers of your tongue.">Você rasga as tenras fibras musculares da sua língua.</string>
+  <string Context="Glotrot Effect Flaming Ick Drink Message" ID="It tastes even worse than you had imagined -- like a dead turtle boiled in phlegm.">O gosto é ainda pior do que você imaginava -- como uma tartaruga morta cozida em catarro.</string>
+  <string Context="Glotrot Effect Regrow Tongue Accomplishment" ID="Your tongue regrew.">Sua língua voltou a crescer.</string>
+  <string Context="Glotrot Effect Regrow Tongue Accomplishment Mural" ID="Remember the =day= of =month=, in the year of =year=, when through sheer strength of will =name= regrew =player.their= tongue.">Lembrem-se de =day= de =month=, no ano =year=, quando, por pura força de vontade, =name= fez a própria língua crescer de novo.</string>
+  <string Context="Glotrot Effect Regrow Tongue Player Popup" ID="Your tongue regrows.">Sua língua volta a crescer.</string>
+  <string Context="Glotrot Effect Remove Accomplishment" ID="You were cured of glotrot and your tongue regrew.">Você se curou de língua-podre e sua língua voltou a crescer.</string>
+  <string Context="Glotrot Effect Remove Accomplishment Mural" ID="Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of the rotting tongue!">Bendito foi =day= de =month=, no ano =year=, quando =name= se curou da língua apodrecida!</string>
+  <string Context="Glotrot Effect Remove Player Popup" ID="You are cured of glotrot. Your tongue regrows.">Você se cura de língua-podre. Sua língua volta a crescer.</string>
+  <string Context="Glotrot Effect Tongue Rotted Accomplishment" ID="Your tongue rotted away.">Sua língua apodreceu.</string>
+  <string Context="Glotrot Effect Tongue Rotted Accomplishment Mural" ID="On =day= of =month=, in the year of =year=, =name= took a vow of silence and removed =player.their= own tongue.">Em =day= de =month=, no ano =year=, =name= fez voto de silêncio e arrancou a própria língua.</string>
+  <string Context="Glotrot Effect Tongue Rotted Player Popup" ID="Your tongue has rotted away.">Sua língua apodreceu por completo.</string>
+  <string Context="Glotrot Effect Tongue Rotting Player Popup" ID="Your tongue begins to bleed as the muscle rots away.">Sua língua começa a sangrar enquanto o músculo apodrece.</string>
+  <string Context="GlotrotOnset Effect Cured Player Message" ID="You feel better.">Você se sente melhor.</string>
+  <string Context="GlotrotOnset Effect Description" ID="{{r|sore throat}}">{{r|dor de garganta}}</string>
+  <string Context="GlotrotOnset Effect Display Name" ID="{{r|sore throat}}">{{r|dor de garganta}}</string>
+  <string Context="GlotrotOnset Effect Remission Player Message" ID="You feel a bit better.">Você se sente um pouco melhor.</string>
+  <string Context="GlotrotOnset Effect Worsen Player Message" ID="Your throat feels sore.">Sua garganta está dolorida.</string>
+
+  <!-- Golens, agarradores e grafite -->
+  <string Context="Golem Incantation Unit Body Parts" ID="3 random body parts">3 partes do corpo aleatórias</string>
+  <string Context="Golem Incantation Unit Motivating Aura" ID="+5 quickness, +20% HP, and +3 to all attributes for nearby followers">+5 de Rapidez, +20% de HP e +3 em todos os atributos para seguidores próximos</string>
+  <string Context="Golem Incantation Unit Resist" ID="+75 to all resists">+75 em todas as resistências</string>
+  <string Context="Grabber Default StuckAdjective" ID="grabbed">agarrado</string>
+  <string Context="Grabber Default StuckPreposition" ID="by">por</string>
+  <string Context="GrabberArm Holds You" ID="=subject.Does:grab= =object.the.name= and holds you in place.">=subject.Does:agarra= =object.the.name= e segura você no lugar.</string>
+  <string Context="Graffiti Text" ID="=markovShort:18|obfuscate=">=markovShort:18|obfuscate=</string>
+  <string Context="Graffitied AddGraffiti Infix" ID="Graffiti is scrawled across the surface. It reads: &#10;&#10;&quot;=text|color#foreground=&quot;&#10;" Value="Há grafites rabiscados na superfície. Eles dizem: &#10;&#10;&quot;=text|color#foreground=&quot;&#10;" />
+  <string Context="Graffitied DisplayName AddAdjective" ID="{{graffitied|graffitied}}" OrderAdjust="0">{{graffitied|grafitado}}</string>
+
+  <!-- Arpão, musgo e granadas -->
+  <string Context="GrapplingGun MissilePenetrateEvent MessageFragmentOrExtraSentence TODO" ID=", but =subject.verb:manage= to latch on anyway">, mas =subject.verb:consegue= se agarrar mesmo assim</string>
+  <string Context="GraveMoss Message" ID="=subject.Does:start= to fizz hungrily.">=subject.Does:começa= a efervescer vorazmente.</string>
+  <string Context="GravityGrenade Detonate Message Log" ID="=subject.Does:implode=!">=subject.Does:entra= em colapso!</string>
+  <string Context="GreaseBoots Behavior Description" ID="You may walk freely over webs.">Você pode caminhar livremente sobre teias.</string>
+  <string Context="Greased Effect DisplayName" ID="greased">lubrificado</string>
+
+  <!-- Empunhadura e Rosnado -->
+  <string Context="GripChange ChooseStyle Popup" ID="Choose a style">Escolha um estilo</string>
+  <string Context="GripChange TryChooseGrip PopupOption" ID="=entry.name=">=entry.name=</string>
+  <string Context="Growl Dismiss" ID="You scare =object.the.name= away with your growl. =object.They= will no longer follow you.">Você espanta =object.the.name= com seu rosnado. Não vai mais seguir você.</string>
+  <string Context="Growl Fail MaxCanines" ID="You are already at your maximum number of canine followers.">Você já tem o número máximo de seguidores caninos.</string>
+  <string Context="Growl Fail NoPenetration" ID="=object.Does:are= unconvinced by your growls.">=object.Does:não se convence= com seus rosnados.</string>
+  <string Context="Growl Fail Target Self" ID="You can't growl at =subject.itself=!">Você não pode rosnar para si mesmo!</string>
+  <string Context="Growl Select Target" ID="Who would you like to growl at?">Para quem você quer rosnar?</string>
+  <string Context="Growl Success" ID="=subject.Does:subdue= =object.the.name= into joining =subject.them=.">=subject.Does:subjuga= =object.the.name=, que se junta ao grupo.</string>
+
+  <!-- Objetos pendurados e colheita -->
+  <string Context="Hangable DisplayName Tag" ID="{{y|[hanging]}}" OrderAdjust="0">{{y|[pendurado]}}</string>
+  <string Context="Hangable DisplayName Tag" ID="{{y|[on ground]}}" OrderAdjust="0">{{y|[no chão]}}</string>
+  <string Context="Harvestable DefaultVerb" ID="harvest">colhe</string>
+  <string Context="Harvestable FromRandomTable" ID="=subject.Does#verb= =result.a.name= =subject.from.its.direction:ifAny#direction=.">=subject.Does#verb= =result.a.name= =subject.from.its.direction:ifAny#direction=.</string>
+  <string Context="Harvestable FromRandomTable ShowSource" ID="=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.">=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction=, obtendo =result.a.name=.</string>
+  <string Context="Harvestable Harvest" ID="=subject.Does#verb= =amount.a.or.cardinal.names#result= =subject.from.its.direction:ifAny#direction=.">=subject.Does#verb= =amount.a.or.cardinal.names#result= =subject.from.its.direction:ifAny#direction=.</string>
+  <string Context="Harvestable Player NothingLeft" ID="There is nothing left to harvest.">Não há mais nada para colher.</string>
+  <string Context="Harvestable ShowSource" ID="=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =amount.a.or.cardinal.names#result=.">=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction=, obtendo =amount.a.or.cardinal.names#result=.</string>
+
+  <!-- Cura, calor e percepção -->
+  <string Context="Healing Effect Apply Message" ID="=subject.Does:begin= healing.">=subject.Does:começa= a se curar.</string>
+  <string Context="Healing Effect DisplayName" ID="healing">curando</string>
+  <string Context="Healing Effect Interrupt Player Message" ID="Your healing is interrupted!">Sua cura é interrompida!</string>
+  <string Context="HealMedication Default Message" ID="The tube hisses against your skin, and a warm feeling washes over your body.">O tubo chia contra sua pele, e uma sensação morna percorre seu corpo.</string>
+  <string Context="HeatAbsorption heal message (player only)" ID="You are healed for =amount= by the heat.">Você recupera =amount= de HP com o calor.</string>
+  <string Context="HEGrenade Detonate Message Log" ID="=subject.Does:explode=!">=subject.Does:detona=!</string>
+  <string Context="HeightenedHearing hostile perception verb" ID="hear">ouve</string>
+  <string Context="HeightenedSmell hostile perception verb" ID="smell">fareja</string>
+
+  <!-- Cristal hexagonal, revelação e bits -->
+  <string Context="HexCrystal Message" ID="As the prism shatters, =numClones.ifPlural:reflections:a reflection= of =subject.the.name:baseOnly= =numClones.ifPlural:are:is= caught on the limen of realities and =numClones.ifPlural:appear:appears= out of nowhere.">Quando o prisma se estilhaça, =numClones.ifPlural:reflexos:um reflexo= de =subject.the.name:baseOnly= =numClones.ifPlural:ficam presos:fica preso= no limiar das realidades e =numClones.ifPlural:surgem:surge= do nada.</string>
+  <string Context="HexCrystal Twin Description" ID="It's negative you.">É você, em negativo.</string>
+  <string Context="HexCrystal Twin Prefix Fragment" ID="anti-">anti-</string>
+  <string Context="HiddenRender RevealedSomewhere" ID="=subject.A.name= =subject.verb:are= revealed =subject.to.the.direction=!">=subject.A.name= =subject.verb:se revela= =subject.to.the.direction=!</string>
+  <string Context="HighBitBonus RulesPostfix" ID="=chance=% chance when disassembling an artifact that you receive =amount= extra =amount.pluralize:bit= of the highest tier">=chance=% de chance, ao desmontar um artefato, de receber =amount= =amount.pluralize:bit= extra do nível mais alto</string>
+
+  <!-- História: entidades, casamentos e adoração -->
+  <string Context="HistoricEntity BecomesKnownFor historic item name" ID="=spice:villages.SignatureHistoricObject.!random=">=spice:villages.SignatureHistoricObject.!random=</string>
+  <string Context="HistoricEntity BecomesKnownFor item refname for spice" ID="=item.refname:withDefiniteArticle=">=item.refname:withDefiniteArticle=</string>
+  <string Context="HistoricEntity BecomesKnownFor profaneThing" ID="those who =spice:commonPhrases.profane.!random= the =historicItemName=">aqueles que =spice:commonPhrases.profane.!random= o =historicItemName=</string>
+  <string Context="HistoricEntity Marry cognomen" ID="=spouseName|'s= =spouse=">=spouse= de =spouseName=</string>
+  <string Context="HistoricEntity Marry cognomen" ID="=spouse= to =spouseName=">=spouse= de =spouseName=</string>
+  <string Context="HistoricEntity Marry cognomen" ID="=spouse= of =spouseName=">=spouse= de =spouseName=</string>
+  <string Context="HistoricEntity Marry spouse" ID="=spice:commonPhrases.spouse.!random|title=">=spice:commonPhrases.spouse.!random|title=</string>
+  <string Context="HistoricEntity Marry spouse 70%" ID="=spice:commonPhrases.spouseByGender.entity@gender.!random|title=">=spice:commonPhrases.spouseByGender.entity@gender.!random|title=</string>
+  <string Context="HistoricEntity Name Unknown" ID="&lt;unknown&gt;">&lt;desconhecido&gt;</string>
+  <string Context="HistoricEntity SharedMutation snippet" ID="those afflicted with glotrot">os acometidos de língua-podre</string>
+  <string Context="HistoricEntity SharedMutation snippet" ID="those afflicted with ironshank">os acometidos de perna-de-ferro</string>
+  <string Context="HistoricEntity SharedMutation snippet" ID="automatons">autômatos</string>
+  <string Context="History Worship itemAdjectiveRoots" ID="=faction.the.name=">=faction.the.name=</string>
+  <string Context="History Worship profaneThings" ID="=spice:commonPhrases.profanity.!random= toward =faction.the.name=">=spice:commonPhrases.profanity.!random= contra =faction.the.name=</string>
+  <string Context="History Worship sacredThings" ID="=faction.the.name=">=faction.the.name=</string>
+  <string Context="History Worships Creature Full Name" ID="=subject.refname:Worship:long:withTitles|strip=">=subject.refname:Worship:long:withTitles|strip=</string>
+  <string Context="History Worships itemAdjectiveRoots" ID="=subject.refname:Worship|strip=">=subject.refname:Worship|strip=</string>
+  <string Context="History Worships profaneThing" ID="=spice:commonPhrases.profanity.!random= toward =subject.refname:Worship:long:withTitles|strip=">=spice:commonPhrases.profanity.!random= contra =subject.refname:Worship:long:withTitles|strip=</string>
+  <string Context="History Worships profaneThings" ID="=spice:commonPhrases.profanity.!random= toward =sultanName=">=spice:commonPhrases.profanity.!random= contra =sultanName=</string>
+  <string Context="History Worships sacredThing" ID="=subject.refname:Worship:long:withTitles|strip=">=subject.refname:Worship:long:withTitles|strip=</string>
+
+  <!-- Perícia: Jarretar -->
+  <string Context="Hobble Attacker Success Message" ID="=subject.Does:find:withTitles= a weakness in =object.the.name's:withTitles= defenses.">=subject.Does:encontra:withTitles= uma brecha nas defesas de =object.the.name:withTitles=.</string>
+  <string Context="Hobble Attempt Message" ID="=subject.Does:attempt= to hobble =object.the.name=.">=subject.Does:tenta= jarretar =object.the.name=.</string>
+  <string Context="Hobble Effect Duration" ID="16-20">16-20</string>
+  <string Context="Hobble No Target" ID="There's nothing there to hobble.">Não há nada ali para jarretar.</string>
+  <string Context="Hobble PickDirection Label" ID="Hobble">Jarretar</string>
+  <string Context="Hobble Self Warning" ID="Are you sure you want to hobble =subject.reflexive=?">Tem certeza de que quer jarretar a si mesmo?</string>
+  <string Context="Hobble Stat Change" ID="-50% move speed">-50% de velocidade de movimento</string>
+  <string Context="Hobble Wrong Weapon Fail" ID="You must have a short blade equipped in your primary hand to hobble.">Você precisa ter uma lâmina curta empunhada na mão principal para jarretar.</string>
+  <string Context="Hobbled Effect Apply Message" ID="=subject.Does:are= hobbled!">=subject.Does:tem= os jarretes cortados!</string>
+  <string Context="Hobbled Effect DisplayName" ID="{{C|hobbled}}">{{C|jarretado}}</string>
+  <string Context="Hobbled Effect Particle Text" ID="*hobbled*">*jarretado*</string>
+
+  <!-- Projetor holográfico, locais sagrados e narguilé -->
+  <string Context="HologramProjector Appears" ID="=subject.A.name= =subject.verb:appear= =subject.to.the.direction=.">=subject.A.name= =subject.verb:aparece= =subject.to.the.direction=.</string>
+  <string Context="HologramProjector Disappears" ID="=subject.A.name= =subject.verb:disappear= =subject.to.the.direction=.">=subject.A.name= =subject.verb:desaparece= =subject.to.the.direction=.</string>
+  <string Context="HologramProjector NameForStatus TechScanning" ID="Holography">Holografia</string>
+  <string Context="HolyPlaceSystem - Entered a holy site" ID="You feel a sense of holiness here.">Você sente uma aura de santidade aqui.</string>
+  <string Context="Hookah Fail NoWater" ID="=subject.Does:need= water in =subject.them=.">=subject.Does:precisa= ter água dentro.</string>
+  <string Context="Hookah Puffs" ID="=subject.Does:take= a puff on =object.the.name=.">=subject.Does:dá= uma tragada em =object.the.name=.</string>
+
+  <!-- Perícia: Fisgar e Arrastar -->
+  <string Context="HookAndDrag FireEvent NoAxeEquipped" ID="You must have an axe equipped in your primary hand to use Hook and Drag.">Você precisa ter um machado empunhado na mão principal para usar Fisgar e Arrastar.</string>
+  <string Context="HookAndDrag FireEvent NoValidTarget" ID="There's nothing there you can hook.">Não há nada ali que você possa fisgar.</string>
+  <string Context="HookAndDrag FireEvent SuccessMessage" ID="=subject.Does:hook= =object.the.name= with =subject.its.item#weapon=!">=subject.Does:fisga= =object.the.name= com =weapon.the.name=!</string>
+  <string Context="HookAndDrag Target Label" ID="Hook and Drag">Fisgar e Arrastar</string>
+  <string Context="HookAndDrag Target Stands Its Ground" ID="=subject.Does:stand= =subject.its= ground!">=subject.Does:se mantém= firme!</string>
+  <string Context="Hooked Effect Break Free Message" ID="=subject.Does:break= free from =object.the.name=!">=subject.Does:se liberta= de =object.the.name=!</string>
+  <string Context="Hooked Effect Break Free Message No Weapon" ID="=subject.Does:break= free from the hook maneuver!">=subject.Does:se liberta= da manobra de fisgada!</string>
+  <string Context="Hooked Effect Break Free Particle Text" ID="*broke free*">*libertou-se*</string>
+  <string Context="Hooked Effect DisplayName" ID="hooked">fisgado</string>
+  <string Context="Hooked Effect Move Failure Message" ID="You are hooked!">Você está fisgado!</string>
+  <string Context="HookOnMissileHit DraggedToward" ID="=subject.Does:are= dragged toward =object.the.name=.">=subject.Does:sofre= um puxão em direção a =object.the.name=.</string>
+  <string Context="HooksForFeet BlueprintName description variable" ID="=blueprint.name=">=blueprint.name=</string>
+
+  <!-- Percepção e hidratação -->
+  <string Context="hostile perception verb" ID="perceive">percebe</string>
+  <string Context="hostile perception verb" ID="detect">detecta</string>
+  <string Context="HydrationStage Amphibious Desiccated" ID="Desiccated">Dessecado</string>
+  <string Context="HydrationStage Amphibious Dry" ID="Dry">Seco</string>
+  <string Context="HydrationStage Amphibious Moist" ID="Moist">Úmido</string>
+  <string Context="HydrationStage Amphibious Soaked" ID="Soaked">Encharcado</string>
+  <string Context="HydrationStage Amphibious Wet" ID="Wet">Molhado</string>
+
+  <!-- Hydropon e orientação de flechas -->
+  <string Context="Hydropon Discovery Text" ID="You discovered the Hydropon.">Você descobriu o Hydropon.</string>
+  <string Context="Hydropon Terrain Short Description" ID="It's the hydropon.">É o Hydropon.</string>
+  <string Context="HydroponSurface Discovery Mural Text" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the Hydropon.">=spice:commonPhrases.intrepid.!random|capitalize= =name= descobriu o Hydropon.</string>
+  <string Context="HydroponTerrain DisplayName" ID="Hydropon">Hydropon</string>
+  <string Context="IArrowGuidanceModification Status Off" ID="Arrow guidance is off.">A orientação das flechas está desligada.</string>
+  <string Context="IArrowGuidanceModification Status On" ID="Arrow guidance is on.">A orientação das flechas está ligada.</string>
+
+  <!-- Efeitos: gélido, doente, imobilizado -->
+  <string Context="IceBreather =breathName=" ID="ice">gelo</string>
+  <string Context="Icy DisplayName Adjective" ID="{{icy|icy}}" OrderAdjust="0">{{icy|gélido}}</string>
+  <string Context="Ill Effect Apply Default Player Message" ID="The poison begins to abate, but you still feel nauseous.">O veneno começa a ceder, mas você ainda sente náuseas.</string>
+  <string Context="Ill Effect Description" ID="{{g|ill}}">{{g|doente}}</string>
+  <string Context="Ill Effect DisplayName" ID="{{g|illness}}">{{g|doença}}</string>
+  <string Context="Ill Effect Recuperating Message" ID="=subject.Does:are= no longer ill.">=subject.Does:não está= mais doente.</string>
+  <string Context="Ill Effect Remove Player Message" ID="You no longer feel ill.">Você não se sente mais doente.</string>
+  <string Context="Immobilized Effect Apply Message" ID="=subject.Does:are= immobilized!">=subject.Does:perde= a capacidade de se mover!</string>
+  <string Context="Immobilized Effect Apply Particle Text" ID="*immobilized*">*imobilizado*</string>
+  <string Context="Immobilized Effect Move Failure Message" ID="You are immobilized!">Você está imobilizado!</string>
+  <string Context="Immobilized Effect Remove Message" ID="=subject.Does:are= no longer immobilized.">=subject.Does:volta= a se mover.</string>
+  <string Context="Immobilized Effect Status" ID="immobilized" OrderAdjust="70">imobilizado</string>
+
+  <!-- Desejos (depuração) -->
+  <string Context="IModification Wish Blueprint Unfound" ID="No blueprint by the name '=objectName=' could be found.">Nenhum blueprint com o nome '=objectName=' foi encontrado.</string>
+  <string Context="IModification Wish Modification Unfound" ID="No modification by the name '=modName=' could be found.">Nenhuma modificação com o nome '=modName=' foi encontrada.</string>
+  <string Context="IModification Wish No Modification" ID="No modification specified.">Nenhuma modificação especificada.</string>
+
+  <!-- Infiltração, interdição e interiores -->
+  <string Context="Incommunicado Effect DisplayName" ID="incommunicado">incomunicável</string>
+  <string Context="Infiltrate Activated Ablity Name" ID="Infiltrate">Infiltrar</string>
+  <string Context="Infiltrate notify player enemy teleported them" ID="You are teleported by =object.the.name=.">Você é teletransportado por =object.the.name=.</string>
+  <string Context="Infiltrate targeting" ID="=subject.Does:focus= =subject.its= sensor somewhere else.">=subject.Does:foca= seu sensor em outro lugar.</string>
+  <string Context="InitializeLocation History Decorate Generated Name" ID="=spice:history.regions.names.!random=">=spice:history.regions.names.!random=</string>
+  <string Context="Insulating RulesPostfix" ID="Severity of cooling effects reduced by =amount=%. Cold damage reduced by =amount=%.">Severidade dos efeitos de resfriamento reduzida em =amount=%. Dano de frio reduzido em =amount=%.</string>
+  <string Context="Interdicted Effect DisplayName" ID="{{C|interdicted}}">{{C|interditado}}</string>
+  <string Context="Interdiction Begin Message" ID="=subject.Does:lock= onto =object.the.name=.">=subject.Does:trava= a mira em =object.the.name=.</string>
+  <string Context="Interior Message Hostile" ID="=subject.Does:refuse= =object.the.name= entry.">=subject.Does:recusa= a entrada de =object.the.name=.</string>
+  <string Context="Interior Message Invalid" ID="=subject.Does:are= unable to enter =object.the.name=.">=subject.Does:não consegue= entrar em =object.the.name=.</string>
+  <string Context="Interior Message Out Of Phase" ID="=subject.Does:are= out of phase with =object.the.name=.">=subject.Does:está= fora de fase com =object.the.name=.</string>
+  <string Context="Interior Message Too Large" ID="=subject.Does:are= too large to enter =object.the.name=.">=subject.Does:é= grande demais para entrar em =object.the.name=.</string>
+  <string Context="Interior Message Unreachable" ID="=subject.The.name= cannot reach =object.the.name=.">=subject.The.name= não consegue alcançar =object.the.name=.</string>
+  <string Context="Interior Take Damage" ID="=subject.Does:take= =amount= damage!">=subject.Does:sofre= =amount= de dano!</string>
+  <string Context="InteriorPortal Can't Exit" ID="You can't exit here.">Você não pode sair por aqui.</string>
+
+  <!-- Intimidação e Fragrância Inebriante -->
+  <string Context="Intimidate" ID="=subject.The.name= =verb:assume= an intimidating posture.">=subject.The.name= =verb:adota= uma postura intimidadora.</string>
+  <string Context="Intimidate Ape" ID="=subject.The.name= =verb:beat= =subject.their= chest!">=subject.The.name= =verb:bate= no peito!</string>
+  <string Context="Intimidate Resist" ID="=subject.Does:resist= becoming afraid.">=subject.Does:resiste= ao medo.</string>
+  <string Context="Intimidate Stat Change Reason Property Name" ID="your =propertydescriptions[Horrifying].name=">seu traço =propertydescriptions[Horrifying].name=</string>
+  <string Context="Intoxicated Effect Apply" ID="=subject.Does:become= intoxicated by =object.the.name's= scent.">=subject.Does:se inebria= com o aroma de =object.the.name=.</string>
+  <string Context="Intoxicated Effect DisplayName" ID="{{M|intoxicated}}">{{M|inebriado}}</string>
+  <string Context="Intoxicated Effect GetDescription" ID="{{M|intoxicated}}">{{M|inebriado}}</string>
+  <string Context="Intoxicated Effect GetDetails" ID="Intoxicated by fragrance.&#10;Cannot be traded with." Value="Inebriado pela fragrância.&#10;Não aceita negociações." />
+  <string Context="Intoxicated Effect Remove" ID="=subject.Does:shake= off =object.the.name's= scent.">=subject.Does:se livra= do aroma de =object.the.name=.</string>
+  <string Context="IntoxicatingFragrance Begin" ID="=subject.Does:begin= radiating a pungent perfume!">=subject.Does:começa= a exalar um perfume pungente!</string>
+
+  <!-- Inventário -->
+  <string Context="Inventory AutoAct" ID="=object.T= can't be picked up.">=object.T= não pode ser apanhado.</string>
+  <string Context="Inventory Cannot Equip On Part" ID="You cannot equip =object.the.name= on your =part.ordinalName=.">Você não pode equipar =object.the.name= nesta parte do corpo (=part.ordinalName=).</string>
+  <string Context="Inventory CommandEquipObject Error" ID="Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)">Erro ao largar objeto, removendo para a zona de cemitério! (Inventory.cs:CommandEquipObject)</string>
+  <string Context="Inventory CommandEquipObject Error" ID="=subject.T=] Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)">=subject.T=] Erro ao largar objeto, removendo para a zona de cemitério! (Inventory.cs:CommandEquipObject)</string>
+  <string Context="Inventory Container Not Owned Confirm Popup" ID="That is not owned by you. Are you sure you want to take it?">Isso não pertence a você. Tem certeza de que quer pegar?</string>
+  <string Context="Inventory drop" ID="=subject.Does:drop= =object.the.name=.">=subject.Does:larga= =object.the.name=.</string>
+  <string Context="Inventory Drop Count" ID="How many do you want to drop?">Quantos você quer largar?</string>
+  <string Context="Inventory Equip" ID="=subject.Does:equip= =object.indefiniteForOthers#subject=.">=subject.Does:equipa= =object.indefiniteForOthers#subject=.</string>
+  <string Context="Inventory Equip Fail" ID="You cannot equip =object.the.name=.">Você não pode equipar =object.the.name=.</string>
+  <string Context="Inventory Equip Fail Because Slot Count" ID="You don't have enough =bodyPartType.name= slots to equip =object.the.name=.">Você não tem espaços suficientes de =bodyPartType.name= para equipar =object.the.name=.</string>
+  <string Context="Inventory Equip Fail Stuck" ID="You cannot equip items while stuck!">Você não pode equipar itens enquanto está preso!</string>
+  <string Context="Inventory Not Owned Confirm Popup" ID="That is not owned by you. Are you sure you want to take it?">Isso não pertence a você. Tem certeza de que quer pegar?</string>
+  <string Context="Inventory Nothing To Interact" ID="There's nothing you can interact with.">Não há nada com que você possa interagir.</string>
+  <string Context="Inventory Nothing To Take" ID="There's nothing to take.">Não há nada para pegar.</string>
+  <string Context="Inventory Remove Fail Frozen" ID="You are frozen solid!">Você está completamente congelado!</string>
+  <string Context="Inventory Remove Fail Stuck" ID="You cannot remove items while stuck!">Você não pode remover itens enquanto está preso!</string>
+  <string Context="Inventory take" ID="=subject.Does:take= =object.the.name=.">=subject.Does:pega= =object.the.name=.</string>
+  <string Context="Inventory take from container" ID="=subject.Does:take= =object.the.name= from =container.the.name= =subject.to.its.direction#container=.">=subject.Does:pega= =object.the.name= de =container.the.name= =subject.to.its.direction#container=.</string>
+  <string Context="Inventory take from direction" ID="=subject.Does:take= =object.the.name= =subject.from.its.direction#direction=.">=subject.Does:pega= =object.the.name= =subject.from.its.direction#direction=.</string>
+  <string Context="inventory unequip" ID="=subject.Does:unequip= =subject.its.item#object=.">=subject.Does:desequipa= =object.the.name=.</string>
+  <string Context="Inventory Unowned Container Confirm" ID="You don't own =container.the.name:withIndicativeProximal=. Are you sure you want to take =object.the.name=?">Você não é dono de =container.the.name:withIndicativeProximal=. Tem certeza de que quer pegar =object.the.name=?</string>
+
+  <!-- Janela de inventário e habilidades de inventário -->
+  <string Context="Inventory Window - Left side item name" ID="=item.long=">=item.long=</string>
+  <string Context="Inventory Window - Right side item info" ID="[=item.weight= lbs.]">[=item.weight= lbs.]</string>
+  <string Context="InventoryAbilitySystem =originalname= snapshot" ID="=subject.name:single=">=subject.name:single=</string>
+  <string Context="InventoryAbilitySystem ability description" ID="Directly access inventory item">Acessar diretamente um item do inventário</string>
+  <string Context="InventoryAbilitySystem Access your item" ID="Access your =subject.name:single=">Acessar =subject.name:single=</string>
+  <string Context="InventoryAbilitySystem can't find ability for item" ID="{{R|[Inventory Abilities] - Can't find ability for item!}}">{{R|[Habilidades de Inventário] - Não foi possível encontrar a habilidade do item!}}</string>
+  <string Context="InventoryAbilitySystem Delete custom ability" ID="Delete custom ability">Excluir habilidade personalizada</string>
+  <string Context="InventoryAbilitySystem Name your custom ability" ID="Name your custom ability">Dê um nome à sua habilidade personalizada</string>
+  <string Context="InventoryAbilitySystem Removed custom inventory ability" ID="Removed custom inventory ability: =abilityname=">Habilidade de inventário personalizada removida: =abilityname=</string>
+  <string Context="InventoryAbilitySystem Rename custom ability" ID="Rename custom ability">Renomear habilidade personalizada</string>
+  <string Context="InventoryAndEquipmentScreen weighttext summary" ID="{{C|=carried={{K|/=max=}} lbs. }}">{{C|=carried={{K|/=max=}} lbs. }}</string>
+  <string Context="InventoryLine category expander" ID="=expand.expanded=">=expand.expanded=</string>
+  <string Context="InventoryLine category title items and weight" ID="|=amount= items|=weight= lbs.|">|=amount= itens|=weight= lbs.|</string>
+  <string Context="InventoryLine category title weight" ID="|=weight= lbs.|">|=weight= lbs.|</string>
+
+  <!-- Invulnerável, placas e retornador programável -->
+  <string Context="Invulnerable Effect DisplayName" ID="{{O|invulnerable}}">{{O|invulnerável}}</string>
+  <string Context="IPlaquePart Inscription" ID="=baseInscription|varyPlaque#wordWrap#cornerColor#edgeColor#darkColor=">=baseInscription|varyPlaque#wordWrap#cornerColor#edgeColor#darkColor=</string>
+  <string Context="IProgrammableRecoiler Fail MerelyClicks" ID="=subject.Doesly:merely:click=.">=subject.Doesly:apenas:clica=.</string>
+  <string Context="IProgrammableRecoiler Imprint Success" ID="=subject.Does:vibrate= as the current location is imprinted in =subject.its= geospatial core.">=subject.Does:vibra= enquanto o local atual é gravado em seu núcleo geoespacial.</string>
+  <string Context="IProgrammableRecoiler ImprintFail InsufficientCharge" ID="=subject.Does:do= not have enough charge to be imprinted with the current location.">=subject.Does:não tem= carga suficiente para gravar o local atual.</string>
+
+  <!-- Calo irisdual e Mente de Ferro -->
+  <string Context="IrisdualCallow Effect Apply Message" ID="=subject.The.name's:withTitles= rind softens while =subject.they= =subject.verb:recrystallize:afterpronoun=!">A casca de =subject.the.name:withTitles= amolece enquanto =subject.verb:se recristaliza:afterpronoun=!</string>
+  <string Context="IrisdualCallow Effect DisplayName" ID="{{r|callow}}">{{r|imaturo}}</string>
+  <string Context="IrisdualCallow Effect Remove Message" ID="=subject.The.name's:withTitles= rind recrystallizes and hardens once more.">A casca de =subject.the.name:withTitles= se recristaliza e endurece mais uma vez.</string>
+  <string Context="IronMind message log" ID="You muster your will and shake off your confusion.">Você reúne sua força de vontade e se livra da confusão.</string>
+  <string Context="IronMind message log (partial confusion shake)" ID="You muster your will and shake off some of your confusion.">Você reúne sua força de vontade e se livra de parte da confusão.</string>
+  <string Context="IronMind particle text" ID="*shook off confusion*">*livrou-se da confusão*</string>
+
+  <!-- Doença: perna-de-ferro -->
+  <string Context="Ironshank Effect Apply Accomplishment" ID="You contracted ironshank.">Você contraiu perna-de-ferro.</string>
+  <string Context="Ironshank Effect Apply Accomplishment Mural" ID="Woe to the scoundrels and dastards who conspired to have =name= contract Stiff Leg!">Ai dos canalhas e covardes que conspiraram para que =name= contraísse a Perna Rígida!</string>
+  <string Context="Ironshank Effect Apply Player Popup" ID="You have contracted Ironshank! You feel the cartilage stretch as your leg bones grind together at the joints.">Você contraiu perna-de-ferro! Você sente a cartilagem se esticar enquanto os ossos das suas pernas rangem uns contra os outros nas articulações.</string>
+  <string Context="Ironshank Effect Description" ID="{{ironshank|ironshank}}">{{ironshank|perna-de-ferro}}</string>
+  <string Context="Ironshank Effect Display Name" ID="ironshank">perna-de-ferro</string>
+  <string Context="Ironshank Effect Max Penalty Player Popup" ID="Your legs bones are nearly fused at the joints.">Os ossos das suas pernas estão quase fundidos nas articulações.</string>
+  <string Context="Ironshank Effect Remission Player Popup" ID="The pain in your joints subsides.">A dor nas suas articulações diminui.</string>
+  <string Context="Ironshank Effect Remove Accomplishment" ID="You were cured of ironshank and your leg bones softened.">Você se curou de perna-de-ferro e os ossos das suas pernas amoleceram.</string>
+  <string Context="Ironshank Effect Remove Accomplishment Mural" ID="Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of ironing leg!">Bendito foi =day= de =month=, no ano =year=, quando =name= se curou da perna enferrujada!</string>
+  <string Context="Ironshank Effect Remove Player Popup" ID="You are cured of ironshank.">Você se cura de perna-de-ferro.</string>
+  <string Context="Ironshank Effect Worsen Player Message" ID="You feel the cartilage stretch as your leg bones grind together at the joints.">Você sente a cartilagem se esticar enquanto os ossos das suas pernas rangem uns contra os outros nas articulações.</string>
+  <string Context="IronshankOnset Effect Description" ID="stiff legs">pernas rígidas</string>
+  <string Context="IronshankOnset Effect Display Name" ID="stiff legs">pernas rígidas</string>
+  <string Context="IronshankOnset Effect Recover Player Message" ID="You feel better.">Você se sente melhor.</string>
+  <string Context="IronshankOnset Effect Remission Player Message" ID="You feel a bit better.">Você se sente um pouco melhor.</string>
+  <string Context="IronshankOnset Effect Worsen Player Message" ID="Your legs ache at the joints.">As articulações das suas pernas doem.</string>
+
+  <!-- Genoma Irritável e teletransportadores -->
+  <string Context="IrritableGenome acts up" ID="=subject.The.name's= irritable genome acts up. =spentPointsReport.join: =">O genoma irritável de =subject.the.name= se manifesta. =spentPointsReport.join: =</string>
+  <string Context="ITeleporter Fail Booting" ID="=subject.Does:are= still starting up.">=subject.Does:ainda está= inicializando.</string>
+  <string Context="ITeleporter Fail Booting" ID="=subject.Does:hum= for a moment, then powers down. =subject.It.does:don't= have enough charge to function.">=subject.Does:zumbe= por um momento e então se desliga. Não tem carga suficiente para funcionar.</string>
+  <string Context="ITeleporter Fail Booting" ID="=subject.Does:don't= have enough charge to function.">=subject.Does:não tem= carga suficiente para funcionar.</string>
+  <string Context="ITeleporter Fail Broken" ID="=subject.Itis= broken...">=subject.Does:está= com defeito...</string>
+  <string Context="ITeleporter Fail Hostiles" ID="You can't use =object.the.name= with hostiles nearby!">Você não pode usar =object.the.name= com inimigos por perto!</string>
+  <string Context="ITeleporter Fail NoMeaningPresentContext" ID="=subject.Does:are= encoded with an imprint that has no meaning in your present context.">=subject.Does:traz= uma gravação que não tem significado no seu contexto atual.</string>
+  <string Context="ITeleporter Fail NothingHappens" ID="Nothing happens.">Nada acontece.</string>
+  <string Context="ITeleporter Fail Other" ID="You cannot do that here.">Você não pode fazer isso aqui.</string>
+  <string Context="ITeleporter Fail PLANE ImprintOfRemotePocketDimension" ID="=subject.Does:are= encoded with the imprint of a remote pocket dimension, =plane=, that is inaccessible from your present vibrational plane.">=subject.Does:traz= a gravação de uma dimensão de bolso remota, =plane=, inacessível a partir do seu plano vibracional atual.</string>
+  <string Context="ITeleporter Fail PLANE RemotePocketDimension" ID="You are stuck in a remote pocket dimension and cannot recoil out.">Você está preso em uma dimensão de bolso remota e não pode retornar dela.</string>
+  <string Context="ITeleporter Fail Rusted" ID="=subject.The.name's:withTitles= activation button is rusted in place.">O botão de ativação de =subject.the.name:withTitles= está enferrujado e travado.</string>
+  <string Context="ITeleporter Fail THIN NoBodilyTether" ID="You have no bodily tether to recoil.">Você não tem nenhuma amarra corpórea à qual retornar.</string>
+  <string Context="ITeleporter Fail THIN NoMeaningPresentContext" ID="=subject.Does:are= encoded with an imprint of the Thin World that has no meaning in your present context.">=subject.Does:traz= uma gravação do Mundo Tênue que não tem significado no seu contexto atual.</string>
+  <string Context="ITeleporter Fail THIN NoMeaningThick" ID="=subject.Does:are= encoded with an imprint of the Thin World that has no meaning in the Thick World.">=subject.Does:traz= uma gravação do Mundo Tênue que não tem significado no Mundo Denso.</string>
+  <string Context="ITeleporter FailureDescription FAIL_PLANE" ID="QuantumPhaseMismatch">IncompatibilidadeDeFaseQuântica</string>
+  <string Context="ITeleporter FailureDescription FAIL_PROTOCOL" ID="ProtocolMismatch">IncompatibilidadeDeProtocolo</string>
+  <string Context="ITeleporter FailureDescription FAIL_WORLD" ID="RelativityCompensationFailure">FalhaDeCompensaçãoRelativística</string>
+  <string Context="ITeleporter Onboard Fail Hostiles" ID="You can't recoil with hostiles nearby!">Você não pode retornar com inimigos por perto!</string>
+  <string Context="ITeleporter Player Success" ID="You activate the recoiler.">Você ativa o retornador.</string>
+
+  <!-- Joppa: zelotes e construção do mundo -->
+  <string Context="JollyWalkers New Friend" ID="The jolly befriend =object.a.name=!">Os joviais fazem amizade com =object.a.name=!</string>
+  <string Context="Joppa Zealot Yell" ID="=subject.Does:yell=, {{W|'=message='}}">=subject.Does:grita=, {{W|'=message='}}</string>
+  <string Context="Joppa Zealot Yells" ID="Who ventures into the Great Salt Desert, and nearer the Six Day Stilt?">Quem se aventura pelo Grande Deserto de Sal, e cada vez mais perto do Six Day Stilt?</string>
+  <string Context="Joppa Zealot Yells" ID="Hmm, what of your artifacts? Make an offering of them to Shekhinah at the Sacred Well.">Hmm, e quanto aos seus artefatos? Faça uma oferenda deles a Shekhinah no Sacred Well.</string>
+  <string Context="Joppa Zealot Yells" ID="The beauty! My stomach is in stirs.">Que beleza! Meu estômago se revira.</string>
+  <string Context="Joppa Zealot Yells" ID="Is it a dybbuk that possesses the robot? It should be sacred and still.">Será um dybbuk que possui o robô? Ele deveria ser sagrado e imóvel.</string>
+  <string Context="JoppaWorldBuilder Farms" ID="Settling farms...">Assentando fazendas...</string>
+  <string Context="JoppaWorldBuilder Orchards" ID="Planting orchards...">Plantando pomares...</string>
+  <string Context="JoppaWorldBuilder Weep Secret" ID="=subject.a.name:long=">=subject.a.name:long=</string>
+  <string Context="JoppaWorldBuilder ZoneName - Village Outskirts" ID="outskirts">arredores</string>
+  <string Context="JoppaWorldBuilder ZoneName - Village Outskirts Sky" ID="sky">céu</string>
+  <string Context="JoppaWorldBuilder ZoneName - Village Sky" ID="sky">céu</string>
+  <string Context="JoppaWorldBuilder ZoneName - Village underground" ID="undervillage">vila subterrânea</string>
+  <string Context="JoppaWorldBuilder ZoneName Article - Village Outskirts Sky" ID="the">o</string>
+  <string Context="JoppaWorldBuilder ZoneName Article - Village Sky" ID="the">o</string>
+  <string Context="JoppaWorldBuilder ZoneName Article - Village underground" ID="the">a</string>
+  <string Context="JoppaWorldBuilder ZoneName Indefinite Article - Bey Lah outskirts" ID="some">uns</string>
+  <string Context="JoppaWorldBuilder ZoneName IndefiniteArticle - Village Outskirts" ID="some">uns</string>
+  <string Context="JoppaWorldBulder Encounter Build Clams" ID="Shucking clams...">Abrindo mariscos...</string>
+  <string Context="JoppaWorldBulder Encounter Build Gossip" ID="Spreading gossip...">Espalhando fofocas...</string>
+  <string Context="JoppaWorldBulder Encounter Build Lairs" ID="Mythologizing creatures...">Mitologizando criaturas...</string>
+  <string Context="JoppaWorldBulder Encounter Build Villages" ID="Founding villages...">Fundando vilarejos...</string>
+
+  <!-- Perícias: Finta e Saltar -->
+  <string Context="Juke Can't Juke Into" ID="You cannot juke into =object.the.name=.">Você não pode fintar em direção a =object.the.name=.</string>
+  <string Context="Juke Can't Juke It Out" ID="You cannot juke =object.the.name= out of your way.">Você não pode tirar =object.the.name= do seu caminho com uma finta.</string>
+  <string Context="Juke Can't Juke It Out Both" ID="You cannot juke both =object.the.name= and =otherObject.the.name= out of your way.">Você não pode tirar =object.the.name= e =otherObject.the.name= do seu caminho com uma finta.</string>
+  <string Context="Juke Movement Name" ID="Juke">Finta</string>
+  <string Context="Juke Pick Label" ID="Juke where?">Fintar para onde?</string>
+  <string Context="Juke Success" ID="=subject.Does:juke= =dir.to.the.direction=, moving =object.the.name= out of =subject.their= way.">=subject.Does:finta= =dir.to.the.direction=, tirando =object.the.name= do caminho.</string>
+  <string Context="Juke Success Without Object" ID="=subject.Does:juke= =dir.to.the.direction=.">=subject.Does:finta= =dir.to.the.direction=.</string>
+  <string Context="Jump - Default =verb=" ID="jump">salta</string>
+  <string Context="Jump can't jump while flying" ID="You cannot =verb= while flying.">Você não =verb= enquanto voa.</string>
+  <string Context="Jump can't jump without feet" ID="You cannot =verb= without feet.">Você não =verb= sem pés.</string>
+  <string Context="Jump cant jump over thing" ID="You can't =verb= over =object.the.name:single=.">Você não =verb= por cima de =object.the.name:single=.</string>
+  <string Context="Jump Fail above maximum range" ID="You may not =verb= more than =range.cardinal.things:square=!">Você não =verb= mais de =range.cardinal.things:quadrado=!</string>
+  <string Context="Jump Fail below minimum range" ID="You must =verb= at least =range.cardinal.things:square=!">Você só =verb= a partir de =range.cardinal.things:quadrado=!</string>
+  <string Context="Jump MovementCapabilities Description" ID="Jump to Square">Saltar para Quadrado</string>
+  <string Context="Jump only into empty spaces" ID="You can only =verb= into empty spaces.">Você só =verb= para espaços vazios.</string>
+  <string Context="Jump over something" ID="=subject.Does#verb= over =object.the.name=.">=subject.Does#verb= por cima de =object.the.name=.</string>
+  <string Context="Jump subject does jump" ID="=subject.Does#verb=.">=subject.Does#verb=.</string>
+
+  <!-- Teclas de atalho -->
+  <string Context="keybind" ID="{{W|Alt}}">{{W|Alt}}</string>
+  <string Context="Keybind Screen Box - waiting press - console" ID="{{R|...}}">{{R|...}}</string>
+  <string Context="KeybindRow Bind" ID="{{w|=bind=}}">{{w|=bind=}}</string>
+  <string Context="KeybindRow Category Collapser" ID="{{C|=expand.expanded=}}">{{C|=expand.expanded=}}</string>
+  <string Context="KeybindRow Category Description Text" ID="{{C|=description|upper=}}">{{C|=description|upper=}}</string>
+  <string Context="KeybindRow Key Description Text" ID="{{C|=description=}}">{{C|=description=}}</string>
+
+  <!-- Coice de Recuo, Atear Fogo e diversos -->
+  <string Context="Kickback Hold Ground" ID="=subject.Does:kick= at =object.the.name=, but =object.it.does:hold= =object.their= ground.">=subject.Does:chuta= =object.the.name=, mas =object.verb:se mantém= firme.</string>
+  <string Context="Kickback Pass Through" ID="=subject.Does:kick= at =object.the.name=, but the kick passes through =object.them=.">=subject.Does:chuta= =object.the.name=, mas o chute atravessa sem efeito.</string>
+  <string Context="Kickback Success" ID="=subject.Does:kick= =object.the.name= backwards.">=subject.Does:chuta= =object.the.name= para trás.</string>
+  <string Context="Kindle On MessageLog" ID="=subject.A.name= appears =subject.to.the.direction=.">=subject.A.name= aparece =subject.to.the.direction=.</string>
+  <string Context="KindrishProperties AnnounceAward" ID="You receive =object.a.name=.">Você recebe =object.a.name=.</string>
+  <string Context="Kith and Kin, Imporant NPC died popup" ID="The death of =subject.the.name= means that the investigation can go no further.">A morte de =subject.the.name= significa que a investigação não pode avançar mais.</string>
+  <string Context="KlanxGoals PaxKlanqMadness ParticleText" ID="KLANQ!">KLANQ!</string>
+  <string Context="KlanxGoals PaxKlanqMadness TakeAction" ID="=subject.Does:toss= =object.a.name= aside.">=subject.Does:joga= =object.a.name= para o lado.</string>
+  <string Context="KlanxGoals PaxKlanqMadness TakeAction Style2 shout" ID="=subject.Does:shout|strip= {{O|KLANQ}}!">=subject.Does:grita|strip= {{O|KLANQ}}!</string>
+
+  <!-- Itens que se agarram -->
+  <string Context="lair noun" ID="lair">covil</string>
+  <string Context="LatchesOn Movement Failure" ID="=subject.Does:stand= =subject.its= ground!">=subject.Does:se mantém= firme!</string>
+  <string Context="LatchesOn SomeoneReleasesItWhenLatchedOnToYou ItHasProperName" ID="Since =subject.does:are= still latched onto you, =object.the.name= releasing =subject.them= leaves =subject.them= in your possession!">Como =subject.does:ainda se agarra= a você, continua em sua posse mesmo que =object.the.name= o solte!</string>
+  <string Context="LatchesOn SomeoneReleasesItWhenLatchedOnToYou NotProperName" ID="Since =subject.does:are= still latched onto you, =object.their= releasing =subject.them= leaves =subject.them= in your possession!">Como =subject.does:ainda se agarra= a você, continua em sua posse mesmo depois de solto!</string>
+  <string Context="LatchesOn Unequipped ThirdParty" ID="Since =subject.does:are= still latched onto =object.the.name=, =actor.the.name= releasing =subject.them= leaves =subject.them= in =object.the.name's:withTitles= possession!">Como =subject.does:ainda se agarra= a =object.the.name=, continua em posse de =object.the.name:withTitles= mesmo que =actor.the.name= o solte!</string>
+  <string Context="LatchesOn WeaponHit Grab" ID="=subject.Does:latch= onto =object.the.name=!">=subject.Does:se agarra= a =object.the.name=!</string>
+  <string Context="LatchesOn YouReleasedLatchedThing" ID="Since =subject.does:are= still latched onto =object.the.name=, releasing =subject.them= leaves =subject.them= in =object.their= possession!">Como =subject.does:ainda se agarra= a =object.the.name=, continua em posse de =object.the.name= mesmo depois de solto!</string>
+
+  <!-- Vazamentos e subida de nível -->
+  <string Context="LeaksFluid TellLeakAmount" ID="=subject.Does#verb= =liquid.drams.of.liquid#volume=.">=subject.Does#verb= =liquid.drams.of.liquid#volume=.</string>
+  <string Context="LeakWhenBroken AnnounceLeakAmount" ID="=subject.Does:leak= =volume.drams.of.liquid:noRules=.">=subject.Does:vaza= =volume.drams.of.liquid:noRules=.</string>
+  <string Context="LevelABGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} to each attribute">=subject.The.name= =subject.ternaryVerb#positive:ganha:perde:afterpronoun= {{rules|=value=}} em cada atributo</string>
+  <string Context="LevelAttributeGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =attribute=">=subject.The.name= =subject.ternaryVerb#positive:ganha:perde:afterpronoun= {{rules|=value=}} de =attribute=</string>
+  <string Context="LevelAttributesGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} to each attribute">=subject.The.name= =subject.ternaryVerb#positive:ganha:perde:afterpronoun= {{rules|=value=}} em cada atributo</string>
+  <string Context="LevelGain" ID="=subject.Does:gain= a level!">=subject.Does:sobe= de nível!</string>
+  <string Context="LevelGainDetailed" ID="=subject.Does:have= gained a level! =subject.They= =subject.is= now level {{C|=level=}}!">=subject.Does:subiu= de nível! Agora =subject.verb:está= no nível {{C|=level=}}!</string>
+  <string Context="LevelMutationGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:rank= of =mutation=">=subject.The.name= =subject.ternaryVerb#positive:ganha:perde:afterpronoun= {{rules|=value=}} =value.pluralize:nível= de =mutation=</string>
+  <string Context="LevelStatGain" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =stat=">=subject.The.name= =subject.ternaryVerb#positive:ganha:perde:afterpronoun= {{rules|=value=}} de =stat=</string>
+
+  <!-- Deslocamento Ley, Sifonar Vitalidade e Manipulação de Luz -->
+  <string Context="LeyShifting Fail Popup" ID="You cannot do that here.">Você não pode fazer isso aqui.</string>
+  <string Context="LeyShifting Success" ID="=subject.Does:shift= spacetime in the local region.">=subject.Does:desloca= o espaço-tempo na região local.</string>
+  <string Context="LifeDrain Fail Invalid Target or Self" ID="You cannot syphon vim from =object.the.name=.">Você não pode sifonar a vitalidade de =object.the.name=.</string>
+  <string Context="LifeDrain Fail No Target" ID="No one is there for you to syphon vim from.">Não há ninguém ali de quem você possa sifonar vitalidade.</string>
+  <string Context="LightManip Lase Fail blackout" ID="The darkness absorbs the laser beam.">A escuridão absorve o feixe de laser.</string>
+  <string Context="LightManip Lase Fail refracted" ID="=subject.Does#verb= the laser beam!">=subject.Does#verb= o feixe de laser!</string>
+  <string Context="LightManip Lase Fail too weak" ID="Your capacity is too weak.">Sua capacidade é fraca demais.</string>
+
+  <!-- Volumes de líquido -->
+  <string Context="line expander (collapsed)" ID="[+]">[+]</string>
+  <string Context="line expander (expanded)" ID="[-]">[-]</string>
+  <string Context="Lionheart particle text" ID="*shook off fear*">*livrou-se do medo*</string>
+  <string Context="Liquid Covered - stains name" ID="liquids">líquidos</string>
+  <string Context="Liquid Glitching - Glitch Skills" ID="=subject.The.name's= mind starts to fluctuate in and out of coherence.">A mente de =subject.the.name= começa a oscilar entre a coerência e a incoerência.</string>
+  <string Context="Liquid Stained - stain type for cleaning message" ID="stains">manchas</string>
+  <string Context="Liquid Volume - ask empty target container" ID="Do you want to empty =object.the.name= first?">Você quer esvaziar =object.the.name= primeiro?</string>
+  <string Context="Liquid Volume - Auto collecting description tag" ID="{{y|[{{c|auto-collecting =volume.liquid.name=}}]}}" OrderAdjust="20">{{y|[{{c|coletando =volume.liquid.name= automaticamente}}]}}</string>
+  <string Context="Liquid Volume - Auto collecting description tag (liquid matches)" ID="{{y|[{{c|auto-collecting}}]}}" OrderAdjust="20">{{y|[{{c|coletando automaticamente}}]}}</string>
+  <string Context="Liquid Volume - Auto collecting description tag (liquid matches, nocolor)" ID="[auto-collecting]" OrderAdjust="20">[coletando automaticamente]</string>
+  <string Context="Liquid Volume - Auto collecting description tag (nocolor)" ID="[auto-collecting =volume.liquid.name|strip=]" OrderAdjust="20">[coletando =volume.liquid.name|strip= automaticamente]</string>
+  <string Context="Liquid Volume - Base name replace, less than wading depth" ID="puddle">poça</string>
+  <string Context="Liquid Volume - can't pour on itself error" ID="You can't pour from a container into =object.itself=.">Você não pode despejar de um recipiente nele mesmo.</string>
+  <string Context="Liquid Volume - clean message (with object)" ID="=subject.Does:clean= the =messTerms.andList= from =items.andList= with =object.a.name:asPossessed:secondPerson=.">=subject.Does:limpa= =messTerms.andList= de =items.andList= com =object.a.name:asPossessed:secondPerson=.</string>
+  <string Context="Liquid Volume - clean message (with volume)" ID="=subject.Does:clean= the =messTerms.andList= from =items.andList= with a dram of =volume.liquid.name= =subject.from.container.direction#volume=.">=subject.Does:limpa= =messTerms.andList= de =items.andList= com uma dracma de =volume.liquid.name= =subject.from.container.direction#volume=.</string>
+  <string Context="Liquid Volume - clean message no known source" ID="=subject.Does:clean= the =messTerms.andList= from =items.andList=.">=subject.Does:limpa= =messTerms.andList= de =items.andList=.</string>
+  <string Context="Liquid Volume - Cleaning liquids" ID="=names.orList=">=names.orList=</string>
+  <string Context="Liquid Volume - Cleaning liquids default" ID="liquid">líquido</string>
+  <string Context="Liquid Volume - Cleaning message, cleaned item" ID="=object.a.name:asPossessed:secondPerson=">=object.a.name:asPossessed:secondPerson=</string>
+  <string Context="Liquid Volume - Collect error" ID="You have nowhere available to collect that.">Você não tem onde coletar isso.</string>
+  <string Context="Liquid Volume - confirm drink dangerous" ID="Are you sure you want to drink that?">Tem certeza de que quer beber isso?</string>
+  <string Context="Liquid Volume - container to fill menu title" ID="[Select a container to fill]">[Selecione um recipiente para encher]</string>
+  <string Context="Liquid Volume - default clean mess type" ID="mess">sujeira</string>
+  <string Context="Liquid Volume - Description clause (sealed, with preposition, amount, hide seal)" ID="=preposition= =volume.drams.of.liquid#forSort=">=preposition= =volume.drams.of.liquid#forSort=</string>
+  <string Context="Liquid Volume - Description clause (sealed, with preposition, amount, show seal)" ID="=preposition= =volume.drams.of.liquid#forSort=, {{c|sealed}}">=preposition= =volume.drams.of.liquid#forSort=, {{c|lacrado}}</string>
+  <string Context="Liquid Volume - Description clause (sealed, with preposition, hide liquid, no amount, show seal)" ID="{{c|sealed}}">{{c|lacrado}}</string>
+  <string Context="Liquid Volume - Description clause (sealed, with preposition, show liquid, no amount, hide seal)" ID="=preposition= =volume.liquid.name=">=preposition= =volume.liquid.name=</string>
+  <string Context="Liquid Volume - Description clause (sealed, with preposition, show liquid, no amount, show seal)" ID="=preposition= =volume.liquid.name=, {{c|sealed}}">=preposition= =volume.liquid.name=, {{c|lacrado}}</string>
+  <string Context="Liquid Volume - Description clause (unsealed, with preposition, amount)" ID="=preposition= =volume.drams.of.liquid#forSort=">=preposition= =volume.drams.of.liquid#forSort=</string>
+  <string Context="Liquid Volume - Description clause (unsealed, with preposition, no amount)" ID="=preposition= =volume.liquid.name=">=preposition= =volume.liquid.name=</string>
+  <string Context="Liquid Volume - Description Tag (empty)" ID="{{y|[{{K|empty}}]}}" OrderAdjust="-5">{{y|[{{K|vazio}}]}}</string>
+  <string Context="Liquid Volume - Description Tag (empty, nocolor)" ID="[empty]" OrderAdjust="-5">[vazio]</string>
+  <string Context="Liquid Volume - Description Tag (empty, sealed)" ID="{{y|[{{K|empty, {{c|sealed}}}}]}}" OrderAdjust="-5">{{y|[{{K|vazio, {{c|lacrado}}}}]}}</string>
+  <string Context="Liquid Volume - Description Tag (empty, sealed, nocolor)" ID="[empty, sealed]" OrderAdjust="-5">[vazio, lacrado]</string>
+  <string Context="Liquid Volume - Description Tag (sealed)" ID="{{y|[{{c|sealed}}]}}" OrderAdjust="-5">{{y|[{{c|lacrado}}]}}</string>
+  <string Context="Liquid Volume - Description tag (sealed, hide liquid, hide amount, show seal)" ID="{{y|[{{c|sealed}}]}}" OrderAdjust="-5">{{y|[{{c|lacrado}}]}}</string>
+  <string Context="Liquid Volume - Description Tag (sealed, nocolor)" ID="[sealed]" OrderAdjust="-5">[lacrado]</string>
+  <string Context="Liquid Volume - Description tag (sealed, show amount, hide seal)" ID="{{y|[=volume.drams.of.liquid#forSort=]}}" OrderAdjust="-5">{{y|[=volume.drams.of.liquid#forSort=]}}</string>
+  <string Context="Liquid Volume - Description tag (sealed, show amount, show seal)" ID="{{y|[=volume.drams.of.liquid#forSort=, {{c|sealed}}]}}" OrderAdjust="-5">{{y|[=volume.drams.of.liquid#forSort=, {{c|lacrado}}]}}</string>
+  <string Context="Liquid Volume - Description tag (sealed, visible liquid, hide amount, hide seal)" ID="{{y|[=volume.liquid.name=]}}" OrderAdjust="-5">{{y|[=volume.liquid.name=]}}</string>
+  <string Context="Liquid Volume - Description tag (sealed, visible liquid, hide amount, show seal)" ID="{{y|[=volume.liquid.name=, {{c|sealed}}]}}" OrderAdjust="-5">{{y|[=volume.liquid.name=, {{c|lacrado}}]}}</string>
+  <string Context="Liquid Volume - Description tag (unsealed, hide amount)" ID="{{y|[=volume.liquid.name=]}}" OrderAdjust="-5">{{y|[=volume.liquid.name=]}}</string>
+  <string Context="Liquid Volume - Description tag (unsealed, show amount)" ID="{{y|[=volume.drams.of.liquid#forSort=]}}" OrderAdjust="-5">{{y|[=volume.drams.of.liquid#forSort=]}}</string>
+  <string Context="Liquid Volume - drams of liquid template" ID="=amount|rules= =amount.pluralize:dram= of =container.liquid.name=">=amount|rules= =amount.pluralize:dracma= de =container.liquid.name=</string>
+  <string Context="Liquid Volume - drams of liquid template (for sorting)" ID="=amount:D6= =amount.pluralize:dram= of =container.liquid.name=">=amount:D6= =amount.pluralize:dracma= de =container.liquid.name=</string>
+  <string Context="Liquid Volume - drams of liquid template (no rules)" ID="=amount= =amount.pluralize:dram= of =container.liquid.name=">=amount= =amount.pluralize:dracma= de =container.liquid.name=</string>
+  <string Context="Liquid Volume - drink failure message" ID="You are unable to drink that.">Você não consegue beber isso.</string>
+  <string Context="Liquid Volume - drink failure message" ID="You are unable to drink liquids.">Você não consegue beber líquidos.</string>
+  <string Context="Liquid Volume - drink failure message" ID="You cannot seem to interact with =object.the.name= in any way.">Você parece não conseguir interagir com =object.the.name= de forma alguma.</string>
+  <string Context="Liquid Volume - drinking message, update on stomach" ID="You are now =updates.andList=.">Agora você está =updates.andList=.</string>
+  <string Context="Liquid Volume - Drinking temporary liquid" ID="It's fizzy.">É efervescente.</string>
+  <string Context="Liquid Volume - empty error" ID="=object.Does:are= empty.">=object.Does:não tem= nada dentro.</string>
+  <string Context="Liquid Volume - Empty error message" ID="It's empty, there's nothing left to drink!">Está vazio, não sobrou nada para beber!</string>
+  <string Context="Liquid Volume - Fail to fill from container" ID="You have no containers to pour from.">Você não tem recipientes dos quais despejar.</string>
+  <string Context="Liquid Volume - Fill from container menu title" ID="[Select a container to fill from]">[Selecione um recipiente de onde tirar o líquido]</string>
+  <string Context="Liquid Volume - Get compound name" ID="=adjectives.join: |spaceAfter==primaryNoun=">=adjectives.join: |spaceAfter==primaryNoun=</string>
+  <string Context="Liquid Volume - has no drain error" ID="=object.Does:have= no drain.">=object.Does:não tem= dreno.</string>
+  <string Context="Liquid Volume - no containers to fill" ID="You have no containers to fill.">Você não tem recipientes para encher.</string>
+  <string Context="Liquid Volume - Pool swimming depth adjective" ID="deep" OrderAdjust="0">profundo</string>
+  <string Context="Liquid Volume - pour but empty error" ID="There's nothing in =object.the.name= to pour.">Não há nada em =object.the.name= para despejar.</string>
+  <string Context="Liquid Volume - pour error" ID="You can't pour from a container into =object.itself=.">Você não pode despejar de um recipiente nele mesmo.</string>
+  <string Context="Liquid Volume - pour error (temporary)" ID="It's fizzy.">É efervescente.</string>
+  <string Context="Liquid Volume - pour menu option" ID="Pour it into another container.">Despejar em outro recipiente.</string>
+  <string Context="Liquid Volume - pour menu option" ID="Pour it nearby.">Despejar aqui perto.</string>
+  <string Context="Liquid Volume - pour menu option (on yourself)" ID="Pour it on =subject.itself=.">Despejar em si mesmo.</string>
+  <string Context="Liquid Volume - pour menu title" ID="Where do you want to pour =object.the.name=?">Onde você quer despejar =object.the.name=?</string>
+  <string Context="Liquid Volume - pour on self message" ID="=amount.things:dram= of =volume.liquid.name= pours out all over you!">Você se encharca com =amount.things:dracma= de =volume.liquid.name=!</string>
+  <string Context="Liquid Volume - Pour target destination picker title" ID="Pour">Despejar</string>
+  <string Context="Liquid Volume - poured out message" ID="=subject.Does:pour= =amount.things:dram= of =volume.liquid.name= out.">=subject.Does:despeja= =amount.things:dracma= de =volume.liquid.name=.</string>
+  <string Context="Liquid Volume - poured out over" ID="=amount.things:dram= of =volume.liquid.name= pours out all over =subject.the.name=!">Um total de =amount.things:dracma= de =volume.liquid.name= se derrama sobre =subject.the.name=!</string>
+  <string Context="Liquid Volume - seal but broken message" ID="=subject.Does:seal= =object.the.name= as best =subject.they= can, but in =object.its= condition this does little.">=subject.Does:lacra= =object.the.name= da melhor forma possível, mas, no estado em que se encontra, isso adianta pouco.</string>
+  <string Context="Liquid Volume - seal message" ID="=subject.Does:seal= =object.the.name=.">=subject.Does:lacra= =object.the.name=.</string>
+  <string Context="Liquid Volume - Sealed description appendix" ID="Sealed: The liquid contained inside can't be accessed.">Lacrado: o líquido contido dentro não pode ser acessado.</string>
+  <string Context="Liquid Volume - sealed error" ID="=object.Does:are= sealed.">=object.Does:está= com lacre.</string>
+  <string Context="Liquid Volume - Short Description replacement for Pools" ID="Liquid dots the ground in shallow pools.">Líquido salpica o chão em poças rasas.</string>
+  <string Context="Liquid Volume - Short Description replacement for Pools (swimming depth)" ID="Light scatters off the surface of the wide and yawning pool and gets lost in its depths.">A luz se dispersa na superfície da lagoa larga e escancarada e se perde em suas profundezas.</string>
+  <string Context="Liquid Volume - Short Description replacement for Pools (wading depth)" ID="Liquid pools into a cistern of air and ground.">O líquido se acumula numa cisterna de ar e chão.</string>
+  <string Context="Liquid Volume - Smear of unknown liquid" ID="liquid-covered">coberto de líquido</string>
+  <string Context="Liquid Volume - Smeared liquid" ID="=volume.liquid.smear.adjectives#secondaries|spaceAfter==volume.liquid.smear.name#primary=">=volume.liquid.smear.adjectives#secondaries|spaceAfter==volume.liquid.smear.name#primary=</string>
+  <string Context="Liquid Volume - Stain of unknown liquid" ID="stained">manchado</string>
+  <string Context="Liquid Volume - Stain with liquid" ID="=volume.liquid.stain.name#primary=-stained">manchado de =volume.liquid.stain.name#primary=</string>
+  <string Context="Liquid Volume - Stain with two liquids" ID="=volume.liquid.stain.name#primary=-and-=volume.liquid.stain.name#secondary=-stained">manchado de =volume.liquid.stain.name#primary= e =volume.liquid.stain.name#secondary=</string>
+  <string Context="Liquid Volume - statis error" ID="You cannot seem to interact with =object.the.name= in any way.">Você parece não conseguir interagir com =object.the.name= de forma alguma.</string>
+  <string Context="Liquid Volume - unseal message" ID="=subject.Does:unseal= =object.the.name=.">=subject.Does:rompe= o lacre de =object.the.name=.</string>
+  <string Context="Liquid Volume - Warn clean unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to use =subject.liquid.name= from =subject.them=?">=subject.IndicativeDistal= =subject.verb:não pertence= a você. Tem certeza de que quer usar =subject.liquid.name= dali?</string>
+  <string Context="Liquid Volume - Warn clean unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to pour from =subject.them=?">=subject.IndicativeDistal= =subject.verb:não pertence= a você. Tem certeza de que quer despejar dali?</string>
+  <string Context="Liquid Volume - Warn collect a lot" ID="You are able to collect =transfer.things:dram= of =volume.liquid.name=. Are you sure you want to?">Você pode coletar =transfer.things:dracma= de =volume.liquid.name=. Tem certeza de que quer fazer isso?</string>
+  <string Context="Liquid Volume - Warn collect unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to collect from =subject.them=?">=subject.IndicativeDistal= =subject.verb:não pertence= a você. Tem certeza de que quer coletar dali?</string>
+  <string Context="Liquid Volume - Warn drain" ID="Are you sure you want to drain =subject.the.name=?">Tem certeza de que quer esvaziar =subject.the.name=?</string>
+  <string Context="Liquid Volume - Warn drain unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to drain =subject.them=?">=subject.IndicativeDistal= =subject.verb:não pertence= a você. Tem certeza de que quer esvaziar isso?</string>
+  <string Context="Liquid Volume - Warn drink unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to drink from =subject.them=?">=subject.IndicativeDistal= =subject.verb:não pertence= a você. Tem certeza de que quer beber dali?</string>
+  <string Context="Liquid Volume - Warn fill unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to fill =subject.them=?">=subject.IndicativeDistal= =subject.verb:não pertence= a você. Tem certeza de que quer encher isso?</string>
+  <string Context="Liquid Volume - Warn fill unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to take from =subject.them=?">=subject.IndicativeDistal= =subject.verb:não pertence= a você. Tem certeza de que quer pegar dali?</string>
+  <string Context="Liquid Volume - Water container sorting placeholder" ID="Water Containers">Recipientes de Água</string>
+  <string Context="LiquidAmmoLoader GetStatusMessage" ID="=subject.Does:are= =statusphrase=.">=subject.Does:está= =statusphrase=.</string>
+
+  <!-- Carregadores de líquido -->
+  <string Context="LiquidAmmoLoader GetStatusMessage Empty" ID="=subject.Does:are= empty.">=subject.Does:está= sem líquido.</string>
+  <string Context="LiquidAmmoLoader GetStatusMessage WrongLiquid" ID="=subject.Does:are= not loaded with the correct liquid.">=subject.Does:não contém= o líquido correto.</string>
+  <string Context="LiquidAmmoLoader ImpureLiquid Color" ID="[{{=color=|?}}]">[{{=color=|?}}]</string>
+  <string Context="LiquidAmmoLoader ImpureLiquid NoColor" ID="[?]">[?]</string>
+  <string Context="LiquidAmmoLoader NameForStatus TechScanning" ID="LiquidProjector">ProjetorDeLíquido</string>
+  <string Context="LiquidAmmoLoader OutOfLiquid Color" ID="[{{=color=|empty}}]">[{{=color=|vazio}}]</string>
+  <string Context="LiquidAmmoLoader OutOfLiquid NoColor" ID="[empty]">[vazio]</string>
+  <string Context="LiquidAmmoLoader PureLiquid" ID="[=amount|color#amountColor=]">[=amount|color#amountColor=]</string>
+  <string Context="LiquidAmmoLoader Reload AlreadyFull" ID="=subject.Does:are= already full of =volume.liquid.name=.">=subject.Does:não comporta= mais =volume.liquid.name=.</string>
+  <string Context="LiquidAmmoLoader Reload DumpWrongLiquidFirst" ID="You dump the =volume.liquid.name= out of =object.the.name=.">Você despeja =volume.liquid.name= de dentro de =object.the.name=.</string>
+  <string Context="LiquidAmmoLoader Reload NoLiquidAvailable" ID="You have no =liquid.name= for =object.the.name=.">Você não tem =liquid.name= para =object.the.name=.</string>
+  <string Context="LiquidAmmoLoader Reload Success" ID="You =partial.if:partially= fill =object.the.name= with =volume.liquid.name=.">Você =partial.if:parcialmente= enche =object.the.name= com =volume.liquid.name=.</string>
+  <string Context="LiquidAmmoLoader SupplyHostWithLiquid AskNumber" ID="Supply =object.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)">Abastecer =object.the.name= com quantas dracmas de =liquid.name|strip=? (máx=equals==amount=)</string>
+  <string Context="LiquidAmmoLoader SupplyHostWithLiquid NoLiquid" ID="You have no =liquid.name|strip= to supply =object.the.name= with.">Você não tem =liquid.name|strip= para abastecer =object.the.name=.</string>
+  <string Context="LiquidAmmoLoader SupplyHostWithLiquid NoRoom" ID="=subject.Does:have= no room for more =liquid.name|strip=.">=subject.Does:não tem= espaço para mais =liquid.name|strip=.</string>
+  <string Context="LiquidAmmoLoader SupplyHostWithLiquid Success" ID="=subject.Does:transfer= =liquid.cardinal.drams.of.liquid#amount|strip= to =object.aForNPCSubject.name=.">=subject.Does:transfere= =liquid.cardinal.drams.of.liquid#amount|strip= para =object.aForNPCSubject.name=.</string>
+
+  <!-- Cuspidor de líquido e coleta -->
+  <string Context="LiquidSpitter Fail No Liquids" ID="You lack a liquid to spit!">Você não tem nenhum líquido para cuspir!</string>
+  <string Context="LiquidSpitter Fail Out Of Range" ID="That is out of range! (8 squares)">Está fora de alcance! (8 quadrados)</string>
+  <string Context="LiquidSpitter Spit" ID="=subject.Does:spit= a puddle of =liquidName=!">=subject.Does:cospe= uma poça de =liquidName=!</string>
+  <string Context="LiquidVolume - autocollect failure" ID="Auto collection only works on unsealed containers with pure liquids.">A coleta automática só funciona em recipientes não lacrados com líquidos puros.</string>
+  <string Context="LiquidVolume - autocollect no liquid to choose" ID="It isn't clear what kind of liquid would be appropriate for =object.the.name= to collect. Pour a pure liquid into it, and then enable auto-collect.">Não está claro que tipo de líquido seria apropriado para =object.the.name= coletar. Despeje um líquido puro ali dentro e depois ative a coleta automática.</string>
+  <string Context="LiquidVolume - Cleaning failure" ID="You cannot do that for some reason.">Por algum motivo, você não pode fazer isso.</string>
+  <string Context="LiquidVolume Collect" ID="=subject.Does:collect= =transfer.things:dram= of =snapshotLiquidName= =subject.from.container.direction#volume#snapshotDir= =containers.ifAny:in ==containers.properAndList=.">=subject.Does:coleta= =transfer.things:dracma= de =snapshotLiquidName= =subject.from.container.direction#volume#snapshotDir= =containers.ifAny:em ==containers.properAndList=.</string>
+  <string Context="LiquidVolume Collect - =snapshotLiquidName= - before collection" ID="=volume.liquid.name=">=volume.liquid.name=</string>
+
+  <!-- Descoberta de locais -->
+  <string Context="LocationFinder Discovery Mural" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time.">=spice:commonPhrases.intrepid.!random|capitalize= =name= descobriu =locName=, lugar que se julgava perdido nas areias do tempo.</string>
+  <string Context="LocationFinder Discovery Popup" ID="You discover =locName=!">Você descobre =locName=!</string>
+  <string Context="LocationFinder Discovery Text" ID="You discovered =locName=.">Você descobriu =locName=.</string>
+  <string Context="LocationFinder ForgottenRuins =locName=" ID="=location.text|initLower=">=location.text|initLower=</string>
+  <string Context="LocationFinder Lair =locName=" ID="=location.text|initLower=">=location.text|initLower=</string>
+  <string Context="LocationFinder Location =locName=" ID="=location.text|titleCaseWithArticle=">=location.text|titleCaseWithArticle=</string>
+  <string Context="LocationFinder Settlement =locName=" ID="=location.text|initLowerIfArticle=">=location.text|initLowerIfArticle=</string>
+  <string Context="LocationFinder Travel Mural" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time.">=spice:commonPhrases.intrepid.!random|capitalize= =name= descobriu =locName=, lugar que se julgava perdido nas areias do tempo.</string>
+  <string Context="LocationFinder Travel Popup" ID="You traveled to =locName=!">Você viajou até =locName=!</string>
+  <string Context="LocationFinder Travel Popup" ID="You traveled to =locName=.">Você viajou até =locName=.</string>
+
+  <!-- Olhar (interface) -->
+  <string Context="LongBlades Weapon Critical Description" ID="Long Blades (increased penetration on critical hit)">Lâminas Longas (penetração aumentada em acertos críticos)</string>
+  <string Context="Look ShowLooker ChangeSelection" ID="| =commandKey:V Positive=/=commandKey:V Negative= Change Selection">| =commandKey:V Positive=/=commandKey:V Negative= Mudar Seleção</string>
+  <string Context="Look ShowLooker ConsoleUI MoreScrollDown" ID="&lt;MORE - use {{W|PgDown}} to scroll down&gt;">&lt;MAIS - use {{W|PgDown}} para rolar para baixo&gt;</string>
+  <string Context="Look ShowLooker ConsoleUI MoreScrollUp" ID="&lt;MORE - use {{W|PgUp}} to scroll up&gt;">&lt;MAIS - use {{W|PgUp}} para rolar para cima&gt;</string>
+  <string Context="Look ShowLooker Interact" ID="| =commandKey:Accept= Interact">| =commandKey:Accept= Interagir</string>
+  <string Context="Look ShowLooker Lock" ID="=commandKey:Cancel= | (=commandKey:CmdLockUnlock=) {{W|L}}ock">=commandKey:Cancel= | (=commandKey:CmdLockUnlock=) {{W|T}}ravar</string>
+  <string Context="Look ShowLooker Look1" ID="Look |">Olhar |</string>
+  <string Context="Look ShowLooker LookNum" ID="Look [{{C|=num=}}/{{C|=count=}}] |">Olhar [{{C|=num=}}/{{C|=count=}}] |</string>
+  <string Context="Look ShowLooker ShowNavWeight(Debug)" ID="| {{hotkey|n}} Show NavWeight">| {{hotkey|n}} Mostrar NavWeight</string>
+  <string Context="Look ShowLooker Unlock" ID="=commandKey:Cancel= | (=commandKey:CmdLockUnlock=) {{W|U}}nlock">=commandKey:Cancel= | (=commandKey:CmdLockUnlock=) {{W|D}}estravar</string>
+  <string Context="Look ShowLooker Walk" ID="| =commandKey:CmdWalk= Walk">| =commandKey:CmdWalk= Andar</string>
+  <string Context="Look Window Recall Story Button" ID="Recall {{W|S}}tory">Relembrar Hi{{W|s}}tória</string>
+  <string Context="LookerPointsOfInterest prompt text" ID="=commandKey:CmdLook= points of interest">=commandKey:CmdLook= pontos de interesse</string>
+
+  <!-- Efeito: apaixonado -->
+  <string Context="Lovesick Effect Accomplishment" ID="Your heart sang at the sight of =object.a.name=.">Seu coração cantou ao ver =object.a.name=.</string>
+  <string Context="Lovesick Effect Cured Accomplishment" ID="Though your affection for =object.a.name= endowed you with a certain wisdom, you no longer feel the tug on your heartstrings.">Embora sua afeição por =object.a.name= tenha lhe concedido certa sabedoria, você já não sente o coração apertado.</string>
+  <string Context="Lovesick Effect Cured Mural Text" ID="The call of the sea rang through the troubadour-hero =name= once again, and =player.they= set sail from the familiar shore of =object.a.name=.">O chamado do mar ressoou mais uma vez no herói-trovador =name=, que zarpou da costa familiar de =object.a.name=.</string>
+  <string Context="Lovesick Effect Display Name" ID="{{lovesickness|lovesick}}">{{lovesickness|apaixonado}}</string>
+  <string Context="Lovesick Effect Mural Text" ID="The troubadour-hero =name= rode the tides of =player.their= passions and shipwrecked on the shores of =object.a.name=.">O herói-trovador =name= cavalgou as marés de suas paixões e naufragou nas costas de =object.a.name=.</string>
+  <string Context="Lovesick message log" ID="=subject.Does:fall= in love with =object.the.name=!">=subject.Does:se apaixona= por =object.the.name=!</string>
+
+  <!-- Carregadores de munição -->
+  <string Context="LowStatBooster RulesPostfix" ID="=amount.signed= to the lowest of =statlist.orList=. =part.statusSummary|addParens=">=amount.signed= no menor atributo entre =statlist.orList=. =part.statusSummary|addParens=</string>
+  <string Context="LuminousInfection Sprout message" ID="You sprout a {{C|luminous hoarshroom}}.">Brota em você um {{C|cogumelo-geada luminoso}}.</string>
+  <string Context="MagazineAmmoLoader CheckLoadAmmoEvent Jammed" ID="=subject.Does:are= jammed!">=subject.Does:emperra=!</string>
+  <string Context="MagazineAmmoLoader CheckLoadAmmoEvent NoMoreAmmo" ID="=subject.Does:have= no more ammo!">=subject.Does:não tem= mais munição!</string>
+  <string Context="MagazineAmmoLoader DisplayName Tag NoAmmo" ID="[{{K|empty}}]">[{{K|vazio}}]</string>
+  <string Context="MagazineAmmoLoader DisplayName Tag WithAmmo" ID="[=object.name=]">[=object.name=]</string>
+  <string Context="MagazineAmmoLoader GetMissileWeaponStatusEvent AmmoAmount" ID="[=amount|color#amountColor=]">[=amount|color#amountColor=]</string>
+  <string Context="MagazineAmmoLoader GetMissileWeaponStatusEvent NoAmmo" ID="[{{K|empty}}]">[{{K|vazio}}]</string>
+  <string Context="MagazineAmmoLoader Load Success" ID="You reload =object.the.name= with =ammo.a.or.stack.name=.">Você recarrega =object.the.name= com =ammo.a.or.stack.name=.</string>
+  <string Context="MagazineAmmoLoader LoadAmmoEvent Jammed" ID="=subject.Does:are= jammed!">=subject.Does:emperra=!</string>
+  <string Context="MagazineAmmoLoader LoadAmmoEvent NoMoreAmmo" ID="=subject.Does:have= no more ammo!">=subject.Does:não tem= mais munição!</string>
+  <string Context="MagazineAmmoLoader NameForStatus TechScanning" ID="FiringMechanism">MecanismoDeDisparo</string>
+  <string Context="MagazineAmmoLoader ReloadEvent AlreadyFull" ID="=subject.Does:are= already fully loaded.">=subject.Does:já está= com a carga completa.</string>
+  <string Context="MagazineAmmoLoader ReloadEvent NoMoreAmmo" ID="You have no more ammo for =object.the.name=.">Você não tem mais munição para =object.the.name=.</string>
+  <string Context="MagazineAmmoLoader SupplyWithAmmo AskNumber" ID="Supply =host.the.name= with how many =ammo.pluralName=? (max=equals==amount=)">Quantas unidades de =ammo.pluralName= fornecer a =host.the.name=? (máx=equals==amount=)</string>
+  <string Context="MagazineAmmoLoader SupplyWithAmmo AskNumber (ProperName Ammo)" ID="Supply =host.the.name= with how many of =ammo.name:single=? (max=equals==amount=)">Quantas unidades de =ammo.name:single= fornecer a =host.the.name=? (máx=equals==amount=)</string>
+  <string Context="MagazineAmmoLoader SupplyWithAmmo Success" ID="=subject.Does:transfer= =amount.a.or.cardinal.names#ammo= to =host.aForNPCSubject.name=.">=subject.Does:transfere= =amount.a.or.cardinal.names#ammo= para =host.aForNPCSubject.name=.</string>
+  <string Context="MagazineAmmoLoader SupplyWithAmmo Success (ProperName Ammo)" ID="=subject.Does:transfer= =ammo.name:single= to =host.aForNPCSubject.name=.">=subject.Does:transfere= =ammo.name:single= para =host.aForNPCSubject.name=.</string>
+
+  <!-- Pulso Magnético -->
+  <string Context="MagneticPulse AutoAct Interrupt 'because' (from companion)" ID="your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body">seu companheiro, =subject.a.name:withTitles=, =subject.verb:teve= o corpo despojado de =object.a.name=</string>
+  <string Context="MagneticPulse AutoAct Interrupt 'because' (from player)" ID="=subject.does:have= been ripped from =object.their= body">=subject.does:se soltou= à força do seu corpo</string>
+  <string Context="MagneticPulse Emit" ID="=subject.Does:emit= a powerful magnetic pulse!">=subject.Does:emite= um poderoso pulso magnético!</string>
+  <string Context="MagneticPulse Pulls Item" ID="=subject.Does:are= pulled toward something.">=subject.Does:sofre= um puxão em direção a algo.</string>
+  <string Context="MagneticPulse Pulls Item (source visible)" ID="=subject.Does:are= pulled toward =object.the.name=.">=subject.Does:sofre= um puxão em direção a =object.the.name=.</string>
+  <string Context="MagneticPulse Rips Item From Companion" ID="Your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body!">Seu companheiro, =subject.a.name:withTitles=, =subject.verb:teve= o corpo despojado de =object.a.name=!</string>
+  <string Context="MagneticPulse Rips Item From Player" ID="=subject.Does:are= ripped from =object.its= body!">=subject.Does:se desprende= violentamente do seu corpo!</string>
+
+  <!-- Listas e separadores -->
+  <string Context="MakeAndList Alternate Separator" ID="; " Value="; " />
+  <string Context="MakeAndList Default Separator" ID=", " Value=", " />
+  <string Context="MakeAndList Default two-word join" ID=" and " Value=" e " />
+  <string Context="MakeAndList Final And" ID="and">e</string>
+  <string Context="MakeAndList NoSerialComma Separator" ID=" " Value=" " />
+  <string Context="MakeCommaList Alternate Separator" ID="; " Value="; " />
+  <string Context="MakeCommaList Default Separator" ID=", " Value=", " />
+  <string Context="MakeFussOnTaken DefaultAction" ID="found">encontrou</string>
+  <string Context="MakeFussOnTaken MakeFuss Popup" ID="You have =action= =object.the.name=!">Você =action= =object.the.name=!</string>
+  <string Context="MakeOrList Alternate Separator" ID="; " Value="; " />
+  <string Context="MakeOrList Default Separator" ID=", " Value=", " />
+  <string Context="MakeOrList Default two-word join" ID=" or " Value=" ou " />
+  <string Context="MakeOrList Final Or" ID="or">ou</string>
+  <string Context="MakeOrList NoSerialComma Separator" ID=" " Value=" " />
+
+  <!-- Marca do artesão, mapas e Mente Coletiva -->
+  <string Context="MakersMark - Description message" ID="=subject.The.name= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.">=subject.The.name= =subject.verb:traz= =names.pluralize:marca= de =names.andList=.</string>
+  <string Context="MakersMark - Get Crafter Name" ID="=subject.refname:MakersMark:long:withTitles|strip=">=subject.refname:MakersMark:long:withTitles|strip=</string>
+  <string Context="MakersMark: Unknown CrafterName" ID="a crafter">um artesão</string>
+  <string Context="Manage Equipment Set Header" ID="{{P|Manage =set=}}">{{P|Gerenciar =set=}}</string>
+  <string Context="MapReveal NotOwned InInventory Warning" ID="=subject.Does:are= not owned by you, and using =object.the.name= will consume =object.them=. Are you sure you want to do so?">=subject.Does:não pertence= a você, e, ao usar =object.the.name=, você vai gastar o item. Tem certeza de que quer fazer isso?</string>
+  <string Context="MapReveal NotOwned Warning" ID="=subject.Does:are= not owned by you, and using =subject.them= will consume =subject.them=. Are you sure you want to do so?">=subject.Does:não pertence= a você, e, ao usar, você vai gastar o item. Tem certeza de que quer fazer isso?</string>
+  <string Context="MapReveal Ordinary" ID="=subject.Does:seem= to be behaving as nothing more than an ordinary piece of paper.">=subject.Does:parece= não passar de um pedaço de papel comum.</string>
+  <string Context="MapReveal Success Message" ID="=subject.itis= a map of your surroundings!">=subject.Does:é= um mapa dos seus arredores!</string>
+  <string Context="MarkOfDeathSecret" ID="The lost Mark of Death from the late sultanate was =MarkOfDeath=.">A Marca da Morte perdida do falecido sultanato era =MarkOfDeath=.</string>
+  <string Context="MassMind Passive Exhaust" ID="{{R|Someone reaches through the aggregate mind and exhausts your power!}}">{{R|Alguém alcança você através da mente agregada e esgota seu poder!}}</string>
+  <string Context="MassMind Passive With FungalVisionary" ID="You feel a small ripple in space and time.">Você sente uma pequena ondulação no espaço e no tempo.</string>
+  <string Context="MassMind Tap Success" ID="{{G|You innervate your mind at someone's expense.}}">{{G|Você revigora sua mente às custas de alguém.}}</string>
+  <string Context="MassMind Tap With FungalVisionary" ID="Too far! The aggregate mind is stretched to gossamers, and even the closest mind is too far away.">Longe demais! A mente agregada está esticada em fios finos como teia, e até a mente mais próxima está longe demais.</string>
+
+  <!-- Fases da matéria, asas mecânicas e meditação -->
+  <string Context="MatterPhase" ID="solid">sólido</string>
+  <string Context="MatterPhase" ID="liquid">líquido</string>
+  <string Context="MatterPhase" ID="gas">gás</string>
+  <string Context="MatterPhase" ID="plasma">plasma</string>
+  <string Context="MechanicalWings FlightSourceDescription" ID="Mechanical Wings">Asas Mecânicas</string>
+  <string Context="MechanicalWings TryStartupFail Bootup" ID="=subject.The.name= =subject.is= still starting up.">=subject.The.name= =subject.verb:ainda está= inicializando.</string>
+  <string Context="MechanicalWings TryStartupFail BootupNonObvious" ID="=subject.The.name= =subject.is= unresponsive.">=subject.The.name= =subject.verb:não responde=.</string>
+  <string Context="MechanicalWings Warning AbovePit" ID="It looks like a long way down =object.the.name= you're above. Are you sure you want to stop flying?">Parece uma longa queda até =object.the.name= abaixo de você. Tem certeza de que quer parar de voar?</string>
+  <string Context="Meditate Fail" ID="You are already meditating.">Você já está meditando.</string>
+
+  <!-- Armas corpo a corpo -->
+  <string Context="MeleeWeapon Description Detailed" ID="{{rules|=detailedStats=}}">{{rules|=detailedStats=}}</string>
+  <string Context="MeleeWeapon Description With Ego and HitBonus, Detailed" ID="{{rules|=ego.signed= Ego}}&#10;{{rules|=hitBonus.signed= To-Hit}}&#10;{{rules|=detailedStats=}}" Value="{{rules|=ego.signed= Ego}}&#10;{{rules|=hitBonus.signed= para acertar}}&#10;{{rules|=detailedStats=}}" />
+  <string Context="MeleeWeapon Description With Ego, Detailed" ID="{{rules|=ego.signed= Ego}}&#10;{{rules|=detailedStats=}}" Value="{{rules|=ego.signed= Ego}}&#10;{{rules|=detailedStats=}}" />
+  <string Context="MeleeWeapon Description With HitBonus, Detailed" ID="{{rules|=hitBonus.signed= To-Hit}}&#10;{{rules|=detailedStats=}}" Value="{{rules|=hitBonus.signed= para acertar}}&#10;{{rules|=detailedStats=}}" />
+  <string Context="MeleeWeapon DetailedStats Critical" ID="Weapon Class: =critDesc=">Classe da Arma: =critDesc=</string>
+  <string Context="MeleeWeapon DetailedStats No Limit" ID="=stat.Name= Bonus Cap: no limit">Limite de Bônus de =stat.Name=: sem limite</string>
+  <string Context="MeleeWeapon DetailedStats With Max" ID="=stat.Name= Bonus Cap: =max=">Limite de Bônus de =stat.Name=: =max=</string>
+  <string Context="MeleeWeapon OffhandChance Offhand" ID="Offhand Attack Chance: =chance=%">Chance de Ataque com a Mão Secundária: =chance=%</string>
+  <string Context="MeleeWeapon OffhandChance Primary" ID="Attack Chance: =chance=%">Chance de Ataque: =chance=%</string>
+  <string Context="MeleeWeapon Simplified" ID="=glyph:PV==prefixNumber=">=glyph:PV==prefixNumber=</string>
+  <string Context="MeleeWeapon Simplified" ID="=glyph:PV==prefixNumber={{K|/=penetration=}}">=glyph:PV==prefixNumber={{K|/=penetration=}}</string>
+  <string Context="MeleeWeapon Simplified Adaptive Penetration" ID="=glyph:PV==glyph.strip:Vibro==penBonus.signed|when#nonZero=">=glyph:PV==glyph.strip:Vibro==penBonus.signed|when#nonZero=</string>
+  <string Context="MeleeWeapon Simplified Last Part" ID=" =glyph:Damage==damage=" Value=" =glyph:Damage==damage=" />
+
+  <!-- Olhar Ameaçador, Espelho Mental e Metamorfose -->
+  <string Context="MenacingStare Message Multiple Targets" ID="=subject.Does:stare= at =targets.andList:definiteArticles:reflexive= menacingly.">=subject.Does:encara= =targets.andList:definiteArticles:reflexive= de forma ameaçadora.</string>
+  <string Context="MenacingStare Message Single Target" ID="=subject.Does:stare= at =object.the.name= menacingly.">=subject.Does:encara= =object.the.name= de forma ameaçadora.</string>
+  <string Context="MenacingStare Out Of Range Fail" ID="That is out of range! (=range.things:square=)">Está fora de alcance! (=range.things:quadrado=)</string>
+  <string Context="MenacingStare Stat Change Reason Property Name" ID="your =propertydescriptions[Horrifying].name=">seu traço =propertydescriptions[Horrifying].name=</string>
+  <string Context="MenacingStare Target Label" ID="Menacing Stare">Olhar Ameaçador</string>
+  <string Context="MentalMirror Reflect Message" ID="=subject.The.name's:withTitles= mental mirror reflects the attack!">O espelho mental de =subject.the.name:withTitles= reflete o ataque!</string>
+  <string Context="MentalMirror Shatter Message" ID="=subject.The.name's:withTitles= mental mirror shatters!">O espelho mental de =subject.the.name:withTitles= se estilhaça!</string>
+  <string Context="MerchantRevealer DisplayName" ID="advertisement for =mapnote.text|initLower=">anúncio de =mapnote.text|initLower=</string>
+  <string Context="Metamorphed Effect DisplayName" ID="metamorphed">metamorfoseado</string>
+  <string Context="Metamorphosis assume form" ID="=subject.Does:assume= the form of =newBody.a.shortname:withTitles=.">=subject.Does:toma= a forma de =newBody.a.shortname:withTitles=.</string>
+  <string Context="Metamorphosis Error" ID="That creature is of too high a level to duplicate!">Essa criatura tem nível alto demais para ser duplicada!</string>
+
+  <!-- Desempenho de projéteis -->
+  <string Context="MissilePerformance RulesPostfix AddOther" ID="=subject.The.name= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.">=subject.The.name= =subject.verb:adiciona= o atributo =attribute= aos seus projéteis.</string>
+  <string Context="MissilePerformance RulesPostfix AddOther Powered" ID="When powered, =subject.the.name= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.">Com energia, =subject.the.name= =subject.verb:adiciona= o atributo =attribute= aos seus projéteis.</string>
+  <string Context="MissilePerformance RulesPostfix AddVorpal" ID="=subject.The.name= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.">=subject.The.name= =subject.verb:iguala= sua penetração à armadura dos seus alvos.</string>
+  <string Context="MissilePerformance RulesPostfix AddVorpal Powered" ID="When powered, =subject.the.name= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.">Com energia, =subject.the.name= =subject.verb:iguala= sua penetração à armadura dos seus alvos.</string>
+  <string Context="MissilePerformance RulesPostfix DamageDieModifier" ID="=subject.The.name= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.">=subject.The.name= =subject.verb:tem= =modifier.signed= no tamanho dos seus dados de dano.</string>
+  <string Context="MissilePerformance RulesPostfix DamageDieModifier Powered" ID="When powered, =subject.the.name= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.">Com energia, =subject.the.name= =subject.verb:tem= =modifier.signed= no tamanho dos seus dados de dano.</string>
+  <string Context="MissilePerformance RulesPostfix DamageModifier" ID="=subject.The.name= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.">=subject.The.name= =subject.verb:tem= =modifier.signed= nas suas rolagens de dano.</string>
+  <string Context="MissilePerformance RulesPostfix DamageModifier Powered" ID="When powered, =subject.the.name= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.">Com energia, =subject.the.name= =subject.verb:tem= =modifier.signed= nas suas rolagens de dano.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrateCreatures" ID="=subject.IndicativeProximal= =subject.getDescriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.">=subject.IndicativeProximal= =subject.getDescriptiveCategory:matchPlurality= =subject.verb:atravessa= criaturas.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrateCreatures Powered" ID="When powered, =subject.indicativeProximal= =subject.getDescriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.">Com energia, =subject.indicativeProximal= =subject.getDescriptiveCategory:matchPlurality= =subject.verb:atravessa= criaturas.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationCapModifier" ID="=subject.The.name= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.">=subject.The.name= =subject.verb:tem= =modifier.signed= no máximo das suas rolagens de penetração.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationCapModifier Powered" ID="When powered, =subject.the.name= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.">Com energia, =subject.the.name= =subject.verb:tem= =modifier.signed= no máximo das suas rolagens de penetração.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationModifier" ID="=subject.The.name= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.">=subject.The.name= =subject.verb:tem= =modifier.signed= nas suas rolagens de penetração.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationModifier Powered" ID="When powered, =subject.the.name= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.">Com energia, =subject.the.name= =subject.verb:tem= =modifier.signed= nas suas rolagens de penetração.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveOther" ID="=subject.The.name= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.">=subject.The.name= =subject.verb:retira= o atributo =attribute= dos seus projéteis.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveOther Powered" ID="When powered, =subject.the.name= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.">Com energia, =subject.the.name= =subject.verb:retira= o atributo =attribute= dos seus projéteis.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveVorpal" ID="=subject.The.name= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.">=subject.The.name= =subject.verb:não iguala= sua penetração à armadura dos seus alvos.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveVorpal Powered" ID="When powered, =subject.the.name= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.">Com energia, =subject.the.name= =subject.verb:não iguala= sua penetração à armadura dos seus alvos.</string>
+
+  <!-- Modificações -->
+  <string Context="ModAirfoil Adjective" ID="{{Y|airfoil}}" OrderAdjust="0">{{Y|aerodinâmico}}</string>
+</strings>

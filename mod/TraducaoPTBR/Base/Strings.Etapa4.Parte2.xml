@@ -1,0 +1,669 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Espera, efeitos e criação (Crayons, prismas, criptas) -->
+  <string Context="Core Wait Turns - Bottom Status Bar" ID="Waiting for =turns.things:turn=...">Aguardando =turns.things:turno=...</string>
+  <string Context="Core Wait Turns - Invalid Number (negative)" ID="=turns= is not a valid number of turns to wait.">=turns= não é um número válido de turnos para aguardar.</string>
+  <string Context="CorpseTethered Effect Description" ID="{{Y|tomb-tethered}}">{{Y|preso à tumba}}</string>
+  <string Context="CorpseTethered Effect DisplayName" ID="{{Y|tomb-tethered}}">{{Y|preso à tumba}}</string>
+  <string Context="CorpseTethered Effect DisplayName Tag" ID="{{y|[{{Y|tomb-tethered}}]}}" OrderAdjust="0">{{y|[{{Y|preso à tumba}}]}}</string>
+  <string Context="CorrosiveBreather =breathName=" ID="corrosive gas">gás corrosivo</string>
+  <string Context="Crackling Effect Description" ID="{{W|crackling}}">{{W|crepitante}}</string>
+  <string Context="Crackling Effect DisplayName" ID="{{W|crackling}}">{{W|crepitante}}</string>
+  <string Context="Crayon DirectionPicker Label" ID="Color">Cor</string>
+  <string Context="Crayons AnnounceDraw" ID="You draw a pretty picture.">Você desenha uma bela figura.</string>
+  <string Context="Crayons AskString Prompt" ID="What do you want to draw?">O que você quer desenhar?</string>
+  <string Context="Crayons ColorPicker Title" ID="What color do you want to draw with?">Com que cor você quer desenhar?</string>
+  <string Context="Crayons Nanocrayon Fail" ID="You're not talented enough to draw that.">Você não tem talento suficiente para desenhar isso.</string>
+  <string Context="Crayons Nanocrayons Success" ID="The picture stretches into the 3rd dimension and becomes real.">A figura se estende para a 3ª dimensão e se torna real.</string>
+  <string Context="Create new equipment set" ID="Create a new equipment set starting with this equipment">Criar um novo conjunto de equipamento a partir deste equipamento</string>
+  <string Context="CreatureRegionSpice builder - description postifx" ID="Time in =locale= has altered =pronouns.possessive= features -- =fragments.commaList= -- and given them =cast=.">O tempo em =locale= alterou suas feições -- =fragments.commaList= -- e lhes conferiu =cast=.</string>
+  <string Context="CrematoryMachineRoomTerminal Additional Option" ID="...">...</string>
+  <string Context="CriticalThreshold Description" ID="=bonus.signed=% chance to score critical hits">=bonus.signed=% de chance de acertos críticos</string>
+  <string Context="CrumblesOnHit Message Log" ID="=subject.Does:crumble= to dust!">=subject.Does:se desfaz= em pó!</string>
+  <string Context="CryoZone Start Message" ID="The air =subject.generalDirectionIfAny= bursts into a field of frigid mist!">O ar =subject.generalDirectionIfAny= irrompe num campo de névoa gélida!</string>
+  <string Context="CryoZone Stop Message" ID="The frigid mist =subject.generalDirectionIfAny= dissipates.">A névoa gélida =subject.generalDirectionIfAny= se dissipa.</string>
+  <string Context="Crypt of Warriors - wall description priest" ID="In tracery around the margins, priests burn incense inside of thuribles.">Em arabescos ao redor das margens, sacerdotes queimam incenso em turíbulos.</string>
+  <string Context="Crypt of Warriors - wall description royal" ID="In tracery around the margins, royals are extolled at sky-kited festivals.">Em arabescos ao redor das margens, a realeza é exaltada em festivais de céus repletos de pipas.</string>
+  <string Context="Crypt of Warriors - wall description tutor" ID="In tracery around the margins, tutors instruct pupils in domed amphitheatres.">Em arabescos ao redor das margens, tutores instruem pupilos em anfiteatros abobadados.</string>
+  <string Context="Crypt of Warriors - wall description warrior" ID="In tracery around the margins, warriors assemble in hex phalanxes.">Em arabescos ao redor das margens, guerreiros se reúnem em falanges hexagonais.</string>
+  <string Context="CrypticParticleText" ID="{{c|'=CRYPTICWORD='}}">{{c|'=CRYPTICWORD='}}</string>
+
+  <!-- Clava: Golpe de Retorno, Pancada, Esmagar, Demolir -->
+  <string Context="Cudgel Backswing Message" ID="=subject.Does:backswing= with =subject.its.item#weapon=.">=subject.Does:dá= um golpe de retorno com =weapon.the.name=.</string>
+  <string Context="Cudgel Bludgeon Message" ID="=subject.Does:reel= from the force of =object.the.name's:withTitles= bludgeoning.">=subject.Does:cambaleia= com a força do espancamento de =object.the.name:withTitles=.</string>
+  <string Context="Cudgel Conk Fail No Heads" ID="=subject.Does:don't= have anything like a head to conk.">=subject.Does:não tem= nada parecido com uma cabeça para levar uma pancada.</string>
+  <string Context="Cudgel Conk Heads Attempt" ID="=subject.Does:attempt= to conk =object.the.name= on =object.conkLocation=.">=subject.Does:tenta= dar uma pancada em =object.the.name=, em =object.conkLocation=.</string>
+  <string Context="Cudgel Conk Heads Self Warning" ID="Are you sure you want to conk =subject.reflexive= on =subject.conkLocation=?">Tem certeza de que deseja dar uma pancada em si mesmo, em =subject.conkLocation=?</string>
+  <string Context="Cudgel Conk No Target" ID="There's nothing there you can conk.">Não há nada ali em que você possa dar uma pancada.</string>
+  <string Context="Cudgel Conk Wrong Weapon Fail" ID="You must have a cudgel equipped in your primary hand to conk.">Você precisa ter uma clava equipada na mão principal para dar uma pancada.</string>
+  <string Context="Cudgel Slam Attempt Message" ID="=subject.Does:attempt= to slam into =object.the.name=!">=subject.Does:tenta= esmagar =object.the.name=!</string>
+  <string Context="Cudgel Slam Can't Reach" ID="You cannot reach =object.the.name:single= to slam =object.objective=.">Você não alcança =object.the.name:single= para esmagar.</string>
+  <string Context="Cudgel Slam Can't Slam" ID="You cannot slam =object.the.name:single=.">Você não pode esmagar =object.the.name:single=.</string>
+  <string Context="Cudgel Slam Destroyed" ID="=subject.Does:are= destroyed.">=subject.Does:se despedaça=.</string>
+  <string Context="Cudgel Slam Destroyed!" ID="=subject.Does:are= destroyed!">=subject.Does:se despedaça=!</string>
+  <string Context="Cudgel Slam Insufficient Power" ID="You aren't strong enough to slam through =object.the.name:single=.">Você não tem força suficiente para arrombar =object.the.name:single=.</string>
+  <string Context="Cudgel Slam Insufficient Strength" ID="You aren't strong enough to slam through =object.the.name:single=.">Você não tem força suficiente para arrombar =object.the.name:single=.</string>
+  <string Context="Cudgel Slam No Target" ID="There's nothing there to slam.">Não há nada ali para esmagar.</string>
+  <string Context="Cudgel Slam No Weapon" ID="You have no weapon!">Você não tem arma!</string>
+  <string Context="Cudgel Slam Open Door" ID="=subject.Does:are= open.">=subject.Does:já está= aberta.</string>
+  <string Context="Cudgel Slam Phase Mismatch" ID="=subject.Does:try= to slam =object.the.name= but =subject.the.name's:withTitles= attack passes through =object.objective= harmlessly.">=subject.Does:tenta= esmagar =object.the.name=, mas o golpe passa direto, sem causar dano.</string>
+  <string Context="Cudgel Slam PickDirection Label" ID="Slam what?">Esmagar o quê?</string>
+  <string Context="Cudgel Slam Self Warning" ID="Are you sure you want to slam =subject.reflexive=?">Tem certeza de que deseja esmagar a si mesmo?</string>
+  <string Context="Cudgel Slam Success" ID="=subject.Does:slam= through =object.the.name=.">=subject.Does:arromba= =object.the.name=.</string>
+  <string Context="Cudgel Slam Weapon Fail" ID="You must have a cudgel equipped in order to use slam.">Você precisa ter uma clava equipada para usar Esmagar.</string>
+  <string Context="Cudgel SmashUp DisplayName" ID="demolishing">demolindo</string>
+  <string Context="Cudgel Smashup Preparing Yourself" ID="You prepare =subject.reflexive= for demolition.">Você se prepara para a demolição.</string>
+  <string Context="Cudgel SmashUp Remaining Turns Message" ID="=duration.things:turn remains:turns remain= until you stop demolishing.">=duration.things:turno restante:turnos restantes= até você parar de demolir.</string>
+  <string Context="Cudgel Smashup Slam Is On Cooldown Fail" ID="You can't Demolish until =slam.name= is off cooldown.">Você não pode usar Demolir até que =slam.name= termine a recarga.</string>
+  <string Context="Cudgel Smashup Weapon Fail" ID="You must have a cudgel equipped in your primary hand to demolish things.">Você precisa ter uma clava equipada na mão principal para demolir coisas.</string>
+  <string Context="Cudgel Weapon Critical Description" ID="Cudgel (dazes on critical hit)">Clava (estonteia em acerto crítico)</string>
+
+  <!-- Itens amaldiçoados, pronomes e Prisma Ciclópico -->
+  <string Context="Cursed RulesPostfix Default" ID="Cannot be removed once equipped.">Não pode ser removido depois de equipado.</string>
+  <string Context="Cursed Unequip Fail" ID="You can't remove =object.the.name=.">Você não consegue remover =object.the.name=.</string>
+  <string Context="Customize pronouns popup 'what'" ID="pronoun set">conjunto de pronomes</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 0-15 (BaseState, frame=KKKK)" ID="{{K|amaranthine}} prism">prisma {{K|amarantino}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 16-19 (State1, frame=yKKy)" ID="{{K|amara{{y|n}}thine}} prism">prisma {{K|amara{{y|n}}tino}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 17-23 (State2, frame=yKyY)" ID="{{K|amar{{y|a{{Y|n}}t}}hine}} prism">prisma {{K|amar{{y|a{{Y|n}}t}}ino}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 24-27 (State3, frame=ryYK)" ID="{{K|am{{y|ar{{Y|a{{R|n}}t}}hi}}ne}} prism">prisma {{K|am{{y|ar{{Y|a{{R|n}}t}}in}}o}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 28-31 (State4, frame=yYrR)" ID="{{y|am{{Y|a{{y|r{{r|a{{R|n}}t}}h}}i}}ne}} prism">prisma {{y|am{{Y|a{{y|r{{r|a{{R|n}}t}}i}}n}}o}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism DisplayName Ego 32+ (State5, frame=yRYr)" ID="{{r|a{{R|m{{Y|a{{y|r{{r|a{{R|n}}t}}h}}i}}n}}e}} prism">prisma {{r|a{{R|m{{Y|a{{y|r{{r|a{{R|n}}t}}i}}n}}o}}}}</string>
+  <string Context="CyclopeanPrism AmaranthinePrism PtohDispleasurePopup" ID="From across the psychic sea, you feel the glare of unseen eyes. Someone is disappointed in you.">Do outro lado do mar psíquico, você sente o olhar fulminante de olhos invisíveis. Alguém está decepcionado com você.</string>
+
+  <!-- Discos de dados e Artefataria -->
+  <string Context="damage penetrations" ID="(x=number.toString=)">(x=number.toString=)</string>
+  <string Context="Dashing Effect DisplayName" ID="{{W|dashing}}">{{W|em disparada}}</string>
+  <string Context="DataDisk GetDisplayNameEvent Item" ID=": {{C|=resultingitem=}} &lt;=bitcost=&gt;" OrderAdjust="5">: {{C|=resultingitem=}} &lt;=bitcost=&gt;</string>
+  <string Context="DataDisk GetDisplayNameEvent Mod" ID=": [{{W|Item mod}}] - {{C|=modname=}}" OrderAdjust="5">: [{{W|Modificação de item}}] - {{C|=modname=}}</string>
+  <string Context="DataDisk GetShortDescriptionEvent Batch" ID="{{rules|Creates:}} =num.cardinal= =subject.pluralName=">{{rules|Cria:}} =num.cardinal= =subject.pluralName=</string>
+  <string Context="DataDisk GetShortDescriptionEvent Batch" ID="{{rules|Creates:}} =subject.displayNameOnlyDirect=">{{rules|Cria:}} =subject.displayNameOnlyDirect=</string>
+  <string Context="DataDisk GetShortDescriptionEvent Mod" ID="Adds item modification: =moddescription=">Adiciona a modificação de item: =moddescription=</string>
+  <string Context="DataDisk InventoryActionEvent AlreadyKnow" ID="You already know that recipe!">Você já conhece esse esquema!</string>
+  <string Context="DataDisk InventoryActionEvent MissingRequiredBits" ID="You don't have the required &lt;=bitcost=&gt; bits! You have:&#10;&#10;=bits=" Value="Você não tem os bits necessários &lt;=bitcost=&gt;! Você tem:&#xA;&#xA;=bits=" />
+  <string Context="DataDisk InventoryActionEvent MissingSkill" ID="You don't have the required skill: =skill=!">Você não tem a perícia necessária: =skill=!</string>
+  <string Context="DataDisk InventoryActionEvent YouLearnItem" ID="You learn to build =subject.pluralName=.">Você aprende a construir =subject.pluralName=.</string>
+  <string Context="DataDisk InventoryActionEvent YouLearnMod" ID="You learn the item modification {{W|=modname=}}.">Você aprende a modificação de item {{W|=modname=}}.</string>
+  <string Context="DataDisk InventoryActionsEvent CannotUseIngredient" ID="You cannot use the ingredient!">Você não pode usar o ingrediente!</string>
+  <string Context="DataDisk InventoryActionsEvent HostilesNearby" ID="You can't tinker with hostiles nearby!">Você não pode praticar artefataria com inimigos por perto!</string>
+  <string Context="DataDisk InventoryActionsEvent MissingIngredientList" ID="You don't have the required ingredient: =ingredientList.orlist=">Você não tem o ingrediente necessário: =ingredientList.orlist=</string>
+  <string Context="DataDisk InventoryActionsEvent Tinker =ingredientList= item name" ID="=subject.name=">=subject.name=</string>
+  <string Context="DataDisk You tinker up..." ID="=subject.Does:tinker= up =number.a.or.cardinal.names#object=!">=subject.Does:fabrica= =number.a.or.cardinal.names#object=!</string>
+
+  <!-- Aturdimento, causas de morte, Decapitar -->
+  <string Context="Dazed Effect Apply" ID="=subject.Does:are= dazed.">=subject.Does:fica= estonteado.</string>
+  <string Context="Dazed Effect Apply Particle Text" ID="*dazed*">*estonteado*</string>
+  <string Context="Dazed Effect DisplayName" ID="{{C|dazed}}">{{C|estonteado}}</string>
+  <string Context="DeathReason Killed By" ID="You were =accidental.if:accidentally :=killed by =object.an=.">Você foi =accidental.if:acidentalmente :=morto por =object.an=.</string>
+  <string Context="DeathReason Self Kill" ID="You =accidental.if:accidentally :=killed =subject.itself=.">Você =accidental.if:acidentalmente :=se matou.</string>
+  <string Context="Decapitate - Decapitated ParticleText" ID="*decapitated!*">*decapitado!*</string>
+  <string Context="Decapitate - Dismembered ParticleText" ID="*dismembered!*">*desmembrado!*</string>
+  <string Context="Decapitate By Attacker" ID="=subject.Does:lop= off =object.the.name's= =limb.ordinalName=!">=subject.Does:decepa= uma parte de =object.the.name=: =limb.ordinalName=!</string>
+  <string Context="Decapitate By Self" ID="=subject.Does:lop= off =subject.their= own =limb.ordinalName=!">=subject.Does:decepa= uma parte do próprio corpo: =limb.ordinalName=!</string>
+  <string Context="Decapitate By Weapon" ID="=subject.The.name's.item#weapon= =weapon.verb:lop= off =object.the.name's= =limb.ordinalName=!">=weapon.The.name= de =subject.the.name= =weapon.verb:decepa= uma parte de =object.the.name=: =limb.ordinalName=!</string>
+
+  <!-- Chamariz holográfico, fragmentos genéricos e delegados -->
+  <string Context="DecoyHologram Emitter Appear Message" ID="An image of =subject.property:HologramOf= appears.">Uma imagem de =subject.property:HologramOf= aparece.</string>
+  <string Context="DecoyHologram Emitter Disappear Message" ID="An image of =subject.property:HologramOf= disappears.">Uma imagem de =subject.property:HologramOf= desaparece.</string>
+  <string Context="DecoyHologramEmitter ChargeDraw Stat L" ID="Low">Baixo</string>
+  <string Context="DecoyHologramEmitter ChargeDraw Stat M" ID="Medium">Médio</string>
+  <string Context="DecoyHologramEmitter Hologram Description" ID="Light stammers in parallax to form the image of an object. =subject.description.short=">A luz tremula em paralaxe para formar a imagem de um objeto. =subject.description.short=</string>
+  <string Context="DecoyHologramEmitter Hologram HologramOf" ID="=subject.a.name=">=subject.a.name=</string>
+  <string Context="DecoyHologramEmitter Not Enough Charge" ID="=subject.Does:do= not have enough charge to sustain the hologram.">=subject.Does:não tem= carga suficiente para sustentar o holograma.</string>
+  <string Context="DecoyHologramEmitter Out Of Range" ID="That is out of range (=range.things:square=)">Isso está fora de alcance (=range.things:quadrado=)</string>
+  <string Context="DecoyHologramEmitter Starting Up" ID="=subject.Does:are= still starting up.">=subject.Does:ainda está= inicializando.</string>
+  <string Context="DecoyHologramEmitter Unresponsive" ID="=subject.Does:are= unresponsive.">=subject.Does:não responde=.</string>
+  <string Context="Default adjunctNoun" ID="=item.isPlural:set:one=">=item.isPlural:conjunto:unidade=</string>
+  <string Context="default fragment Activity" ID="roaming around idly">vagando ociosamente</string>
+  <string Context="default fragment ArableLand" ID="arable land">terra arável</string>
+  <string Context="default fragment PoeticFeatures" ID="shiny teeth,coarse hair,sunken eyes">dentes brilhantes,pelo áspero,olhos fundos</string>
+  <string Context="default fragment SacredThing" ID="the act of procreating">o ato de procriar</string>
+  <string Context="default fragment ValuedOre" ID="precious metals">metais preciosos</string>
+  <string Context="default fragment VillageActivity" ID="sleeping in our homes">dormindo em nossas casas</string>
+  <string Context="Default LairName" ID="lair">covil</string>
+  <string Context="DefensiveChromatophores Fail Cooldown" ID="You can't scintillate again so soon.">Você não pode cintilar de novo tão cedo.</string>
+  <string Context="DefensiveChromatophores Fail Not Ready" ID="You're not under enough stress to scintillate.">Você não está sob estresse suficiente para cintilar.</string>
+  <string Context="Delegate =Int32.all.these=" ID="=number.threshold:3:all ==number.threshold:2:these:this=">=number.threshold:3:todos ==number.threshold:2:estes:este=</string>
+  <string Context="Delegate =object.conkLocation= 1 Head" ID="the =head.name=">a =head.name=</string>
+  <string Context="Delegate =object.conkLocation= Multiple Heads" ID="one of =subject.its= =heads.orList=">uma de suas =heads.orList=</string>
+  <string Context="Delegate =object.conkLocation= Plural Head Name for =heads=" ID="=head.variant.type.name|pluralize=">=head.variant.type.name|pluralize=</string>
+  <string Context="Delegates Game State Default TinkerAddendum" ID="It's been live for over a year.">Isso está ativo há mais de um ano.</string>
+  <string Context="Delegates Game State TinkerAddendum" ID="A tinker must have detected it and then recorded it onto the data disk you brought us. However, we've known about since it went live over a year ago.">Um artífice deve ter detectado isso e gravado no disco de dados que você nos trouxe. Mas já sabíamos disso desde que entrou em operação, há mais de um ano.</string>
+  <string Context="Delegates Numbers metric suffix for 1000 e.g. K" ID="K">K</string>
+  <string Context="Delegates Numbers metric suffix for 1000000 e.g. M" ID="M">M</string>
+  <string Context="DelegatesMutations next rank =mutation.details= replacer" ID="&#10;&#10;{{w|Next rank}}:&#10;" Value="&#xA;&#xA;{{w|Próximo nível}}:&#xA;" />
+  <string Context="DelegatesMutations this rank =mutation.details= replacer" ID="{{w|This rank}}:&#10;" Value="{{w|Este nível}}:&#xA;" />
+
+  <!-- Infraestrutura instalável, descrições e títulos -->
+  <string Context="DelegateSpawner - Social Role (Display Name)" ID="delegate for =faction.the.name=">delegado representando =faction.the.name=</string>
+  <string Context="Delete Save" ID="Are you sure you want to delete this saved game?">Tem certeza de que deseja excluir este jogo salvo?</string>
+  <string Context="DeployableInfrastructure Broken Fail" ID="=subject.Itis= broken...">=subject.The.name= =subject.verb:está= quebrado...</string>
+  <string Context="DeployableInfrastructure Default Noun" ID="tech">tecnologia</string>
+  <string Context="DeployableInfrastructure Default Verb" ID="deploy">instala</string>
+  <string Context="DeployableInfrastructure Deploy Message" ID="=subject.Does#verb= =object.the.name:single=.">=subject.Does#verb= =object.the.name:single=.</string>
+  <string Context="DeployableInfrastructure Deploy Message With MessageByCountSuffix" ID="=subject.Does#verb= =count==byCountSuffix=.">=subject.Does#verb= =count==byCountSuffix=.</string>
+  <string Context="DeployableInfrastructure No Useful Way" ID="There is no useful way to =verb= =object.the.name:single= there.">Não adianta: se você =verb= =object.the.name:single= ali, não terá utilidade.</string>
+  <string Context="DeployableInfraStructure Other Deploy Message" ID="=subject.Does#verb= =object.a.name:single=.">=subject.Does#verb= =object.a.name:single=.</string>
+  <string Context="DeployableInfrastructure Rust Fail" ID="=subject.Itis= rusted...">=subject.The.name= =subject.verb:está= enferrujado...</string>
+  <string Context="DeploymentGrenade Activation Verb" ID="detonate">detona</string>
+  <string Context="Describe Unequip Message" ID="=items.AndList:definiteArticles:asPossessed= =items.pluralize:was:were= unequipped.">=items.pluralize:Item desequipado:Itens desequipados=: =items.AndList:definiteArticles:asPossessed=.</string>
+  <string Context="Description Default Text" ID="A really ugly specimen.">Um espécime realmente feio.</string>
+  <string Context="Description Equipped Item" ID="=object.name:withTitles=">=object.name:withTitles=</string>
+  <string Context="Description Feeling Friend" ID="{{G|Friendly}}">{{G|Amistoso}}</string>
+  <string Context="Description Feeling Hostile" ID="{{R|Hostile}}">{{R|Hostil}}</string>
+  <string Context="Description Feeling Neutral" ID="Neutral">Neutro</string>
+  <string Context="Description LongDescription Effect" ID="=effect.description=">=effect.description=</string>
+  <string Context="Description LongDescription Effects List" ID="=effects.commaList=">=effects.commaList=</string>
+  <string Context="Description LongDescription Equipped Items" ID="Equipped: =equipItems.commaList=">Equipado: =equipItems.commaList=</string>
+  <string Context="Description LongDescription Gender" ID="Gender: =gender.name=">Gênero: =gender.name=</string>
+  <string Context="Description LongDescription Physical Features" ID="Physical Features: =features.commaList=">Traços Físicos: =features.commaList=</string>
+  <string Context="Description Physical Feature" ID="=object.name=">=object.name=</string>
+  <string Context="Description Recall Menu" ID="[=buttons.orList=]">[=buttons.orList=]</string>
+  <string Context="Description Recall Menu Console UI" ID="press {{W|space}}">pressione {{W|espaço}}</string>
+  <string Context="Description Recall Menu Console UI (hardcoded key of S)" ID="recall {{W|s}}tory">relembrar hi{{W|s}}tória</string>
+  <string Context="Description Weight Text" ID="Weight: =weight= lbs.">Peso: =weight= lbs.</string>
+  <string Context="DescriptionBuilder Epithets Join" ID="=epithets.commaList=">=epithets.commaList=</string>
+  <string Context="DescriptionBuilder Multiple Titles Clause" ID=", =titles.andList:noSerial=">, =titles.andList:noSerial=</string>
+  <string Context="DescriptionBuilder Multiple With Clause" ID="with =withClauses.andList=">com =withClauses.andList=</string>
+  <string Context="DescriptionBuilder Single Title Clause" ID="and =title.toString=">e =title.toString=</string>
+  <string Context="DescriptionBuilder Single Title Clause With Epithets" ID=", =title.toString=">, =title.toString=</string>
+  <string Context="DestroyOnUnequip Default Message" ID="The mote of light is extinguished.">O cisco de luz se apaga.</string>
+  <string Context="DestroyOnUnEquipMessage Popup Message" ID="=subject.The.name= will be destroyed if =subject.itis= unequipped. Do you want to continue?">=subject.The.name= =subject.verb:será= destruído se =subject.verb:for= desequipado. Deseja continuar?</string>
+  <string Context="DetonateOnHit RulesPostfix Always" ID="Melee attacks cause a small explosion">Ataques corpo a corpo causam uma pequena explosão</string>
+  <string Context="DetonateOnHit RulesPostfix Chance" ID="=chance=% chance melee attacks cause a small explosion">=chance=% de chance de ataques corpo a corpo causarem uma pequena explosão</string>
+
+  <!-- Avaliação de dificuldade, escavação e dimensões -->
+  <string Context="DifficultyEvaluation Average" ID="Average">Mediano</string>
+  <string Context="DifficultyEvaluation Easy" ID="Easy">Fácil</string>
+  <string Context="DifficultyEvaluation Impossible" ID="Impossible">Impossível</string>
+  <string Context="DifficultyEvaluation Tough" ID="Tough">Difícil</string>
+  <string Context="DifficultyEvaluation Trivial" ID="Trivial">Trivial</string>
+  <string Context="DifficultyEvaluation Very Tough" ID="Very Tough">Muito Difícil</string>
+  <string Context="Digging Movement Capability Description" ID="Dig To Square">Cavar até o Quadrado</string>
+  <string Context="Digging Pick Square Title" ID="Dig to where?">Cavar até onde?</string>
+  <string Context="Dimension unset" ID="an uncharted dimension">uma dimensão inexplorada</string>
+  <string Context="DimensionManager dimension.name" ID="the =spice:extradimensional.dimensionNames.!random|title=">=spice:extradimensional.dimensionNames.!random|title=</string>
+
+  <!-- Direções -->
+  <string Context="direction.description (.)" ID="here">aqui</string>
+  <string Context="direction.description (?)" ID="somewhere">em algum lugar</string>
+  <string Context="direction.description (compass)" ID="to the =dir.direction.expanded=">ao =dir.direction.expanded=</string>
+  <string Context="direction.description (D)" ID="below">abaixo</string>
+  <string Context="direction.description (U)" ID="above">acima</string>
+  <string Context="direction.description.actor (.)" ID="near =subject.them=">por perto</string>
+  <string Context="direction.description.actor (compass)" ID="to =subject.its= =dir.direction.expanded=">ao =dir.direction.expanded=</string>
+  <string Context="direction.description.actor (D)" ID="below =subject.them=">abaixo</string>
+  <string Context="direction.description.actor (U)" ID="above =subject.them=">acima</string>
+  <string Context="direction.description.incoming (.)" ID="from nearby">de perto</string>
+  <string Context="direction.description.incoming (?)" ID="from somewhere">de algum lugar</string>
+  <string Context="direction.description.incoming (compass)" ID="from the =dir.direction.expanded=">do =dir.direction.expanded=</string>
+  <string Context="direction.description.incoming (D)" ID="from below">de baixo</string>
+  <string Context="direction.description.incoming (U)" ID="from above">de cima</string>
+  <string Context="direction.description.incoming.actor (.)" ID="from near =subject.them=">de perto</string>
+  <string Context="direction.description.incoming.actor (compass)" ID="from =subject.their= =dir.direction.expanded=">do =dir.direction.expanded=</string>
+  <string Context="direction.description.incoming.actor (D)" ID="from below =subject.them=">de baixo</string>
+  <string Context="direction.description.incoming.actor (U)" ID="from above =subject.them=">de cima</string>
+  <string Context="direction.description.incoming.null" ID="=dir.from.the.direction=">=dir.from.the.direction=</string>
+  <string Context="direction.description.incoming.player" ID="=dir.from.the.direction=">=dir.from.the.direction=</string>
+  <string Context="direction.description.player" ID="=dir.to.the.direction=">=dir.to.the.direction=</string>
+  <string Context="direction.expanded (.)" ID="here">aqui</string>
+  <string Context="direction.expanded (?)" ID="somewhere">algum lugar</string>
+  <string Context="direction.expanded (D)" ID="down">baixo</string>
+  <string Context="direction.expanded (E)" ID="east">leste</string>
+  <string Context="direction.expanded (N)" ID="north">norte</string>
+  <string Context="direction.expanded (NE)" ID="northeast">nordeste</string>
+  <string Context="direction.expanded (NW)" ID="northwest">noroeste</string>
+  <string Context="direction.expanded (S)" ID="south">sul</string>
+  <string Context="direction.expanded (SE)" ID="southeast">sudeste</string>
+  <string Context="direction.expanded (SW)" ID="southwest">sudoeste</string>
+  <string Context="direction.expanded (U)" ID="up">cima</string>
+  <string Context="direction.expanded (W)" ID="west">oeste</string>
+  <string Context="direction.short (.)" ID="here">aqui</string>
+  <string Context="direction.short (?)" ID="somewhere">algum lugar</string>
+  <string Context="direction.short (D)" ID="D">B</string>
+  <string Context="direction.short (E)" ID="E">L</string>
+  <string Context="direction.short (N)" ID="N">N</string>
+  <string Context="direction.short (NE)" ID="NE">NE</string>
+  <string Context="direction.short (NW)" ID="NW">NO</string>
+  <string Context="direction.short (S)" ID="S">S</string>
+  <string Context="direction.short (SE)" ID="SE">SE</string>
+  <string Context="direction.short (SW)" ID="SW">SO</string>
+  <string Context="direction.short (U)" ID="U">C</string>
+  <string Context="direction.short (W)" ID="W">O</string>
+  <string Context="direction.toward (.)" ID="here">aqui</string>
+  <string Context="direction.toward (?)" ID="somewhere">algum lugar</string>
+  <string Context="direction.toward (D)" ID="downward">para baixo</string>
+  <string Context="direction.toward (E)" ID="eastward">para o leste</string>
+  <string Context="direction.toward (N)" ID="northward">para o norte</string>
+  <string Context="direction.toward (NE)" ID="northeastward">para o nordeste</string>
+  <string Context="direction.toward (NW)" ID="northwestward">para o noroeste</string>
+  <string Context="direction.toward (S)" ID="southward">para o sul</string>
+  <string Context="direction.toward (SE)" ID="southeastward">para o sudeste</string>
+  <string Context="direction.toward (SW)" ID="southwestward">para o sudoeste</string>
+  <string Context="direction.toward (U)" ID="upward">para cima</string>
+  <string Context="direction.toward (W)" ID="westward">para o oeste</string>
+
+  <!-- Desarmar e Desmontar -->
+  <string Context="Disarm Message Log" ID="=subject.Does:disarm= =object.the.name= of =object.its.item#weapon=!">=subject.Does:desarma= =object.the.name=, que perde =weapon.the.name=!</string>
+  <string Context="Disassembly" ID="You start disassembling =object.the.name=.">Você começa a desmontar =object.the.name=.</string>
+  <string Context="Disassembly action description" ID="disassembling">desmontando</string>
+  <string Context="Disassembly BitMessage (fragment)" ID="You receive tinkering bits &lt;=bits.bits=&gt;.">Você recebe bits de artefataria &lt;=bits.bits=&gt;.</string>
+  <string Context="Disassembly BitMessage temporary (fragment)" ID="The parts crumble into dust.">As peças se desfazem em pó.</string>
+  <string Context="Disassembly Complete Loading Status" ID="Finished disassembling.">Desmontagem concluída.</string>
+  <string Context="Disassembly InterruptBecause" ID="the item you were working on disappeared">o item em que você trabalhava desapareceu</string>
+  <string Context="Disassembly InterruptBecause" ID="the item you were working on was destroyed">o item em que você trabalhava foi destruído</string>
+  <string Context="Disassembly InterruptBecause" ID="=object.does:are= no longer within your reach">=object.does:já não está= ao seu alcance</string>
+  <string Context="Disassembly InterruptBecause" ID="you can no longer interact with =object.the.name=">você não consegue mais interagir com =object.the.name=</string>
+  <string Context="Disassembly InterruptBecause" ID="=object.the.name= can no longer be disassembled">não é mais possível desmontar =object.the.name=</string>
+  <string Context="Disassembly InterruptBecause" ID="you no longer know how to disassemble things">você não sabe mais desmontar coisas</string>
+  <string Context="Disassembly InterruptBecause" ID="you can no longer move your extremities">você não consegue mais mover suas extremidades</string>
+  <string Context="Disassembly Interrupted Loading Status" ID="Interrupted!">Interrompido!</string>
+  <string Context="Disassembly Item (fragment)" ID="=item.the.name:single=">=item.the.name:single=</string>
+  <string Context="Disassembly Item Stack (fragment)" ID="=item= =done.x.multiple=">=item= =done.x.multiple=</string>
+  <string Context="Disassembly learn to build ('You may now' fragment)" ID="build =object.pluralize:direct=">construir =object.pluralize:direct=</string>
+  <string Context="Disassembly learn to mod ('You may now' fragment)" ID="mod items with the =mods.andList= =mods.pluralize:mod=">aplicar =mods.pluralize:modificação= =mods.andList= a itens</string>
+  <string Context="Disassembly learned message" ID="Eureka! You may now =fragments.andList=.">Eureca! Agora você pode =fragments.andList=.</string>
+  <string Context="Disassembly learned message" ID="Eureka! You may now =fragments.andList=... and were able to work out how without needing to destroy =object.isplural:these:this one=!">Eureca! Agora você pode =fragments.andList=... e conseguiu descobrir como sem precisar destruir =object.isplural:estes:este=!</string>
+  <string Context="Disassembly learned message" ID="Eureka! You may now =fragments.andList=... and were able to work out how without needing to destroy =object.the.name=!">Eureca! Agora você pode =fragments.andList=... e conseguiu descobrir como sem precisar destruir =object.the.name=!</string>
+  <string Context="Disassembly Loading Status Bar" ID="Disassembled =done.things:item= of =wanted=...">Desmontando: =done.things:item= de =wanted=...</string>
+  <string Context="Disassembly Message, has both, learned has newline" ID="=itemsMessage=&#10;&#10;=learnedMessage=&#10;&#10;=bitMessage=" Value="=itemsMessage=&#xA;&#xA;=learnedMessage=&#xA;&#xA;=bitMessage=" />
+  <string Context="Disassembly Message, has both, learned no newline" ID="=itemsMessage= =learnedMessage= =bitMessage=">=itemsMessage= =learnedMessage= =bitMessage=</string>
+  <string Context="Disassembly Message, learned has newline" ID="=itemsMessage=&#10;&#10;=learnedMessage=" Value="=itemsMessage=&#xA;&#xA;=learnedMessage=" />
+  <string Context="Disassembly Message, learned no newline" ID="=itemsMessage= =learnedMessage=">=itemsMessage= =learnedMessage=</string>
+  <string Context="Disassembly Message, nothing gained" ID="=itemsMessage=">=itemsMessage=</string>
+  <string Context="Disassembly Message, only bits" ID="=itemsMessage= =bitMessage=">=itemsMessage= =bitMessage=</string>
+  <string Context="Disassembly Report Items (fragment)" ID="You disassemble =items.andList=.">Você desmonta =items.andList=.</string>
+  <string Context="Disassembly Report ItemsList Items (fragment)" ID="=items.andList=">=items.andList=</string>
+  <string Context="Disassembly Report ItemsList Items Where (fragment)" ID="=items.andList= =where=">=items.andList= =where=</string>
+  <string Context="Disassembly where(fragment)" ID="=subject.to.its.direction#object=">=subject.to.its.direction#object=</string>
+
+  <!-- Disfarce, Desintegração, Desmembrar -->
+  <string Context="Disguise Blueprint Default Display" ID="creature of some kind">algum tipo de criatura</string>
+  <string Context="Disguised Effect DisplayName" ID="{{K|disguised}}">{{K|disfarçado}}</string>
+  <string Context="Disintegration Activate MessageLog" ID="The air vibrates destructively around =subject.a.name=!">O ar vibra destrutivamente ao redor de =subject.a.name=!</string>
+  <string Context="Disintegration Area Stat" ID="7x7 around self">7x7 ao seu redor</string>
+  <string Context="Dismember By Attacker" ID="=subject.Does:chop= off =object.the.name's= =limb.ordinalName=!">=subject.Does:decepa= um membro de =object.the.name=: =limb.ordinalName=!</string>
+  <string Context="Dismember By Self" ID="=subject.Does:chop= off =subject.their= own =limb.ordinalName=!">=subject.Does:decepa= um dos próprios membros: =limb.ordinalName=!</string>
+  <string Context="Dismember By Weapon" ID="=subject.The.name's.item#weapon= =weapon.verb:chop= off =object.the.name's= =limb.ordinalName=!">=weapon.The.name= de =subject.the.name= =weapon.verb:decepa= um membro de =object.the.name=: =limb.ordinalName=!</string>
+  <string Context="Dismember Confirm Self" ID="Are you sure you want to dismember =subject.itself=?">Tem certeza de que deseja desmembrar a si mesmo?</string>
+  <string Context="Dismember Fail Cannot" ID="There's nothing there you can dismember.">Não há nada ali que você possa desmembrar.</string>
+  <string Context="Dismember Fail No Primary Axe" ID="You must have an axe equipped in your primary hand to dismember.">Você precisa ter um machado equipado na mão principal para desmembrar.</string>
+  <string Context="Dismember Fail Nothing" ID="There's nothing there to dismember.">Não há nada ali para desmembrar.</string>
+  <string Context="Dismember ParticleText" ID="*dismembered!*">*desmembrado!*</string>
+
+  <!-- Dominação, portas e Dois Gumes -->
+  <string Context="DismemberAdjacentHostiles Techscanning NameForStatus" ID="AntipersonnelSystems">Sistemas Antipessoais</string>
+  <string Context="Disoriented Effect DisplayName" ID="{{r|disoriented}}">{{r|desorientado}}</string>
+  <string Context="Displacer Techscanning NameForStatus" ID="SpatialTransposer">Transpositor Espacial</string>
+  <string Context="Distracted Effect DisplayName" ID="distracted by a decoy">distraído por um chamariz</string>
+  <string Context="DiThermoBeam Player Message" ID="=subject.Does:flip= the thermal polarity on =object.the.name=.">=subject.Does:inverte= a polaridade térmica de =object.the.name=.</string>
+  <string Context="Dominate Dominate" ID="=subject.Does:take= control of =object.the.name=!">=subject.Does:toma= o controle de =object.the.name=!</string>
+  <string Context="Dominate Fail" ID="=subject.Does:resist= =object.name's= domination!">=subject.Does:resiste= à dominação de =object.the.name=!</string>
+  <string Context="Dominate Fail Immune" ID="Something prevents you from dominating =object.the.name=.">Algo impede você de dominar =object.the.name=.</string>
+  <string Context="Dominate Failure" ID="There seems to be no mind in =object.the.name= to dominate.">Parece não haver mente em =object.the.name= para dominar.</string>
+  <string Context="Dominate Failure" ID="You can't dominate =object.itself=!">Você não pode dominar a si mesmo!</string>
+  <string Context="Dominate Failure" ID="You can't dominate someone you are already dominating.">Você não pode dominar alguém que já está dominando.</string>
+  <string Context="Dominate Failure" ID="You can't do that.">Você não pode fazer isso.</string>
+  <string Context="Dominate Failure" ID="=object.Does:do= not have a consciousness you can make psychic contact with.">=object.Does:não tem= uma consciência com a qual você possa estabelecer contato psíquico.</string>
+  <string Context="Dominated Effect Description" ID="dominated (=duration.things:turn= remaining)">dominado (por mais =duration.things:turno=)</string>
+  <string Context="Dominated Effect DisplayName" ID="dominated">dominado</string>
+  <string Context="Dominated Effect End Ability" ID="End Domination">Encerrar Dominação</string>
+  <string Context="Dominating Effect DisplayName" ID="{{B|projecting consciousness}}">{{B|projetando a consciência}}</string>
+  <string Context="Domination broken" ID="{{r|Your domination is broken!}}">{{r|Sua dominação foi rompida!}}</string>
+  <string Context="Domination stranded" ID="{{r|Your mind is stranded here.}}">{{r|Sua mente está presa aqui.}}</string>
+  <string Context="door" ID="You cannot open =object.t=.">Você não consegue abrir =object.t=.</string>
+  <string Context="door open reason" ID=" because you cannot figure out how" Value=" porque não consegue descobrir como" />
+  <string Context="DoorSwitch SwitchActivated LockClose" ID="The security door swings closed and locks with a loud clank.">A porta de segurança se fecha e se tranca com um estalo alto.</string>
+  <string Context="DoorSwitch SwitchActivated NothingHappens" ID="Nothing seems to happen when you hit the switch.">Nada parece acontecer quando você aciona o interruptor.</string>
+  <string Context="DoorSwitch SwitchActivated Unlock/Open" ID="The security door unlocks with a loud clank and swings open.">A porta de segurança se destranca com um estalo alto e se abre.</string>
+  <string Context="DoubleContainer BeforeDeath" ID="You broke apart.">Você se partiu em pedaços.</string>
+  <string Context="DoubleEdge Description Only Dealt" ID="Deal =dealt.abs=% =dealt.threshold:0:more:less= damage">Causa =dealt.abs=% a =dealt.threshold:0:mais:menos= de dano</string>
+  <string Context="DoubleEdge Description Only Received" ID="Take =received.abs=% =received.threshold:0:more:less= damage">Sofre =received.abs=% a =received.threshold:0:mais:menos= de dano</string>
+  <string Context="DoubleEdge Description Two Parts" ID="Take =received.abs=% =received.threshold:0:more:less= damage =bothSignsAreSame.if:and:but= deal =dealt.abs=% =dealt.threshold:0:more:less= damage">Sofre =received.abs=% a =received.threshold:0:mais:menos= de dano =bothSignsAreSame.if:e:mas= causa =dealt.abs=% a =dealt.threshold:0:mais:menos= de dano</string>
+
+  <!-- Mirar Alvo, broca, placas e urnas dos Devoradores -->
+  <string Context="DrawABead Confuse Fail" ID="You cannot mark a target while you are confused.">Você não consegue marcar um alvo enquanto está confuso.</string>
+  <string Context="DrawABead Disrupted" ID="Your tracking of your mark has been disrupted.">Seu rastreamento do alvo marcado foi interrompido.</string>
+  <string Context="DrawABead Lost Sight" ID="You lose sight of your mark.">Você perde de vista o alvo marcado.</string>
+  <string Context="DrawABead Pick Label" ID="Mark Target">Marcar Alvo</string>
+  <string Context="DrawABead Success Message Direction" ID="=subject.Does:draw= a bead on =object.the.name= =object.to.the.direction=. =object.Does:are:withTitles= marked.">=subject.Does:fixa= a mira em =object.the.name= =object.to.the.direction=. =object.Does:se torna:withTitles= um alvo marcado.</string>
+  <string Context="DrawABead Success Message No Direction" ID="=subject.Does:draw= a bead on =object.the.name=. =object.Does:are:withTitles= marked.">=subject.Does:fixa= a mira em =object.the.name=. =object.Does:se torna:withTitles= um alvo marcado.</string>
+  <string Context="Drill Description" ID="=usesCharge.if:When powered, ==pen.signed= penetration vs. walls.">=usesCharge.if:Quando energizado, ==pen.signed= de penetração contra paredes.</string>
+  <string Context="Drill Description Hit Count" ID="=usesCharge.if:When powered, destroys:Destroys= walls after =hitCount.things:penetrating hit=.">=usesCharge.if:Quando energizado, destrói:Destrói= paredes após =hitCount.things:acerto= com penetração.</string>
+  <string Context="DrinkMagnifier Description" ID="=chance=% chance for liquid-drinking effects to apply twice">=chance=% de chance de os efeitos de beber líquidos se aplicarem duas vezes</string>
+  <string Context="Dystechnia Thing Explodes" ID="=subject.Does:explode=!">=subject.Does:vai pelos ares=!</string>
+  <string Context="EaterCryptPlaque EmptyText" ID="&lt;The plaque has no inscription.&gt;">&lt;A placa não tem inscrição.&gt;</string>
+  <string Context="EaterCryptPlaque engraving" ID="=part1=&#10;&#10;=part2=&#10;&#10;=part3=" Value="=part1=&#xA;&#xA;=part2=&#xA;&#xA;=part3=" />
+  <string Context="EaterCryptPlaque familyCognomen" ID="=spice:tombstones.cryptPlaque.$caste.familyCognomen.!random=">=spice:tombstones.cryptPlaque.$caste.familyCognomen.!random=</string>
+  <string Context="EaterCryptPlaque finalize" ID="=engraving|caste.eaterPlaque=">=engraving|caste.eaterPlaque=</string>
+  <string Context="EaterCryptPlaque finalize (empty)" ID="=emptyText|caste.eaterPlaque=">=emptyText|caste.eaterPlaque=</string>
+  <string Context="EaterCryptPlaque part1" ID="=spice:tombstones.$cryptIntro.!random|title=">=spice:tombstones.$cryptIntro.!random|title=</string>
+  <string Context="EaterCryptPlaque part2" ID="=spice:tombstones.cryptPlaque.$familyTitle.!random|title=">=spice:tombstones.cryptPlaque.$familyTitle.!random|title=</string>
+  <string Context="EaterCryptPlaque part3" ID="&quot;=spice:tombstones.cryptPlaque.$caste.familyWords.!random|initUpper=&quot;">"=spice:tombstones.cryptPlaque.$caste.familyWords.!random|initUpper="</string>
+  <string Context="EaterUrn engraving" ID="=spice:tombstones.urnIntroByFaction.$faction=&#10;&#10;&#10;=name=&#10;&#10;&#10;&quot;=shortMarkov=&quot;&#10;" Value="=spice:tombstones.urnIntroByFaction.$faction=&#xA;&#xA;&#xA;=name=&#xA;&#xA;&#xA;&quot;=shortMarkov=&quot;&#xA;" />
+  <string Context="EaterUrn inscription finalize" ID="=engraving|urn=">=engraving|urn=</string>
+
+  <!-- Devorador de memórias, enguias de esgoto, assento ejetor -->
+  <string Context="EatMemoriesOnHit TriedToEatButStarves" ID="=subject.Does:try= to eat your memories, but =subject.it.does:starve=.">=subject.Does:tenta= devorar suas memórias, mas =subject.Does:passa= fome.</string>
+  <string Context="EatMemoriesOnHit You Forgot Message" ID="You forget something.">Você esquece algo.</string>
+  <string Context="Ecstatic Effect DisplayName" ID="{{G|ecstatic}}">{{G|extasiado}}</string>
+  <string Context="EelSpawn Can't Reach You" ID="A sewage eel tries to wrap itself around you, but cannot reach!">Uma enguia de esgoto tenta se enrolar em você, mas não alcança!</string>
+  <string Context="EelSpawn Can't Reach Your Part" ID="A sewage eel tries to wrap itself around your =part.ordinalName=, but cannot reach!">Uma enguia de esgoto tenta se enrolar em você (=part.ordinalName=), mas não alcança!</string>
+  <string Context="EelSpawn Different Phase You" ID="A sewage eel tries to wrap itself around you, but passes through you!">Uma enguia de esgoto tenta se enrolar em você, mas atravessa seu corpo!</string>
+  <string Context="EelSpawn Different Phase Your Part" ID="A sewage eel tries to wrap itself around your =part.ordinalName=, but passes through you!">Uma enguia de esgoto tenta se enrolar em você (=part.ordinalName=), mas atravessa seu corpo!</string>
+  <string Context="EelSpawn Revealed" ID="=subject.Does:spot= a sewage eel =object.to.the.direction=!">=subject.Does:avista= uma enguia de esgoto =object.to.the.direction=!</string>
+  <string Context="EelSpawn Shake Off Eel" ID="You maintain your balance and shake the eel off.">Você mantém o equilíbrio e se livra da enguia com um safanão.</string>
+  <string Context="EelSpawn Spotted Eel" ID="=subject.Does:spot= a sewage eel =object.to.the.direction=!">=subject.Does:avista= uma enguia de esgoto =object.to.the.direction=!</string>
+  <string Context="EelSpawn Successful You" ID="A sewage eel wraps itself around you!">Uma enguia de esgoto se enrola em você!</string>
+  <string Context="EelSpawn Successful Your Part" ID="A sewage eel wraps itself around your =part.ordinalName=!">Uma enguia de esgoto se enrola em você (=part.ordinalName=)!</string>
+  <string Context="EelSpawn You Kick Eel" ID="You maintain your balance and kick the eel away.">Você mantém o equilíbrio e afasta a enguia com um chute.</string>
+  <string Context="EjectionSeat Success" ID="=subject.Does:eject= from =object.the.name= =subject.to.the.direction=!">=subject.Does:se ejeta= de =object.the.name= =subject.to.the.direction=!</string>
+  <string Context="EjectionSeat Success From Self" ID="=subject.Does:eject= with =object.the.name= =subject.to.the.direction=!">=subject.Does:se ejeta= com =object.the.name= =subject.to.the.direction=!</string>
+  <string Context="EjectionSeat Success From Self, Including Player" ID="=subject.Does:eject= with =object.the.name=!">=subject.Does:se ejeta= com =object.the.name=!</string>
+  <string Context="EjectionSeat Success Including Player" ID="=subject.Does:eject= from =object.the.name=!">=subject.Does:se ejeta= de =object.the.name=!</string>
+  <string Context="EjectionSeat Unable" ID="Your seat is unable to eject.">Seu assento não consegue ejetar.</string>
+  <string Context="EjectionSlot Lockin Message" ID="=subject.Does:lock= in place.">=subject.Does:se trava= no lugar.</string>
+
+  <!-- Geração Elétrica e carregadores de energia -->
+  <string Context="Elec Gen AbilityDisplay Discharge" ID="Discharge [=charge= charge]">Descarregar [=charge= de carga]</string>
+  <string Context="Elec Gen Damage Recharge" ID="=subject.Does:recharge= =amount.things:unit= of electrical charge from the damage.">=subject.Does:recarrega= =amount.things:unidade= de carga elétrica com o dano.</string>
+  <string Context="Elec Gen Damage Recharge Unknown" ID="=subject.Does:seem= to have absorbed some of the electrical charge.">=subject.Does:parece= ter absorvido parte da carga elétrica.</string>
+  <string Context="Elec Gen Discharge Fail No Target" ID="There is nothing there that your electrical discharge can ground into.">Não há nada ali em que sua descarga elétrica possa se aterrar.</string>
+  <string Context="Elec Gen Discharge Message" ID="=subject.Does:discharge= =amount.things:unit= of electrical charge!">=subject.Does:descarrega= =amount.things:unidade= de carga elétrica!</string>
+  <string Context="Elec Gen Discharge Message" ID="=subject.Does:discharge= an electrical arc!">=subject.Does:dispara= um arco elétrico!</string>
+  <string Context="Elec Gen Discharge Target Confirm Self" ID="Are you sure you want to target yourself?">Tem certeza de que deseja mirar em si mesmo?</string>
+  <string Context="Elec Gen DrinkCharge" ID="=subject.Does:drink= the juice from =object.the.name= and recharge =amount.things:unit= of electrical charge.">=subject.Does:suga= a energia de =object.the.name= e =subject.verb:recarrega= =amount.things:unidade= de carga elétrica.</string>
+  <string Context="Elec Gen DrinkCharge Fail Evaded" ID="=subject.Does:try= to touch =object.the.name=, but =object.it.does:evade= =subject.them=.">=subject.Does:tenta= tocar =object.the.name=, mas =object.Does:se esquiva=.</string>
+  <string Context="Elec Gen DrinkCharge None" ID="=subject.Does:touch= =object.a.name=.">=subject.Does:toca= =object.a.name=.</string>
+  <string Context="Elec Gen DrinkCharge None Player" ID="You can't seem to drink any of the juice from =object.the.name=.">Você não consegue sugar energia nenhuma de =object.the.name=.</string>
+  <string Context="Elec Gen DrinkCharge Unknown Amount" ID="=subject.Does:touch= =object.the.name=.">=subject.Does:toca= =object.the.name=.</string>
+  <string Context="Elec Gen DrinkCharge Unretained" ID="=subject.Does:drink= the juice from =object.the.name= but don't seem to retain any of it.">=subject.Does:suga= a energia de =object.the.name=, mas =subject.verb:não parece= reter nada.</string>
+  <string Context="Elec Gen IPS Object Short Description Postfix" ID="Integrated power: When equipped, you can power =object.this.them= =object.nounIfBareIndicative:device= via Electrical Generation.">Energia integrada: quando equipado, você pode energizar =object.nounIfBareIndicative:este dispositivo:estes dispositivos= por meio de Geração Elétrica.</string>
+  <string Context="ElectricalDischargeLoader DamageDisplayName" ID="=glyph.strip:Damage|color:W==damageroll=" OrderAdjust="-20">=glyph.strip:Damage|color:W==damageroll=</string>
+  <string Context="ElectricalDischargeLoader GetStatusMessage" ID="=subject.Does:are= =statusphrase=.">=subject.Does:está= =statusphrase=.</string>
+  <string Context="ElectricalDischargeLoader GetStatusMessage Unpowered" ID="=subject.Doesly:merely:click=.">=subject.Doesly:apenas:clica=.</string>
+  <string Context="ElectricalDischargeLoader MissileWeaponStatusEvent CellChargeStatus" ID="[=chargeStatus=]">[=chargeStatus=]</string>
+  <string Context="ElectricalDischargeLoader MissileWeaponStatusEvent NoEnergyCell" ID="[{{K|empty}}]">[{{K|vazio}}]</string>
+  <string Context="ElectricalDischargeLoader MissileWeaponStatusEvent NotUnderstood" ID="[?]">[?]</string>
+  <string Context="ElectricalDischargeLoader NameForStatus TechScanning" ID="ElectricalDischargeSystem">Sistema de Descarga Elétrica</string>
+  <string Context="ElectricalDischargeLoader SupplyWithCell CannotTake" ID="=subject.The.name= cannot take =cell.the.name=.">=subject.The.name= não aceita =cell.the.name=.</string>
+  <string Context="ElectricalDischargeLoader SupplyWithCell PickOption" ID="Select =already.sign:one:another= of your cells to supply =object.the.name= with, if desired.">Selecione =already.sign:uma:outra= de suas células para abastecer =object.the.name=, se desejar.</string>
+  <string Context="ElectricalDischargeLoader SupplyWithCell Success" ID="=subject.Does:transfer= =cell.a.name= to =host.aForNPCSubject.name=.">=subject.Does:transfere= =cell.a.name= para =host.aForNPCSubject.name=.</string>
+
+  <!-- Pulso eletromagnético, elevadores, encorajamento, Esvaziar os Pentes -->
+  <string Context="ElectromagneticImpulse triggered message log" ID="You surge with energy!">Uma onda de energia percorre você!</string>
+  <string Context="ElectromagneticPulse Emit Message" ID="=subject.Does:emit= an electromagnetic pulse.">=subject.Does:emite= um pulso eletromagnético.</string>
+  <string Context="ElectromagneticPulsed Effect DisplayName" ID="{{B|pulsed}}">{{B|pulsado}}</string>
+  <string Context="ElectromagneticPulsed Effect Tag" ID="[{{W|EMP}}]" OrderAdjust="40">[{{W|EMP}}]</string>
+  <string Context="ElevatorSwitch SwitchActivated GoingDown" ID="The chrome platform begins to hum as it descends into the darkness.">A plataforma de cromo começa a zumbir enquanto desce para a escuridão.</string>
+  <string Context="ElevatorSwitch SwitchActivated GoingUp" ID="The chrome platform begins to hum as it ascends into the darkness.">A plataforma de cromo começa a zumbir enquanto sobe para a escuridão.</string>
+  <string Context="ElevatorSwitch SwitchActivated NothingHappens" ID="Nothing seems to happen when you hit the switch.">Nada parece acontecer quando você aciona o interruptor.</string>
+  <string Context="Emboldened Effect Apply Message" ID="Your =stat.name= =stat.ifplural:increase:increases=!">=stat.name= =stat.ifplural:aumentam:aumenta=!</string>
+  <string Context="Emboldened Effect Description" ID="emboldened">encorajado</string>
+  <string Context="Emboldened Effect DisplayName" ID="Boosted =stat.name|title=">Aumento de =stat.name|title=</string>
+  <string Context="Emboldened Effect Remove Message" ID="Your =stat.name= =stat.ifplural:return:returns= to normal.">=stat.name= =stat.ifplural:voltam:volta= ao normal.</string>
+  <string Context="EMPGrenade Detonate Message Log" ID="=subject.Does:detonate=!">=subject.Does:detona=!</string>
+  <string Context="EMPGrenade Detonate Message Log" ID="=subject.Does:explode=!">=subject.Does:vai pelos ares=!</string>
+  <string Context="EmptyTheClips Effect Apply Message Multiple Pistols" ID="=subject.Does:clasp= =subject.their= pistols eagerly.">=subject.Does:empunha= as pistolas com avidez.</string>
+  <string Context="EmptyTheClips Effect Apply Message Single Pistol" ID="=subject.Does:clasp= =subject.their= =object.displayNameOnlyDirect|strip= eagerly.">=subject.Does:empunha= com avidez sua =object.displayNameOnlyDirect|strip=.</string>
+  <string Context="EmptyTheClips Effect Apply Player Message No Pistols" ID="You begin itching for a trigger.">Você começa a sentir comichão no dedo do gatilho.</string>
+  <string Context="EmptyTheClips Effect Description" ID="emptying the clips">esvaziando os pentes</string>
+  <string Context="EmptyTheClips Effect DisplayName" ID="Empty the Clips">Esvaziar os Pentes</string>
+  <string Context="EmptyTheClips Effect Remove Message" ID="=subject.Does:loosen= =subject.their= pistol grip.">=subject.Does:afrouxa= a empunhadura das pistolas.</string>
+  <string Context="EnergyAmmoLoader GetStatusMessage" ID="=subject.Does:are= =statusphrase=.">=subject.Does:está= =statusphrase=.</string>
+  <string Context="EnergyAmmoLoader GetStatusMessage Unpowered" ID="=subject.Doesly:merely:click=.">=subject.Doesly:apenas:clica=.</string>
+  <string Context="EnergyAmmoLoader MissileWeaponStatusEvent CellChargeStatus" ID="[=chargeStatus=]">[=chargeStatus=]</string>
+  <string Context="EnergyAmmoLoader MissileWeaponStatusEvent NoEnergyCell" ID="[{{K|empty}}]">[{{K|vazio}}]</string>
+  <string Context="EnergyAmmoLoader MissileWeaponStatusEvent NotUnderstood" ID="[?]">[?]</string>
+  <string Context="EnergyAmmoLoader NameForStatus TechScanning" ID="EnergyWeaponSystem">Sistema de Armas de Energia</string>
+  <string Context="EnergyAmmoLoader SupplyWithCell CannotTake" ID="=subject.The.name= cannot take =cell.the.name=.">=subject.The.name= não aceita =cell.the.name=.</string>
+  <string Context="EnergyAmmoLoader SupplyWithCell PickOption" ID="Select =already.sign:one:another= of your cells to supply =object.the.name= with, if desired.">Selecione =already.sign:uma:outra= de suas células para abastecer =object.the.name=, se desejar.</string>
+  <string Context="EnergyAmmoLoader SupplyWithCell Success" ID="=subject.Does:transfer= =cell.a.name= to =host.aForNPCSubject.name=.">=subject.Does:transfere= =cell.a.name= para =host.aForNPCSubject.name=.</string>
+
+  <!-- Soquete de célula de energia -->
+  <string Context="EnergyCellSocket Attempt Replacing Cell, Not Owned" ID="=object.IndicativeDistal= =object.is= not owned by you. Are you sure you want to access =object.its= energy cell?">=object.The.name= não =object.verb:pertence= a você. Tem certeza de que deseja acessar a célula de energia?</string>
+  <string Context="EnergyCellSocket Can't Remove" ID="You can't remove the old cell!">Você não consegue retirar a célula antiga!</string>
+  <string Context="EnergyCellSocket Cell Selection Popup" ID="Choose a cell for =object.the.name=">Escolha uma célula para =object.the.name=</string>
+  <string Context="EnergyCellSocket Cell Short Description" ID="&#10;{{rules|=cell.name|strip=: =chargeStatus=}}" Value="&#xA;{{rules|=cell.name|strip=: =chargeStatus=}}" />
+  <string Context="EnergyCellSocket Cell Stuck At Inventory" ID="You can't take the new cell out of your inventory!">Você não consegue tirar a nova célula do seu inventário!</string>
+  <string Context="EnergyCellSocket Disassemble Cell Option" ID="disassemble cell">desmontar célula</string>
+  <string Context="EnergyCellSocket DisplayName Tag" ID="{{y|[=cell.long=]}}" OrderAdjust="-5">{{y|[=cell.long=]}}</string>
+  <string Context="EnergyCellSocket Does Not Fit" ID="That won't fit!">Isso não cabe!</string>
+  <string Context="EnergyCellSocket Insert Cell Into Device" ID="=subject.Does:slot= =object.a.name= into =device.the.name:itsSubjectPossessor=.">=subject.Does:encaixa= =object.a.name= em =device.the.name:itsSubjectPossessor=.</string>
+  <string Context="EnergyCellSocket No Cell DisplayName Tag" ID="{{y|[{{K|no cell}}]}}" OrderAdjust="-5">{{y|[{{K|sem célula}}]}}</string>
+  <string Context="EnergyCellSocket No Fitting Cells" ID="You have no cells that fit.">Você não tem células que sirvam.</string>
+  <string Context="EnergyCellSocket Remove Cell From Device" ID="=subject.Does:pop= =object.the.name:notAsPossessed= out of =device.the.name:itsSubjectPossessor=.">=subject.Does:retira= =object.the.name:notAsPossessed= de =device.the.name:itsSubjectPossessor=.</string>
+  <string Context="EnergyCellSocket Remove Cell Option" ID="remove cell: =cell.long.name=">retirar célula: =cell.long.name=</string>
+  <string Context="EnergyCellSocket Remove Failure" ID="You can't remove =cell.the.name=!">Você não consegue retirar =cell.the.name=!</string>
+
+  <!-- Gravação -->
+  <string Context="Engraved Postfix" ID="Engraved: This item is engraved with a scene from the life of the ancient =sultanTerm= {{magenta|=sultan=}}:&#10;&#10;=engraving=" Value="Gravado: este item traz gravada uma cena da vida do antigo =sultanTerm= {{magenta|=sultan=}}:&#xA;&#xA;=engraving=" />
+  <string Context="Engraver Ask Description Popup" ID="Describe your engraving. For example: &quot;a tiny snail&quot;.">Descreva sua gravação. Por exemplo: "um caracol minúsculo".</string>
+  <string Context="Engraver Can't Apply" ID="You can't engrave =object.the.name's= =part.ordinalName=.">Você não pode gravar nessa parte de =object.the.name= (=part.ordinalName=).</string>
+  <string Context="Engraver Can't Apply Inappropriate Part" ID="=object.The.name's= =part.ordinalName= can't be engraved because =part.ifPlural:they aren't:it isn't= a hard enough body part.">Não é possível gravar em =object.the.name= (=part.ordinalName=), pois =part.ifPlural:essas partes do corpo não são duras:essa parte do corpo não é dura= o bastante.</string>
+  <string Context="Engraver Can't Engrave Strangers" ID="You can only engrave =subject.itself= and your companions.">Você só pode gravar em si mesmo e em seus companheiros.</string>
+  <string Context="Engraver Hostiles Fail" ID="You can't engrave with hostiles nearby.">Você não pode gravar com inimigos por perto.</string>
+  <string Context="Engraver MarkOfDeath Popup" ID="You engrave the mark of death on =object.the.name's:withTitles= =part.ordinalName=.">Você grava a marca da morte em =object.the.name:withTitles= (=part.ordinalName=).</string>
+  <string Context="Engraver NameForStatus" ID="PrecisionEngraver">Gravador de Precisão</string>
+  <string Context="Engraver No Body" ID="You cannot engrave =object.the.name=.">Você não pode gravar em =object.the.name=.</string>
+  <string Context="Engraver No One To Engrave" ID="There is nobody there you can engrave.">Não há ninguém ali em quem você possa gravar.</string>
+  <string Context="Engraver No Valid Parts" ID="You cannot engrave =object.the.name=.">Você não pode gravar em =object.the.name=.</string>
+  <string Context="Engraver Part Picker Title" ID="Choose a body part to engrave.">Escolha uma parte do corpo para gravar.</string>
+  <string Context="Engraver Picker Label" ID="Engrave">Gravar</string>
+  <string Context="Engraver Status Not Operational" ID="=subject.Does:are= =engraver.statusPhrase=.">=subject.Does:está= =engraver.statusPhrase=.</string>
+  <string Context="Engraver Success Popup" ID="You engrave =description= on =object.the.name's:withTitles= =part.ordinalName=.">Você grava =description= em =object.the.name:withTitles= (=part.ordinalName=).</string>
+  <string Context="Engraver Too Many" ID="There are too many engravings on =object.the.name's= =part.ordinalName= to add more.">Há gravações demais em =object.the.name= (=part.ordinalName=) para acrescentar outra.</string>
+  <string Context="Engraver Unpowered" ID="=subject.Doesly:merely:click=.">=subject.Doesly:apenas:clica=.</string>
+  <string Context="Engraver Unsuccessful Message" ID="Something went wrong and you fail to complete the engraving.">Algo deu errado e você não consegue concluir a gravação.</string>
+
+  <!-- Teletransporte de Eros, Gêmeo Maligno, Examinador -->
+  <string Context="EquipmentLine primary hand glyph" ID="{{G|*}}">{{G|*}}</string>
+  <string Context="ErosTeleportaion FailMessage" ID="You can only teleport to a place you have seen before!">Você só pode se teletransportar para um lugar que já viu!</string>
+  <string Context="ErosTeleportation FailMessage" ID="You may only teleport into an empty square!">Você só pode se teletransportar para um quadrado vazio!</string>
+  <string Context="ErosTeleportation Shout" ID="I'm coming, =partyLeader.basename=!">Estou indo, =partyLeader.basename=!</string>
+  <string Context="ErosTeleportation Shout MessageLog" ID="=subject.Basename|strip= =subject.verb:yell=, {{W|'=shoutMessage='}}">=subject.Basename|strip= =subject.verb:grita=, {{W|'=shoutMessage='}}</string>
+  <string Context="EvilTwin Evil DisplayName" ID="=modifier|spaceAfter==subject.displayNameOnlyDirect=">=subject.displayNameOnlyDirect= =modifier|spaceAfter=</string>
+  <string Context="EvilTwin Name Modifier" ID="Evil">Maligno</string>
+  <string Context="EvilTwin Presence Message" ID="{{c|You sense a sinister presence nearby.}}">{{c|Você sente uma presença sinistra por perto.}}</string>
+  <string Context="EvilTwin Short Description" ID="It's evil you.">É você, só que maligno.</string>
+  <string Context="Examiner already broken" ID="Whatever =object.they= =object.is=, =object.it.is= broken...">Seja lá o que =object.verb:for=, =object.verb:está= quebrado...</string>
+  <string Context="Examiner CriticalFail" ID="You think you broke =object.them=...">Você acha que acabou quebrando isso...</string>
+  <string Context="Examiner CriticalFail puzzled" ID="You are puzzled by =object.the.name:long=.">Você não consegue decifrar =object.the.name:long=.</string>
+  <string Context="Examiner damage contained risk warning" ID="=container.Does:are= not owned by you, and examining =object.a.name:single= inside =container.them= risks causing damage. Are you sure you want to do so?">=container.Does:não pertence= a você, e examinar =object.a.name:single= ali dentro traz risco de dano. Tem certeza de que deseja fazer isso?</string>
+  <string Context="Examiner damage risk warning" ID="=object.Does:are= not owned by you, and examining =object.them= risks damaging =object.them=. Are you sure you want to do so?">=object.Does:não pertence= a você, e examinar isso traz risco de danificá-lo. Tem certeza de que deseja fazer isso?</string>
+  <string Context="Examiner Failure" ID="You are puzzled by =object.the.name:long=.">Você não consegue decifrar =object.the.name:long=.</string>
+  <string Context="Examiner FakeConfusionFailure" ID="You think you broke =object.them=...">Você acha que acabou quebrando isso...</string>
+  <string Context="Examiner Identify Message" ID="You identify =snapshot= as =object.a.name:single=.">Você identifica =snapshot= como =object.a.name:single=.</string>
+  <string Context="Examiner Identify Message - Snapshot Matched" ID="You commit the distinguishing characteristics of =snapshot= to memory.">Você memoriza as características distintivas de =snapshot=.</string>
+  <string Context="Examiner Identify Snapshot Name" ID="=item.the.name:single=">=item.the.name:single=</string>
+  <string Context="Examiner Partial Success snapshotDoesSeem" ID="=item.It.does:seem=">=item.Does:parece=</string>
+  <string Context="Examiner Result Partial Snapshot Match Variant" ID="You make some progress understanding =snapshot=. You think =object.it.is= probably a variety of =sample.basename:asIfKnown=, and you believe you would be able to recognize an ordinary =sample.one.of.those= now.">Você faz algum progresso no entendimento de =snapshot=. Você acha que provavelmente =object.verb:é= uma variedade de =sample.basename:asIfKnown=, e acredita que agora conseguiria reconhecer um exemplar comum.</string>
+  <string Context="Examiner Result Partial Snapshot Mismatch Variant" ID="You make some progress understanding =snapshot=. =snapshotDoesSeem= to be =object.a.name:single=, and you think =object.it.is= probably a variety of =sample.basename:asIfKnown=; you believe you would be able to recognize an ordinary =sample.one.of.those= now.">Você faz algum progresso no entendimento de =snapshot=. =snapshotDoesSeem= ser =object.a.name:single=, e você acha que provavelmente =object.verb:é= uma variedade de =sample.basename:asIfKnown=; acredita que agora conseguiria reconhecer um exemplar comum.</string>
+  <string Context="Examiner ResultExceptionalSuccess" ID="You discover something about =snapshot= that was hidden!">Você descobre algo oculto sobre =snapshot=!</string>
+  <string Context="Examiner ResultPartialSuccess Snapshot Match" ID="You make some progress understanding =snapshot=.">Você faz algum progresso no entendimento de =snapshot=.</string>
+  <string Context="Examiner ResultPartialSuccess Snapshot Mismatch" ID="You make some progress understanding =snapshot=. =snapshotDoesSeem= to be =object.a.name:single=.">Você faz algum progresso no entendimento de =snapshot=. =snapshotDoesSeem= ser =object.a.name:single=.</string>
+  <string Context="Examiner ResultSuccess" ID="You now understand =object.the.name:long=.">Agora você entende =object.the.name:long=.</string>
+
+  <!-- Exaustão, explosões, fabricação a partir de si -->
+  <string Context="Exhausted Effect Apply Particle Text" ID="*exhausted*">*exausto*</string>
+  <string Context="Exhausted Effect Apply Player Message" ID="You are {{K|exhausted}}!">Você está {{K|exausto}}!</string>
+  <string Context="Exhausted Effect Attempt Action Player Popup" ID="You are too exhausted to act!">Você está exausto demais para agir!</string>
+  <string Context="Exhausted Effect DisplayName" ID="{{K|exhaustion}}">{{K|exaustão}}</string>
+  <string Context="Exhausted Effect Move Extemities Failure Popup" ID="You are too exhausted to do that.">Você está exausto demais para fazer isso.</string>
+  <string Context="Exhausted Effect StateDescription" ID="{{K|exhausted}}">{{K|exausto}}</string>
+  <string Context="ExistenceSupport - Unsupported message log" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:disappear=.">=subject.The.name= =subject.directionIfAny= =subject.verb:desaparece=.</string>
+  <string Context="ExplodeAfterTurns Message Log" ID="=subject.Does:explode=!">=subject.Does:vai pelos ares=!</string>
+  <string Context="ExplodeOnHit Message Log" ID="=subject.Does:explode=!">=subject.Does:vai pelos ares=!</string>
+  <string Context="ExplosiveFruit Burst" ID="=subject.Does:explode=!">=subject.Does:estoura=!</string>
+  <string Context="ExplosiveFruit Crush" ID="=subject.Does:crush= =fruit.a.name=.">=subject.Does:esmaga= =fruit.a.name=.</string>
+  <string Context="ExplosiveFruit Crush By Weapon" ID="=subject.The.name's.item#weapon= =weapon.verb:crush= =fruit.a.name=.">=weapon.The.name= de =subject.the.name= =weapon.verb:esmaga= =fruit.a.name=.</string>
+  <string Context="Extradimensional Creature Short Description" ID="=subject.ThisCreature= =subject.verb:are= native to the dimension known as =dimensionName=.">=subject.ThisCreature= =subject.verb:vem= da dimensão conhecida como =dimensionName=.</string>
+  <string Context="FabricateFromSelf Ability DisplayName" ID="Fabricate =sample.name:asIfKnown:short|pluralize=">Fabricar =sample.name:asIfKnown:short|pluralize=</string>
+  <string Context="FabricateFromSelf Default FabricateSource" ID="the substance of =subject.their= body">a substância do próprio corpo</string>
+  <string Context="FabricateFromSelf Default FabricateSource (short)" ID="=subject.their= body">o próprio corpo</string>
+  <string Context="FabricateFromSelf Default FabricateVerb" ID="fabricate">fabrica</string>
+  <string Context="FabricateFromSelf Failure Popup (player only, health too low)" ID="Your health is too weak to do that.">Sua saúde está fraca demais para isso.</string>
+  <string Context="FabricateFromSelf MessageLog" ID="=subject.Does#fabricateVerb= =number.a.or.cardinal.names#sample= from =source=.">=subject.Does#fabricateVerb= =number.a.or.cardinal.names#sample= a partir de =source=.</string>
+  <string Context="FabricateFromSelf TakeDamage Message (TODO:TakeDamage rewrite)" ID="from using =sourceShort= as raw materials.">por usar =sourceShort= como matéria-prima.</string>
+
+  <!-- Fome, ventiladores, Aura de Medo, combate a incêndio -->
+  <string Context="Famished Effect Apply Popup" ID="You are famished! You'll act more slowly until you eat again.">Você está faminto! Você agirá mais devagar até comer de novo.</string>
+  <string Context="Famished Effect Apply Popup Photosynthetic Skin" ID="You have wilted! You'll move and regenerate slower until you eat or bask in the sunlight again.">Você murchou! Você se moverá e se regenerará mais devagar até comer ou se banhar ao sol de novo.</string>
+  <string Context="Famished Effect Description" ID="{{R|famished}}">{{R|faminto}}</string>
+  <string Context="Famished Effect Description Photosynthetic Skin" ID="{{R|wilted}}">{{R|murcho}}</string>
+  <string Context="Fan Blown Away" ID="=subject.Does:are= blown back by =object.the.name=.">=subject.Does:voa= para trás com a rajada de =object.the.name=.</string>
+  <string Context="Fan Blown Away More" ID="=subject.Does:are= blown forcefully back by =object.the.name=.">=subject.Does:voa= violentamente para trás com a rajada de =object.the.name=.</string>
+  <string Context="Fan Blown Away Most" ID="=subject.Does:are= blown into the air by =object.the.name=!">=subject.Does:sai= voando pelos ares com a rajada de =object.the.name=!</string>
+  <string Context="Fan Resistance Message" ID="=subject.Does:resist= being blown back by =object.the.name=.">=subject.Does:resiste= à rajada de =object.the.name=.</string>
+  <string Context="FearAura Activate" ID="=subject.Does:assume= a menacing pose.">=subject.Does:adota= uma pose ameaçadora.</string>
+  <string Context="FearAura Player Not Terrified" ID="You feel uneasy.">Uma inquietação toma conta de você.</string>
+  <string Context="FeelingOnTarget FireEvent CreatureMollified" ID="=subject.Does:decide= =subject.it.does:are= no longer angry at =object.the.name=.">=subject.Does:conclui= que não =subject.verb:está= mais com raiva de =object.the.name=.</string>
+  <string Context="FeelingOnTarget RulesPostfix" ID="=chance=% chance for hostile creatures to wander away disinterestedly when they first notice you">=chance=% de chance de criaturas hostis se afastarem, desinteressadas, quando notam você pela primeira vez</string>
+  <string Context="FireBreather =breathName=" ID="fire">fogo</string>
+  <string Context="Firefighting Can't Reach" ID="You cannot reach =object.the.name:withTitles=!">Você não alcança =object.the.name:withTitles=!</string>
+  <string Context="Firefighting Dodge Fail" ID="=subject.Does:try= to beat at the flames on =object.the.name=, but =object.it.does:dodge=!">=subject.Does:tenta= abafar as chamas em =object.the.name=, mas =object.Does:se esquiva=!</string>
+  <string Context="Firefighting No Hands" ID="You have no hands to beat at the flames with!">Você não tem mãos para abafar as chamas!</string>
+  <string Context="Firefighting No Hands - Different Phase" ID="You have no hands to beat at the flames with, and cannot roll on the ground because you are phased out!">Você não tem mãos para abafar as chamas e não pode rolar no chão porque está fora de fase!</string>
+  <string Context="Firefighting No Hands - Flying" ID="You have no hands to beat at the flames with, and cannot roll on the ground because you are flying!">Você não tem mãos para abafar as chamas e não pode rolar no chão porque está voando!</string>
+  <string Context="Firefighting No Hands, Roll On Ground Confirmation" ID="You have no hands to beat at the flames with. Do you want to roll on the ground to try to put them out?">Você não tem mãos para abafar as chamas. Deseja rolar no chão para tentar apagá-las?</string>
+  <string Context="Firefighting On Other" ID="=subject.Does:beat= at the flames on =object.the.name= with =subject.its= =hands.name=!">=subject.Does:abafa= as chamas em =object.the.name= com as =hands.name=!</string>
+  <string Context="Firefighting On Self" ID="=subject.Does:beat= at the flames with =subject.its= =hands.name=!">=subject.Does:abafa= as chamas com as =hands.name=!</string>
+  <string Context="Firefighting Phase Difference" ID="=subject.Does:try= to beat at the flames on =object.the.name=, but =subject.their= =hands.name= pass through =object.them=!">=subject.Does:tenta= abafar as chamas em =object.the.name=, mas as =hands.name= passam direto!</string>
+  <string Context="Firefighting Rolling On the Ground" ID="=subject.Does:roll= on the ground!">=subject.Does:rola= no chão!</string>
+  <string Context="Firefighting Rolls On Ground" ID="=subject.Does:roll= on the ground!">=subject.Does:rola= no chão!</string>
+
+  <!-- Esmorecimento, raios, voo, bolha e emissor de força -->
+  <string Context="Flagging Effect DisplayName" ID="{{r|flagging}}">{{r|esmorecendo}}</string>
+  <string Context="Flagging Effect Take Action Player Message" ID="You're going to collapse from exhaustion in =duration.things:round=.">Você vai desabar de exaustão em =duration.things:rodada=.</string>
+  <string Context="Flaming Display Name Adjective" ID="{{fiery|flaming}}" OrderAdjust="0">{{fiery|flamejante}}</string>
+  <string Context="Flaming Ray Missing Limb Message" ID="Missing =part.name=">Sem =part.name=</string>
+  <string Context="Flaming Ray Targeting Screen Title" ID="Flaming Ray">Raio Flamejante</string>
+  <string Context="FlamingRay emit" ID="=subject.Does:emit= a flaming ray from =subject.its= =part.ordinalName=!">=subject.Does:dispara= um raio flamejante (=part.ordinalName=)!</string>
+  <string Context="FlamingRay emit no part" ID="=subject.Does:emit= a flaming ray!">=subject.Does:dispara= um raio flamejante!</string>
+  <string Context="FlareCompensation RulesPostfix Flash" ID="Offers protection against visual flash effects. =part.statusSummary|when#notTinkering|addParens=">Oferece proteção contra efeitos de clarão visual. =part.statusSummary|when#notTinkering|addParens=</string>
+  <string Context="FlashbangGrenade explode message log" ID="=subject.Does:explode= with a flash!">=subject.Does:detona= num clarão!</string>
+  <string Context="Flying Effect Description" ID="{{B|flying}}">{{B|voando}}</string>
+  <string Context="Flying Effect DisplayName" ID="flying">voando</string>
+  <string Context="Flying Effect DisplayName Tag" ID="[{{B|flying}}]" OrderAdjust="0">[{{B|voando}}]</string>
+  <string Context="FollowersGetTeleport GetDetails MutationImproved" ID="=tier.signed= =tier.pluralize:level= to =mutation=.">=tier.signed= =tier.pluralize:nível= em =mutation=.</string>
+  <string Context="FollowersGetTeleport GetDetails MutationWasAdded" ID="Can use =mutation= at level =tier=.">Pode usar =mutation= no nível =tier=.</string>
+  <string Context="FollowersGetTeleport TeleportEffect DisplayName" ID="{{C|spurred to teleport}}">{{C|impelido a se teletransportar}}</string>
+  <string Context="Food Consume Failure Gross" ID="=subject.Does:are= not hungry enough to bring =subject.itself= to eat =object.indicativeDistal=.">=subject.Does:não está= com fome suficiente para se forçar a comer isso.</string>
+  <string Context="ForceBubble Off MessageLog" ID="The {{B|force bubble}} around =subject.the.name= snaps off.">A {{B|bolha de força}} ao redor de =subject.the.name= se desfaz.</string>
+  <string Context="ForceBubble Off Player MessageLog" ID="The {{B|force bubble}} snaps off.">A {{B|bolha de força}} se desfaz.</string>
+  <string Context="ForceBubble On MessageLog" ID="A {{B|force bubble}} pops into being around =subject.the.name=.">Uma {{B|bolha de força}} surge ao redor de =subject.the.name=.</string>
+  <string Context="ForceEmitter AbilityName Activate" ID="Activate =object.basename|strip|title=">Ativar =object.basename|strip|title=</string>
+  <string Context="ForceEmitter AbilityName Activate Fallback" ID="Activate Force Emitter">Ativar Emissor de Força</string>
+  <string Context="ForceEmitter AbilityName Deactivate" ID="Deactivate =object.basename|strip|title=">Desativar =object.basename|strip|title=</string>
+  <string Context="ForceEmitter AbilityName Deactivate Fallback" ID="Deactivate Force Emitter">Desativar Emissor de Força</string>
+  <string Context="ForceEmitter Activate" ID="A {{B|force bubble}} pops into being around =object.the.name=.">Uma {{B|bolha de força}} surge ao redor de =object.the.name=.</string>
+  <string Context="ForceEmitter Activate NothingHappens" ID="Nothing happens.">Nada acontece.</string>
+  <string Context="ForceEmitter Activate Unpowered" ID="=subject.Does:don't= have enough charge to sustain the field!">=subject.Does:não tem= carga suficiente para sustentar o campo!</string>
+  <string Context="ForceEmitter Deactivate NonPlayer" ID="The {{B|force bubble}} around =object.the.name= snaps off.">A {{B|bolha de força}} ao redor de =object.the.name= se desfaz.</string>
+  <string Context="ForceEmitter Deactivate Player" ID="The {{B|force bubble}} snaps off.">A {{B|bolha de força}} se desfaz.</string>
+  <string Context="ForceEmitter Deactivate Suspended" ID="=subject.Does:vibrate= slightly.">=subject.Does:vibra= levemente.</string>
+  <string Context="Forcefield CollapseUnderPressureOfNormality" ID="=subject.Does:collapse= under the pressure of normality.">=subject.Does:colapsa= sob a pressão da normalidade.</string>
+  <string Context="ForceWall On MessageLog" ID="=subject.Does:conjure= a {{B|wall of force}}!">=subject.Does:conjura= uma {{B|muralha de força}}!</string>
+  <string Context="FreezeBreath Confirm Target Self" ID="Are you sure you want to target =subject.itself=?">Tem certeza de que deseja mirar em si mesmo?</string>
+  <string Context="FreezeBreath Emit" ID="=subject.Does:emit= a vast freezing ray from =subject.its= mouth!">=subject.Does:dispara= da boca um vasto raio congelante!</string>
+  <string Context="Freezing Effect DisplayName" ID="{{freezing|freezing}}">{{freezing|congelando}}</string>
+  <string Context="Freezing Ray Missing Limb Message" ID="Missing =part.name=">Sem =part.name=</string>
+  <string Context="FreezingRay emit" ID="=subject.Does:emit= a freezing ray from =subject.its= =part.ordinalName=!">=subject.Does:dispara= um raio congelante (=part.ordinalName=)!</string>
+  <string Context="FreezingRay emit no part" ID="=subject.Does:emit= a freezing ray!">=subject.Does:dispara= um raio congelante!</string>
+
+  <!-- Berserk, teias de gelo, frutos, infecções fúngicas -->
+  <string Context="Frenzied Effect Berserk Trigger" ID="=subject.Does:enter= a berserk fury!">=subject.Does:entra= em fúria berserk!</string>
+  <string Context="FrostWebs Fail Out Of Range" ID="That is out of range! (12 squares)">Fora de alcance! (12 quadrados)</string>
+  <string Context="FrostWebs Message" ID="=subject.Does:shoot= a swatch of frost webs!">=subject.Does:dispara= uma rede de teias de gelo!</string>
+  <string Context="Frozen Effect DisplayName" ID="{{freezing|frozen}}">{{freezing|congelado}}</string>
+  <string Context="FruitMutation Grow" ID="=subject.Does:grow= =fruit.a.name=.">=subject.Does:produz= =fruit.a.name=.</string>
+  <string Context="FruitMutation Pick" ID="=subject.Does:pick= =fruit.a.name= from =object.the.name=.">=subject.Does:colhe= =fruit.a.name= de =object.the.name=.</string>
+  <string Context="FruitMutation Pick Own" ID="=subject.Does:pick= =fruit.a.name=.">=subject.Does:colhe= =fruit.a.name=.</string>
+  <string Context="FruitMutation Stalk Count Tag" ID="[=count.things#fruit#fruits=]">[=count.things#fruto#frutos=]</string>
+  <string Context="Fungal Biome - Creature Role" ID="friend to fungi">amigo dos fungos</string>
+  <string Context="FungalCureQueasy Effect Apply Message" ID="=subject.Does:feel|strip= a little queasy.">=subject.Does:sente|strip= um leve enjoo.</string>
+  <string Context="FungalCureQueasy Effect DisplayName" ID="{{W|queasy}}">{{W|enjoado}}</string>
+  <string Context="FungalCureQueasy Effect Remove Message" ID="=subject.The.name's:withTitles= queasiness passes.">O enjoo de =subject.the.name:withTitles= passa.</string>
+  <string Context="FungalFortitude AVBonus" ID="=bonus.signed= AV per fungal infection">=bonus.signed= AV por infecção fúngica</string>
+  <string Context="FungalFortitude AVBonus" ID="=bonus.signed= to all resists per fungal infection">=bonus.signed= em todas as resistências por infecção fúngica</string>
+  <string Context="FungalInfection AppliedLiquid Not FungalCureQueasy itches (fail)" ID="=subject.The.name's:withTitles= skin itches furiously.">A pele de =subject.the.name:withTitles= coça furiosamente.</string>
+  <string Context="FungalInfection AppliedLiquid NotCurable" ID="=subject.Does:are= immune to conventional treatments.">=subject.Does:é= imune a tratamentos convencionais.</string>
+  <string Context="FungalInfection Cure" ID="The infected crust of skin on =subject.the.name's:withTitles= =part.ordinalName= loosens and breaks away.">A crosta de pele infectada em =subject.the.name:withTitles= (=part.ordinalName=) se solta e cai.</string>
+  <string Context="FungalInfection Cure Accomplishment" ID="To the dismay of fungi everywhere, you cured the =object.name|strip= infection on your =part.ordinalName=.">Para desgosto dos fungos de toda parte, você curou a infecção por =object.name|strip= (=part.ordinalName=).</string>
+  <string Context="FungalInfection Cure Accomplishment MuralText" ID="Bless the =day= of =month=, when =name= dissolved a sham alliance with the treacherous fungi by curing the =object.name|strip= infection on =player.their= =part.ordinalName=.">Bendito seja o =day= de =month=, quando =name= desfez uma falsa aliança com os traiçoeiros fungos ao curar a infecção por =object.name|strip= (=part.ordinalName=).</string>
+  <string Context="FungalInfection Cure body" ID="The infected crust of skin on =subject.the.name's:withTitles= body loosens and breaks away.">A crosta de pele infectada no corpo de =subject.the.name:withTitles= se solta e cai.</string>
+  <string Context="FungalSporeInfection Effect Accomplishment" ID="You contracted =object.name= on your =part.ordinalName=, endearing =subject.reflexive= to fungi across Qud.">Você contraiu =object.name= (=part.ordinalName=), conquistando a simpatia dos fungos de toda Qud.</string>
+  <string Context="FungalSporeInfection Effect Choose Limb No Options Player Popup" ID="You have no infectable body parts.">Você não tem partes do corpo infectáveis.</string>
+  <string Context="FungalSporeInfection Effect Choose Limb Prompt" ID="Choose a limb to infect with =fungus=.">Escolha um membro para infectar com =fungus=.</string>
+  <string Context="FungalSporeInfection Effect Display Name" ID="{{w|itchy skin}}">{{w|pele coçando}}</string>
+  <string Context="FungalSporeInfection Effect Mural" ID="Bless the =day= of =month=, when =name= cemented a historic alliance with fungi by contracting =object.name= on =player.their= =part.ordinalName=!">Bendito seja o =day= de =month=, quando =name= selou uma aliança histórica com os fungos ao contrair =object.name= (=part.ordinalName=)!</string>
+  <string Context="FungalSporeInfection Effect Player Popup" ID="You've contracted =object.name= on your =part.ordinalName=.">Você contraiu =object.name= (=part.ordinalName=).</string>
+  <string Context="FungalSporeInfection Effect Worsen Player Message" ID="Your skin itches.">Sua pele coça.</string>
+
+  <!-- Visionário fúngico, erros de salvamento, objetos do jogo -->
+  <string Context="FungalVisionary Effect DisplayName" ID="{{O|shimmering}}">{{O|cintilante}}</string>
+  <string Context="GameMain default death reason" ID="You quit.">Você desistiu.</string>
+  <string Context="GameMain fatal exception while saving" ID="There was a fatal exception attempting to save your game. Caves of Qud attempted to recover your prior save. You probably want to close the game and reload your most recent save. It'd be helpful to send the save and logs to support@freeholdgames.com">Houve uma exceção fatal ao tentar salvar seu jogo. Caves of Qud tentou recuperar seu salvamento anterior. Provavelmente é melhor fechar o jogo e recarregar seu salvamento mais recente. Seria útil enviar o salvamento e os logs para support@freeholdgames.com</string>
+  <string Context="GameMain NoSavedGame" ID="No saved game exists.">Não existe nenhum jogo salvo.</string>
+  <string Context="GameMain save file corrupt" ID="That save file appears to be corrupt, you can try to restore the backup in your save directory (=path=.sav.gz.bak) by removing the 'bak' file extension.">Esse arquivo de salvamento parece estar corrompido; você pode tentar restaurar o backup na sua pasta de salvamentos (=path=.sav.gz.bak) removendo a extensão de arquivo 'bak'.</string>
+  <string Context="GameMain save file mod error" ID="That save file is likely not loading because of a mod error from =mod= (=name=), make sure the correct mods are enabled or contact the mod author.">Esse arquivo de salvamento provavelmente não está carregando por causa de um erro do mod =mod= (=name=); verifique se os mods corretos estão ativados ou entre em contato com o autor do mod.</string>
+  <string Context="GameMain save file newer format" ID="That save file looks like it's from a newer save format revision (=version=).&#10;&#10;You can probably change to a newer branch in your game client and get it to load if you want to finish it off." Value="Esse arquivo de salvamento parece ser de uma revisão mais nova do formato de salvamento (=version=).&#xA;&#xA;Provavelmente você pode mudar para um branch mais novo no cliente do jogo e carregá-lo, se quiser terminá-lo." />
+  <string Context="GameMain save file older format" ID="That save file looks like it's from an older save format revision (=version=). Sorry!&#10;&#10;You can probably change to a previous branch in your game client and get it to load if you want to finish it off." Value="Esse arquivo de salvamento parece ser de uma revisão mais antiga do formato de salvamento (=version=). Desculpe!&#xA;&#xA;Provavelmente você pode mudar para um branch anterior no cliente do jogo e carregá-lo, se quiser terminá-lo." />
+  <string Context="GameObject adjunct noun default" ID="set">conjunto</string>
+  <string Context="GameObject ConfirmUseImportant ConfirmationPopup" ID="=subject.Does:are:single= important. Are you sure you want to =verb= them =extra=?">=subject.Does:é:single= importante. Tem certeza de que deseja =verb= isso =extra=?</string>
+  <string Context="GameObject ConfirmUseImportant DefaultVerb" ID="use">usar</string>
+  <string Context="GameObject Delegate AOrStack Multiple" ID="=object.name=">=object.name=</string>
+  <string Context="GameObject Delegate AOrStack Single" ID="=object.a.name:single=">=object.a.name:single=</string>
+  <string Context="GameObject DisplayName Unknown" ID="&lt;unknown&gt;">&lt;desconhecido&gt;</string>
+  <string Context="GameObject Fail Popup Frozen" ID="You are frozen solid!">Você está preso no gelo!</string>
+  <string Context="GameObject GetDescriptiveCategory - armor" ID="armor">armadura</string>
+  <string Context="GameObject GetDescriptiveCategory - bioscannable" ID="organism">organismo</string>
+  <string Context="GameObject GetDescriptiveCategory - creature" ID="creature">criatura</string>
+  <string Context="GameObject GetDescriptiveCategory - cybernetic base item" ID="implant">implante</string>
+  <string Context="GameObject GetDescriptiveCategory - everything else" ID="item">item</string>
+  <string Context="GameObject GetDescriptiveCategory - has MeleeWeapon and is not Improvised Weapon" ID="weapon">arma</string>
+  <string Context="GameObject GetDescriptiveCategory - has MissileWeapon or ThrownWeapon" ID="weapon">arma</string>
+  <string Context="GameObject GetDescriptiveCategory - nontakeable" ID="object">objeto</string>
+  <string Context="GameObject GetDescriptiveCategory - not understood" ID="artifact">artefato</string>
+  <string Context="GameObject GetDescriptiveCategory - shield" ID="shield">escudo</string>
+  <string Context="GameObject GetDescriptiveCategory - techscannable" ID="artifact">artefato</string>
+  <string Context="GameObject toString Invalid" ID="Invalid">Inválido</string>
+  <string Context="GameObject toString Player" ID="The Player">O Jogador</string>
+  <string Context="GameObject.GetDisplayName adjunct noun post" ID="=name= =adjunctNoun=">=adjunctNoun= de =name=</string>
+  <string Context="GameObject.GetDisplayName adjunct noun pre" ID="=adjunctNoun= of =name=">=adjunctNoun= de =name=</string>
+  <string Context="GameObject.GetDisplayName Indicate hidden" ID="hidden =name=">=name= oculto</string>
+  <string Context="GameObject.GetDisplayName prepend article-like (definite)" ID="=article|spaceAfter==name=">=article|spaceAfter==name=</string>
+  <string Context="GameObject.GetDisplayName prepend article-like (indefinite)" ID="=article|spaceAfter==name=">=article|spaceAfter==name=</string>
+
+  <!-- Resumo do fim de jogo -->
+  <string Context="GameSummary Exit" ID="Exit">Sair</string>
+  <string Context="GameSummary NonUltimate Accede" ID="You acceded to Resheph's plan to purge the world of higher life in preparation for the Coven's return.">Você aceitou o plano de Resheph de expurgar o mundo da vida superior em preparação para o retorno do Coven.</string>
+  <string Context="GameSummary NonUltimate Brightsheol" ID="You freed the Spindle for another's ascent and crossed into Brightsheol.">Você libertou o Fuso para a ascensão de outro e atravessou para Brightsheol.</string>
+  <string Context="GameSummary NonUltimate Covenant" ID="You entered into a covenant with Resheph to help prepare Qud for the Coven's return.">Você firmou um pacto com Resheph para ajudar a preparar Qud para o retorno do Coven.</string>
+  <string Context="GameSummary NonUltimate Launch ArkNotOpen WithBarathrum" ID="You launched yourself into the dusted cosmos to ply the stars with Barathrum.">Você se lançou ao cosmos empoeirado para singrar as estrelas com Barathrum.</string>
+  <string Context="GameSummary NonUltimate Launch ArkNotOpen WithoutBarathrum" ID="You launched yourself into the dusted cosmos to ply the stars.">Você se lançou ao cosmos empoeirado para singrar as estrelas.</string>
+  <string Context="GameSummary NonUltimate Launch ArkOpen WithBarathrum" ID="You destroyed Resheph and launched yourself into the dusted cosmos to ply the stars with Barathrum.">Você destruiu Resheph e se lançou ao cosmos empoeirado para singrar as estrelas com Barathrum.</string>
+  <string Context="GameSummary NonUltimate Launch ArkOpen WithoutBarathrum" ID="You destroyed Resheph and launched yourself into the dusted cosmos to ply the stars.">Você destruiu Resheph e se lançou ao cosmos empoeirado para singrar as estrelas.</string>
+  <string Context="GameSummary NonUltimate Marooned" ID="You destroyed Resheph to save the burgeoning world but marooned yourself at the North Sheva.">Você destruiu Resheph para salvar o mundo que desabrocha, mas ficou ilhado no North Sheva.</string>
+  <string Context="GameSummary NonUltimate Return NotOpenArk" ID="You rebuked Resheph and returned to Qud to help garden the burgeoning world.">Você repreendeu Resheph e voltou a Qud para ajudar a cultivar o mundo que desabrocha.</string>
+  <string Context="GameSummary NonUltimate Return OpenArk" ID="You destroyed Resheph and returned to Qud to help garden the burgeoning world.">Você destruiu Resheph e voltou a Qud para ajudar a cultivar o mundo que desabrocha.</string>
+  <string Context="GameSummary Tombstone Save" ID="Save Tombstone File">Salvar Arquivo da Lápide</string>
+  <string Context="GameSummary Ultimate Accede" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you reversed course and acceded to Resheph's plan to purge the world of higher life, in preparation for the Coven's return." Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você mudou de rumo e aceitou o plano de Resheph de expurgar o mundo da vida superior, em preparação para o retorno do Coven." />
+  <string Context="GameSummary Ultimate Brightsheol" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you freed the Spindle for another's ascent and crossed into Brightsheol" Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você libertou o Fuso para a ascensão de outro e atravessou para Brightsheol" />
+  <string Context="GameSummary Ultimate Covenant" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you entered into a covenant with Resheph to help prepare Qud for the Coven's return." Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você firmou um pacto com Resheph para ajudar a preparar Qud para o retorno do Coven." />
+  <string Context="GameSummary Ultimate Launch ArkNotOpen WithBarathrum" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you launched yourself into the dusted cosmos to ply the stars with Barathrum." Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você se lançou ao cosmos empoeirado para singrar as estrelas com Barathrum." />
+  <string Context="GameSummary Ultimate Launch ArkNotOpen WithoutBarathrum" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you launched yourself into the dusted cosmos to ply the stars." Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você se lançou ao cosmos empoeirado para singrar as estrelas." />
+  <string Context="GameSummary Ultimate Launch ArkOpen WithBarathrum" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you destroyed Resheph and launched yourself into the dusted cosmos to ply the stars with Barathrum." Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você destruiu Resheph e se lançou ao cosmos empoeirado para singrar as estrelas com Barathrum." />
+  <string Context="GameSummary Ultimate Launch ArkOpen WithoutBarathrum" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you destroyed Resheph and launched yourself into the dusted cosmos to ply the stars." Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você destruiu Resheph e se lançou ao cosmos empoeirado para singrar as estrelas." />
+  <string Context="GameSummary Ultimate Marooned" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you destroyed Resheph to save the burgeoning world but marooned yourself at the North Sheva." Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você destruiu Resheph para salvar o mundo que desabrocha, mas ficou ilhado no North Sheva." />
+  <string Context="GameSummary Ultimate Return NotOpenArk" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you returned to Qud to help garden the burgeoning world." Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você voltou a Qud para ajudar a cultivar o mundo que desabrocha." />
+  <string Context="GameSummary Ultimate Return OpenArk" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you destroyed Resheph and returned to Qud to help garden the burgeoning world." Value="Você anulou as pragas do Giro.&#xA;&#xA;Então você destruiu Resheph e voltou a Qud para ajudar a cultivar o mundo que desabrocha." />
+
+  <!-- Gases -->
+  <string Context="GasBagsPuffAbility" ID="Puff">Soprar</string>
+  <string Context="GasDisease Infected Player Popup" ID="You feel sick.">Você se sente doente.</string>
+  <string Context="GaseFungalSpores Your skin itches" ID="Your skin itches.">Sua pele coça.</string>
+  <string Context="GasTumbler NameForStatus TechScanning" ID="GasDensifier">Densificador de Gás</string>
+  <string Context="GasTumbler RulesPostfix Denser" ID="Gases you release are =density=% denser.">Os gases que você libera são =density=% mais densos.</string>
+  <string Context="GasTumbler RulesPostfix Disperse Faster" ID="Gases you release disperse =dispersal=% faster.">Os gases que você libera se dispersam =dispersal=% mais rápido.</string>
+  <string Context="GasTumbler RulesPostfix Disperse Slower" ID="Gases you release disperse =dispersal.abs=% slower.">Os gases que você libera se dispersam =dispersal.abs=% mais devagar.</string>
+</strings>

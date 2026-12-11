@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Modificações de itens (Artefataria), parte 1 -->
+  <string Context="ModAirfoil Description" ID="Airfoil: This item can be thrown at +4 throwing range.">Aerofólio: Este item pode ser arremessado com +4 de alcance de arremesso.</string>
+  <string Context="ModBeamsplitter Description" ID="Fitted with beamsplitter: This weapon has =split.a.number=-way spread with each shot at -1 penetration roll.">Com divisor de feixe: Esta arma dispara em leque de =split.a.number= feixes, cada um com -1 na rolagem de penetração.</string>
+  <string Context="ModBeamSplitter Display Adjective" ID="{{R-R-r-r-g-g-G-G-B-B-b-b sequence|beamsplitter}}" OrderAdjust="0">{{R-R-r-r-g-g-G-G-B-B-b-b sequence|com divisor de feixe}}</string>
+  <string Context="ModBeamSplitter TechScanning NameForStatus" ID="Beamsplitter">Divisor de Feixe</string>
+  <string Context="ModBeetlehost Postfix" ID="When powered, discharges a clockwork beetle friend on hit. Drains cell power quickly.">Quando energizado, libera um amigável besouro de corda ao acertar. Consome rapidamente a carga da célula.</string>
+  <string Context="ModBeetlehost Techscanning NameForStatus" ID="AutomataFab">Fábrica de Autômatos</string>
+  <string Context="ModBiomech Description" ID="Biomech: Has biomechanical power transmission systems.">Biomecânico: Possui sistemas biomecânicos de transmissão de energia.</string>
+  <string Context="ModBiomech Description Adjective" ID="{{biomech|biomech}}" OrderAdjust="0">{{biomech|biomecânico}}</string>
+  <string Context="ModBiomech Techscanning NameForStatus" ID="Biomachinery">Biomaquinaria</string>
+  <string Context="ModBlinkEscape Description" ID="Whenever you're about to take avoidable damage, there's =chance.a.number=% chance you blink away instead.">Sempre que você estiver prestes a sofrer dano evitável, há =chance.a.number=% de chance de você se teletransportar para longe.</string>
+  <string Context="ModBlinkEscape Techscanning NameForStatus" ID="EmergencyTeleporter">Teletransportador de Emergência</string>
+  <string Context="ModCleated Description" ID="Fitted with cleats: =saveVs.saveBonus#amount=">Com travas: =saveVs.saveBonus#amount=</string>
+  <string Context="ModCleated DisplayName WithClause" ID="cleats" OrderAdjust="0">travas</string>
+  <string Context="ModCleated Techscanning NameForStatus" ID="StabilityAssist">Assistência de Estabilidade</string>
+  <string Context="ModCoProcessor Clause" ID="{{brainbrine|co-processor}}" OrderAdjust="0">{{brainbrine|coprocessador}}</string>
+  <string Context="ModCoProcessor Description Tier Not Zero" ID="Co-Processor: When powered, this item grants =bonus.signed= =stat.Name= and provides =compute.things:unit= of compute power to the local lattice.">Coprocessador: Quando energizado, este item concede =bonus.signed= de =stat.Name= e fornece =compute.things:unidade= de poder de computação à treliça local.</string>
+  <string Context="ModCoProcessor Description Tier Zero" ID="Co-Processor: When powered, this item grants bonus =stat.Name= and provides compute power to the local lattice.">Coprocessador: Quando energizado, este item concede bônus de =stat.Name= e fornece poder de computação à treliça local.</string>
+  <string Context="ModCoProcessor Instance Description" ID="Co-processor: When powered, this item grants =attributeBonus.signed= =stat.Name= and provides =computePower= units of compute power to the local lattice.">Coprocessador: Quando energizado, este item concede =attributeBonus.signed= de =stat.Name= e fornece =computePower= unidades de poder de computação à treliça local.</string>
+  <string Context="ModCoProcessor StatShifter DisplayName" ID="co-processor">coprocessador</string>
+  <string Context="ModCoProcessor Techscanning NameForStatus" ID="CoProcessor">Coprocessador</string>
+  <string Context="ModCounterweighted Description" ID="Counterweighted: Adds =bonus.signed= to hit.">Contrapesado: Adiciona =bonus.signed= para acertar.</string>
+  <string Context="ModCounterweighted Description" ID="Counterweighted: Adds a bonus to hit.">Contrapesado: Adiciona um bônus para acertar.</string>
+  <string Context="ModCounterWeighted DisplayName Adjective Level&lt;=1" ID="counterweighted" OrderAdjust="0">contrapesado</string>
+  <string Context="ModCounterWeighted DisplayName Adjective Level&gt;1" ID="counterweighted(=level=)" OrderAdjust="0">contrapesado(=level=)</string>
+  <string Context="ModCounterweighted Techscanning NameForStatus" ID="BalanceSystems">Sistemas de Equilíbrio</string>
+  <string Context="ModCybrid Adjective" ID="{{biomech|cybrid}}" OrderAdjust="0">{{biomech|cíbrido}}</string>
+  <string Context="ModCybrid Description" ID="Cybrid: Can draw power from biomechanical power transmission systems in addition to an electrical power grid.">Cíbrido: Pode extrair energia de sistemas biomecânicos de transmissão de energia, além de uma rede elétrica.</string>
+  <string Context="ModCybrid Techscanning NameForStatus" ID="BiomechanicalAdapter">Adaptador Biomecânico</string>
+
+  <!-- Gerenciador de mods: dependências -->
+  <string Context="ModDependencies DependenciesMissing" ID="=modtitle= is missing one or more dependencies.">=modtitle= está sem uma ou mais dependências.</string>
+  <string Context="ModDependencies Dependency Status" ID="{{=color=|=id= (=version=): =status=}}">{{=color=|=id= (=version=): =status=}}</string>
+  <string Context="ModDependencies DependencyIsInvalid" ID="Invalid">Inválida</string>
+  <string Context="ModDependencies DependencyIsOK" ID="OK">OK</string>
+  <string Context="ModDependencies DependencyMissing" ID="Missing">Ausente</string>
+  <string Context="ModDependencies DependencyVersionMismatch" ID="Version mismatch">Versão incompatível</string>
+  <string Context="ModDependencies RequiredHeader" ID="{{W|=== Required ===}}">{{W|=== Obrigatórias ===}}</string>
+
+  <!-- Modificações de itens, parte 2 -->
+  <string Context="ModDesecrated Adjective" ID="{{K|desecrated}}" OrderAdjust="0">{{K|profanado}}</string>
+  <string Context="ModDesecrated Short Description" ID="Desecrated: This object has been desecrated by vandals.">Profanado: Este objeto foi profanado por vândalos.</string>
+  <string Context="ModDisguise Already Wearing" ID="You are already wearing a disguise.">Você já está usando um disfarce.</string>
+  <string Context="ModDisguise Description" ID="Disguise: This item changes its wearer's appearance and improves their reputation with the faction of the mimicked creature.">Disfarce: Este item muda a aparência de quem o usa e melhora sua reputação com a facção da criatura imitada.</string>
+  <string Context="ModDisguise Disguise Appearance Description" ID="=blueprint.disguise.name#parentObject=">=blueprint.disguise.name#parentObject=</string>
+  <string Context="ModDisguise DisplayName Clause" ID="and =blueprint.part:Render:DisplayName:creature= disguise" OrderAdjust="-20">e disfarce de =blueprint.part:Render:DisplayName:criatura=</string>
+  <string Context="ModDisguise DisplayName Clause No Blueprint" ID="and disguise" OrderAdjust="-20">e disfarce</string>
+  <string Context="ModDisguise Instance Description Part1" ID="Disguise: This item makes its wearer appear to be =appearance=.">Disfarce: Este item faz quem o usa parecer =appearance=.</string>
+  <string Context="ModDisguise Instance Description Reputation Lines" ID="=level.signed= reputation with =faction.formattedName=">=level.signed= de reputação com =faction.formattedName=</string>
+  <string Context="ModDisguise Mod DisplayName" ID="a disguise=appearance.if: of :==appearance=">um disfarce=appearance.if: de :==appearance=</string>
+  <string Context="ModDisguise Not Familiar" ID="You aren't familiar enough with any creatures to make a disguise.">Você não conhece nenhuma criatura bem o bastante para fazer um disfarce.</string>
+  <string Context="ModDisguise Popup Title" ID="Choose a disguise to make.">Escolha um disfarce para fazer.</string>
+  <string Context="ModDisplacer Description" ID="Displacer: When powered, this weapon randomly teleports its target =min=-=max= tiles away on a successful hit.">Deslocador: Quando energizada, esta arma teletransporta o alvo aleatoriamente para =min=-=max= quadrados de distância ao acertar.</string>
+  <string Context="ModDisplacer DisplayName Adjective" ID="{{displacer|displacer}}" OrderAdjust="5">{{displacer|deslocador}}</string>
+  <string Context="ModDisplacer Examine Failure" ID="=subject.Does:bump= into =object.the.name=.">=subject.Does:esbarra= em =object.the.name=.</string>
+  <string Context="ModDisplacer Examine Failure Popup" ID="You are suddenly elsewhere!">De repente, você está em outro lugar!</string>
+  <string Context="ModDisplacer Techscanning NameForStatus" ID="SpatialTransposer">Transpositor Espacial</string>
+  <string Context="ModDrumLoaded DisplayName Adjective" ID="drum-loaded">de tambor</string>
+  <string Context="ModDrumLoaded Short Description" ID="Drum-loaded: This weapon may hold 20% additional ammo.">De tambor: Esta arma comporta 20% a mais de munição.</string>
+  <string Context="ModElectrified Description Tier Zero" ID="Electrified: When powered, this weapon deals additional electrical damage on hit.">Eletrificado: Quando energizada, esta arma causa dano elétrico adicional ao acertar.</string>
+  <string Context="ModElectrified Description Tier&gt;0" ID="Electrified: When powered, this weapon deals an additional =damageRange= electrical damage on hit.">Eletrificado: Quando energizada, esta arma causa =damageRange= de dano elétrico adicional ao acertar.</string>
+  <string Context="ModElectrified DisplayName Adjective" ID="{{electrical|electrified}}" OrderAdjust="0">{{electrical|eletrificado}}</string>
+  <string Context="ModElectrified Instance Description" ID="Electrified: When powered, this weapon deals an additional =damageRange= electrical damage on hit.">Eletrificado: Quando energizada, esta arma causa =damageRange= de dano elétrico adicional ao acertar.</string>
+  <string Context="ModElectrified Techscanning NameForStatus" ID="ArcDischarger">Descarregador de Arco</string>
+  <string Context="ModEngraved Description Adjective" ID="{{engraved|engraved}}" OrderAdjust="0">{{engraved|gravado}}</string>
+  <string Context="ModEngraved Story Marred" ID="&lt;marred and unreadable&gt;">&lt;rasurado e ilegível&gt;</string>
+  <string Context="ModExtraDimensional Description" ID="Extradimensional: This item recently materialized in this dimension having inherited some properties from its home dimension, {{O|=dimensionName=}}.&#10;" Value="Extradimensional: Este item se materializou recentemente nesta dimensão, herdando algumas propriedades de sua dimensão de origem, {{O|=dimensionName=}}.&#xA;" />
+  <string Context="ModExtradimensional DisplayName Adjective" ID="{{extradimensional|extradimensional}}" OrderAdjust="0">{{extradimensional|extradimensional}}</string>
+  <string Context="ModExtraDimensional Make Popup Title" ID="Pick item">Escolha o item</string>
+  <string Context="ModExtradimensional Techscanning NameForStatus" ID="***ERROR***">***ERRO***</string>
+  <string Context="ModFateCaller Short Description" ID="=chance=% of the time, the Fates have their way.">Em =chance=% das vezes, as Parcas impõem sua vontade.</string>
+  <string Context="ModFateCaller Techscanning NameForStatus" ID="ProbabilityEngine">Motor de Probabilidade</string>
+  <string Context="ModFeathered DisplayName Adjective" ID="{{feathered|feathered}}" OrderAdjust="0">{{feathered|emplumado}}</string>
+  <string Context="ModFeathered Short Description" ID="Feathered: This item grants the wearer =amount.signed= reputation with birds.">Emplumado: Este item concede a quem o usa =amount.signed= de reputação com as aves.</string>
+  <string Context="ModFilters Display Adjective" ID="{{Y|filters}}" OrderAdjust="0">{{Y|com filtros}}</string>
+  <string Context="ModFilters Short Description" ID="Fitted with filters: This item protects against breathing in dangerous gases.">Com filtros: Este item protege contra a inalação de gases perigosos.</string>
+  <string Context="ModFlaming Description Tier Zero" ID="Flaming: When powered, this weapon deals additional heat damage on hit.">Flamejante: Quando energizada, esta arma causa dano de calor adicional ao acertar.</string>
+  <string Context="ModFlaming Description Tier&gt;0" ID="Flaming: When powered, this weapon deals an additional =damageRange= heat damage on hit.">Flamejante: Quando energizada, esta arma causa =damageRange= de dano de calor adicional ao acertar.</string>
+  <string Context="ModFlaming Display Adjective" ID="{{fiery|flaming}}" OrderAdjust="0">{{fiery|flamejante}}</string>
+  <string Context="ModFlaming Instance Description" ID="Flaming: When powered, this weapon deals an additional =damageRange= heat damage on hit.">Flamejante: Quando energizada, esta arma causa =damageRange= de dano de calor adicional ao acertar.</string>
+  <string Context="ModFlaming Techscanning NameForStatus" ID="HeatingElement">Elemento de Aquecimento</string>
+  <string Context="ModFlexiweaved Description Tier Zero" ID="Flexiweaved: This item's DV penalty is reduced.">Flexitramado: A penalidade de DV deste item é reduzida.</string>
+  <string Context="ModFlexiweaved Description Tier&gt;0" ID="Flexiweaved: This item's DV penalty is reduced by =modLevel=.">Flexitramado: A penalidade de DV deste item é reduzida em =modLevel=.</string>
+  <string Context="ModFlexiweaved Display Adjective" ID="flexiweaved(=modLevel=)" OrderAdjust="0">flexitramado(=modLevel=)</string>
+  <string Context="ModFreezing Description Tier Zero" ID="Freezing: When powered, this weapon deals additional cold damage on hit.">Congelante: Quando energizada, esta arma causa dano de frio adicional ao acertar.</string>
+  <string Context="ModFreezing Description Tier&gt;0" ID="Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.">Congelante: Quando energizada, esta arma causa =damageRange= de dano de frio adicional ao acertar.</string>
+  <string Context="ModFreezing Display Adjective" ID="{{freezing|freezing}}" OrderAdjust="0">{{freezing|congelante}}</string>
+  <string Context="ModFreezing Instance Description" ID="Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.">Congelante: Quando energizada, esta arma causa =damageRange= de dano de frio adicional ao acertar.</string>
+  <string Context="ModFreezing Techscanning NameForStatus" ID="HeatPump">Bomba de Calor</string>
+  <string Context="ModGearbox Description" ID="Gearbox: Has mechanical power transmission components installed.">Caixa de Engrenagens: Possui componentes mecânicos de transmissão de energia instalados.</string>
+  <string Context="ModGesticulating Description" ID="Gesticulating: This item grants +=bonus= =strength.Name= but disallows the use of the Floating Nearby equipment slot.">Gesticulante: Este item concede +=bonus= de =strength.Name=, mas impede o uso do espaço de equipamento Flutuando por Perto.</string>
+  <string Context="ModGesticulating Display Adjective" ID="{{m|gesticulating}}" OrderAdjust="0">{{m|gesticulante}}</string>
+  <string Context="ModGigantic Description" ID="Gigantic: This item is much heavier than usual and can only be equipped by gigantic creatures.">Gigantesco: Este item é muito mais pesado do que o normal e só pode ser equipado por criaturas gigantescas.</string>
+  <string Context="ModGigantic Description Replacer - =optionalIt=" ID="=subject.They= " Value="Além disso, " />
+  <string Context="ModGigantic Description Replacer - =what=" ID="item">item</string>
+  <string Context="ModGigantic Description Replacer - =what=" ID="weapon">arma</string>
+  <string Context="ModGigantic Description Replacer - Axe" ID="=optionalIt==subject.verb:cleave= for -3 AV">=optionalIt==subject.verb:fende= com -3 de AV</string>
+  <string Context="ModGigantic Description Replacer - Cant Be Wielded By Others" ID="=optionalIt=can only be equipped by gigantic creatures">=optionalIt==subject.verb:exige= um portador gigantesco</string>
+  <string Context="ModGigantic Description Replacer - Cell Capacity" ID="=optionalIt==subject.verb:have= twice the energy capacity">=optionalIt==subject.verb:tem= o dobro da capacidade de energia</string>
+  <string Context="ModGigantic Description Replacer - Cudgel" ID="=optionalIt==subject.verb:are= twice as effective when you Slam with =subject.them=">=optionalIt==subject.verb:tem= o dobro de eficácia quando você usa Esmagar</string>
+  <string Context="ModGigantic Description Replacer - Damage" ID="=optionalIt==subject.verb:have= +3 damage">=optionalIt==subject.verb:tem= +3 de dano</string>
+  <string Context="ModGigantic Description Replacer - Dig" ID="=optionalIt==subject.verb:dig= twice as fast">=optionalIt==subject.verb:cava= duas vezes mais rápido</string>
+  <string Context="ModGigantic Description Replacer - Effect Radius" ID="=optionalIt==subject.verb:have= twice as large a radius of effect">=optionalIt==subject.verb:tem= o dobro do raio de efeito</string>
+  <string Context="ModGigantic Description Replacer - Finalize Both Properties" ID="=subject.isPlural:These:This= =subject.pluralize#what= =weaponProps.andList=. =otherProps.andList=.">=subject.isPlural:Tais:Tal= =subject.pluralize#what= =weaponProps.andList=. =otherProps.andList=.</string>
+  <string Context="ModGigantic Description Replacer - Finalize No Weapon Properties" ID="=subject.isPlural:These:This= =subject.pluralize#what= =otherProps.andList=.">=subject.isPlural:Tais:Tal= =subject.pluralize#what= =otherProps.andList=.</string>
+  <string Context="ModGigantic Description Replacer - Liquid Volume" ID="=optionalIt==subject.verb:hold= twice as much liquid">=optionalIt==subject.verb:comporta= o dobro de líquido</string>
+  <string Context="ModGigantic Description Replacer - Tonic" ID="=optionalIt==subject.verb:contain= double the tonic dosage">=optionalIt==subject.verb:contém= o dobro da dose de tônico</string>
+  <string Context="ModGigantic Description Replacer - Value" ID="=optionalIt==subject.verb:are= much more valuable">=optionalIt==subject.verb:vale= muito mais</string>
+  <string Context="ModGigantic Description Replacer - Weight" ID="=optionalIt==subject.verb:are= much heavier than usual">=optionalIt==subject.verb:pesa= muito mais do que o normal</string>
+  <string Context="ModGigantic Description Replacer - Weight (immediately following Value only)" ID="much heavier than usual">pesa muito mais do que o normal</string>
+  <string Context="ModGigantic Description Replacer - Wielding By Others" ID="=subject.they= must be wielded =twoSlots.if:four:two=-handed by non-gigantic creatures">criaturas não gigantescas precisam usar =twoSlots.if:quatro:duas= mãos para empunhar</string>
+  <string Context="ModGigantic DisplayName Adjective" ID="gigantic" OrderAdjust="-20">gigantesco</string>
+  <string Context="ModGigantic GetDescription" ID="Gigantic: =subject.modGiganticDescription=">Gigantesco: =subject.modGiganticDescription=</string>
+  <string Context="ModGigantic Techscanning NameForStatus" ID="MassEnhancement">Ampliação de Massa</string>
+  <string Context="ModGlassArmor Armor Type" ID="glass">vidro</string>
+  <string Context="ModGlassArmor Damage MessageTemplate" ID="=target.Does:take= =amount= damage from the glass armor.">=target.Does:sofre= =amount= de dano da armadura de vidro.</string>
+  <string Context="ModGlassArmor Damage MessageTemplate" ID="=target.Does:take= =amount= damage from =origin.its= glass armor.">=target.Does:sofre= =amount= de dano da armadura de vidro de =origin.the.name=.</string>
+  <string Context="ModGlassArmor Reflect" ID="=subject.Does:reflect= =amount= damage back at =object.the.name=.">=subject.Does:reflete= =amount= de dano de volta contra =object.the.name=.</string>
+  <string Context="ModGlassArmor Short Description" ID="Reflects =tier=% damage back at your attackers, rounded up.">Reflete =tier=% do dano de volta contra seus atacantes, arredondado para cima.</string>
+  <string Context="ModGlazed Short Description" ID="=chance=% chance to dismember on hit.">=chance=% de chance de desmembrar ao acertar.</string>
+  <string Context="ModHardened Description" ID="Electromagnetic shielding: This item is immune to electromagnetic pulses and magnetic pull.">Blindagem eletromagnética: Este item é imune a pulsos eletromagnéticos e à atração magnética.</string>
+  <string Context="ModHardened Display Adjective" ID="{{mercurial|electromagnetic}} shielding" OrderAdjust="0">blindagem {{mercurial|eletromagnética}}</string>
+  <string Context="ModHardened Techscanning NameForStatus" ID="ElectromagneticShielding">Blindagem Eletromagnética</string>
+  <string Context="ModHeatSeeking Description" ID="Homing: This weapon ignores DV.">Teleguiado: Esta arma ignora o DV.</string>
+  <string Context="ModHeatSeeking Display Adjective" ID="homing" OrderAdjust="0">teleguiado</string>
+  <string Context="ModHeatSeeking Techscanning NameForStatus" ID="Homing">Teleguiado</string>
+  <string Context="ModHighCapacity Description" ID="High-capacity: This item has increased charge capacity.">Alta capacidade: Este item tem capacidade de carga aumentada.</string>
+  <string Context="ModHighCapacity Display Adjective" ID="{{c|high-capacity}}" OrderAdjust="0">{{c|de alta capacidade}}</string>
+  <string Context="ModHighCapacity Techscanning NameForStatus" ID="HighCapacityStorage">Armazenamento de Alta Capacidade</string>
+  <string Context="ModHomingNock Description" ID="Homing-nock: When toggled on you keep sight of your current target while it is on the map and arrows home in on your target.">Entalhe teleguiado: Quando ligado, você mantém a visão do seu alvo atual enquanto ele estiver no mapa, e as flechas se guiam até ele.</string>
+  <string Context="ModHomingNock Display Adjective" ID="{{R|homing-nock}}">{{R|de entalhe teleguiado}}</string>
+  <string Context="ModIlluminated Description" ID="Illuminated: This book is adorned with decorative marginalia and illustrations. It's worth 30% more.">Iluminado: Este livro é adornado com marginálias decorativas e iluminuras. Vale 30% a mais.</string>
+  <string Context="ModIlluminated Display Adjective" ID="[{{illuminated|illuminated}}]" OrderAdjust="0">[{{illuminated|iluminado}}]</string>
+  <string Context="ModImprovedBlock Description" ID="Your chance to block with shields is increased by 25%.">Sua chance de bloquear com escudos aumenta em 25%.</string>
+  <string Context="ModImprovedBlock Techscanning NameForStatus" ID="ImprovedBlock">Bloqueio Aprimorado</string>
+  <string Context="ModImprovedMutationBase Description" ID="Grants you =mutationName= at level =tier=. If you already have =mutationName=, its level is increased by =tier=.">Concede a você =mutationName= no nível =tier=. Se você já tiver =mutationName=, seu nível aumenta em =tier=.</string>
+  <string Context="ModInduction Description" ID="Induction: This item may be charged at induction charging stations.">Indução: Este item pode ser carregado em estações de recarga por indução.</string>
+  <string Context="ModInduction Display Adjective" ID="{{Y|induction}}" OrderAdjust="0">{{Y|de indução}}</string>
+  <string Context="ModInfo ErrorList" ID="=errors.join:&#10;=" Value="=errors.join:&#xA;=" />
+  <string Context="ModJacked Description" ID="Jacked: When equipped by a robot, cyborg, or mutant with the ability to generate electricity or access to grid power, this item can draw power.">Conectável: Quando equipado por um robô, ciborgue ou mutante capaz de gerar eletricidade ou com acesso à rede elétrica, este item pode extrair energia.</string>
+  <string Context="ModJacked Display Adjective" ID="{{c|jacked}}" OrderAdjust="0">{{c|conectável}}</string>
+  <string Context="ModJewelEncrusted Description" ID="Jewel-Encrusted: This item is much more valuable than usual and grants the wearer =amount.signed= reputation with water barons.">Cravejado de joias: Este item é muito mais valioso do que o normal e concede a quem o usa =amount.signed= de reputação com os barões da água.</string>
+  <string Context="ModJewelEncrusted Display Adjective" ID="jewel-encrusted" OrderAdjust="-20">cravejado de joias</string>
+  <string Context="ModLacquered Description" ID="Lacquered: This item repels liquids and cannot rust.">Laqueado: Este item repele líquidos e não enferruja.</string>
+  <string Context="ModLacquered Display Adjective" ID="{{lacquered|lacquered}}" OrderAdjust="-5">{{lacquered|laqueado}}</string>
+  <string Context="ModLanterned Description" ID="Lanterned: This item provides light.">Com lanterna: Este item fornece luz.</string>
+  <string Context="ModLanterned Display Adjective" ID="{{lanterned|lanterned}}" OrderAdjust="0">{{lanterned|com lanterna}}</string>
+  <string Context="ModLiquidCooled Already Full" ID="=subject.Does:are= already full of =volume.liquid.name=.">=subject.Does:já está= no limite de =volume.liquid.name=.</string>
+  <string Context="ModLiquidCooled Ask Amount Popup" ID="Supply =host.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)">Abastecer =host.the.name= com quantas dracmas de =liquid.name|strip=? (máx.=equals==amount=)</string>
+  <string Context="ModLiquidCooled Colorful Volume" ID=" [{{=color=|=amount=}}]" Value=" [{{=color=|=amount=}}]" />
+  <string Context="ModLiquidCooled Colorless Volume" ID=" [=amount=]" Value=" [=amount=]" />
+  <string Context="ModLiquidCooled Description" ID="Liquid-cooled: This weapon's rate of fire is increased, but it requires pure water to function. When fired, there's a one in =chance= chance that 1 dram is consumed.">Refrigerado a líquido: A cadência de tiro desta arma é aumentada, mas ela requer água pura para funcionar. Ao disparar, há uma chance em =chance= de que 1 dracma seja consumida.</string>
+  <string Context="ModLiquidCooled Display Adjective" ID="{{=liquid.color=|liquid-cooled}}" OrderAdjust="0">{{=liquid.color=|refrigerado a líquido}}</string>
+  <string Context="ModLiquidCooled Empty Colorful Volume" ID=" [{{=color=|empty}}]" Value=" [{{=color=|vazio}}]" />
+  <string Context="ModLiquidCooled Empty Colorless Volume" ID=" [empty]" Value=" [vazio]" />
+  <string Context="ModLiquidCooled Host Full" ID="=host.Does:have= no room for more =liquid.name|strip=.">=host.Does:não tem= espaço para mais =liquid.name|strip=.</string>
+  <string Context="ModLiquidCooled Instance Description" ID="Liquid-cooled: This weapon's rate of fire is increased by =fireBonus=, but =subject.it.does:require= =mustBePure.if:pure :==liquid.name|strip= to function. When fired, there's a one in =chance= chance that 1 dram is consumed.">Refrigerado a líquido: A cadência de tiro desta arma aumenta em =fireBonus=, mas =subject.verb:requer= =liquid.name|strip==mustBePure.if: em estado puro:= para funcionar. Ao disparar, há uma chance em =chance= de que 1 dracma seja consumida.</string>
+  <string Context="ModLiquidCooled Liquid Dump Message" ID="You dump the =volume.liquid.name= out of =object.the.name=.">Você despeja todo o conteúdo de =object.the.name= (=volume.liquid.name=).</string>
+  <string Context="ModLiquidCooled Liquid Fill =snapshotName= Before Loading" ID="=subject.the.name=">=subject.the.name=</string>
+  <string Context="ModLiquidCooled Liquid Fill Message" ID="You=partial.if: partially:= fill =snapshotName= with =volume.liquid.name=.">Você enche=partial.if: parcialmente:= =snapshotName= de =volume.liquid.name=.</string>
+  <string Context="ModLiquidCooled No Liquid For Host" ID="You have no =liquid.name|strip= to supply =host.the.name= with.">Você não tem =liquid.name|strip= para abastecer =host.the.name=.</string>
+  <string Context="ModLiquidCooled No Necessary Liquid" ID="You have no =liquid.name|strip= for =object.the.name=.">Você não tem =liquid.name|strip= para =object.the.name=.</string>
+  <string Context="ModLiquidCooled NonPure Colorful Volume" ID=" [{{=color=|?}}]" Value=" [{{=color=|?}}]" />
+  <string Context="ModLiquidCooled NonPure Colorless Volume" ID=" [?]" Value=" [?]" />
+  <string Context="ModLiquidCooled Status Message" ID="=subject.Does:are= =statusPhrase=.">=subject.Does:está= =statusPhrase=.</string>
+  <string Context="ModLiquidCooled Status Message Input Missing" ID="=subject.Does:emit= a grinding noise.">=subject.Does:emite= um ruído áspero de atrito.</string>
+  <string Context="ModLiquidCooled Techscanning NameForStatus" ID="CoolantSystem">Sistema de Arrefecimento</string>
+  <string Context="ModLiquidCooled Transfer Message" ID="=owner.Does:transfer= =amount.things:dram= of =liquid.name|strip= to =host.aForNPCSubject.name#owner=.">=owner.Does:transfere= =amount.things:dracma= de =liquid.name|strip= para =host.aForNPCSubject.name#owner=.</string>
+  <string Context="ModMagnetic Falls Down" ID="=subject.Does:fall= to the ground.">=subject.Does:cai= no chão.</string>
+  <string Context="ModMagnetic Falls Down Picked Up" ID="=subject.Does:fall= to the ground; you pick =subject.them= up.">=subject.Does:cai= no chão; você pega de volta.</string>
+  <string Context="ModMagnetized Cant Float" ID="=subject.Does:are= not able to float right now.">=subject.Does:não consegue= flutuar agora.</string>
+  <string Context="ModMagnetized Description" ID="Magnetized: This item floats around you.">Magnetizado: Este item flutua ao seu redor.</string>
+  <string Context="ModMagnetized Display Adjective" ID="magnetized" OrderAdjust="-5">magnetizado</string>
+  <string Context="ModMagnetized Techscanning NameForStatus" ID="MagLev">Levitação Magnética</string>
+
+  <!-- Gerenciador de mods: botões e linhas -->
+  <string Context="ModManagerUI SetBackButtonText Gamepad" ID="{{W|[=commandKey:Cancel=]}} {{y|=text=}}">{{W|[=commandKey:Cancel=]}} {{y|=text=}}</string>
+  <string Context="ModManagerUI SetBackButtonText Standard" ID="{{W|[Esc]}} {{y|=text=}}">{{W|[Esc]}} {{y|=text=}}</string>
+  <string Context="ModMasterwork Description" ID="Masterwork: This weapon scores critical hits =bonus=% of the time instead of 5%.">Primoroso: Esta arma acerta golpes críticos em =bonus=% das vezes, em vez de 5%.</string>
+  <string Context="ModMasterwork Display Adjective" ID="{{Y|masterwork}}" OrderAdjust="-20">{{Y|primoroso}}</string>
+  <string Context="ModMenuLine ByAuthor" ID="by =author=">por =author=</string>
+  <string Context="ModMenuLine Byte Size" ID="=bytes.bytes=">=bytes.bytes=</string>
+  <string Context="ModMenuLine Disabled" ID="{{black|DISABLED}}">{{black|DESATIVADO}}</string>
+  <string Context="ModMenuLine Enabled" ID="{{green|ENABLED}}">{{green|ATIVADO}}</string>
+  <string Context="ModMenuLine Failed" ID="{{red|FAILED}}">{{red|FALHOU}}</string>
+  <string Context="ModMenuLine HarmonyPatches" ID="{{W|# HARMONY PATCHES}}">{{W|# PATCHES DO HARMONY}}</string>
+  <string Context="ModMenuLine MissingDependency" ID="{{yellow|MISSING DEPENDENCY}}">{{yellow|DEPENDÊNCIA AUSENTE}}</string>
+  <string Context="ModMenuLine Scripting" ID="{{w|# SCRIPTING}}">{{w|# SCRIPTS}}</string>
+  <string Context="ModMenuLine UpdateAvailable" ID="{{W|# UPDATE AVAILABLE}}">{{W|# ATUALIZAÇÃO DISPONÍVEL}}</string>
+
+  <!-- Modificações de itens, parte 3 -->
+  <string Context="ModMercurial Display Adjective" ID="{{Y|mercurial}}" OrderAdjust="0">{{Y|mercurial}}</string>
+  <string Context="ModMercurial Instance Description Assured" ID="Mercurial: Teleports the user to safety upon taking damage.">Mercurial: Teletransporta o usuário para um lugar seguro ao sofrer dano.</string>
+  <string Context="ModMercurial Instance Description Chance" ID="Mercurial: Teleports the user to safety upon taking damage (=chance=% chance).">Mercurial: Teletransporta o usuário para um lugar seguro ao sofrer dano (=chance=% de chance).</string>
+  <string Context="ModMercurial Techscanning NameForStatus" ID="ReactiveTeleporter">Teletransportador Reativo</string>
+  <string Context="ModMetered Description" ID="Metered: This item has a readout displaying its charge percentage.">Com medidor: Este item tem um mostrador que exibe sua porcentagem de carga.</string>
+  <string Context="ModMetered Display Adjective" ID="{{c|metered}}" OrderAdjust="0">{{c|com medidor}}</string>
+  <string Context="ModMetered Techscanning NameForStatus" ID="ChargeMeter">Medidor de Carga</string>
+  <string Context="ModMorphogenetic Description" ID="Morphogenetic: When powered and used to perform a successful, damaging hit, this weapon attempts to daze all other creatures of the same species as your target on the local map. Compute power on the local lattice increases the strength of this effect.">Morfogenético: Quando energizada e usada para desferir um golpe bem-sucedido que cause dano, esta arma tenta estontear todas as outras criaturas da mesma espécie do seu alvo no mapa local. O poder de computação na treliça local aumenta a força deste efeito.</string>
+  <string Context="ModMorphogenetic Display Adjective" ID="{{m|morphogenetic}}" OrderAdjust="0">{{m|morfogenético}}</string>
+  <string Context="ModMorphogenetic Shock Message" ID="A weird=analgesic.if::, painful= shock reverberates through you.">Um choque estranho=analgesic.if:: e doloroso= reverbera por você.</string>
+  <string Context="ModMorphogenetic Techscanning NameForStatus" ID="MorphogeneticResonator">Ressonador Morfogenético</string>
+  <string Context="ModNanon Description" ID="Nanon: This weapon has a chance to dismember on penetration.">Nanon: Esta arma tem chance de desmembrar ao penetrar.</string>
+  <string Context="ModNanon Description Non Zero Tier Single" ID="Nanon: =high=% chance to dismember on penetration">Nanon: =high=% de chance de desmembrar ao penetrar</string>
+  <string Context="ModNanon Description Non Zero Tier Single" ID="Nanon: =low=-=high=% chance to dismember on penetration">Nanon: =low=-=high=% de chance de desmembrar ao penetrar</string>
+  <string Context="ModNanon Display Adjective" ID="{{K|nanon}}" OrderAdjust="0">{{K|nanon}}</string>
+  <string Context="ModNanon Instance Description" ID="Nanon: =chance=% chance to dismember upon penetration">Nanon: =chance=% de chance de desmembrar ao penetrar</string>
+  <string Context="ModNanon Techscanning NameForStatus" ID="Nanon">Nanon</string>
+  <string Context="ModNav Description" ID="Nav: When powered and booted up, this item enhances navigation.">Nav: Quando energizado e inicializado, este item aprimora a navegação.</string>
+  <string Context="ModNav Display Adjective" ID="{{r|nav}}" OrderAdjust="0">{{r|nav}}</string>
+  <string Context="ModNewVersion NewVersionAvailable" ID="=modtitle= has a new version available: =version=.">=modtitle= tem uma nova versão disponível: =version=.</string>
+  <string Context="ModNulling Armor Description" ID="Nulling: When powered, this armor astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: Quando energizada, esta armadura sobrecarrega astralmente quem a veste. O poder de computação na treliça local aumenta a eficácia deste efeito.</string>
+  <string Context="ModNulling Display Adjective" ID="{{K|nulling}}" OrderAdjust="0">{{K|anulador}}</string>
+  <string Context="ModNulling Generic Description" ID="Nulling: When powered on a weapon, this item astrally burdens its target on hit. When powered on a piece of armor or shield, this item astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: Quando energizado em uma arma, este item sobrecarrega astralmente o alvo ao acertar. Quando energizado em uma armadura ou escudo, este item sobrecarrega astralmente quem o usa. O poder de computação na treliça local aumenta a eficácia deste efeito.</string>
+  <string Context="ModNulling Shield Description" ID="Nulling: When powered, this shield astrally burdens its wielder. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: Quando energizado, este escudo sobrecarrega astralmente quem o empunha. O poder de computação na treliça local aumenta a eficácia deste efeito.</string>
+  <string Context="ModNulling Weapon Description" ID="Nulling: When powered, this weapon astrally burdens its target on hit. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: Quando energizada, esta arma sobrecarrega astralmente o alvo ao acertar. O poder de computação na treliça local aumenta a eficácia deste efeito.</string>
+  <string Context="ModOverloaded Description" ID="Overloaded: This item has increased performance but consumes extra charge, generates heat when used, and has a chance to break relative to its charge draw.">Sobrecarregado: Este item tem desempenho aprimorado, mas consome carga extra, gera calor ao ser usado e tem uma chance de quebrar proporcional ao seu consumo de carga.</string>
+  <string Context="ModOverloaded Display Adjective" ID="{{overloaded|overloaded}}" OrderAdjust="-20">{{overloaded|sobrecarregado}}</string>
+  <string Context="ModOverloaded Techscanning NameForStatus" ID="PowerRegulator">Regulador de Energia</string>
+  <string Context="ModPadded Daze Resist Particle Text" ID="Resisted daze!">Estonteamento resistido!</string>
+  <string Context="ModPadded Description" ID="Padded: This item grants =protectionChance.a.number=% chance to prevent daze or stun effects, and it doubles the chance for the wearer to shake off daze and stun effects with the Shake It Off skill power.">Acolchoado: Este item concede =protectionChance.a.number=% de chance de evitar efeitos de estonteamento ou atordoamento e dobra a chance de quem o usa se livrar desses efeitos com o poder de perícia Sacudir a Poeira.</string>
+  <string Context="ModPadded Description Adjective" ID="padded" OrderAdjust="0">acolchoado</string>
+  <string Context="ModPadded Soften Message" ID="=subject.The.name's= padding softened the blow.">O acolchoamento de =subject.the.name= amorteceu o golpe.</string>
+  <string Context="ModPadded Stun Resist Particle Text" ID="Resisted stun!">Atordoamento resistido!</string>
+  <string Context="ModPadded Techscanning NameForStatus" ID="Padding">Acolchoamento</string>
+  <string Context="ModPainted Description Adjective" ID="{{painted|painted}}" OrderAdjust="0">{{painted|pintado}}</string>
+  <string Context="ModPainted Story Marred" ID="&lt;marred and unreadable&gt;">&lt;rasurado e ilegível&gt;</string>
+  <string Context="ModPhaseConjugate" ID="{{K|phase-conjugate}}" OrderAdjust="0">{{K|conjugado de fase}}</string>
+  <string Context="ModPhaseConjugate Description" ID="Phase-conjugate: This explosive shifts phase immediately before detonating.">Conjugado de fase: Este explosivo muda de fase imediatamente antes de detonar.</string>
+  <string Context="ModPhaseHarmonic Description" ID="Phase-Harmonic: This weapon can affect both in-phase and out-of-phase objects.">Harmônico de fase: Esta arma pode afetar objetos tanto em fase quanto fora de fase.</string>
+  <string Context="ModPhaseHarmonic Display Adjective" ID="{{phase-harmonic|phase-harmonic}}" OrderAdjust="0">{{phase-harmonic|harmônico de fase}}</string>
+  <string Context="ModPhaseHarmonic Techscanning NameForStatus" ID="PhaseRegulator">Regulador de Fase</string>
+  <string Context="ModPiping Description" ID="Piping: Has hydraulic pipes installed.">Tubulação: Possui canos hidráulicos instalados.</string>
+  <string Context="ModPiping Display Adjective" ID="piping" OrderAdjust="0">com tubulação</string>
+  <string Context="ModPolarized Description" ID="Polarized: The item offers protection against visual flash effects.">Polarizado: O item oferece proteção contra efeitos de clarão visual.</string>
+  <string Context="ModPolarized Display Adjective" ID="{{polarized|polarized}}" OrderAdjust="0">{{polarized|polarizado}}</string>
+  <string Context="ModPsionic Description" ID="Psionic: This weapon uses the wielder's Ego modifier for penetration bonus instead of Strength mod and attacks MA instead of AV. It will dissipate from the corporeal realm after some use.">Psiônico: Esta arma usa o modificador de Ego de quem a empunha como bônus de penetração, em vez do modificador de Força, e ataca a MA em vez da AV. Ela se dissipará do plano corpóreo após algum uso.</string>
+  <string Context="ModPsionic Description Infinite" ID="Psionic: This weapon uses the wielder's Ego modifier for penetration bonus instead of Strength mod and attacks MA instead of AV.">Psiônico: Esta arma usa o modificador de Ego de quem a empunha como bônus de penetração, em vez do modificador de Força, e ataca a MA em vez da AV.</string>
+  <string Context="ModPsionic Disappear Message" ID="=subject.Does:disappear=.">=subject.Does:desaparece=.</string>
+  <string Context="ModPsionic Display Adjective" ID="{{psionic|psionic}}" OrderAdjust="0">{{psionic|psiônico}}</string>
+  <string Context="ModPsionic Display Remaining" ID="(=remainingDesc=)" OrderAdjust="-40">(=remainingDesc=)</string>
+  <string Context="ModPsionic Remaining Adjective Empty" ID="insubstantial">insubstancial</string>
+  <string Context="ModPsionic Remaining Adjective Full" ID="substantial">substancial</string>
+  <string Context="ModPsionic Remaining Adjective Near Empty" ID="tenuous">tênue</string>
+  <string Context="ModPsionic Remaining Adjective Near Full" ID="lambent">lambente</string>
+  <string Context="ModQuantumReverb Description" ID="Quantum reverb: When fired, this weapon creates a hologram of its wielder who continues to fire along the same path.">Reverberação quântica: Ao disparar, esta arma cria um holograma de quem a empunha, que continua a disparar pela mesma trajetória.</string>
+  <string Context="ModQuantumReverb Display Adjective" ID="{{quantumreverb|quantum reverb}}" OrderAdjust="0">{{quantumreverb|de reverberação quântica}}</string>
+  <string Context="ModQuantumReverb Hologram Appear Message" ID="=subject.A.name= =subject.verb:appear=.">=subject.A.name= =subject.verb:aparece=.</string>
+  <string Context="ModQuantumReverb Hologram Description" ID="Light stammers in parallax to form the image of an object. =subject.description.short=">A luz tremula em paralaxe para formar a imagem de um objeto. =subject.description.short=</string>
+  <string Context="ModQuantumReverb Hologram Display Name" ID="hologram of =subject.a.name=">holograma de =subject.a.name=</string>
+  <string Context="ModQuantumReverb Techscanning NameForStatus" ID="QuantumReverb">Reverberação Quântica</string>
+  <string Context="ModRadioPowered Description" ID="Radio-powered: This item can be recharged via broadcast power.">Radioalimentado: Este item pode ser recarregado por energia transmitida via rádio.</string>
+  <string Context="ModRadioPowered Display Adjective" ID="{{C|radio-powered}}" OrderAdjust="0">{{C|radioalimentado}}</string>
+  <string Context="ModRecycling Description With Liquid Volume" ID="Recycling: This item collects, purifies, and stores up to =max.cardinal.things:dram= of the wearer's wastewater.">Reciclador: Este item coleta, purifica e armazena até =max.cardinal.things:dracma= das águas residuais de quem o usa.</string>
+  <string Context="ModRecycling Description Without Liquid Volume" ID="Recycling: This item collects and purifies the wearer's wastewater.">Reciclador: Este item coleta e purifica as águas residuais de quem o usa.</string>
+  <string Context="ModRecycling Display Adjective" ID="{{B|recycling}}" OrderAdjust="0">{{B|reciclador}}</string>
+  <string Context="ModRefractive Description" ID="Refractive: This item has a chance to refract light-based attacks.">Refrativo: Este item tem chance de refratar ataques baseados em luz.</string>
+  <string Context="ModRefractive Display Adjective" ID="{{refractive|refractive}}" OrderAdjust="0">{{refractive|refrativo}}</string>
+  <string Context="ModRefractive Instance Description" ID="Refractive: This item has =refractChance.a.number=% chance to refract light-based attacks.">Refrativo: Este item tem =refractChance.a.number=% de chance de refratar ataques baseados em luz.</string>
+  <string Context="ModReinforced Description" ID="Reinforced: +1 AV">Reforçado: +1 AV</string>
+  <string Context="ModReinforced Display Adjective" ID="reinforced" OrderAdjust="0">reforçado</string>
+  <string Context="ModScaled Description" ID="Scaled: This item grants the wearer reputation with unshelled reptiles.">Escamado: Este item concede a quem o usa reputação com os répteis sem casco.</string>
+  <string Context="ModScaled Display Adjective" ID="{{scaled|scaled}}" OrderAdjust="0">{{scaled|escamado}}</string>
+  <string Context="ModScaled Instance Description" ID="Scaled: This item grants the wearer =bonus.signed= reputation with unshelled reptiles.">Escamado: Este item concede a quem o usa =bonus.signed= de reputação com os répteis sem casco.</string>
+  <string Context="ModScoped Description" ID="Scoped: This weapon has increased accuracy.">Com luneta: Esta arma tem precisão aumentada.</string>
+  <string Context="ModScoped Display Adjective" ID="scoped" OrderAdjust="0">com luneta</string>
+  <string Context="ModScrollerOne OnActivate ModScriptsDisabled" ID="=modname= contains scripts and has been permanently disabled in the options.&#10;{{K|(=options[OptionAllowCSMods].path=)}}" Value="=modname= contém scripts e foi desativado permanentemente nas opções.&#xA;{{K|(=options[OptionAllowCSMods].path=)}}" />
+  <string Context="ModSeekingNock Description" ID="Seeking-nock: When toggled on you keep sight of your current target while it is on the map and arrows seek your target around obstacles.">Entalhe rastreador: Quando ligado, você mantém a visão do seu alvo atual enquanto ele estiver no mapa, e as flechas contornam obstáculos para buscar o alvo.</string>
+  <string Context="ModSeekingNock Display Adjective" ID="{{M|seeking-nock}}">{{M|de entalhe rastreador}}</string>
+  <string Context="ModSereneVisage Description" ID="Serene visage: This item grants bonus Willpower, and reduces the cooldown of Meditate by 40 rounds. It requires both the head and face to wear.">Semblante sereno: Este item concede bônus de Vontade e reduz em 40 rodadas a recarga de Meditar. Exige a cabeça e o rosto livres para ser usado.</string>
+  <string Context="ModSereneVisage Display Adjective" ID="{{Y|serene}} visage" OrderAdjust="0">semblante {{Y|sereno}}</string>
+  <string Context="ModSereneVisage Techscanning NameForStatus" ID="SereneVisage">Semblante Sereno</string>
+  <string Context="ModSerrated Description" ID="Serrated: This weapon has a chance to dismember opponents.">Serrilhado: Esta arma tem chance de desmembrar oponentes.</string>
+  <string Context="ModSerrated Display Adjective" ID="{{Y|serra{{R|t}}ed}}" OrderAdjust="0">{{Y|serri{{R|l}}hado}}</string>
+  <string Context="ModSerrated Instance Description" ID="Serrated: This weapon has =chance.a.number=% chance to dismember opponents.">Serrilhado: Esta arma tem =chance.a.number=% de chance de desmembrar oponentes.</string>
+  <string Context="ModSharp Description" ID="Sharp: +1 to penetration rolls">Afiado: +1 nas rolagens de penetração</string>
+  <string Context="ModSharp Display Adjective" ID="sharp" OrderAdjust="-20">afiado</string>
+  <string Context="ModSharp Techscanning NameForStatus" ID="EdgeEnhancement">Aprimoramento de Gume</string>
+  <string Context="ModSixFingered Description" ID="Six-Fingered: +1 Agility">Seis dedos: +1 de Agilidade</string>
+  <string Context="ModSixFingered Display Adjective" ID="{{G|six-fingered}}">{{G|de seis dedos}}</string>
+  <string Context="ModSixFingered Instance Description" ID="Six-Fingered: =amount.signed= Agility">Seis dedos: =amount.signed= de Agilidade</string>
+  <string Context="ModSlender Description" ID="Slender: This item weighs less than normal.">Esguio: Este item pesa menos do que o normal.</string>
+  <string Context="ModSlender Display Adjective" ID="slender" OrderAdjust="-20">esguio</string>
+  <string Context="ModSmartNock Description" ID="Smart-nock: Arrows fired from this bow home in on hostiles. Can be switched off.">Entalhe inteligente: As flechas disparadas por este arco se guiam até os hostis. Pode ser desligado.</string>
+  <string Context="ModSmartNock Display Adjective" ID="{{W|smart-nock}}">{{W|de entalhe inteligente}}</string>
+  <string Context="ModSnailEncrusted Description" ID="Snail-Encrusted: This item is crawling with tiny snails and grants the wearer reputation with mollusks.">Incrustado de caracóis: Este item está coberto de minúsculos caracóis rastejantes e concede a quem o usa reputação com os moluscos.</string>
+  <string Context="ModSnailEncrusted Display Adjective" ID="{{snail-encrusted|snail-encrusted}}" OrderAdjust="0">{{snail-encrusted|incrustado de caracóis}}</string>
+  <string Context="ModSnailEncrustedDescription" ID="Snail-Encrusted: This item is crawling with tiny snails and grants the wearer =amount.signed= reputation with mollusks.">Incrustado de caracóis: Este item está coberto de minúsculos caracóis rastejantes e concede a quem o usa =amount.signed= de reputação com os moluscos.</string>
+  <string Context="ModSpiked Description" ID="Spiked: This item causes additional bleeding damage.">Com espigões: Este item causa dano adicional por sangramento.</string>
+  <string Context="ModSpiked Description Shield" ID="Spiked: This item adds bonus damage to Shield Slam equal to your Strength modifier and causes your target to bleed.">Com espigões: Este item adiciona ao Golpe de Escudo um bônus de dano igual ao seu modificador de Força e faz o alvo sangrar.</string>
+  <string Context="ModSpiked Description Unarmed" ID="Spiked: Unarmed attacks performed while this item is equipped cause bleeding.">Com espigões: Ataques desarmados realizados com este item equipado causam sangramento.</string>
+  <string Context="ModSpiked Display Adjective" ID="{{spiked|spiked}}" OrderAdjust="5">{{spiked|com espigões}}</string>
+  <string Context="ModSpiked ShieldSlamDamage ExtraDesc (default)" ID="+bleeding">+sangramento</string>
+  <string Context="ModSpiked Techscanning NameForStatus" ID="PenetrationModule">Módulo de Penetração</string>
+  <string Context="ModSpringLoaded Description" ID="Spring-loaded: This item grants bonus move speed.">Com molas: Este item concede bônus de velocidade de movimento.</string>
+  <string Context="ModSpringLoaded Display Adjective" ID="spring-loaded" OrderAdjust="0">com molas</string>
+  <string Context="ModSpringLoaded Techscanning NameForStatus" ID="MobilityAssist">Assistência de Mobilidade</string>
+  <string Context="ModSturdy Description" ID="Sturdy: This item cannot break or crack, though it can still be destroyed.">Robusto: Este item não pode quebrar nem rachar, embora ainda possa ser destruído.</string>
+  <string Context="ModSturdy Display Adjective" ID="sturdy" OrderAdjust="0">robusto</string>
+  <string Context="ModSturdy Instance Description" ID="Sturdy: This item cannot break or crack, though it can still be destroyed.">Robusto: Este item não pode quebrar nem rachar, embora ainda possa ser destruído.</string>
+  <string Context="ModSturdy Instance Description Can't Be Damaged" ID="Sturdy: This item cannot break or crack.">Robusto: Este item não pode quebrar nem rachar.</string>
+  <string Context="ModSturdy Techscanning NameForStatus" ID="StructuralSupport">Suporte Estrutural</string>
+  <string Context="ModSuspensor Description" ID="Fitted with suspensors: When powered, this item is weightless.">Com suspensores: Quando energizado, este item não tem peso.</string>
+  <string Context="ModSuspensor Display Adjective" ID="{{watery|suspensors}}" OrderAdjust="0">{{watery|com suspensores}}</string>
+  <string Context="ModTerrifying Visage Description" ID="Terrifying visage: This item reduces the cooldowns of =berateName=, =intimidateName=, and =menacingStareName= by 10 rounds. It requires both the head and face to wear.">Semblante aterrorizante: Este item reduz em 10 rodadas a recarga de =berateName=, =intimidateName= e =menacingStareName=. Exige a cabeça e o rosto livres para ser usado.</string>
+  <string Context="ModTerrifyingVisage Display Adjective" ID="{{K|terrifying}} visage" OrderAdjust="0">semblante {{K|aterrorizante}}</string>
+  <string Context="ModTerrifyingVisage Techscanning NameForStatus" ID="TerrifyingVisage">Semblante Aterrorizante</string>
+  <string Context="ModTransmute =descriptionTerm=" ID="a gemstone">uma pedra preciosa</string>
+  <string Context="ModTransmuteOnHit Description" ID="=chance=% chance to transmute an enemy into =descriptionTerm= on hit.">=chance=% de chance de transmutar um inimigo em =descriptionTerm= ao acertar.</string>
+  <string Context="ModTransmuteOnHit Description Small Chance" ID="Small chance to transmute an enemy into =descriptionTerm= on hit.">Pequena chance de transmutar um inimigo em =descriptionTerm= ao acertar.</string>
+  <string Context="ModTransmuteOnHit Message" ID="=subject.Does:were= transmuted into =object.a.name=.">=subject.Does:se transforma= em =object.a.name=.</string>
+  <string Context="ModTwoFaced Description" ID="Two-faced: This item grants an additional face slot.">Bifronte: Este item concede um espaço de rosto adicional.</string>
+  <string Context="ModTwoFaced Display Adjective" ID="two-faced" OrderAdjust="0">bifronte</string>
+  <string Context="ModVisor Techscanning NameForStatus" ID="Visor">Viseira</string>
+  <string Context="ModVisored Description" ID="Visored: +1 DV">Com viseira: +1 DV</string>
+  <string Context="ModVisored Display Adjective" ID="visored" OrderAdjust="0">com viseira</string>
+  <string Context="ModWillowy Adjective" ID="willowy" OrderAdjust="0">esbelto</string>
+  <string Context="ModWillowy ShortDescription" ID="Willowy: This item weighs much less than normal.">Esbelto: Este item pesa muito menos do que o normal.</string>
+  <string Context="ModWired Adjective" ID="{{c|wired}}" OrderAdjust="0">{{c|cabeado}}</string>
+  <string Context="ModWired Description" ID="Wired: Has electrical wiring.">Cabeado: Possui fiação elétrica.</string>
+  <string Context="ModWired Techscanning NameForStatus" ID="Wiring">Fiação</string>
+  <string Context="ModWooly Adjective" ID="{{Y|wooly}}" OrderAdjust="0">{{Y|lanudo}}</string>
+  <string Context="ModWooly Description" ID="Wooly: This item grants resistance to heat and cold.">Lanudo: Este item concede resistência ao calor e ao frio.</string>
+
+  <!-- Monocromia -->
+  <string Context="Monochrome Effect Apply Accomplishment" ID="You contracted monochrome.">Você contraiu monocromia.</string>
+  <string Context="Monochrome Effect Apply Accomplishment Mural" ID="Woe to the scoundrels and dastards who conspired to have =name= contract univision!">Ai dos patifes e canalhas que conspiraram para que =name= contraísse a univisão!</string>
+  <string Context="Monochrome Effect Apply Player Popup" ID="You have contracted monochrome! Color starts to seep out of the world.">Você contraiu monocromia! A cor começa a escoar do mundo.</string>
+  <string Context="Monochrome Effect Description" ID="monochrome">monocromia</string>
+  <string Context="Monochrome Effect Display Name" ID="monochrome">monocromia</string>
+  <string Context="Monochrome Effect Remove Accomplishment" ID="You were cured of monochrome and your vision returned to color.">Você se curou da monocromia e sua visão voltou a ter cores.</string>
+  <string Context="Monochrome Effect Remove Accomplishment Mural" ID="Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of greying eye!">Bendito foi o =day= de =month=, no ano =year=, quando =name= se curou do olho cinzento!</string>
+  <string Context="Monochrome Effect Remove Player Message" ID="Color starts to seep into the world.">A cor começa a escoar de volta para o mundo.</string>
+  <string Context="Monochrome Effect Remove Player Popup" ID="You are cured of monochrome.">Você se curou da monocromia.</string>
+  <string Context="MonochromeOnset Effect Cured Player Message" ID="Your vision clears up.">Sua visão clareia.</string>
+  <string Context="MonochromeOnset Effect Description" ID="blurry vision">visão turva</string>
+  <string Context="MonochromeOnset Effect Display Name" ID="blurry vision">visão turva</string>
+  <string Context="MonochromeOnset Effect Remission Player Message" ID="You feel a bit better.">Você se sente um pouco melhor.</string>
+  <string Context="MonochromeOnset Effect Worsen Player Message" ID="Your vision blurs.">Sua visão fica turva.</string>
+  <string Context="MonochromePoisonOnDamage Your vision blurs" ID="Your vision blurs.">Sua visão fica turva.</string>
+
+  <!-- Brilho, velocidade de movimento e navegação -->
+  <string Context="MoteProperties GetLitDescription Blazing" ID="{{Y|blazing}}">{{Y|ofuscante}}</string>
+  <string Context="MoteProperties GetLitDescription Bright" ID="{{W|bright}}">{{W|brilhante}}</string>
+  <string Context="MoteProperties GetLitDescription Dim" ID="dim">tênue</string>
+  <string Context="MoteProperties GetLitDescription Faint" ID="{{K|faint}}">{{K|débil}}</string>
+  <string Context="MoveCostMultiplier RulesPostfix" ID="=amount.signed= =statistics[MoveSpeed].name=">=amount.signed= =statistics[MoveSpeed].name=</string>
+  <string Context="MovespeedInLiquid RulesPostfix" ID="=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of =liquid=">=amount.signed= =statistics[MoveSpeed].name= ao se mover por pelo menos =minamount= =minamount.pluralize:dracma= de =liquid=</string>
+  <string Context="MovespeedInLiquid RulesPostfix" ID="=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of liquid">=amount.signed= =statistics[MoveSpeed].name= ao se mover por pelo menos =minamount= =minamount.pluralize:dracma= de líquido</string>
+  <string Context="MultiIntPropertyChanger NameForStatus TechScanning" ID="ActiveSystems">Sistemas Ativos</string>
+  <string Context="MultiNavigationBonus LostIncreased AllTerrain" ID="Chance of becoming lost increased by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder aumentada em =min.range#max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostIncreased CertainTerrain" ID="Chance of becoming lost in certain terrain increased by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder em certos terrenos aumentada em =min.range#max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostIncreased OtherTerrain" ID="Chance of becoming lost in other terrain increased by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder em outros terrenos aumentada em =min.range#max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostIncreased SpecificTerrain" ID="Chance of becoming lost in =skill.terrain= increased by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder em =skill.terrain= aumentada em =min.range#max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostRandom AllTerrain" ID="Chance of becoming lost adjusted by =min.range: to #max=%. =part.statusSummary|addParens=">Chance de se perder ajustada em =min.range: a #max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostRandom CertainTerrain" ID="Chance of becoming lost in certain terrain adjusted by =min.range: to #max=%. =part.statusSummary|addParens=">Chance de se perder em certos terrenos ajustada em =min.range: a #max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostRandom OtherTerrain" ID="Chance of becoming lost in other terrain adjusted by =min.range: to #max=%. =part.statusSummary|addParens=">Chance de se perder em outros terrenos ajustada em =min.range: a #max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostRandom SpecificTerrain" ID="Chance of becoming lost in =skill.terrain= adjusted by =min.range: to #max=%. =part.statusSummary|addParens=">Chance de se perder em =skill.terrain= ajustada em =min.range: a #max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostReduced AllTerrain" ID="Chance of becoming lost reduced by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder reduzida em =min.range#max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostReduced CertainTerrain" ID="Chance of becoming lost in certain terrain reduced by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder em certos terrenos reduzida em =min.range#max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostReduced OtherTerrain" ID="Chance of becoming lost in other terrain reduced by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder em outros terrenos reduzida em =min.range#max=%. =part.statusSummary|addParens=</string>
+  <string Context="MultiNavigationBonus LostReduced SpecificTerrain" ID="Chance of becoming lost in =skill.terrain= reduced by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder em =skill.terrain= reduzida em =min.range#max=%. =part.statusSummary|addParens=</string>
+
+  <!-- Combate com Múltiplas Armas e infecções -->
+  <string Context="Multiweapon_Flurry Attack Message" ID="=subject.Does:launch= into a flurry of attacks!">=subject.Does:desfere= uma rajada de golpes!</string>
+  <string Context="Multiweapon_Flurry Cannot Reach" ID="You cannot reach =object.the.name= to attack =object.them=.">Você não consegue alcançar =object.the.name= para atacar.</string>
+  <string Context="Multiweapon_Flurry Nothing To Attack" ID="There is nothing there you can attack.">Não há nada ali que você possa atacar.</string>
+  <string Context="Multiweapon_Flurry Stat Change DueTo (Expertise)" ID="Multiweapon Expertise">Especialização com Múltiplas Armas</string>
+  <string Context="Multiweapon_Flurry Stat Change DueTo (Mastery)" ID="Multiweapon Mastery">Maestria com Múltiplas Armas</string>
+  <string Context="MumblesInfection EnteredCell reveal a secret" ID="The mouths on your skin begin to mumble coherently, revealing the wisdom of a trillion microbes:&#10;&#10;=secret.revealed.text=" Value="As bocas na sua pele começam a murmurar de forma coerente, revelando a sabedoria de um trilhão de micróbios:&#xA;&#xA;=secret.revealed.text=" />
+
+  <!-- Animais e plantas mutantes (Diaspora) -->
+  <string Context="Mutated Ape Taunt Ability" ID="Taunt">Provocar</string>
+  <string Context="Mutated Bush Trim Ability" ID="Trim Self">Podar-se</string>
+  <string Context="Mutated Chameleon Camouflage Ability" ID="Camouflage">Camuflagem</string>
+  <string Context="Mutated Crab Trash Scoop Success" ID="=subject.Does:rifle= through =object.the.name=, and find =item.a.name=.">=subject.Does:vasculha= =object.the.name= e encontra =item.a.name=.</string>
+  <string Context="Mutated Dog Growl Ability" ID="Growl">Rosnar</string>
+  <string Context="Mutated Dog Growl Limit" ID="=subject.They= can now subdue up to {{rules|=value=}} creatures by growling">Agora pode subjugar até {{rules|=value=}} criaturas rosnando</string>
+  <string Context="Mutated Equine Kick Ability" ID="Kick">Chutar</string>
+  <string Context="Mutated Frog Jump Range" ID="=subject.They= gain {{rules|=value=}} jump distance">Recebe {{rules|=value=}} de alcance de salto</string>
+  <string Context="MutatedApe Taunt Activate" ID="=subject.Does:beat= =subject.their= chest and =subject.verb:taunt= =subject.their= opponents!">=subject.Does:bate= no peito e =subject.verb:provoca= os oponentes!</string>
+  <string Context="MutatedApe Taunt Success" ID="=object.Does:rush= =subject.the.name= in rage!">=object.Does:avança= furiosamente contra =subject.the.name=!</string>
+  <string Context="MutatedApeTaunted DisplayName" ID="{{R|taunted}}">{{R|provocado}}</string>
+  <string Context="MutatedBear Maul Activate" ID="=subject.Does:maul= =object.the.name= and =object.they= =object.verb:remain:afterpronoun= prone.">=subject.Does:dilacera= =object.the.name=, que =object.verb:fica:afterpronoun= no chão.</string>
+  <string Context="MutatedBear Roar Ability" ID="Roar">Rugir</string>
+  <string Context="MutatedBear Roar Activate" ID="=subject.Does:roar= ferociously!">=subject.Does:ruge= ferozmente!</string>
+  <string Context="MutatedBush Hide LostTarget" ID="=object.The.name= loses track of =subject.the.name=.">=object.The.name= perde =subject.the.name= de vista.</string>
+  <string Context="MutatedEquine Galloping Trample Failure" ID="=subject.Does:are= stopped short by =object.a.name=.">=subject.Does:tem= o avanço barrado por =object.a.name=.</string>
+  <string Context="MutatedEquine Galloping Trample Success" ID="=subject.Does:trample= =object.the.name= out of =subject.their= way.">=subject.Does:pisoteia= =object.the.name= e =subject.verb:segue= em frente.</string>
+  <string Context="MutatedEquine GetRunningBehavior DisplayName" ID="{{G|galloping}}">{{G|galopando}}</string>
+  <string Context="MutatedEquine GetRunningBehavior MessageName" ID="galloping">galopando</string>
+  <string Context="MutatedEquine GetRunningBehavior Verb" ID="gallop">galopa</string>
+  <string Context="MutatedEquine Kick NoHindWeapon" ID="You do not have anything to kick with.">Você não tem nada com que chutar.</string>
+  <string Context="MutatedPlant GrowLimb Child Disambiguation" ID="=originalType.name=">=originalType.name=</string>
+  <string Context="MutatedPlant GrowLimb Child Option" ID="{{G|=childType.name= =disambiguation|addParens=}}">{{G|=childType.name= =disambiguation|addParens=}}</string>
+  <string Context="MutatedPlant GrowLimb Child Title" ID="Choose new growth to put out - =parent.name=">Escolha qual broto lançar - =parent.name=</string>
+  <string Context="MutatedPlant GrowLimb Parent Option" ID="=parent.ordinalName=&#10;{{G|=count.things:growth= available}}" Value="=parent.ordinalName=&#xA;{{G|=count.things:broto= para brotar}}" />
+  <string Context="MutatedPlant GrowLimb Parent Title" ID="Choose new growth to put out">Escolha qual broto lançar</string>
+  <string Context="MutatedPlant NoCook" ID="You cannot eat food.">Você não pode comer alimentos.</string>
+  <string Context="MutatedPlant NoDigest" ID="You cannot digest food.">Você não pode digerir alimentos.</string>
+
+  <!-- Mutações e diversos -->
+  <string Context="mutation gas generation display name" ID="=gas.name|title= Generation">Geração de =gas.name|title=</string>
+  <string Context="Mutation Use Fail BodyPart Too Damaged" ID="Your =part.ordinalName= =part.is= too damaged to do that!">Você não pode fazer isso: =part.ordinalName= =part.verb:sofreu= dano demais!</string>
+  <string Context="Mutation Use Fail BodyPart Too Damaged (null)" ID="Your =bodyPartType|lower= is too damaged to do that!">Você não pode fazer isso: =bodyPartType|lower= sofreu dano demais!</string>
+  <string Context="mutationbgone - success message" ID="Om nom nom! =mutation.name:withAnnotations= is gone! {{w|*belch*}}">Nham nham nham! =mutation.name:withAnnotations= se foi! {{w|*arroto*}}</string>
+  <string Context="mutationbgone wish - no mutation error" ID="Huh? Get some mutations first if you want me to eat them!">Hã? Arrume algumas mutações primeiro se quiser que eu as devore!</string>
+  <string Context="mutationbgone wish - popup title" ID="Choose a mutation for me to gobble up!">Escolha uma mutação para eu devorar!</string>
+  <string Context="mutationbgone:mutation wish - not found" ID="Didn't find that one. Try again?">Não encontrei essa. Tentar de novo?</string>
+  <string Context="MutationCompatibility_EntryExcluded" ID="=mutation.name= is incompatible with =exclusion.name=.">=mutation.name= é incompatível com =exclusion.name=.</string>
+  <string Context="Narcolepsy Doze Message" ID="=subject.Does:fall= asleep!">=subject.Does:cai= no sono!</string>
+  <string Context="NaturalWeapon Unequip failure message" ID="You can't remove =object.the.name=.">Você não pode remover =object.the.name=.</string>
+
+  <!-- Objetos próximos e viagem -->
+  <string Context="Nearby object prefix text (unused for now)" ID="{{K|&lt;autogot&gt;}}">{{K|&lt;autocoletado&gt;}}</string>
+  <string Context="Nearby objects right text" ID="{{K|=item.weight= lbs.}}">{{K|=item.weight= lb}}</string>
+  <string Context="Nearby objects window header" ID="Nearby objects">Objetos próximos</string>
+  <string Context="NormalityBreather =breathName=" ID="normality gas">gás de normalidade</string>
+  <string Context="NorthSheva - Failure mesasge, can't spiral borer" ID="You cannot do that here.">Você não pode fazer isso aqui.</string>
+  <string Context="NorthSheva - Failure message, can't leave world map on this square" ID="You can't land here.">Você não pode pousar aqui.</string>
+  <string Context="NorthSheva - Failure message, can't leave world map on this square - Ruined Stop" ID="That stop is too ruined for the mover to land.">Esta parada está arruinada demais para o transportador pousar.</string>
+  <string Context="NorthSheva - Failure message, only Movers on world map" ID="You can't travel in this environment.">Você não pode viajar neste ambiente.</string>
+
+  <!-- Notas de regras de armas -->
+  <string Context="NoteImprovedAccuracy RulesPostfix" ID="=subject.This.category= =subject.verb:have= improved accuracy.">=subject.This.category= =subject.verb:tem= precisão aprimorada.</string>
+  <string Context="NoteImprovedBonusCap RulesPostfix" ID="=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= =statistics[Strength].title= bonus.">=subject.This.category= =subject.verb:tem= =amount.signed= no bônus de =statistics[Strength].title=.</string>
+  <string Context="NoteImprovedDamageDieSize RulesPostfix" ID="=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= damage die size.">=subject.This.category= =subject.verb:tem= =amount.signed= no tamanho do dado de dano.</string>
+  <string Context="NoteImprovedDamageRoll RulesPostfix" ID="=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= damage rolls.">=subject.This.category= =subject.verb:tem= =amount.signed= nas rolagens de dano.</string>
+  <string Context="NoteImprovedPenetrationBonus RulesPostfix" ID="=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= penetration rolls.">=subject.This.category= =subject.verb:tem= =amount.signed= nas rolagens de penetração.</string>
+  <string Context="NoteImprovedRateOfFire RulesPostfix" ID="=subject.This.category= =subject.verb:have= =bonusList.andList=.">=subject.This.category= =subject.verb:tem= =bonusList.andList=.</string>
+  <string Context="NoteImprovedRateOfFire RulesPostfix Bonus AmmoCapacityAmount" ID="=amount.signed= to =subject.its= ammo capacity">=amount.signed= na capacidade de munição</string>
+  <string Context="NoteImprovedRateOfFire RulesPostfix Bonus AmmoPerAction" ID="=amount.signed= to =subject.its= ammo per action">=amount.signed= na munição por ação</string>
+  <string Context="NoteImprovedRateOfFire RulesPostfix Bonus ShotsPerAction" ID="=amount.signed= to =subject.its= shots per action">=amount.signed= nos disparos por ação</string>
+
+  <!-- Notas, caixas numéricas, história de abertura e opções -->
+  <string Context="Notes" ID="Notes: =note=">Notas: =note=</string>
+  <string Context="numberbox (value)" ID="[=num=]">[=num=]</string>
+  <string Context="numberbox (zero/empty)" ID="[ ]">[ ]</string>
+  <string Context="numberbox color" ID="[=num|color#shade=]">[=num|color#shade=]</string>
+  <string Context="NutritionStage Wilted" ID="Wilted">Murcho</string>
+  <string Context="OngoingAction/autoActDescription (verb gerund)" ID="acting">agindo</string>
+  <string Context="OpeningStory Accomplishment" ID="On the =day= of =month=, you arrived at =villageName=.">No =day= de =month=, você chegou a =villageName=.</string>
+  <string Context="OpeningStory Mural Text" ID="On the auspicious =day= of =month=, =player.name= arrived in =villageName= and began =player.their= prodigious odyssey through Qud.">No auspicioso =day= de =month=, =player.name= chegou a =villageName= e começou sua prodigiosa odisseia por Qud.</string>
+  <string Context="Options Path Delegate Arrow" ID=" -&gt; " Value=" -&gt; " />
+  <string Context="OptionsCategoryControl category expander" ID="=expand.expanded=">=expand.expanded=</string>
+  <string Context="OptionsCategoryControl category title" ID="=title|upper=">=title|upper=</string>
+  <string Context="OptionsCheckboxControl checkbox control wasSelectedFalse" ID="=checked.checkbox.basic= =title=">=checked.checkbox.basic= =title=</string>
+  <string Context="OptionsCheckboxControl checkbox control wasSelectedTrue" ID="{{=checkcolor=|=checked.checkbox.basic=}} {{W|=title=}}">{{=checkcolor=|=checked.checkbox.basic=}} {{W|=title=}}</string>
+
+  <!-- Itens nomeados e pintados -->
+  <string Context="OriginalItemType Description Prefix" ID="This item is a named =originalItem=.&#10;" Value="Item nomeado; tipo original: =originalItem=.&#xA;" />
+  <string Context="OriginalItemType Snapshot =originalItem=" ID="=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=">=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=</string>
+  <string Context="Painted Postfix" ID="Painted: This item is painted with a scene from the life of the ancient =sultanTerm= {{magenta|=sultan=}}:&#10;&#10;=painting=" Value="Pintado: Este item traz pintada uma cena da vida do antigo =sultanTerm= {{magenta|=sultan=}}:&#xA;&#xA;=painting=" />
+
+  <!-- Dispersão de gases e Pax Klanq -->
+  <string Context="PartsGas NameForStatus Techscanning" ID="GasDispersal">Dispersão de Gás</string>
+  <string Context="PartsGas RulesPostfix Always CircularRadius" ID="Repels gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=">Repele gases num raio de =radius.a.number= quadrados ao redor de =part.operationalScope=. =part.statusSummary|addParens=</string>
+  <string Context="PartsGas RulesPostfix Always Nearby" ID="Repels gases near =part.operationalScope=. =part.statusSummary|addParens=">Repele gases perto de =part.operationalScope=. =part.statusSummary|addParens=</string>
+  <string Context="PartsGas RulesPostfix Always Squares" ID="Repels gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=">Repele gases a até =radius= quadrados de =part.operationalScope=. =part.statusSummary|addParens=</string>
+  <string Context="PartsGas RulesPostfix Maybe CircularRadius" ID="=chance=% chance per turn to repel gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=">=chance=% de chance por turno de repelir gases num raio de =radius.a.number= quadrados ao redor de =part.operationalScope=. =part.statusSummary|addParens=</string>
+  <string Context="PartsGas RulesPostfix Maybe Nearby" ID="=chance=% chance per turn to repel gases near =part.operationalScope=. =part.statusSummary|addParens=">=chance=% de chance por turno de repelir gases perto de =part.operationalScope=. =part.statusSummary|addParens=</string>
+  <string Context="PartsGas RulesPostfix Maybe Squares" ID="=chance=% chance per turn to repel gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=">=chance=% de chance por turno de repelir gases a até =radius= quadrados de =part.operationalScope=. =part.statusSummary|addParens=</string>
+  <string Context="PaxInfection ActivatePaxInfection" ID="=subject.Does:spew= a cloud of spores =subject.to.the.direction:noHere=.">=subject.Does:sopra= uma nuvem de esporos =subject.to.the.direction:noHere=.</string>
+  <string Context="PaxInfection BeforeApplyDamage" ID="=subject.The.name's:withTitles= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.">=limb.ordinalName= de =subject.the.name:withTitles= =limb.ifplural:sopram:sopra= uma nuvem de esporos.</string>
+  <string Context="PaxInfection Command Label" ID="Puff Spores">Soprar Esporos</string>
+
+  <!-- Poleiros, filactérios e faseamento -->
+  <string Context="perch noun" ID="perch">poleiro</string>
+  <string Context="perch terrace noun" ID="terraces">terraços</string>
+  <string Context="PetPhylactery Despawn Announce" ID="=subject.Does:disappear= =subject.to.the.direction=.">=subject.Does:desaparece= =subject.to.the.direction=.</string>
+  <string Context="PetPhylactery DisplayName" ID="phylactery of =subject.name=">filactério de =subject.name=</string>
+  <string Context="PetPhylactery Spawn Activate" ID="=subject.Does:activate= =object.the.name=.">=subject.Does:ativa= =object.the.name=.</string>
+  <string Context="PetPhylactery Spawn Appear" ID="=subject.Does:appear=.">=subject.Does:aparece=.</string>
+  <string Context="Phased effect name" ID="{{g|phased}}">{{g|defasado}}</string>
+  <string Context="PhaseGrenade Detonate Message Log" ID="=subject.Does:explode=!">=subject.Does:detona=!</string>
+  <string Context="Phasing Damage message fragment" ID="from being forced into phase.">pela entrada forçada em fase.</string>
+  <string Context="Phasing Into Walls Die Reason" ID="You violated the Pauli exclusion principle.">Você violou o princípio de exclusão de Pauli.</string>
+  <string Context="Phasing Into Walls Die ThirdPersonReason" ID="=subject.They= violated the Pauli exclusion principle.">Violou o princípio de exclusão de Pauli.</string>
+  <string Context="Phasing phase in" ID="=subject.Does:phase= back in.">=subject.Does:volta= para a fase.</string>
+  <string Context="Phasing phase in countdown (player only)" ID="You will phase back in in =duration.things:round=.">Você voltará para a fase em =duration.things:rodada=.</string>
+  <string Context="Phasing phase out" ID="=subject.Does:phase= out.">=subject.Does:sai= de fase.</string>
+
+  <!-- Pele Fotossintética -->
+  <string Context="Photosyntheic Skin Bask Error Hotiles Nearby" ID="You can't bask with hostiles nearby.">Você não pode se banhar ao sol com hostis por perto.</string>
+  <string Context="PhotosynthesisEffect DisplayName" ID="{{W|metabolizing}}">{{W|metabolizando}}</string>
+  <string Context="Photosynthetic Skin Bask Error No Sunlight" ID="You need sunlight to bask in.">Você precisa de luz solar para se banhar ao sol.</string>
+  <string Context="Photosynthetic Skin Bask HostilesNearby" ID="You can't bask with hostiles nearby.">Você não pode se banhar ao sol com hostis por perto.</string>
+  <string Context="Photosynthetic Skin Bask Metabolize popup" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#10;&#10;{{W|=effect.details=}}" Value="Você começa a metabolizar a refeição e recebe o seguinte efeito pelo resto do dia:&#xA;&#xA;{{W|=effect.details=}}" />
+  <string Context="Photosynthetic Skin Bask NoSunlight" ID="You need sunlight to bask in.">Você precisa de luz solar para se banhar ao sol.</string>
+  <string Context="Photosynthetic Skin Bask Success" ID="=subject.Does:bask= in the sunlight and =subject.verb:absorb= the nourishing rays.">=subject.Does:se banha= ao sol e =subject.verb:absorve= os raios nutritivos.</string>
+  <string Context="Photosynthetic Skin DV Bonus Description" ID="camouflage">camuflagem</string>
+
+  <!-- Categorias do inventário -->
+  <string Context="Physics (Inventory) Category" ID="Ammo">Munição</string>
+  <string Context="Physics (Inventory) Category" ID="Applicators">Aplicadores</string>
+  <string Context="Physics (Inventory) Category" ID="Armor">Armadura</string>
+  <string Context="Physics (Inventory) Category" ID="Artifacts">Artefatos</string>
+  <string Context="Physics (Inventory) Category" ID="Books">Livros</string>
+  <string Context="Physics (Inventory) Category" ID="Clothes">Roupas</string>
+  <string Context="Physics (Inventory) Category" ID="Corpses">Cadáveres</string>
+  <string Context="Physics (Inventory) Category" ID="Creatures">Criaturas</string>
+  <string Context="Physics (Inventory) Category" ID="Crystal">Cristal</string>
+  <string Context="Physics (Inventory) Category" ID="Cybernetic Implants">Implantes Cibernéticos</string>
+  <string Context="Physics (Inventory) Category" ID="Data Disks">Discos de Dados</string>
+  <string Context="Physics (Inventory) Category" ID="Energy Cells">Células de Energia</string>
+  <string Context="Physics (Inventory) Category" ID="Food">Comida</string>
+  <string Context="Physics (Inventory) Category" ID="Fungal Infection">Infecção Fúngica</string>
+  <string Context="Physics (Inventory) Category" ID="Fungus">Fungos</string>
+  <string Context="Physics (Inventory) Category" ID="Grenades">Granadas</string>
+  <string Context="Physics (Inventory) Category" ID="Invertebrates">Invertebrados</string>
+  <string Context="Physics (Inventory) Category" ID="Light Sources">Fontes de Luz</string>
+  <string Context="Physics (Inventory) Category" ID="Liquids">Líquidos</string>
+  <string Context="Physics (Inventory) Category" ID="Meds">Remédios</string>
+  <string Context="Physics (Inventory) Category" ID="Melee Weapons">Armas Corpo a Corpo</string>
+  <string Context="Physics (Inventory) Category" ID="Miscellaneous">Diversos</string>
+  <string Context="Physics (Inventory) Category" ID="Missile Weapons">Armas de Disparo</string>
+  <string Context="Physics (Inventory) Category" ID="Natural Armor">Armadura Natural</string>
+  <string Context="Physics (Inventory) Category" ID="Natural Missile Weapon">Arma de Disparo Natural</string>
+  <string Context="Physics (Inventory) Category" ID="Natural Weapons">Armas Naturais</string>
+  <string Context="Physics (Inventory) Category" ID="Nest">Ninho</string>
+  <string Context="Physics (Inventory) Category" ID="Plants">Plantas</string>
+  <string Context="Physics (Inventory) Category" ID="Projectiles">Projéteis</string>
+  <string Context="Physics (Inventory) Category" ID="Quest Items">Itens de Missão</string>
+  <string Context="Physics (Inventory) Category" ID="Scrap">Sucata</string>
+  <string Context="Physics (Inventory) Category" ID="Shields">Escudos</string>
+  <string Context="Physics (Inventory) Category" ID="Terrain">Terreno</string>
+  <string Context="Physics (Inventory) Category" ID="Thrown Weapons">Armas de Arremesso</string>
+  <string Context="Physics (Inventory) Category" ID="Tonics">Tônicos</string>
+  <string Context="Physics (Inventory) Category" ID="Tools">Ferramentas</string>
+  <string Context="Physics (Inventory) Category" ID="Trade Goods">Mercadorias</string>
+  <string Context="Physics (Inventory) Category" ID="Trinkets">Bugigangas</string>
+  <string Context="Physics (Inventory) Category" ID="Unknown">Desconhecido</string>
+  <string Context="Physics (Inventory) Category" ID="Water Containers">Recipientes de Água</string>
+
+  <!-- Física: colisões e arcos elétricos -->
+  <string Context="Physics AccelerateInternal collide message" ID="=subject.Does:collide= with =object.a.name=.">=subject.Does:colide= com =object.a.name=.</string>
+  <string Context="Physics AccelerateInternal knocked message" ID="=subject.Does:are= knocked =dir.to.the.direction=.">=subject.Does:sai= voando =dir.to.the.direction=.</string>
+  <string Context="Physics AccelerateInternal my damage message" ID="from colliding with =object.a.name:withTitles=.">por colidir com =object.a.name:withTitles=.</string>
+  <string Context="Physics AccelerateInternal my damage message" ID="from =subject.a.name:withTitles= colliding with =object.them=.">pela colisão com =subject.a.name:withTitles=.</string>
+  <string Context="Physics AccelerateInternal my damage message w/ pens" ID="=pens.pens= from colliding with =object.a.name:withTitles=.">=pens.pens= por colidir com =object.a.name:withTitles=.</string>
+  <string Context="Physics AccelerateInternal my damage message w/ pens" ID="=pens.pens= from =subject.a.name:withTitles= colliding with =object.them=.">=pens.pens= pela colisão com =subject.a.name:withTitles=.</string>
+  <string Context="Physics ApplyDischarge Avoided SourceValid AlternateReason" ID="The arc avoided =alternate.the.name= =source.to.its.direction#alternate= because of =alternateReason=.">O arco evitou =alternate.the.name= =source.to.its.direction#alternate= por causa de =alternateReason=.</string>
+  <string Context="Physics ApplyDischarge Avoided SourceValid AlternateToDirection BecauseOfItsItem" ID="The arc avoided =alternate.the.name= =source.to.its.direction#alternate= because of =alternate.its.item#becauseObject=.">O arco evitou =alternate.the.name= =source.to.its.direction#alternate= por causa de =alternate.its.item#becauseObject=.</string>
+  <string Context="Physics ApplyDischarge Avoided SourceValid AlternateToDirection BecauseOfOtherObject" ID="The arc avoided =alternate.the.name= =source.to.its.direction#alternate= because of =becauseObject.a.name=.">O arco evitou =alternate.the.name= =source.to.its.direction#alternate= por causa de =becauseObject.a.name=.</string>
+  <string Context="Physics ApplyDischarge Avoided SourceValid NoReason" ID="The arc avoided =alternate.the.name= =source.to.its.direction#alternate=.">O arco evitou =alternate.the.name= =source.to.its.direction#alternate=.</string>
+  <string Context="Physics ApplyDischarge Avoided UnknownSource AlternateReason" ID="The arc avoided =alternate.the.name= because of =alternateReason=.">O arco evitou =alternate.the.name= por causa de =alternateReason=.</string>
+  <string Context="Physics ApplyDischarge Avoided UnknownSource AlternateToDirection BecauseOfItsItem" ID="The arc avoided =alternate.the.name= because of =alternate.its.item#becauseObject=.">O arco evitou =alternate.the.name= por causa de =alternate.its.item#becauseObject=.</string>
+  <string Context="Physics ApplyDischarge Avoided UnknownSource AlternateToDirection BecauseOfOtherObject" ID="The arc avoided =alternate.the.name= because of =becauseObject.a.name=.">O arco evitou =alternate.the.name= por causa de =becauseObject.a.name=.</string>
+  <string Context="Physics ApplyDischarge Avoided UnknownSource NoReason" ID="The arc avoided =alternate.the.name=.">O arco evitou =alternate.the.name=.</string>
+  <string Context="Physics ApplyDischarge PassesThrough" ID="The arc passes through =target.the.name=!">O arco atravessa =target.the.name=!</string>
+  <string Context="Physics ApplyDischarge SnapshotSource FirstLeap SourceAndTargetVisible" ID="An {{electrical|electrical arc}} leaps from =sourceSnapshotDesc= toward =target.the.name= =sourceSnapshotDirectionTowardTarget=!">Um {{electrical|arco elétrico}} salta de =sourceSnapshotDesc= em direção a =target.the.name= =sourceSnapshotDirectionTowardTarget=!</string>
+  <string Context="Physics ApplyDischarge SnapshotSource FirstLeap SourceVisible" ID="An {{electrical|electrical arc}} leaps from =sourceSnapshotDesc= toward something =sourceSnapshotDirectionTowardTarget=!">Um {{electrical|arco elétrico}} salta de =sourceSnapshotDesc= em direção a algo =sourceSnapshotDirectionTowardTarget=!</string>
+  <string Context="Physics ApplyDischarge SnapshotSource FirstLeap TargetVisible" ID="An {{electrical|electrical arc}} leaps toward =target.the.name= =sourceSnapshotDirectionTowardTarget=!">Um {{electrical|arco elétrico}} salta em direção a =target.the.name= =sourceSnapshotDirectionTowardTarget=!</string>
+  <string Context="Physics ApplyDischarge SnapshotSource SubsequentLeap SourceVisible" ID="The {{electrical|electrical arc}} leaps from =sourceSnapshotDesc= toward something =sourceSnapshotDirectionTowardTarget=!">O {{electrical|arco elétrico}} salta de =sourceSnapshotDesc= em direção a algo =sourceSnapshotDirectionTowardTarget=!</string>
+  <string Context="Physics ApplyDischarge SnapshotSource SubsequentLeap TargetVisible" ID="The {{electrical|electrical arc}} leaps toward =target.the.name= =sourceSnapshotDirectionTowardTarget=!">O {{electrical|arco elétrico}} salta em direção a =target.the.name= =sourceSnapshotDirectionTowardTarget=!</string>
+  <string Context="Physics ApplyDischarge UnknownSource TargetVisible FirstLeap" ID="An {{electrical|electrical arc}} leaps toward =target.the.name=!">Um {{electrical|arco elétrico}} salta em direção a =target.the.name=!</string>
+  <string Context="Physics ApplyDischarge UnknownSource TargetVisible SubsequentLeap" ID="The {{electrical|electrical arc}} leaps toward =target.the.name=!">O {{electrical|arco elétrico}} salta em direção a =target.the.name=!</string>
+  <string Context="Physics ApplyDischarge ValidSource FirstLeap SourceAndTargetVisible TargetIsPlayer" ID="An {{electrical|electrical arc}} leaps from =source.the.name= toward =target.the.name=!">Um {{electrical|arco elétrico}} salta de =source.the.name= em direção a =target.the.name=!</string>
+  <string Context="Physics ApplyDischarge ValidSource FirstLeap SourceAndTargetVisible TargetNotPlayer" ID="An {{electrical|electrical arc}} leaps from =source.the.name= toward =target.the.name= =source.to.its.direction#target=!">Um {{electrical|arco elétrico}} salta de =source.the.name= em direção a =target.the.name= =source.to.its.direction#target=!</string>
+  <string Context="Physics ApplyDischarge ValidSource FirstLeap SourceVisible" ID="An {{electrical|electrical arc}} leaps from =source.the.name= toward something =source.to.its.direction#target=!">Um {{electrical|arco elétrico}} salta de =source.the.name= em direção a algo =source.to.its.direction#target=!</string>
+  <string Context="Physics ApplyDischarge ValidSource FirstLeap TargetVisible TargetIsPlayer" ID="An {{electrical|electrical arc}} leaps toward =target.the.name=!">Um {{electrical|arco elétrico}} salta em direção a =target.the.name=!</string>
+  <string Context="Physics ApplyDischarge ValidSource FirstLeap TargetVisible TargetNotPlayer" ID="An {{electrical|electrical arc}} leaps toward =target.the.name= =target.from.its.direction#source=!">Um {{electrical|arco elétrico}} salta em direção a =target.the.name= =target.from.its.direction#source=!</string>
+  <string Context="Physics ApplyDischarge ValidSource SubsequentLeap SourceVisible" ID="The {{electrical|electrical arc}} leaps from =source.the.name= toward something =source.to.its.direction#target=!">O {{electrical|arco elétrico}} salta de =source.the.name= em direção a algo =source.to.its.direction#target=!</string>
+  <string Context="Physics ApplyDischarge ValidSource SubsequentLeap TargetVisible TargetIsPlayer" ID="The {{electrical|electrical arc}} leaps toward =target.the.name= =target.from.its.direction#source=!">O {{electrical|arco elétrico}} salta em direção a =target.the.name= =target.from.its.direction#source=!</string>
+
+  <!-- Física: interações -->
+  <string Context="Physics FightFire ReallyAttack" ID="Do you really want to attack =object.the.name|strip=?">Você quer mesmo atacar =object.the.name|strip=?</string>
+  <string Context="Physics GetDisplayNameEvent AuroralAdjective" ID="{{auroral|auroral}}" OrderAdjust="-40">{{auroral|auroral}}</string>
+  <string Context="Physics GetDisplayNameEvent FlamingAdjective" ID="{{fiery|flaming}}" OrderAdjust="-40">{{fiery|flamejante}}</string>
+  <string Context="Physics GetDisplayNameEvent FrozenAdjective" ID="{{freezing|frozen}}" OrderAdjust="-40">{{freezing|congelado}}</string>
+  <string Context="Physics Hurt Follower Audible AutoAct Interrupt 'because' (clause)" ID="you hear =object.the.name:baseOnly= being injured =object.to.the.direction=">você ouve =object.the.name:baseOnly= levando dano =object.to.the.direction=</string>
+  <string Context="Physics Hurt Follower Visible AutoAct Interrupt 'because' (clause)" ID="you see =object.the.name:baseOnly= being injured">você vê =object.the.name:baseOnly= levando dano</string>
+  <string Context="Physics InventoryActionEvent AddNotes PopupPrompt" ID="Enter notes for =object.the.name|strip=.">Digite notas para =object.the.name|strip=.</string>
+  <string Context="Physics InventoryActionEvent AddNotes Success" ID="Notes added.">Notas adicionadas.</string>
+  <string Context="Physics InventoryActionEvent CleanItem NotOwnedConfirmation" ID="=subject.Does:are|strip= not owned by you. Are you sure you want to pour from =subject.them=?">=subject.Does:não pertence|strip= a você. Tem certeza de que deseja despejar o conteúdo?</string>
+  <string Context="Physics InventoryActionEvent CleanItem PlayerDoesn'tHaveLiquid InBaseGameAlwaysWater ModsCouldHaveOrList" ID="You don't have any =cleaningLiquid= to clean =object.them|strip= with.">Você não tem =cleaningLiquid= para fazer a limpeza.</string>
+  <string Context="Physics InventoryActionEvent CleanItem WhereToGetLiquid Popup InBaseGameAlwaysWater ModsCouldHaveOrList" ID="[ {{W|Choose where to use a dram of =cleaningLiquid= from}} ]">[ {{W|Escolha de onde usar uma dracma de =cleaningLiquid=}} ]</string>
+  <string Context="Physics InventoryActionEvent RemoveNotes NoNotes" ID="No notes found.">Nenhuma nota encontrada.</string>
+  <string Context="Physics InventoryActionEvent RemoveNotes Success" ID="Notes removed.">Notas removidas.</string>
+  <string Context="Physics ObjectEnteringCellEvent Can'tTraverseOnWorldMap" ID="=subject.Does:are= too difficult to traverse via the world map. You'll have to find your way on the surface.">=subject.Does:é= difícil demais de atravessar pelo mapa-múndi. Você terá de encontrar o caminho pela superfície.</string>
+  <string Context="Physics ObjectEnteringCellEvent PlayerBlocked" ID="The way is blocked by =object.a.name=.">O caminho está bloqueado por =object.a.name=.</string>
+  <string Context="Physics ObjectEnteringCellEvent PlayerCollides" ID="OUCH! You collide with =object.a.name=.">AI! Você colide com =object.a.name=.</string>
+  <string Context="Physics Passing By Object With Article" ID="=object.a.name:withTitles=">=object.a.name:withTitles=</string>
+  <string Context="Physics PassingBy" ID="You pass by =passed.andList=.">Você passa por =passed.andList=.</string>
+  <string Context="Physics ProcessTargetedMove ReallyAttack" ID="Do you really want to attack =object.the.name=?">Você quer mesmo atacar =object.the.name=?</string>
+
+  <!-- Seleção de itens -->
+  <string Context="PickGameObjectLine CategoryExpanderAndName" ID="=expand.expanded= =category|color:K=">=expand.expanded= =category|color:K=</string>
+  <string Context="PickGameObjectLine OwnedByYou" ID="{{G|[owned by you]}}">{{G|[pertence a você]}}</string>
+  <string Context="PickGameObjectScreen ChooseSort" ID="Choose Sort Mode">Escolher Modo de Ordenação</string>
+  <string Context="PickGameObjectScreen sort mode setting" ID="Sort Mode: =modes.textSelector:w#selected=">Modo de Ordenação: =modes.textSelector:w#selected=</string>
+  <string Context="PickGameObjectScreen SortMode az" ID="A-Z">A-Z</string>
+  <string Context="PickGameObjectScreen SortMode category" ID="By Class">Por Classe</string>
+  <string Context="PickGameObjectScreen StoreItems Desc" ID="Store an Item">Guardar um Item</string>
+  <string Context="PickGameObjectScreen TakeAll Desc" ID="Take All">Pegar Tudo</string>
+  <string Context="PickGameObjectScreen TakeAuto Desc" ID="Autoget">Coleta Automática</string>
+  <string Context="PickItem Category Name and Expander" ID="=start==keychar=) =expand.expanded= {{K|[{{|=category=}}]}}">=start==keychar=) =expand.expanded= {{K|[{{|=category=}}]}}</string>
+  <string Context="PickItem OwnedByYou" ID="{{G|[owned by you]}}">{{G|[pertence a você]}}</string>
+  <string Context="PickItem PutsOverWeightLimit" ID="Taking =number.all.these= =number.isplural:objects:object= will put you over your weight limit. Are you sure you want to do it?">Pegar =number.all.these= =number.isplural:objetos:objeto= vai ultrapassar seu limite de peso. Tem certeza de que deseja fazer isso?</string>
+  <string Context="PickItem scroll up" ID="&lt;{{W|8}} to scroll up&gt;">&lt;{{W|8}} para rolar para cima&gt;</string>
+  <string Context="PickItem ScrollDown" ID="&lt;{{W|2}} to scroll down&gt;">&lt;{{W|2}} para rolar para baixo&gt;</string>
+  <string Context="PickItem SelectAnItem" ID="{{W|Select an item}}">{{W|Selecione um item}}</string>
+  <string Context="PickItem SelectItemToStore" ID="{{W|Select an item to store}}">{{W|Selecione um item para guardar}}</string>
+  <string Context="PickItem StartMarker" ID="{{Y|&gt;}}">{{Y|&gt;}}</string>
+  <string Context="PickItem Store Items" ID="=commandKey:Store Items= {{Y|Store an item}}">=commandKey:Store Items= {{Y|Guardar um item}}</string>
+  <string Context="PickItem Take All" ID="=commandKey:Take All= {{Y|Take all}}">=commandKey:Take All= {{Y|Pegar tudo}}</string>
+
+  <!-- Barra de status -->
+  <string Context="PlayerStatus HP Bar" ID="{{Y|HP: {{=healthColor=|=hitpoints=}} / =baseHitpoints=}}">{{Y|HP: {{=healthColor=|=hitpoints=}} / =baseHitpoints=}}</string>
+  <string Context="PlayerStatusBar HP" ID="HP: =hp=">HP: =hp=</string>
+  <string Context="PlayerStatusBar Temperature" ID="T:=temperature==glyph.strip:Degree=">T:=temperature==glyph.strip:Degree=</string>
+  <string Context="PlayerStatusBar Weight and Water" ID="=totalWeight=/=weightLimit=# {{blue|=water=$}}">=totalWeight=/=weightLimit=# {{blue|=water=$}}</string>
+
+  <!-- Pólipos, defesa de ponto e asteriscos -->
+  <string Context="PluckablePolyp Display With Clause" ID="coral growth" OrderAdjust="0">crescimento de coral</string>
+  <string Context="PluckablePolyp Pluck Message" ID="=subject.Does:pluck= =object.name|when.confused:coral polyp|article= off the strut =subject.to.its.direction#object= and =subject.verb:toss= it aside.">=subject.Does:arranca= =object.name|when.confused:pólipo de coral|article= da escora =subject.to.its.direction#object= e o =subject.verb:joga= de lado.</string>
+  <string Context="PluckablePolyp Reveal Message" ID="=subject.Does:reveal= =object.a.name=.">=subject.Does:revela= =object.a.name=.</string>
+  <string Context="PointDefense Intercept FailsOtherReason" ID="=subject.Does:intercept= =object.the.name:notAsPossessed=, but =projectile.does:fail= to affect =object.them=!">=subject.Does:intercepta= =object.the.name:notAsPossessed=, mas não =projectile.does:surte= efeito!</string>
+  <string Context="PointDefense Intercept OutOfPhase" ID="=subject.Does:intercept= =object.the.name:notAsPossessed=, but =projectile.does:pass= through =object.them=!">=subject.Does:intercepta= =object.the.name:notAsPossessed=, mas o disparo =projectile.does:passa= direto, sem efeito!</string>
+  <string Context="PointDefense Intercept Success" ID="=subject.Does:intercept= =object.the.name:notAsPossessed=!">=subject.Does:intercepta= =object.the.name:notAsPossessed=!</string>
+  <string Context="PointDefense NameForStatus TechScanning" ID="PointDefenseTracking">Rastreamento de Defesa Pontual</string>
+  <string Context="PointedAsteriskBuilder Accomplishment MuralText" ID="In a chivalric rite of thanks to their creator, the first slynth transformed into a star and gifted itself to =name=.">Num rito cavalheiresco de gratidão a seu criador, o primeiro slynth transformou-se em estrela e entregou-se de presente a =name=.</string>
+  <string Context="PointedAsteriskBuilder Accomplishment Text" ID="Thah gifted you a miraculous sculpture for helping the slynth.">Thah presenteou você com uma escultura milagrosa por ajudar os slynth.</string>
+  <string Context="PointedAsteriskBuilder AsteriskWish DisplayName" ID="{{paisley|The 10-Pointed Asterisk of the Ensemble}}">{{paisley|O Asterisco de 10 Pontas do Conjunto}}</string>
+  <string Context="PointedAsteriskBuilder BuildAsteriskName" ID="=points=-pointed asterisk of =useArticle.if:the= {{=color=|=factionName=}}">asterisco de =points= pontas =useArticle.if:dos:de= {{=color=|=factionName=}}</string>
+  <string Context="Points of Interest Explanation" ID="nearest">mais próximo</string>
+  <string Context="PoisonBreather =breathName=" ID="poison gas">gás venenoso</string>
+
+  <!-- Janelas (Popup) -->
+  <string Context="Popup AskNumber ConsoleUI BottomLineNoFormatting" ID="[↑↓→← adjust,Enter or space to confirm]">[↑↓→← ajustar, Enter ou espaço para confirmar]</string>
+  <string Context="Popup AskNumber ConsoleUI BottomLineWithFormatting" ID="[{{W|↑↓→←}} adjust, {{W|Enter}} or space to confirm]">[{{W|↑↓→←}} ajustar, {{W|Enter}} ou espaço para confirmar]</string>
+  <string Context="Popup AskString ChooseColor" ID="Choose color">Escolha a cor</string>
+  <string Context="Popup Confirm ForceAttack Nonhostile" ID="Are you sure you want to force attack =object.the.name=?">Tem certeza de que deseja forçar um ataque contra =object.the.name=?</string>
+  <string Context="Popup ConsoleUI AskString EnterToConfirm NoFormatting" ID="[Enter to confirm]">[Enter para confirmar]</string>
+  <string Context="Popup ConsoleUI AskString EnterToConfirm WithFormatting" ID="[{{W|Enter}} to confirm]">[{{W|Enter}} para confirmar]</string>
+  <string Context="Popup ConsoleUI DownForMore" ID="&lt;down for more...&gt;">&lt;abaixo para mais...&gt;</string>
+  <string Context="Popup ConsoleUI PressSpaceNoFormat" ID="[press space]">[pressione espaço]</string>
+  <string Context="Popup ConsoleUI PressSpaceWithFormat" ID="[press {{W|space}}]">[pressione {{W|espaço}}]</string>
+  <string Context="Popup ConsoleUI ShowYesNo NoFormatting" ID="[Yes] [No]">[Sim] [Não]</string>
+  <string Context="Popup ConsoleUI ShowYesNo WithFormatting" ID="[{{W|Y}}es] [{{W|N}}o]">[{{W|Y}}-Sim] [{{W|N}}-Não]</string>
+  <string Context="Popup ConsoleUI ShowYesNoCancel NoFormatting" ID="[Yes] [No] [ESC-Cancel]">[Sim] [Não] [ESC-Cancelar]</string>
+  <string Context="Popup ConsoleUI ShowYesNoCancel WithFormatting" ID="[{{W|Y}}es] [{{W|N}}o] [{{W|ESC}}-Cancel]">[{{W|Y}}-Sim] [{{W|N}}-Não] [{{W|ESC}}-Cancelar]</string>
+  <string Context="Popup ConsoleUI ShowYesNoCancelGamepad" ID="[=commandKeyConsole:Accept=-Yes] [=commandKeyConsole:V Negative=-No] [=commandKeyConsole:Cancel=-Cancel]">[=commandKeyConsole:Accept=-Sim] [=commandKeyConsole:V Negative=-Não] [=commandKeyConsole:Cancel=-Cancelar]</string>
+  <string Context="Popup ConsoleUI UpForMore" ID="&lt;up for more...&gt;">&lt;acima para mais...&gt;</string>
+  <string Context="Popup DisplayLoadError DoYouWantToExamineErrors" ID="Do you want to examine these errors in the Player.log?">Deseja examinar esses erros no Player.log?</string>
+  <string Context="Popup DisplayLoadError MissingMods" ID="Missing mods: " Value="Mods ausentes: " />
+  <string Context="Popup DisplayLoadError OneError" ID="There =errorCount.ifPlural:were:was= =errorCount.things:error= while loading this =loadable=.">=errorCount.ifPlural:Ocorreram:Ocorreu= =errorCount.things:erro= durante o carregamento (=loadable=).</string>
+  <string Context="Popup PickSeveral - Too Many" ID="You cannot select more than =amount.cardinal= options!">Você não pode selecionar mais de =amount.cardinal= opções!</string>
+  <string Context="Popup PickSeveral Accept" ID="{{y|[=commandKeyConsole:CmdDelete=] Accept}}">{{y|[=commandKeyConsole:CmdDelete=] Aceitar}}</string>
+  <string Context="Popup PickSeveral DeselectAll" ID="{{y|=commandKeyConsole:Take All= Deselect All}}">{{y|=commandKeyConsole:Take All= Desmarcar Tudo}}</string>
+  <string Context="Popup PickSeveral HowMany" ID="Select how many?">Selecionar quantos?</string>
+  <string Context="Popup PickSeveral SelectAll" ID="{{y|=commandKeyConsole:Take All= Select All}}">{{y|=commandKeyConsole:Take All= Selecionar Tudo}}</string>
+  <string Context="Popup SetupColorPickers NoColoringWithPreviewText" ID="=preview= (no coloring)">=preview= (sem cor)</string>
+  <string Context="Popup SetupColorPickers None" ID="none">nenhuma</string>
+  <string Context="Popup SetupColorPickers Preview" ID="=preview= ^k{{y| (=colorname=)}}">=preview= ^k{{y| (=colorname=)}}</string>
+  <string Context="Popup SetupColorPickers ShaderNoPreviewText" ID="{{=shader=|=shadername=}}">{{=shader=|=shadername=}}</string>
+  <string Context="Popup SetupColorPickers ShaderWithPreviewText" ID="{{=shader=|=preview=}} (=shadername=)">{{=shader=|=preview=}} (=shadername=)</string>
+
+  <!-- Parede portátil e flutuação -->
+  <string Context="PortableWall default DeployingWhat (used in title bar when picking tiles)" ID="Wall">Parede</string>
+  <string Context="PortableWall default Message" ID="You open the box and expose the compressed foamcrete to air. It starts to expand.">Você abre a caixa e expõe o espumacreto comprimido ao ar. Ele começa a se expandir.</string>
+  <string Context="PoweredFloating CheckFloating Cease Announce" ID="=subject.Does:cease= floating near you.">=subject.Does:deixa= de flutuar perto de você.</string>
+  <string Context="PoweredFloating CheckFloating Fall Announce" ID="=subject.Does:fall= to the ground.">=subject.Does:cai= no chão.</string>
+  <string Context="PoweredFloating CheckFloating FallScoop Announce" ID="=subject.Does:fall= to the ground; you scoop =subject.them= up.">=subject.Does:cai= no chão; você apanha de volta.</string>
+</strings>

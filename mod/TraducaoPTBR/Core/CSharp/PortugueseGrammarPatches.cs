@@ -199,17 +199,20 @@ namespace TraducaoPTBR.Language
             {
                 return w.Substring(0, w.Length - 1) + "ns";
             }
-            if (lower.EndsWith("al") || lower.EndsWith("ol") || lower.EndsWith("ul"))
+            if (lower.EndsWith("l") && lower.Length >= 3)
             {
-                return w.Substring(0, w.Length - 1) + "is";
-            }
-            if (lower.EndsWith("el"))
-            {
-                return w.Substring(0, w.Length - 2) + "éis";
-            }
-            if (lower.EndsWith("il"))
-            {
-                return w.Substring(0, w.Length - 2) + "is";
+                // Plural de -al/-el/-il/-ol/-ul. Paroxítonas já têm acento antes do final (nível, fácil, móvel).
+                string stem = w.Substring(0, w.Length - 2);
+                bool paroxytone = stem.IndexOfAny("áéíóúâêôãõ".ToCharArray()) >= 0;
+                char v = lower[lower.Length - 2];
+                switch (v)
+                {
+                    case 'a': return stem + "ais";                              // animal → animais
+                    case 'u': return stem + "uis";                              // azul → azuis
+                    case 'e': return stem + (paroxytone ? "eis" : "éis");       // nível → níveis; papel → papéis
+                    case 'o': return stem + (paroxytone ? "ois" : "óis");       // farol → faróis
+                    case 'i': return paroxytone ? stem + "eis" : stem + "is";   // fácil → fáceis; funil → funis
+                }
             }
             if (lower.EndsWith("ês"))
             {

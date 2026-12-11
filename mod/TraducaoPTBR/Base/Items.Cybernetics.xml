@@ -283,7 +283,7 @@
     <part Name="Description" Short="Uma placa corporal anatômica de plastaço absorve o choque do impacto e se desintegra na corrente sanguínea." />
     <part Name="Render" DisplayName="{{Y|placa de trauma reativa}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Neutraliza uma fonte de dano que causaria uma quantidade letal de dano ou pelo menos 50% do seu HP máximo. Este implante é destruído no processo." />
-    <part Name="LifeSaver" LethalMessage="=subject.Name's= =object.name= se rompe para fora, destruindo-se para impedir um dano potencialmente letal." MaxHitpointsThresholdMessage="=subject.Name's= =object.name= se rompe para fora, destruindo-se para impedir um dano catastrófico." NameForStatus="Sistema de Intervenção em Traumas" />
+    <part Name="LifeSaver" LethalMessage="=object.The.name= de =subject.the.name= se rompe para fora, destruindo-se para impedir um dano potencialmente letal." MaxHitpointsThresholdMessage="=object.The.name= de =subject.the.name= se rompe para fora, destruindo-se para impedir um dano catastrófico." NameForStatus="Sistema de Intervenção em Traumas" />
   </object>
   <object Name="GunRack" Load="Merge">
     <part Name="Description" Short="O suporte de armas de cromo polido, montado nas costas, tem dois encaixes para pistolas, uma sobre cada ombro, ou para um único fuzil sobre o ombro de sua escolha." />

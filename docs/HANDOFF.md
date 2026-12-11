@@ -11,7 +11,7 @@
 | 1 — Fundação, motor C#, menu e criação de personagem | Concluída (Antigravity) |
 | 2 — Mutações, perícias, habilidades, cibernética e interface | Concluída (Antigravity + Claude Code); em teste no jogo |
 | 3 — Mundo material (itens, criaturas, terreno) | Não iniciada |
-| 4 — Conjugação verbal e logs de combate | Não iniciada |
+| 4 — Conjugação verbal e logs de combate | Motor C# + 3.689 mensagens traduzidas (Claude Code); **aguardando teste no jogo** |
 | 5 — Diálogos, missões, livros, manual | Não iniciada |
 | 6 — História procedural, nomes, facções, Markov | Não iniciada |
 
@@ -22,7 +22,7 @@ Fontes em `...\StreamingAssets\Base\ExampleLanguage\` (salvo indicação). Linha
 | Etapa | Arquivos | Volume |
 | :--- | :--- | :--- |
 | 3 — Mundo material | `Items` (4.051), `Creatures` (4.377), `Furniture` (1.886), `HiddenObjects` (1.301), `Walls` (679), `Foods` (626), `ZoneTerrain` (496), `Data` (481), `Liquids` (370), `WorldTerrain` (271), `Mods` (69), `Widgets` (61), `Biomes` (59) + *Diaspora* `Objects/` (Items, Creatures, Terrain, Data) + *PetsPack1* (57 mini-XMLs, ~1.500; pasta condicional `"Dependency": "PetsPack1"` ainda a criar) | ~16.000 |
-| 4 — Verbos e mensagens | `Strings.example.xml`, contextos que não são das Etapas 5/6 (~3.700 strings) | em andamento |
+| 4 — Verbos e mensagens | `Strings.example.xml`, contextos que não são das Etapas 5/6 (3.689 strings) → `Base/Strings.Etapa4.Parte1..6.xml` | feito |
 | 5 — Campanha | `Strings.Conversations` (15.992), `Books` (1.860), `Manual` (565), `Quests` (345) + strings com contexto Quest/Conversation/Book/Journal/Tutorial (~280) | ~19.000 |
 | 6 — Procedural | `HistorySpice.jsonc` (Base) + `HistorySpice.jsonc` do *Diaspora*, `Naming` (4.453), `Factions` (108), `ChiliadFactions` (181), `Relics` (75), `SparkingBaetyls`, `Corpus/` (livros de Markov), `Genders.xml` (pronomes de NPC) + strings com contexto HistoricEvent/Naming/Faction/Cooking/Gospel/KithAndKin (~1.230) | ~10.000 + corpus |
 
@@ -101,8 +101,18 @@ nos prints são a principal fonte de correções.
   - Defina o gênero (`<xtagGrammar>`) dos itens.
   - Resolva a ordem "implante de X" (hoje o motor pode montar "X implante" por causa de `adjunctNounPost`).
   - Traduza os nomes de zona ("Hills, surface"), criaturas ("goat") e terreno ("marl").
-- **Etapa 4:** conjugar os tokens de verbo (ver armadilha 5). Strings afetadas: `Strings.Etapa2UI.xml` (21 tokens),
-  `DamageTypes.xml`, `=fabricateVerb=` em `ActivatedAbilities.xml`.
+- **Etapa 4 (testar no jogo e ajustar):**
+  - Conferir no registro de mensagens: conjugação no plural ("Os girshlings sofrem"), contrações ("do snapjaw"), "Você ..." no início.
+  - Partes do corpo (`=part.ordinalName=`) não têm token com artigo: as frases usam parênteses/dois-pontos. Um patch C#
+    que gere "o braço esquerdo" permitiria reescrevê-las.
+  - Gênero desconhecido: particípios/adjetivos ficaram no masculino (estonteado, congelado, quebrado...). Resolve-se na
+    Etapa 3 com `<xtagGrammar Gender>` + algum token de concordância.
+  - Contrações só ocorrem no registro e em janelas (`Popup.Show*`); em outras telas, "de o" pode aparecer.
+  - Tokens que ainda geram inglês e ficaram por falta de alternativa: direções (`=x.direction.expanded=`, `from.its.direction`),
+    `=x.An=`, `=number.all.these=`, `=adjectives.join=` (ordem adjetivo+nome), `=effect.being.effected#definite=`.
+  - O mesmo `=verb=` às vezes é usado conjugado e "cru" (salto, açougue, implantar): os textos usam a 3ª pessoa nos dois casos.
+  - Verbos definidos em objetos (Etapa 3: `fabricateVerb`, verbos de granada/implantação) devem vir na 3ª pessoa do singular.
+  - Palavras que o jogador digita para confirmar: APOSENTAR, DESISTO, SAIR, ABRIR ARCA, ENCERRAR JOGO, DECOLAR.
 - **Etapa 5:** diálogos (ex.: "Let's trade. [begin trade]", "[End]").
 - **Etapa 6:** nomes de facções ("antelopes", "goatfolk", "vines").
 
@@ -110,6 +120,9 @@ nos prints são a principal fonte de correções.
 
 - **2026-12-09/10 — Antigravity (Gemini):** Etapa 1 completa; início da Etapa 2 (Skills, DamageTypes, EffectsDetails,
   InventoryActions, PropertyDescriptions). Os tokens acabaram quando começava as Mutações.
+- **2026-12-10/11 — Claude Code (Etapa 4):** motor de verbos (`PortugueseVerbPatches.cs`), contrações nas mensagens
+  (`PortugueseMessagePatches.cs`), correção do plural de -l (nível → níveis), sem artigo antes de número;
+  3.689 mensagens traduzidas em 6 partes + `Strings.Etapa4.SemContexto.xml`; validador com regras de tokens de verbo/pronome.
 - **2026-12-10 — Claude Code:** Etapa 2 concluída (mutações, habilidades, Diaspora, UI, cibernética). Validador melhorado.
   Glossário consolidado. Correções a partir dos prints do usuário (vocações do Diaspora, equipamento de mutação, gases,
   reputação nas origens).

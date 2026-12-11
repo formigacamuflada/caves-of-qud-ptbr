@@ -140,6 +140,15 @@ namespace TraducaoPTBR.Language
 
         public override string IndefiniteArticle(IndefiniteArticleParams Params)
         {
+            // Sem artigo antes de números ("25% de chance", "3 feixes"), ao contrário do inglês "a 25%".
+            if (!string.IsNullOrEmpty(Params.Word))
+            {
+                string w = Params.Word.TrimStart();
+                int k = 0;
+                while (k < w.Length && (w[k] == '{' || w[k] == '&' || w[k] == '^' || w[k] == '|' || char.IsLetter(w[k]) && k > 0 && w[k - 1] == '{')) k++;
+                if (w.Length > 0 && (char.IsDigit(w[0]) || (k < w.Length && char.IsDigit(w[k])) || w[0] == '+' || w[0] == '-'))
+                    return string.Empty;
+            }
             if (IsProperObject(Params.Object))
             {
                 return string.Empty;
