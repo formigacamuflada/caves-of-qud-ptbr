@@ -58,9 +58,9 @@ nos prints são a principal fonte de correções.
    `Base/DamageTypes.xml` usa `=target.Does:sofre=` e precisa ser revisto na Etapa 4.
 6. **Unidades:** escreva-as no singular (`Unit="rodada"`); o motor pluraliza via `PortugueseGrammarPatches.cs`.
 7. **Cores:** `{{rules|Aumento de <stat .../>}}` é válido; a cor envolve o elemento filho.
+8. **Ordinais:** o motor gera `23º`. A fonte do jogo desenha o `º` parecido com `°`, mas está certo.
 9. **Títulos de origem:** a barra de navegação da criação de personagem mostra só a 1ª linha do `<title>`.
    Decisão do usuário: a palavra que distingue vem em destaque na 1ª linha (`{{G|colinas}}&#xA;ermos`), como no original.
-8. **Ordinais:** o motor gera `23º`. A fonte do jogo desenha o `º` parecido com `°`, mas está certo.
 
 ## 4. Pendências conhecidas
 
