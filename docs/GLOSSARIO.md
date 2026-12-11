@@ -185,6 +185,9 @@ Base: **sistema elu** (o mais difundido em PT-BR; usado na tradução oficial de
 | sie / hir | neopronome (jogador/opção) | **elu / delu** |
 | xe / xem / xyr | neopronome | **ilu / dilu** |
 | ze / zir | neopronome | **el / del** (distinto de sie) |
+| qe / qem / qyr | Ehalcodon | **elu / delu** |
+| neopronomes **gerados** pelo jogo | NPCs com pronome sorteado ("generate") | **elu / delu** |
+| He / Him / His (divino) | Oboroqoru | **Ele / Dele / Si Mesmo** (masculino, sempre com maiúscula); termos: Deus, Senhor, Filho, Irmão, Pai |
 
 * **Possessivos:** em português concordam com a coisa possuída ("sua espada"), então os tokens de possessivo viram "seu/sua"
   no texto; para marcar o dono use "de + pronome" (dele, dela, delu, dile).

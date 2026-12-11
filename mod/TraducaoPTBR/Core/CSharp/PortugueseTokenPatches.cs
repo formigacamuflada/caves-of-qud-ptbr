@@ -40,6 +40,8 @@ namespace TraducaoPTBR.Language
         public static string DeQuem(GameObject o)
         {
             if (o == null || IsPlayerYou(o)) return null;
+            string[] f = PortugueseGender.Formas(o);
+            if (f != null) return f[1];
             return PortugueseGender.Pick(PortugueseGender.Classify(o), "dele", "dela", "delu", "dile", "deles", "delas");
         }
 
@@ -47,6 +49,8 @@ namespace TraducaoPTBR.Language
         public static string Sujeito(GameObject o)
         {
             if (IsPlayerYou(o)) return "você";
+            string[] f = PortugueseGender.Formas(o);
+            if (f != null) return f[0];
             try
             {
                 IPronounProvider p = o.GetPronounProvider();

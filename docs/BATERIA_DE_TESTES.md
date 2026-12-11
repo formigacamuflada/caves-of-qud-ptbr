@@ -88,7 +88,7 @@ Levantamento feito nos arquivos do jogo (`Creatures.xml`, pets do DLC) + wiki. P
 **Acessíveis logo no início**
 - [ ] **Joppa — lavradores de vinha-d'água** (*watervine farmers*): o gênero deles é sorteado e pode incluir "they"
   ou **neopronomes gerados pelo jogo**. Olhe (**L**) vários e leia a descrição/mensagens. Esperado: ele/ela/**elu**.
-  Se algum mostrar um pronome inventado (ex.: "fae", "vae"), **anote/print**: é um caso que ainda não traduzimos.
+  Pronomes inventados pelo jogo agora viram **elu/delu**; se aparecer algum pronome estranho em inglês (ex.: "fae", "vae"), **print**.
 - [ ] **Grit Gate** (enclave dos Barathrumitas, a nordeste de Joppa; missão principal logo depois de Joppa):
   - [ ] **Neek** — *they* (**elu/delu**)
   - [ ] **Shem -1** — robô chromeling, *they* (**elu/delu**)
@@ -104,8 +104,8 @@ Levantamento feito nos arquivos do jogo (`Creatures.xml`, pets do DLC) + wiki. P
 - [ ] **Mecanimistas** (Six Day Stilt) e **Buscadores da Senda sem Vista**: gênero/pronome sorteado, incluindo gerados.
 
 **Só no meio/fim do jogo (não precisa testar agora):** mopango (*elverson* → **ile**), Asphodel, Sixshrew e Santalalotze
-(*xe* → **ilu**), Haddas, Pax Klanq, Une, Rainwater (*they* → **elu**), Ehalcodon (*qe/qem/qyr* — ainda sem tradução),
-Oboroqoru (pronomes divinos com maiúscula — ainda sem tradução).
+(*xe* → **ilu**), Haddas, Pax Klanq, Une, Rainwater (*they* → **elu**), Ehalcodon (*qe/qem/qyr* → **elu**),
+Oboroqoru (divino → **Ele/Dele**, com maiúscula).
 
 **O que observar:** descrição ao olhar (L), mensagens de combate/ações do NPC ("**elu** ataca", "**delu**"),
 concordância ("ferid**e**") e termos de tratamento ("amigu**e**", "irman**e**") nos diálogos que já estiverem traduzidos.

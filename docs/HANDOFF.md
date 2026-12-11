@@ -57,12 +57,10 @@ O jogo tem dois sistemas, e ambos aparecem em mensagens, descrições e diálogo
   existe e `=player.gen=` pode sair cru. Testar no jogo antes de estender.
 
 **Levantamento de NPCs (2026-12-11, `Creatures.xml` + PetsPack1):** pronomes fixos ou sorteados por tag
-`Gender` / `PronounSet` / `RandomGender` / `RandomPronounSet`. Casos ainda **sem tradução**:
-- `PronounSet="qe/qem/qyr"` (Ehalcodon, nível 60) — não existe no `PronounSets.xml`.
-- `RandomPronounSet` com **`generate`** (lavradores de Joppa, Barathrumitas, Mecanimistas, Buscadores, alquimistas,
-  pistoleiro misterioso): o jogo **inventa** conjuntos de neopronomes, em inglês. Decidir: manter as formas inventadas
-  (são palavras novas de qualquer jeito) ou mapear para elu/ilu/el no patch.
-- `PronounSet="He/Him/His/His/Himself/god/godling/lord/Son/Brother/Father"` (Oboroqoru): pronomes divinos com maiúscula.
+`Gender` / `PronounSet` / `RandomGender` / `RandomPronounSet`. Decisão do usuário (implementada em
+`PortuguesePronounPatches.cs`, `PortugueseGender.KindOf/Formas`): conjuntos que não vêm do Genders.xml são identificados
+pelo pronome inglês — xe → ilu, ze → el, sie → elu, **qe/qem/qyr e os gerados ("generate") → elu**,
+**"He" com maiúscula (divino, Oboroqoru) → Ele/Dele/Si Mesmo** com maiúscula. Os já traduzidos pelo XML ficam intactos.
 Roteiro de teste com os NPCs acessíveis cedo: `docs/BATERIA_DE_TESTES.md`, seção 5.
 
 **Pesquisa (2026-12-11) — linguagem neutra em PT-BR, para decidir os pronomes:**
