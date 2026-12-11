@@ -180,6 +180,12 @@ nos prints são a principal fonte de correções.
 
 - **2026-12-09/10 — Antigravity (Gemini):** Etapa 1 completa; início da Etapa 2 (Skills, DamageTypes, EffectsDetails,
   InventoryActions, PropertyDescriptions). Os tokens acabaram quando começava as Mutações.
+- **2026-12-11 — Claude Code (testes no jogo, em andamento):** motor de pronomes (elu/ile/el, gerados → elu, divinos → Ele),
+  token `=x.gen=` aplicado (~114), tokens do jogo redefinidos em PT (`PortugueseTokenPatches.cs`). Teste guiado por
+  `docs/BATERIA_DE_TESTES.md`: passos 0 e 1 feitos e corrigidos (Templates.xml, Chifres, "Escolher variante", genótipos do
+  Diaspora); **próximo: reteste do passo 1 com o mini-mod `tools/mod_teste_pronomes` ligado e passos 2 a 6.**
+  Pendências anotadas no roteiro: inglês nas telas OPTIONS/Mods ("Version", "Size", "Back", "Save and Reload", "Undo"),
+  `GetVerb` obsoleto (3 avisos), jogo atualizado para 2.0.213.20 (reconferir strings novas).
 - **2026-12-10/11 — Claude Code (Etapa 4):** motor de verbos (`PortugueseVerbPatches.cs`), contrações nas mensagens
   (`PortugueseMessagePatches.cs`), correção do plural de -l (nível → níveis), sem artigo antes de número;
   3.689 mensagens traduzidas em 6 partes + `Strings.Etapa4.SemContexto.xml`; validador com regras de tokens de verbo/pronome.
