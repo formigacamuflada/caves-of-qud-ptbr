@@ -67,6 +67,19 @@ Comece **Novo Jogo → Mutante → Personalizar**.
 - **Reteste** (após reiniciar o jogo): descrição de Chifres e variantes, "rodadas", título "Escolher variante",
   informações do genótipo, e criação com gênero **feminino**.
 
+**Resultado do reteste do passo 1 / início do passo 2 (2ª rodada, print da chegada em Joppa) — ⚠️ correção no motor**
+- ✅ Registro de chegada em português (Joppa, Alvorada da Colheita, "Você parte rumo às cavernas de Qud", introdução).
+- ❌→🔧 **"You pet NaN-N/A."** — não está na tabela de strings: o jogo monta a frase com `XDidYToZ(ator, "pet", alvo)`.
+  Essa família (`DidX`, `DidXToY`, `XDidY`, `XDidYToZ`, `WDidXToYWithZ`) gera ~500 mensagens com o verbo em inglês,
+  inclusive a morte (`DidX("die")` → "X dies!"). Criado o motor `PortugueseDidXPatches.cs` + tabela
+  `Base/Strings.DidX.xml` (contexto `DidX`, ~300 frases; 393 das 449 chamadas de texto fixo cobertas).
+  Esperado agora: "**Você acaricia** NaN-N/A.", "**O snapjaw morre!**", "**Você pega** ...".
+- ⏳ "NaN-N/A rattles in awe." → tag `PetResponse` do mascote (PetsPack1) → Etapa 3 (aceita tokens `=verb:...=`).
+- ⏳ "watervine farmer and Mechanimist convert", "chrome revolver" → Etapa 3; "Six Day Stilt" → Etapa 6.
+- ℹ️ "Satisfeito" (fome) segue no masculino: rótulo de status ainda sem concordância (ver HANDOFF, pendências).
+- **Reteste:** acariciar o mascote (ação "Acariciar" no menu do mascote) e matar algo; no `Player.log`, procurar
+  `Context="DidX"` para ver frases montadas que ainda faltam na tabela.
+
 ---
 
 ## 2. Primeiros passos e registro de mensagens (10 min)

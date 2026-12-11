@@ -128,6 +128,19 @@ def validate() -> int:
                     trans_val = elem.attrib.get("Value")
                     if trans_val is None:
                         trans_val = elem.text or ""
+                    if elem.attrib.get("Context") == "DidX":
+                        # Mensagens DidX (PortugueseDidXPatches.cs): o ID é a frase inglesa sem tokens.
+                        for ph in ("[obj]", "[iobj]"):
+                            base = ph[:-1]
+                            if base in orig_id and ph not in trans_val:
+                                errors.append(f"{rel}: DidX sem {ph} na tradução de ID={orig_id[:60]!r}")
+                        if "=verb:" not in trans_val and "[subj]" not in trans_val:
+                            warnings.append(f"{rel}: DidX sem =verb:...= (não conjuga no plural) em ID={orig_id[:60]!r}")
+                        stars = orig_id.count("*")
+                        for i in range(1, 10):
+                            if f"{{{i}}}" in trans_val and i > stars:
+                                errors.append(f"{rel}: DidX usa {{{i}}} mas o ID só tem {stars} '*' em ID={orig_id[:60]!r}")
+                        continue
                     orig_tokens = {normalize_token(t) for t in TOKEN_RE.findall(orig_id)}
                     trans_tokens = {normalize_token(t) for t in TOKEN_RE.findall(trans_val)}
                     missing = {t for t in orig_tokens - trans_tokens if not OPTIONAL_TOKEN_RE.search(t.split('|')[0])}

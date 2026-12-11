@@ -90,10 +90,22 @@ texto a texto. Chave duplicada sem Override só gera aviso no log (não quebra).
 É o melhor jeito de achar o que falta depois de cada etapa.
 
 ### Código do jogo (consulta)
-O usuário gera código descompilado do jogo em `.decomp/` (fora do Git, nunca publicar) com o `ilspycmd`; o agente não deve
-descompilar por conta própria. Tipos úteis já gerados: `GameObjectReplacers`, `StringReplacers`, `ListReplacers`,
-`PostProcessors`, `Grammar`, `GameText`, `GameObject`. Se faltar algum, peça ao usuário (ver comando no histórico da sessão
-de 2026-12-10 ou adapte: `ilspycmd -t <Tipo> -r <Managed> <Managed>\Assembly-CSharp.dll`).
+Código descompilado do jogo em `.decomp/` (fora do Git, nunca publicar). **Desde 2026-12-11 o agente pode rodar o
+`ilspycmd`** (autorizado pelo usuário). Instalado como ferramenta global do dotnet (`dotnet tool install -g ilspycmd`,
+v11.2, roda no .NET 10): `& "$env:USERPROFILE\.dotnet\tools\ilspycmd.cmd"` (é `.cmd`, não `.exe`).
+**O jogo inteiro já está descompilado em `.decomp/full/`** (um arquivo por tipo, pastas por namespace; ex.:
+`.decomp/full/XRL.World.Parts/Pettable.cs`) — use `grep` ali antes de descompilar algo. Se o jogo atualizar, regenere:
+`ilspycmd -p -o .decomp\full -r <Managed> <Managed>\Assembly-CSharp.dll` (Managed = `...\Caves of Qud\CoQ_Data\Managed`).
+
+### Mensagens montadas com verbo inglês (DidX) — implementado em 2026-12-11
+`Messaging.XDidY / XDidYToZ / WDidXToYWithZ` (chamadas por `DidX`, `DidXToY`, `XDidYToZ`...) montam ~500 mensagens no
+código com verbo/preposição/complemento em inglês ("You pet X.", "X dies!", "X is stunned!"). Não passam pela tabela de
+strings. `Core/CSharp/PortugueseDidXPatches.cs` intercepta os três métodos em pt-BR, procura a frase na tabela
+`Base/Strings.DidX.xml` (contexto `DidX`; ID = frase inglesa sem sujeito, `[obj]`/`[iobj]` no lugar dos objetos, `*`
+coringa) e monta a frase com os tokens do motor. Sem entrada → sai o inglês e o `Player.log` registra
+`Context="DidX" ID="..."` (com a opção de strings ausentes ligada). Regras completas no comentário do XML.
+Verbos vindos de dados (tags `DeathVerb`, `CustomDeathVerb`, `passByVerb`, `SpawnVerb`, `ActivateVerb` de power switches)
+entram como chave do mesmo jeito: traduza-os nessa tabela ao fazer a Etapa 3.
 
 Histórico de quem fez o quê: `git log`. Roteiro de teste no jogo: `docs/BATERIA_DE_TESTES.md`. O usuário testa no jogo e manda prints; os problemas vistos
 nos prints são a principal fonte de correções.
@@ -173,6 +185,10 @@ nos prints são a principal fonte de correções.
   - O mesmo `=verb=` às vezes é usado conjugado e "cru" (salto, açougue, implantar): os textos usam a 3ª pessoa nos dois casos.
   - Verbos definidos em objetos (Etapa 3: `fabricateVerb`, verbos de granada/implantação) devem vir na 3ª pessoa do singular.
   - Palavras que o jogador digita para confirmar: APOSENTAR, DESISTO, SAIR, ABRIR ARCA, ENCERRAR JOGO, DECOLAR.
+  - **DidX (`Strings.DidX.xml`):** ~56 chamadas com complemento calculado ficaram em inglês (ver `Player.log`).
+    As de combate dependem das **partes do corpo** ("chop off the snapjaw's left arm"): os nomes vêm de `Bodies.xml`,
+    que, como o `Genders.xml`, não está no `ExampleLanguage` — precisa de patch C# (nomes + artigo) antes.
+  - Rótulos de fome/sede ("Satisfeito", "Faminto") e outros status no masculino: testar se a barra aceita `=player.gen=`.
 - **Etapa 5:** diálogos (ex.: "Let's trade. [begin trade]", "[End]").
 - **Etapa 6:** nomes de facções ("antelopes", "goatfolk", "vines").
 
@@ -183,7 +199,9 @@ nos prints são a principal fonte de correções.
 - **2026-12-11 — Claude Code (testes no jogo, em andamento):** motor de pronomes (elu/ile/el, gerados → elu, divinos → Ele),
   token `=x.gen=` aplicado (~114), tokens do jogo redefinidos em PT (`PortugueseTokenPatches.cs`). Teste guiado por
   `docs/BATERIA_DE_TESTES.md`: passos 0 e 1 feitos e corrigidos (Templates.xml, Chifres, "Escolher variante", genótipos do
-  Diaspora); **próximo: reteste do passo 1 com o mini-mod `tools/mod_teste_pronomes` ligado e passos 2 a 6.**
+  Diaspora); 2ª rodada: motor DidX (`PortugueseDidXPatches.cs` + `Strings.DidX.xml`, ~300 frases) a partir do
+  "You pet"; jogo inteiro descompilado em `.decomp/full/`. **Próximo: reteste (acariciar mascote, matar algo) com o
+  mini-mod `tools/mod_teste_pronomes` ligado e passos 2 a 6.**
   Pendências anotadas no roteiro: inglês nas telas OPTIONS/Mods ("Version", "Size", "Back", "Save and Reload", "Undo"),
   `GetVerb` obsoleto (3 avisos), jogo atualizado para 2.0.213.20 (reconferir strings novas).
 - **2026-12-10/11 — Claude Code (Etapa 4):** motor de verbos (`PortugueseVerbPatches.cs`), contrações nas mensagens

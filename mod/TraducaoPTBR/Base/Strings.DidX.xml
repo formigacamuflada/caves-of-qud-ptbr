@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!--
+    Mensagens que o código do jogo monta com o verbo em inglês (DidX, DidXToY, XDidYToZ, WDidXToYWithZ).
+    Motor: Core/CSharp/PortugueseDidXPatches.cs. Regras:
+    - ID = frase inglesa SEM o sujeito e sem a pontuação final; [obj]/[iobj] = objeto direto/indireto
+      ([obj's] quando o jogo usa o possessivo inglês "X's"). Um "*" casa qualquer trecho, reaproveitado como {1}, {2}...
+    - Valor = predicado em português: verbo na 3ª pessoa do singular dentro de =verb:...= (o motor conjuga:
+      "Você acaricia", "Os snapjaws explodem"); o sujeito e a pontuação final são postos pelo motor.
+    - Concordância com quem age: =subject.gen:o:a:e= (destruído/destruída/destruíde); com o objeto: =object.gen:o:a:o=.
+    - Faltando entrada, a mensagem sai em inglês e o Player.log registra Context="DidX" ID="..." (opção de strings ausentes).
+  -->
+
+  <!-- Morte e destruição -->
+  <string Context="DidX" ID="die">=verb:morre=</string>
+  <string Context="DidX" ID="are destroyed">=verb:é= destruíd=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are reduced to dust">=verb:é= reduzid=subject.gen:o:a:e= a pó</string>
+  <string Context="DidX" ID="crumble to dust">=verb:se desfaz= em pó</string>
+  <string Context="DidX" ID="winks out of existence">=verb:some= da existência</string>
+  <string Context="DidX" ID="explode">=verb:explode=</string>
+  <string Context="DidX" ID="explode with a flash">=verb:explode= num clarão</string>
+  <string Context="DidX" ID="implode">=verb:implode=</string>
+  <string Context="DidX" ID="detonate">=verb:detona=</string>
+  <string Context="DidX" ID="shatter">=verb:se estilhaça=</string>
+  <string Context="DidX" ID="break">=verb:quebra=</string>
+  <string Context="DidX" ID="rust">=verb:enferruja=</string>
+  <string Context="DidX" ID="discorporate">=verb:se desincorpora=</string>
+  <string Context="DidX" ID="destabilize">=verb:se desestabiliza=</string>
+  <string Context="DidX" ID="collapse under the pressure of normality">=verb:colapsa= sob a pressão da normalidade</string>
+  <string Context="DidX" ID="cool into a block of shale">=verb:esfria= e =verb:vira= um bloco de xisto</string>
+  <string Context="DidX" ID="accidentally destroy [obj]">=verb:destrói= [obj] sem querer</string>
+
+  <!-- Aparecer, sumir, mover-se -->
+  <string Context="DidX" ID="appear">=verb:aparece=</string>
+  <string Context="DidX" ID="reappear">=verb:reaparece=</string>
+  <string Context="DidX" ID="disappear">=verb:desaparece=</string>
+  <string Context="DidX" ID="teleport">=verb:se teletransporta=</string>
+  <string Context="DidX" ID="teleport [obj] to * lair">=verb:teletransporta= [obj] para seu covil</string>
+  <string Context="DidX" ID="blink away from the danger">=verb:se teletransporta= para longe do perigo</string>
+  <string Context="DidX" ID="blur through spacetime">=verb:atravessa= o espaço-tempo num borrão</string>
+  <string Context="DidX" ID="dash through a tunnel in spacetime">=verb:dispara= por um túnel no espaço-tempo</string>
+  <string Context="DidX" ID="dematerialize out of the local region of spacetime">=verb:se desmaterializa= da região local do espaço-tempo</string>
+  <string Context="DidX" ID="shear the fiber of spacetime and burrow to another place">=verb:rasga= a fibra do espaço-tempo e =verb:escava= até outro lugar</string>
+  <string Context="DidX" ID="shift spacetime in the local region">=verb:desloca= o espaço-tempo na região local</string>
+  <string Context="DidX" ID="peer into another space">=verb:espia= outro espaço</string>
+  <string Context="DidX" ID="begin to flicker in and out of corporeality">=verb:começa= a oscilar entre o corpóreo e o incorpóreo</string>
+  <string Context="DidX" ID="assume full corporeal form again">=verb:volta= a assumir a forma corpórea completa</string>
+  <string Context="DidX" ID="emerge from the ground">=verb:emerge= do chão</string>
+  <string Context="DidX" ID="emerge from [obj]">=verb:emerge= de [obj]</string>
+  <string Context="DidX" ID="rise from [obj]">=verb:se ergue= de [obj]</string>
+  <string Context="DidX" ID="burrow into the ground">=verb:se enterra= no chão</string>
+  <string Context="DidX" ID="dig a passage down">=verb:cava= uma passagem para baixo</string>
+  <string Context="DidX" ID="dig a passage up">=verb:cava= uma passagem para cima</string>
+  <string Context="DidX" ID="submerge">=verb:submerge=</string>
+  <string Context="DidX" ID="swim through [obj]">=verb:nada= através de [obj]</string>
+  <string Context="DidX" ID="wade through [obj]">=verb:avança= com dificuldade por [obj]</string>
+  <string Context="DidX" ID="pass through [obj]">=verb:atravessa= [obj]</string>
+  <string Context="DidX" ID="slam through [obj]">=verb:atravessa= [obj] com tudo</string>
+  <string Context="DidX" ID="smash through the floor with a block of fulcrete">=verb:atravessa= o chão com um bloco de fulcreto</string>
+  <string Context="DidX" ID="fall down from above">=verb:cai= de cima</string>
+  <string Context="DidX" ID="swoop down to attack">=verb:mergulha= para atacar</string>
+  <string Context="DidX" ID="wander away disinterestedly">=verb:se afasta=, desinteressad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="come to a complete stop">=verb:para= por completo</string>
+  <string Context="DidX" ID="swap positions with [obj]">=verb:troca= de lugar com [obj]</string>
+  <string Context="DidX" ID="bump into [obj]">=verb:esbarra= em [obj]</string>
+  <string Context="DidX" ID="collide with [obj]">=verb:colide= com [obj]</string>
+  <string Context="DidX" ID="come into contact with [obj] and both explode">=verb:entra= em contato com [obj] e ambos explodem</string>
+  <string Context="DidX" ID="enter [obj]">=verb:entra= em [obj]</string>
+  <string Context="DidX" ID="detach from [obj]">=verb:se solta= de [obj]</string>
+  <string Context="DidX" ID="multiply">=verb:se multiplica=</string>
+  <string Context="DidX" ID="cohere">=verb:se recompõe=</string>
+  <string Context="DidX" ID="lunge at [obj]">=verb:avança= contra [obj]</string>
+  <string Context="DidX" ID="lunge away from [obj]">=verb:salta= para longe de [obj]</string>
+  <string Context="DidX" ID="leap at [obj]">=verb:salta= sobre [obj]</string>
+  <string Context="DidX" ID="dive at [obj]">=verb:mergulha= sobre [obj]</string>
+  <string Context="DidX" ID="juke *">=verb:finta= {1}</string>
+  <string Context="DidX" ID="charge">=verb:investe=</string>
+  <string Context="DidX" ID="charge [obj]">=verb:investe= contra [obj]</string>
+  <string Context="DidX" ID="charge right through [obj]">=verb:investe= direto através de [obj]</string>
+  <string Context="DidX" ID="charge right past [obj]">=verb:passa= direto por [obj] na investida</string>
+  <string Context="DidX" ID="run over [obj]">=verb:atropela= [obj]</string>
+
+  <!-- Estados (efeitos) -->
+  <string Context="DidX" ID="are stunned">=verb:fica= atordoad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="remain stunned">=verb:continua= atordoad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="shake off the stun">=verb:se livra= do atordoamento</string>
+  <string Context="DidX" ID="are dazed">=verb:fica= desnortead=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="shake off * daze">=verb:se livra= do torpor</string>
+  <string Context="DidX" ID="become confused">=verb:fica= confus=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="resist being confused">=verb:resiste= à confusão</string>
+  <string Context="DidX" ID="are paralyzed">=verb:fica= paralisad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are immobilized">=verb:fica= imobilizad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are hobbled">=verb:fica= jarretad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are no longer crippled">=verb:não está= mais aleijad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are knocked prone">=verb:é= derrubad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are knocked *">=verb:é= arremessad=subject.gen:o:a:e= {1}</string>
+  <string Context="DidX" ID="are suppressed">=verb:é= suprimid=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are revealed">=verb:é= revelad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are overwhelmed with terror">=verb:é= tomad=subject.gen:o:a:e= pelo terror</string>
+  <string Context="DidX" ID="resist becoming afraid">=verb:resiste= ao medo</string>
+  <string Context="DidX" ID="are enraged by the mockery">=verb:fica= enfurecid=subject.gen:o:a:e= com a zombaria</string>
+  <string Context="DidX" ID="have been poisoned">=verb:foi= envenenad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are no longer poisoned">=verb:não está= mais envenenad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="resist the effects of *">=verb:resiste= aos efeitos do veneno</string>
+  <string Context="DidX" ID="are no longer ill">=verb:não está= mais doente</string>
+  <string Context="DidX" ID="are no longer choking">=verb:não está= mais sufocando</string>
+  <string Context="DidX" ID="go into cardiac arrest">=verb:sofre= uma parada cardíaca</string>
+  <string Context="DidX" ID="go into another cardiac arrest">=verb:sofre= outra parada cardíaca</string>
+  <string Context="DidX" ID="fall asleep">=verb:adormece=</string>
+  <string Context="DidX" ID="sleep">=verb:dorme=</string>
+  <string Context="DidX" ID="wake up">=verb:acorda=</string>
+  <string Context="DidX" ID="wake up in a daze">=verb:acorda= atordoad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="stir">=verb:se mexe=</string>
+  <string Context="DidX" ID="look less stricken">=verb:parece= menos abalad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="feel less stiff">=verb:se sente= menos rígid=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="feel a bit glitchy">=verb:se sente= meio instável</string>
+  <string Context="DidX" ID="begin healing">=verb:começa= a se curar</string>
+  <string Context="DidX" ID="begin meditating">=verb:começa= a meditar</string>
+  <string Context="DidX" ID="enter a trance">=verb:entra= em transe</string>
+  <string Context="DidX" ID="enter a berserk fury">=verb:entra= em fúria berserk</string>
+  <string Context="DidX" ID="work * into a blood frenzy">=verb:entra= em frenesi sanguinário</string>
+  <string Context="DidX" ID="lapse back into hibernation">=verb:volta= a hibernar</string>
+  <string Context="DidX" ID="exit sleep mode">=verb:sai= do modo de suspensão</string>
+  <string Context="DidX" ID="exit sleep mode by emergency interrupt">=verb:sai= do modo de suspensão por interrupção de emergência</string>
+  <string Context="DidX" ID="overheat">=verb:superaquece=</string>
+  <string Context="DidX" ID="get entangled in [obj]">=verb:fica= enredad=subject.gen:o:a:e= em [obj]</string>
+  <string Context="DidX" ID="break free">=verb:se liberta=</string>
+  <string Context="DidX" ID="lock in place">=verb:se trava= no lugar</string>
+  <string Context="DidX" ID="realize one of your wounds is an illusion">=verb:percebe= que um de seus ferimentos é uma ilusão</string>
+  <string Context="DidX" ID="realize your wound is an illusion">=verb:percebe= que seu ferimento é uma ilusão</string>
+  <string Context="DidX" ID="realize one of your wounds is an illusion, and the pain from it suddenly stops">=verb:percebe= que um de seus ferimentos é uma ilusão, e a dor dele cessa de repente</string>
+  <string Context="DidX" ID="realize your wound is an illusion, and the pain suddenly stops">=verb:percebe= que seu ferimento é uma ilusão, e a dor cessa de repente</string>
+  <string Context="DidX" ID="are back on the ambient broadcast power grid">=verb:está= de volta à rede ambiente de transmissão de energia</string>
+  <string Context="DidX" ID="are leaving the ambient broadcast power grid and transitioning to backup power">=verb:está= saindo da rede ambiente de transmissão de energia e passando para a energia de reserva</string>
+  <string Context="DidX" ID="are locked, and you don't have the key">=verb:está= trancad=subject.gen:o:a:e=, e você não tem a chave</string>
+  <string Context="DidX" ID="seem to have absorbed some of the electrical charge">=verb:parece= ter absorvido parte da carga elétrica</string>
+
+  <!-- Sofrer ação de algo -->
+  <string Context="DidX" ID="are engulfed by [obj]">=verb:é= engolfad=subject.gen:o:a:e= por [obj]</string>
+  <string Context="DidX" ID="are blown back by [obj]">=verb:é= arremessad=subject.gen:o:a:e= para trás por [obj]</string>
+  <string Context="DidX" ID="are blown forcefully back by [obj]">=verb:é= arremessad=subject.gen:o:a:e= violentamente para trás por [obj]</string>
+  <string Context="DidX" ID="are blown into the air by [obj]">=verb:é= lançad=subject.gen:o:a:e= aos ares por [obj]</string>
+  <string Context="DidX" ID="resist being blown back by [obj]">=verb:resiste= a ser arremessad=subject.gen:o:a:e= para trás por [obj]</string>
+  <string Context="DidX" ID="are dragged toward [obj]">=verb:é= arrastad=subject.gen:o:a:e= em direção a [obj]</string>
+  <string Context="DidX" ID="are sucked into [obj]">=verb:é= sugad=subject.gen:o:a:e= para dentro de [obj]</string>
+  <string Context="DidX" ID="are impaled by [obj]">=verb:é= empalad=subject.gen:o:a:e= por [obj]</string>
+  <string Context="DidX" ID="are stopped in * tracks by [obj]">=verb:é= detid=subject.gen:o:a:e= de repente por [obj]</string>
+  <string Context="DidX" ID="are forced to the surface">=verb:é= forçad=subject.gen:o:a:e= a subir à superfície</string>
+  <string Context="DidX" ID="are shamed by [obj] reflection">=verb:fica= envergonhad=subject.gen:o:a:e= com o reflexo de [obj]</string>
+  <string Context="DidX" ID="are shamed by [obj's] reflection">=verb:fica= envergonhad=subject.gen:o:a:e= com o reflexo de [obj]</string>
+  <string Context="DidX" ID="are out of phase with [obj]">=verb:está= fora de fase com [obj]</string>
+  <string Context="DidX" ID="are too large to enter [obj]">=verb:é= grande demais para entrar em [obj]</string>
+  <string Context="DidX" ID="are unable to enter [obj]">=verb:não consegue= entrar em [obj]</string>
+  <string Context="DidX" ID="cannot reach [obj]">=verb:não alcança= [obj]</string>
+  <string Context="DidX" ID="resist [obj] domination">=verb:resiste= à dominação de [obj]</string>
+  <string Context="DidX" ID="resist [obj's] domination">=verb:resiste= à dominação de [obj]</string>
+  <string Context="DidX" ID="feel a concussive blast around *">=verb:sente= uma explosão concussiva ao seu redor</string>
+  <string Context="DidX" ID="feel a concussive blast *">=verb:sente= uma explosão concussiva {1}</string>
+  <string Context="DidX" ID="invoke a concussive blast around you">=verb:invoca= uma explosão concussiva ao seu redor</string>
+  <string Context="DidX" ID="invoke a concussive blast *">=verb:invoca= uma explosão concussiva {1}</string>
+  <string Context="DidX" ID="flush with understanding of [obj]">=verb:se ilumina= com a compreensão de [obj]</string>
+  <string Context="DidX" ID="swim before your eyes">=verb:ondula= diante dos seus olhos</string>
+
+  <!-- Ações com objetos -->
+  <string Context="DidX" ID="pet [obj]">=verb:acaricia= [obj]</string>
+  <string Context="DidX" ID="give [obj] a treat">=verb:dá= um petisco a [obj]</string>
+  <string Context="DidX" ID="ogle [obj] lovingly">=verb:olha= [obj] com carinho</string>
+  <string Context="DidX" ID="fall in love with [obj]">=verb:se apaixona= por [obj]</string>
+  <string Context="DidX" ID="lose interest in [obj]">=verb:perde= o interesse em [obj]</string>
+  <string Context="DidX" ID="bond with [obj]">=verb:cria= um vínculo com [obj]</string>
+  <string Context="DidX" ID="pick up [obj]">=verb:pega= [obj]</string>
+  <string Context="DidX" ID="take [obj]">=verb:pega= [obj]</string>
+  <string Context="DidX" ID="drop [obj]">=verb:larga= [obj]</string>
+  <string Context="DidX" ID="drop something">=verb:larga= algo</string>
+  <string Context="DidX" ID="place [obj]">=verb:coloca= [obj]</string>
+  <string Context="DidX" ID="toss [obj] aside">=verb:joga= [obj] de lado</string>
+  <string Context="DidX" ID="hand [obj] off">=verb:entrega= [obj]</string>
+  <string Context="DidX" ID="filch [obj]">=verb:surrupia= [obj]</string>
+  <string Context="DidX" ID="unequip [obj]">=verb:remove= [obj]</string>
+  <string Context="DidX" ID="read [obj]">=verb:lê= [obj]</string>
+  <string Context="DidX" ID="activate [obj]">=verb:ativa= [obj]</string>
+  <string Context="DidX" ID="arm [obj]">=verb:arma= [obj]</string>
+  <string Context="DidX" ID="set [obj]">=verb:arma= [obj]</string>
+  <string Context="DidX" ID="lay [obj]">=verb:arma= [obj]</string>
+  <string Context="DidX" ID="deploy [obj]">=verb:implanta= [obj]</string>
+  <string Context="DidX" ID="extinguish [obj]">=verb:apaga= [obj]</string>
+  <string Context="DidX" ID="dust [obj]">=verb:espana= [obj]</string>
+  <string Context="DidX" ID="consume [obj]">=verb:consome= [obj]</string>
+  <string Context="DidX" ID="desecrate [obj]">=verb:profana= [obj]</string>
+  <string Context="DidX" ID="incense [obj]">=verb:enfurece= [obj]</string>
+  <string Context="DidX" ID="reveal [obj]">=verb:revela= [obj]</string>
+  <string Context="DidX" ID="raise [obj]">=verb:ergue= [obj]</string>
+  <string Context="DidX" ID="raise [obj] in wall formation">=verb:ergue= [obj] em formação de muralha</string>
+  <string Context="DidX" ID="raise * shield in wall formation">=verb:ergue= seu escudo em formação de muralha</string>
+  <string Context="DidX" ID="tighten [obj]">=verb:aperta= [obj]</string>
+  <string Context="DidX" ID="tighten * carapace">=verb:contrai= sua carapaça</string>
+  <string Context="DidX" ID="focus [obj]">=verb:foca= [obj]</string>
+  <string Context="DidX" ID="focus * sensor somewhere else">=verb:volta= seu sensor para outro lugar</string>
+  <string Context="DidX" ID="lock onto [obj]">=verb:trava= a mira em [obj]</string>
+  <string Context="DidX" ID="extrude [obj]">=verb:expele= [obj]</string>
+  <string Context="DidX" ID="emit [obj]">=verb:emite= [obj]</string>
+  <string Context="DidX" ID="refract [obj]">=verb:refrata= [obj]</string>
+  <string Context="DidX" ID="intercept [obj]">=verb:intercepta= [obj]</string>
+  <string Context="DidX" ID="hit [obj]">=verb:acerta= [obj]</string>
+  <string Context="DidX" ID="disarm [obj]">=verb:desarma= [obj]</string>
+  <string Context="DidX" ID="disarm [obj] of [iobj]">=verb:arranca= [iobj] de [obj]</string>
+  <string Context="DidX" ID="hook [obj] with [iobj]">=verb:fisga= [obj] com [iobj]</string>
+  <string Context="DidX" ID="slam into [obj] with [iobj]">=verb:investe= contra [obj] com [iobj]</string>
+  <string Context="DidX" ID="attempt to slam into [obj]">=verb:tenta= investir contra [obj]</string>
+  <string Context="DidX" ID="attempt to hobble [obj]">=verb:tenta= jarretar [obj]</string>
+  <string Context="DidX" ID="grab [obj] and holds you in place">=verb:agarra= [obj] e =verb:prende= você no lugar</string>
+  <string Context="DidX" ID="use [obj] on [iobj]">=verb:usa= [obj] em [iobj]</string>
+  <string Context="DidX" ID="feed [obj] to [iobj]">=verb:dá= [obj] para [iobj] comer</string>
+  <string Context="DidX" ID="apply [obj] to [iobj]">=verb:aplica= [obj] em [iobj]</string>
+  <string Context="DidX" ID="slot [obj] into [iobj]">=verb:encaixa= [obj] em [iobj]</string>
+  <string Context="DidX" ID="transfer [obj] to [iobj]">=verb:transfere= [obj] para [iobj]</string>
+  <string Context="DidX" ID="pour fresh water from [obj] over [iobj]">=verb:despeja= água fresca de [obj] sobre [iobj]</string>
+  <string Context="DidX" ID="take a sip of fresh water from [obj]">=verb:toma= um gole de água fresca de [obj]</string>
+  <string Context="DidX" ID="take a puff on [obj]">=verb:dá= uma tragada em [obj]</string>
+  <string Context="DidX" ID="take control of [obj]">=verb:assume= o controle de [obj]</string>
+  <string Context="DidX" ID="start interfacing with [obj]">=verb:começa= a se conectar com [obj]</string>
+  <string Context="DidX" ID="lie down">=verb:se deita=</string>
+  <string Context="DidX" ID="lie down on [obj]">=verb:se deita= em [obj]</string>
+  <string Context="DidX" ID="sit down on [obj]">=verb:se senta= em [obj]</string>
+  <string Context="DidX" ID="stand up">=verb:se levanta=</string>
+  <string Context="DidX" ID="stand up from [obj]">=verb:se levanta= de [obj]</string>
+  <string Context="DidX" ID="stand [obj] up">=verb:põe= [obj] de pé</string>
+  <string Context="DidX" ID="try to stand [obj] up, but cannot">=verb:tenta= pôr [obj] de pé, mas não consegue</string>
+  <string Context="DidX" ID="stand * ground">=verb:se mantém= firme</string>
+  <string Context="DidX" ID="make camp">=verb:monta= acampamento</string>
+  <string Context="DidX" ID="roll on the ground">=verb:rola= no chão</string>
+  <string Context="DidX" ID="refuse [obj] entry">=verb:recusa= a entrada de [obj]</string>
+  <string Context="DidX" ID="dismiss [obj] from * service">=verb:dispensa= [obj] de seu serviço</string>
+  <string Context="DidX" ID="convince [obj] to join *">=verb:convence= [obj] a se juntar a =subject.them=</string>
+  <string Context="DidX" ID="rebuke [obj] into submission">=verb:subjuga= [obj] com uma repreensão</string>
+  <string Context="DidX" ID="shame [obj] with * words">=verb:envergonha= [obj] com suas palavras</string>
+  <string Context="DidX" ID="attempt to shame [obj] with * words, but they have no effect">=verb:tenta= envergonhar [obj] com suas palavras, mas elas não têm efeito</string>
+  <string Context="DidX" ID="release [obj] from * life drain">=verb:liberta= [obj] de sua drenagem vital</string>
+  <string Context="DidX" ID="begin to drain life essence from [obj]">=verb:começa= a drenar a essência vital de [obj]</string>
+  <string Context="DidX" ID="produce a clone of [obj] in a flurry of {{C|flashing chrome}} and {{cloning|spurting liquid}}">=verb:produz= um clone de [obj] num turbilhão de {{C|cromo reluzente}} e {{cloning|líquido esguichando}}</string>
+  <string Context="DidX" ID="pull [obj] to *">=verb:puxa= [obj] para si</string>
+  <string Context="DidX" ID="pull [obj] toward *">=verb:puxa= [obj] em sua direção</string>
+  <string Context="DidX" ID="try to pull [obj] toward *, but cannot">=verb:tenta= puxar [obj] em sua direção, mas não consegue</string>
+  <string Context="DidX" ID="prick [obj] with * neuronal thorns">=verb:espeta= [obj] com seus espinhos neuronais</string>
+  <string Context="DidX" ID="bandage [obj] wounds">=verb:enfaixa= os ferimentos de [obj]</string>
+  <string Context="DidX" ID="bandage [obj's] wounds">=verb:enfaixa= os ferimentos de [obj]</string>
+  <string Context="DidX" ID="staunch [obj] wounds with [iobj]">=verb:estanca= os ferimentos de [obj] com [iobj]</string>
+  <string Context="DidX" ID="staunch [obj's] wounds with [iobj]">=verb:estanca= os ferimentos de [obj] com [iobj]</string>
+  <string Context="DidX" ID="attempt to flinch away, but [obj] is too wide">=verb:tenta= se esquivar, mas [obj] é larg=object.gen:o:a:o= demais</string>
+  <string Context="DidX" ID="attempt to flinch out of the way of [obj], but it's too wide">=verb:tenta= sair do caminho de [obj], mas é larg=object.gen:o:a:o= demais</string>
+  <string Context="DidX" ID="attempt to burrow a channel through the psychic aether and sunder [obj] mind, but the attack has no effect">=verb:tenta= abrir um canal pelo éter psíquico e dilacerar a mente de [obj], mas o ataque não tem efeito</string>
+  <string Context="DidX" ID="attempt to burrow a channel through the psychic aether and sunder [obj's] mind, but the attack has no effect">=verb:tenta= abrir um canal pelo éter psíquico e dilacerar a mente de [obj], mas o ataque não tem efeito</string>
+  <string Context="DidX" ID="try to refract [obj] but fails to push through the normality lattice in the local region of spacetime">=verb:tenta= refratar [obj], mas não consegue atravessar a treliça de normalidade da região local do espaço-tempo</string>
+  <string Context="DidX" ID="teach [obj] *">=verb:ensina= {1} a [obj]</string>
+  <string Context="DidX" ID="resupply [obj] with *">=verb:reabastece= [obj] com {1}</string>
+  <string Context="DidX" ID="shimmer into existence in [obj] grasp">=verb:surge= cintilando nas mãos de [obj]</string>
+  <string Context="DidX" ID="shimmer into existence in [obj's] grasp">=verb:surge= cintilando nas mãos de [obj]</string>
+  <string Context="DidX" ID="voice a short prayer beneath [obj]">=verb:murmura= uma breve prece diante de [obj]</string>
+
+  <!-- Emissões, sons e mutações -->
+  <string Context="DidX" ID="emit a {{fiery|plume of flame}}">=verb:emite= uma {{fiery|coluna de chamas}}</string>
+  <string Context="DidX" ID="emit an electromagnetic pulse">=verb:emite= um pulso eletromagnético</string>
+  <string Context="DidX" ID="emit a powerful magnetic pulse">=verb:emite= um poderoso pulso magnético</string>
+  <string Context="DidX" ID="emit a flaming ray">=verb:emite= um raio flamejante</string>
+  <string Context="DidX" ID="emit a freezing ray">=verb:emite= um raio congelante</string>
+  <string Context="DidX" ID="emit a vast freezing ray from * mouth">=verb:emite= um vasto raio congelante pela boca</string>
+  <string Context="DidX" ID="shoot a swatch of frost webs">=verb:dispara= um emaranhado de teias de gelo</string>
+  <string Context="DidX" ID="conjure a {{B|wall of force}}">=verb:conjura= uma {{B|muralha de força}}</string>
+  <string Context="DidX" ID="project a stasis field">=verb:projeta= um campo de estase</string>
+  <string Context="DidX" ID="discharge an electrical arc">=verb:descarrega= um arco elétrico</string>
+  <string Context="DidX" ID="discharge * units of electrical charge">=verb:descarrega= {1} unidades de carga elétrica</string>
+  <string Context="DidX" ID="drink the juice from [obj] but don't seem to retain any of it">=verb:bebe= a energia de [obj], mas não parece reter nada dela</string>
+  <string Context="DidX" ID="drink the juice from [obj] and recharge 1 unit of electrical charge">=verb:bebe= a energia de [obj] e =verb:recarrega= 1 unidade de carga elétrica</string>
+  <string Context="DidX" ID="drink the juice from [obj] and recharge * units of electrical charge">=verb:bebe= a energia de [obj] e =verb:recarrega= {1} unidades de carga elétrica</string>
+  <string Context="DidX" ID="recharge 1 unit of electrical charge from the damage">=verb:recarrega= 1 unidade de carga elétrica com o dano</string>
+  <string Context="DidX" ID="recharge * units of electrical charge from the damage">=verb:recarrega= {1} unidades de carga elétrica com o dano</string>
+  <string Context="DidX" ID="absorb a chord of [obj] light">=verb:absorve= um acorde da luz de [obj]</string>
+  <string Context="DidX" ID="release a cloud of steam to cool off">=verb:libera= uma nuvem de vapor para se resfriar</string>
+  <string Context="DidX" ID="release a cloud of cryogenic mist to heat up">=verb:libera= uma nuvem de névoa criogênica para se aquecer</string>
+  <string Context="DidX" ID="spew a cloud of spores">=verb:expele= uma nuvem de esporos</string>
+  <string Context="DidX" ID="spew a pool of stinking liquid">=verb:expele= uma poça de líquido fétido</string>
+  <string Context="DidX" ID="spit a stream of corrosive acid">=verb:cospe= um jato de ácido corrosivo</string>
+  <string Context="DidX" ID="spit a stream of digestive acid">=verb:cospe= um jato de ácido digestivo</string>
+  <string Context="DidX" ID="spit a pool of slime">=verb:cospe= uma poça de gosma</string>
+  <string Context="DidX" ID="spit a puddle of *">=verb:cospe= uma poça de {1}</string>
+  <string Context="DidX" ID="shake the spores off">=verb:sacode= os esporos</string>
+  <string Context="DidX" ID="erupt into flames">=verb:irrompe= em chamas</string>
+  <string Context="DidX" ID="start to glow">=verb:começa= a brilhar</string>
+  <string Context="DidX" ID="start to shine over the full spectrum">=verb:começa= a brilhar em todo o espectro</string>
+  <string Context="DidX" ID="start scintillating in {{rainbow|prismatic hues}}">=verb:começa= a cintilar em {{rainbow|tons prismáticos}}</string>
+  <string Context="DidX" ID="stop scintillating">=verb:para= de cintilar</string>
+  <string Context="DidX" ID="start streaming ribbons of {{glittering|glitter}}">=verb:começa= a soltar fitas de {{glittering|purpurina}}</string>
+  <string Context="DidX" ID="start crackling">=verb:começa= a crepitar</string>
+  <string Context="DidX" ID="start dashing in a plume of flame and smoke">=verb:começa= a disparar numa coluna de chamas e fumaça</string>
+  <string Context="DidX" ID="start releasing *">=verb:começa= a liberar {1}</string>
+  <string Context="DidX" ID="stop releasing *">=verb:para= de liberar {1}</string>
+  <string Context="DidX" ID="start reacting with the *">=verb:começa= a reagir com {1}</string>
+  <string Context="DidX" ID="brighten">=verb:brilha= mais forte</string>
+  <string Context="DidX" ID="dim">=verb:escurece=</string>
+  <string Context="DidX" ID="flip polarity">=verb:inverte= a polaridade</string>
+  <string Context="DidX" ID="vibrate as the current location is imprinted in * geospatial core">=verb:vibra= enquanto o local atual é gravado em seu núcleo geoespacial</string>
+  <string Context="DidX" ID="open">=verb:se abre=</string>
+  <string Context="DidX" ID="open wide, and the nacre inside * shell glimmers with unseen light">=verb:se abre= por completo, e o nácar dentro de sua concha cintila com uma luz invisível</string>
+  <string Context="DidX" ID="activate * reflective shield">=verb:ativa= seu escudo refletor</string>
+  <string Context="DidX" ID="have * reflective shield deactivated">=verb:tem= seu escudo refletor desativado</string>
+  <string Context="DidX" ID="fire * molecular cannon">=verb:dispara= seu canhão molecular</string>
+  <string Context="DidX" ID="spin up * molecular cannon">=verb:aquece= seu canhão molecular</string>
+  <string Context="DidX" ID="clasp * pistols eagerly">=verb:empunha= suas pistolas com avidez</string>
+  <string Context="DidX" ID="loosen * pistol grip">=verb:afrouxa= a empunhadura das pistolas</string>
+  <string Context="DidX" ID="revert to * original form">=verb:volta= à sua forma original</string>
+  <string Context="DidX" ID="have restocked * inventory">=verb:reabasteceu= seu estoque</string>
+  <string Context="DidX" ID="blow into the conch of the Aji">=verb:sopra= a concha dos Aji</string>
+  <string Context="DidX" ID="launch into a flurry of attacks">=verb:desfere= uma rajada de golpes</string>
+  <string Context="DidX" ID="stomp with bestial fury">=verb:pisoteia= com fúria bestial</string>
+  <string Context="DidX" ID="assume a menacing pose">=verb:assume= uma pose ameaçadora</string>
+  <string Context="DidX" ID="assume an intimidating posture">=verb:assume= uma postura intimidadora</string>
+  <string Context="DidX" ID="stare">=verb:encara= o vazio</string>
+  <string Context="DidX" ID="stare at * menacingly">=verb:encara= {1} de forma ameaçadora</string>
+  <string Context="DidX" ID="make no sound">=verb:não faz= nenhum som</string>
+  <string Context="DidX" ID="chirp">=verb:gorjeia=</string>
+  <string Context="DidX" ID="hiss">=verb:sibila=</string>
+  <string Context="DidX" ID="howl">=verb:uiva=</string>
+  <string Context="DidX" ID="plop">=verb:faz= plop</string>
+  <string Context="DidX" ID="strike">=verb:golpeia=</string>
+  <string Context="DidX" ID="spot a sewage eel *">=verb:avista= uma enguia de esgoto {1}</string>
+
+  <!-- Progresso do personagem -->
+  <string Context="DidX" ID="gain {{rules|*}} XP">=verb:ganha= {{rules|{1}}} XP</string>
+  <string Context="DidX" ID="gain the mutation *">=verb:ganha= a mutação {1}</string>
+  <string Context="DidX" ID="gain the skill *">=verb:ganha= a perícia {1}</string>
+  <string Context="DidX" ID="gain all the skills">=verb:ganha= todas as perícias</string>
+</strings>
