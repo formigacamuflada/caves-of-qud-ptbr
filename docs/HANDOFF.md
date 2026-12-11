@@ -123,9 +123,14 @@ nos prints são a principal fonte de correções.
 5. **Verbos (Etapa 4):** nos tokens, escreva o verbo em português na 3ª pessoa do singular: `=subject.Does:sofre=`,
    `=object.verb:cai=`, `=x.verb:ganha:perde=`. O motor (`Core/CSharp/PortugueseVerbPatches.cs`) gera o plural quando o sujeito
    é plural. O "singular they" fica no singular. Verbos em inglês (textos não traduzidos) seguem a regra original do jogo.
-   **Não use** `=x.is=` (é o "are" inglês), `=x.has=` nem `=x.it.does=` (escreve "you" fixo): troque por `=x.verb:é/está/tem=`.
-   O verbo português não pode coincidir com um verbo inglês da lista do patch (ex.: "come" → use "devora").
-   **Possessivos** (`=x.its=`, `=x.name's=`): reescreva com "seu/sua" ou "de =x.the.name=".
+   Tokens do jogo **redefinidos em português** pelo motor (`PortugueseTokenPatches.cs`, `PortuguesePronounPatches.cs`) e que
+   portanto PODEM ser usados nos textos: `=x.is=` (→ está/estão), `=x.itis=`/`=x.ithas=` (→ ele está / ela tem),
+   `=x.it.does:verbo=` (→ ele/você + verbo PT), pronomes (`=x.they/them/itself=`), `=x.its.item#obj=` (→ sua espada / seus espinhos),
+   demonstrativos (`=x.this=`/`=x.that=` → este/esta/estu, aquele/aquela/aquelu), `=x.one.of.those=` (→ um desses),
+   todas as direções (`=x.to.the.direction=`, `=dir.direction.expanded=`... → ao norte, do norte dela, para cima, L/O/C/B).
+   Para "ser" (identidade) use `=x.verb:é=`; `=x.is=` dá "está".
+   **Continuam proibidos:** `=x.name's=` / `=x.the.name's=` (possessivo inglês "X's"; reescreva "de =x.the.name="),
+   `=x.its=` solto antes de substantivo (dá "seu" sem concordar; prefira `=x.its.item#obj=` ou "seu/sua" escrito).
    **Contrações:** escreva "de =x.the.name="; o motor contrai na tela (`PortugueseMessagePatches.cs`).
 6. **Unidades:** escreva-as no singular (`Unit="rodada"`); o motor pluraliza via `PortugueseGrammarPatches.cs`.
 7. **Cores:** `{{rules|Aumento de <stat .../>}}` é válido; a cor envolve o elemento filho.
