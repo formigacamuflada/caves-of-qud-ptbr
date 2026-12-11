@@ -4,5 +4,5 @@
   <pronounset Name="plural/player" Subjective="vocês" Objective="vocês" PossessiveAdjective="seus" SubstantivePossessive="seus" Reflexive="si mesmos" />
   <pronounset Name="sie/hir/hir/hirs/hirself/human/child/friend/child/sib/progenitor" Subjective="elu" Objective="elu" PossessiveAdjective="delu" SubstantivePossessive="delu" Reflexive="si mesme" />
   <pronounset Name="xe/xem/xyr/xyrs/xemself/human/child/friend/child/sib/progenitor" Subjective="ilu" Objective="ilu" PossessiveAdjective="dilu" SubstantivePossessive="dilu" Reflexive="si mesmu" />
-  <pronounset Name="ze/zir/zir/zirs/zirself/human/child/friend/child/sib/progenitor" Subjective="elu" Objective="elu" PossessiveAdjective="delu" SubstantivePossessive="delu" Reflexive="si mesme" />
+  <pronounset Name="ze/zir/zir/zirs/zirself/human/child/friend/child/sib/progenitor" Subjective="el" Objective="el" PossessiveAdjective="del" SubstantivePossessive="del" Reflexive="si mesme" />
 </pronounsets>

@@ -168,6 +168,27 @@
 
 ---
 
-## 6. Pronomes e Gêneros (a definir — ver `HANDOFF.md`, "Pronomes e gêneros de NPCs")
-* **Já definidos (Etapa 1):** jogador `você` / plural `vocês`; neopronomes `sie/hir` → **elu/delu**, `xe/xem` → **ilu/dilu**, `ze/zir` → **elu/delu**.
-* **Pendentes de decisão:** `they` singular (*nonspecific*, *hartind*), `ey/em/eir` (*elverson*), termos de tratamento dos *hindren* (`my doe`, `buck`, `faun`) e `sib`/`progenitor`.
+## 6. Pronomes e Gêneros (decisão do usuário, 2026-12-11)
+
+Base: **sistema elu** (o mais difundido em PT-BR; usado na tradução oficial de *Baldur's Gate 3*). Neutros usam a terminação
+**-e** em adjetivos/substantivos que concordam com a pessoa (cansade, amigue, feride). Pesquisa e fontes em `HANDOFF.md`.
+
+| Original (EN) | Quem usa | PT-BR (sujeito / "de" / reflexivo) |
+| :--- | :--- | :--- |
+| you | jogador | **você / seu / si mesmo(a/e)** |
+| he / she | NPCs masculinos e femininos, hindren | **ele / dele**, **ela / dela** |
+| they (singular, *nonspecific*) | NPCs não binários | **elu / delu / si mesme** |
+| they (*hartind*) | 3º gênero dos hindren | **elu / delu / si mesme** |
+| ey / em / eir (*elverson*) | elversons | **ile / dile / si mesme** |
+| it (*neuter*) | coisas, animais | **ele/ela conforme o gênero da palavra** |
+| they (plural) | grupos | **eles / elas / si mesmos(as)** |
+| sie / hir | neopronome (jogador/opção) | **elu / delu** |
+| xe / xem / xyr | neopronome | **ilu / dilu** |
+| ze / zir | neopronome | **el / del** (distinto de sie) |
+
+* **Possessivos:** em português concordam com a coisa possuída ("sua espada"), então os tokens de possessivo viram "seu/sua"
+  no texto; para marcar o dono use "de + pronome" (dele, dela, delu, dile).
+* **Termos de tratamento (Genders.xml):** man/woman/person → homem/mulher/pessoa; boy/girl/child → menino/menina/criança;
+  friend → amigo/amiga/amigue; son/daughter/child → filho/filha/filhe; brother/sister/sibling → irmão/irmã/irmane;
+  father/mother/parent → pai/mãe/progenitore; "sib" (gíria do jogo) → irmane; hindren: faun → filhote, buck → gamo,
+  "my doe" → minha corça; *hartind* mantido como nome do gênero.

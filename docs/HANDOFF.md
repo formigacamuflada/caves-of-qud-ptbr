@@ -41,15 +41,27 @@ O jogo tem dois sistemas, e ambos aparecem em mensagens, descrições e diálogo
   FormalAddressTerm (friend, "my doe", buck), OffspringTerm, SiblingTerm (sib), ParentTerm (progenitor).
 - Wiki: página "Gender and Pronouns" (https://wiki.cavesofqud.com/wiki/Nonspecific). O deus símio Oboroqoru usa it/its fora desses arquivos.
 
-**A fazer (antes ou durante a Etapa 5, pois diálogos usam muito):**
-1. Descobrir se um `Genders.xml` com `Lang="pt-BR"` no mod substitui os atributos (testar no jogo); se não, patch Harmony nas
-   propriedades do gênero (Subjective/Objective/...) quando pt-BR.
-2. **Decisão do usuário:** como verter "they" singular (nonspecific, hartind) e elverson (ey/em/eir) — seguir o padrão neutro
-   da Etapa 1 ("elu/delu") ou outro.
-3. Em português o possessivo concorda com a coisa possuída, não com o dono: `PossessiveAdjective` não tem tradução única
-   ("seu/sua/seus/suas"). Por isso os textos traduzidos evitam `=x.its=`; um patch poderia devolver "seu" como padrão.
-4. Termos de tratamento: man/woman → homem/mulher; boy/girl → menino/menina; friend → amigo/amiga; sib → irmão/irmã/irme?;
-   progenitor → progenitor(a); "my doe"/buck (hindren) → ver lore (cervos).
+**Implementado (2026-12-11), decisões no GLOSSARIO.md seção 6:**
+- `Core/CSharp/PortuguesePronounPatches.cs`: patch nos tokens de pronome (=x.they/them/its/theirs/itself=) e de termos
+  (=x.personTerm/siblingTerm/formalAddressTerm/...=). Só atua no que vem do `Genders.xml`; o que vem do `PronounSets.xml`
+  (jogador, neopronomes) é traduzido pelo XML. Coisas "it" recebem ele/ela pelo gênero da palavra.
+- `PronounSets.xml`: ze/zir → el/del (sie → elu, xe → ilu, mantidos).
+- `Core/CSharp/PortugueseConcordReplacer.cs`: token de concordância `=x.gen:o:a:e=` (ferido/ferida/feride; plural opcional
+  `=x.gen:o:a:e:os:as=`). **Ainda não usar nos textos**: falta confirmar que o jogo registra tokens (`[HasVariableReplacer]`)
+  de DLLs de mods (ver `VariableReplacers.LoadReplacers` na `.decomp/`, ou testar no jogo). Depois, revisar os particípios e
+  adjetivos que ficaram no masculino nas Etapas 2 e 4 e aplicar o token.
+
+**Pesquisa (2026-12-11) — linguagem neutra em PT-BR, para decidir os pronomes:**
+- Não há norma oficial. O **sistema elu** (elu/delu/nelu; artigo le/ume; possessivo sue; terminação -e: amigue, cansade) é o mais
+  difundido na escrita e foi o usado na localização oficial PT-BR de **Baldur's Gate 3** (Altagram). O segundo mais comum é o
+  **sistema ile** (ile/dile, mesmas terminações -e). Formas com "x"/"@" são desaconselhadas (leitores de tela).
+- Prática de BG3: um sistema só, aplicado com coerência; "todes" só quando todos são não binários; vocativo de grupo no
+  masculino plural; artigos omitidos quando possível para fluidez.
+- Não existem equivalentes padronizados para os neopronomes ingleses (xe, ze, sie, ey): qualquer mapeamento é escolha do projeto.
+- No jogo, `Genders.xml` e `PronounSets.xml` vêm com `EnableGeneration="false"`: NPCs comuns recebem os gêneros padrão; os
+  neopronomes aparecem quando o jogador os escolhe ou por opção/mod. O impacto maior está em "they" singular, hindren e elverson.
+- Fontes: altagram.com (localização inclusiva de BG3 em PT-BR); uwm.edu (guia de Cristiane Soares, Harvard, 2021);
+  simple.wikipedia.org "Elu (Portuguese pronoun)"; manual de linguagem neutra da USP (edisciplinas.usp.br).
 
 ### Ferramentas de depuração do jogo
 `Options.xml` do jogo tem `OptionDebugTranslations` e `OptionDebugStringTableMisses`: ligadas, gravam no `Player.log`
