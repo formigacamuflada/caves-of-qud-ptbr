@@ -5,6 +5,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using HarmonyLib;
 using XRL.Language;
+using XRL.World;
 
 namespace TraducaoPTBR.Language
 {
@@ -26,6 +27,21 @@ namespace TraducaoPTBR.Language
     public static class PortugueseFixedMessages
     {
         public const string Contexto = "Mensagem Fixa";
+        private static readonly TabelaDePadroes Tabela = new TabelaDePadroes(Contexto);
+
+        /// Mensagens fixas falam com o jogador: {g:o:a:e} concorda com ele.
+        public static string Traduzir(string msg) => Tabela.Traduzir(msg, XRL.The.Player);
+    }
+
+    /// <summary>
+    /// Motor de padrões reaproveitável (Mensagem Fixa, Efeito, Texto Flutuante). Além de {n} e {v:verbo}, o valor
+    /// aceita {g:o:a:e} (ou {g:o:a:e:os:as}): concordância com o "dono" (quem sofre o efeito / de quem sai o texto),
+    /// quando o chamador o informa; sem dono, fica a 1ª forma (masculino).
+    /// </summary>
+    public sealed class TabelaDePadroes
+    {
+        public readonly string Contexto;
+        public TabelaDePadroes(string contexto) { Contexto = contexto; }
 
         private static readonly MethodInfo ContextStrings =
             AccessTools.Method(AccessTools.TypeByName("XRL.Language.StringsLoader"), "ContextStrings");
@@ -38,11 +54,11 @@ namespace TraducaoPTBR.Language
             public List<string> Ordem;   // "*" ou "v" na ordem dos grupos
         }
 
-        private static object Fonte;
-        private static int Qtd = -1;
-        private static List<Padrao> Padroes;
-        private static Dictionary<string, string> Exatas;
-        private static readonly HashSet<string> Registradas = new HashSet<string>();
+        private object Fonte;
+        private int Qtd = -1;
+        private List<Padrao> Padroes;
+        private Dictionary<string, string> Exatas;
+        private readonly HashSet<string> Registradas = new HashSet<string>();
 
         private static readonly Dictionary<string, string[]> Irregulares = new Dictionary<string, string[]>(StringComparer.OrdinalIgnoreCase)
         {
@@ -117,7 +133,7 @@ namespace TraducaoPTBR.Language
             return new Padrao { Re = new Regex(sb.ToString(), RegexOptions.Singleline), Valor = valor, Fixo = fixo, Ordem = ordem };
         }
 
-        private static void Carregar()
+        private void Carregar()
         {
             IDictionary<string, string> t = null;
             try { t = ContextStrings?.Invoke(null, new object[] { Contexto }) as IDictionary<string, string>; } catch (Exception) { }
@@ -130,11 +146,12 @@ namespace TraducaoPTBR.Language
                 if (string.IsNullOrEmpty(kv.Value)) continue;
                 if (kv.Key.IndexOf('*') < 0 && kv.Key.IndexOf('[') < 0) { Exatas[kv.Key] = kv.Value; continue; }
                 try { Padroes.Add(Compilar(kv.Key, kv.Value)); }
-                catch (Exception ex) { MetricsManager.LogError("TraducaoPTBR Mensagem Fixa inválida: " + kv.Key + " — " + ex.Message); }
+                catch (Exception ex) { MetricsManager.LogError("TraducaoPTBR " + Contexto + " inválida: " + kv.Key + " — " + ex.Message); }
             }
             Padroes.Sort((a, b) => b.Fixo.CompareTo(a.Fixo));
             Fonte = t;
             Qtd = t.Count;
+            Cache.Clear();
         }
 
         private static bool EhVoce(string s)
@@ -143,9 +160,24 @@ namespace TraducaoPTBR.Language
             return x == "You" || x == "you" || x == "Você" || x == "você";
         }
 
+        private static readonly Regex GeneroRe = new Regex(@"\{g:([^:{}]*):([^:{}]*):([^:{}]*)(?::([^:{}]*):([^:{}]*))?\}", RegexOptions.Compiled);
+
+        private static string Genero(string r, GameObject dono)
+        {
+            if (r.IndexOf("{g:", StringComparison.Ordinal) < 0) return r;
+            GeneroPT g = dono != null ? PortugueseGender.Classify(dono) : GeneroPT.Masculino;
+            return GeneroRe.Replace(r, m =>
+            {
+                string o = m.Groups[1].Value, a = m.Groups[2].Value, e = m.Groups[3].Value;
+                string os = m.Groups[4].Success ? m.Groups[4].Value : o + "s";
+                string @as = m.Groups[5].Success ? m.Groups[5].Value : a + "s";
+                return PortugueseGender.Pick(g, o, a, e, e, os, @as);
+            });
+        }
+
         private static readonly Regex VerboPT = new Regex(@"\{v:([^}]+)\}", RegexOptions.Compiled);
 
-        private static string Aplicar(Padrao p, Match m)
+        private static string Aplicar(Padrao p, Match m, GameObject dono)
         {
             var capturas = new List<string>();
             bool plural = false, voce = false;
@@ -170,51 +202,111 @@ namespace TraducaoPTBR.Language
                 r = r.Replace("{" + k + "}", c);
             }
             r = VerboPT.Replace(r, mv => voce ? mv.Groups[1].Value : PortugueseVerbs.Conjugate(mv.Groups[1].Value, plural));
-            return r;
+            return Genero(r, dono);
         }
 
-        public static string Traduzir(string msg)
+        public string Traduzir(string msg, GameObject dono)
         {
             if (string.IsNullOrEmpty(msg) || msg.Length < 4) return msg;
+            if (TentarTraduzir(msg, dono, out string r)) return r;
+            RegistrarAusente(msg);
+            return msg;
+        }
+
+        private static readonly Regex CorInicial = new Regex(@"^((?:&[A-Za-z])+)(.+)$", RegexOptions.Singleline | RegexOptions.Compiled);
+
+        /// Tenta traduzir sem registrar ausência. Aceita a mensagem inteira, o miolo de um {{cor|...}} externo ou o
+        /// texto depois de códigos de cor "&W" iniciais.
+        public bool TentarTraduzir(string msg, GameObject dono, out string r)
+        {
+            r = msg;
+            if (string.IsNullOrEmpty(msg)) return false;
             try
             {
-                Carregar();
-                string cor = null, corpo = msg;
-                Match w = Wrapper.Match(msg);
-                if (w.Success) { cor = w.Groups[1].Value; corpo = w.Groups[2].Value; }
-                string r = TraduzirCorpo(corpo);
-                if (r != null) return cor != null ? "{{" + cor + "|" + r + "}}" : r;
-                if (cor != null && (r = TraduzirCorpo(msg)) != null) return r;
-                RegistrarAusente(msg);
-                return msg;
+                // A interface (barra de efeitos) e o jogo rodam em threads diferentes.
+                lock (Cache) return TentarComCache(msg, dono, out r);
             }
             catch (Exception ex)
             {
-                MetricsManager.LogException("TraducaoPTBR Mensagem Fixa", ex);
-                return msg;
+                MetricsManager.LogException("TraducaoPTBR " + Contexto, ex);
+            }
+            return false;
+        }
+
+        private bool TentarComCache(string msg, GameObject dono, out string r)
+        {
+            r = msg;
+            {
+                Carregar();
+                string chave = msg + "\u0001" + (dono == null ? -1 : (int)PortugueseGender.Classify(dono));
+                if (Cache.TryGetValue(chave, out string cached)) { r = cached ?? msg; return cached != null; }
+                bool ok = TentarSemCache(msg, dono, out r);
+                if (Cache.Count > 4000) Cache.Clear();
+                Cache[chave] = ok ? r : null;
+                return ok;
             }
         }
 
-        private static string TraduzirCorpo(string s)
+        private readonly Dictionary<string, string> Cache = new Dictionary<string, string>();
+
+        // "a {{r|bloody tortoise's}} armor": o possessivo inglês fica dentro da cor; passa para fora ("...}}'s")
+        // para os padrões "*'s armor" casarem.
+        private static readonly Regex PossDentroDaCor = new Regex(@"'s((?:\}\})+)", RegexOptions.Compiled);
+
+        private bool TentarSemCache(string msg, GameObject dono, out string r)
         {
-            if (Exatas.TryGetValue(s, out string e)) return e;
-            if (Padroes.Count == 0) return null;
-            return TentarPadroes(s);
+            r = msg;
+            if (msg.IndexOf("'s}}", StringComparison.Ordinal) >= 0) msg = PossDentroDaCor.Replace(msg, "$1's");
+            {
+                string t;
+                Match w = Wrapper.Match(msg);
+                if (w.Success && (t = TraduzirCorpo(w.Groups[2].Value, dono)) != null) { r = "{{" + w.Groups[1].Value + "|" + t + "}}"; return true; }
+                if ((t = TraduzirCorpo(msg, dono)) != null) { r = t; return true; }
+                Match c = CorInicial.Match(msg);
+                if (c.Success && TentarSemCache(c.Groups[2].Value, dono, out t)) { r = c.Groups[1].Value + t; return true; }
+                // Janelas montadas linha a linha (subir nível de mutação...): traduz cada linha; as que sobrarem
+                // em inglês vão ao registro de ausentes uma a uma.
+                if (msg.IndexOf('\n') >= 0)
+                {
+                    string[] linhas = msg.Split('\n');
+                    bool algum = false;
+                    for (int i = 0; i < linhas.Length; i++)
+                    {
+                        if (linhas[i].Length < 4) continue;
+                        if (TentarSemCache(linhas[i], dono, out t)) { linhas[i] = t; algum = true; }
+                        else RegistrarAusente(linhas[i]);
+                    }
+                    if (algum) { r = string.Join("\n", linhas); return true; }
+                }
+            }
+            return false;
         }
 
-        private static string TentarPadroes(string s)
+        private string TraduzirCorpo(string s, GameObject dono)
+        {
+            if (Exatas.TryGetValue(s, out string e)) return Genero(e, dono);
+            if (Padroes.Count == 0) return null;
+            return TentarPadroes(s, dono);
+        }
+
+        private string TentarPadroes(string s, GameObject dono)
         {
             foreach (var p in Padroes)
             {
                 Match m = p.Re.Match(s);
-                if (m.Success) return Aplicar(p, m);
+                if (m.Success) return Aplicar(p, m, dono);
             }
             return null;
         }
 
-        private static void RegistrarAusente(string msg)
+        /// Pista de inglês para o registro de ausentes. Nomes de efeito e textos flutuantes são curtos ("stunned"):
+        /// além das palavras comuns, conta qualquer palavra terminada em -ed/-ing (raras em português).
+        public Regex Pista = EnglishHint;
+        public static readonly Regex PistaCurta = new Regex(@"\b(\w+(ed|ing)|of|by|in|on|stance|tonic|the)\b", RegexOptions.Compiled);
+
+        public void RegistrarAusente(string msg)
         {
-            if (!Strings.DebugMisses || Registradas.Count > 2000 || !EnglishHint.IsMatch(msg) || !Registradas.Add(msg)) return;
+            if (!Strings.DebugMisses || Registradas.Count > 2000 || !Pista.IsMatch(msg) || !Registradas.Add(msg)) return;
             MetricsManager.LogError("String table miss - Lang pt-BR - Context=\"" + Contexto + "\" ID=\"" + msg.Replace("\"", "&quot;").Replace("\n", "\\n") + "\"");
         }
     }

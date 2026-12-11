@@ -112,7 +112,29 @@ namespace TraducaoPTBR.Language
             {
                 result = MandatoryContractions[i].Pattern.Replace(result, MandatoryContractions[i].Replacement);
             }
-            return result;
+            return PossessivoDeVoce(result);
+        }
+
+        // "nos espinhos de você" → "nos seus espinhos"; "do feixe de laser de você" → "do seu feixe de laser".
+        // Nasce de textos "... de =object.the.name=" quando o dono é o jogador. O artigo (simples ou contraído) diz
+        // gênero e número; a coisa possuída tem 1 palavra ou "palavra de palavra".
+        private static readonly Regex DeVoce = new Regex(
+            @"\b(o|a|os|as|do|da|dos|das|no|na|nos|nas|ao|à|aos|às|pelo|pela|pelos|pelas|O|A|Os|As) ([\p{L}\-]+(?: de [\p{L}\-]+)?) de você\b",
+            RegexOptions.Compiled);
+
+        public static string PossessivoDeVoce(string text)
+        {
+            if (string.IsNullOrEmpty(text) || text.IndexOf("de você", StringComparison.Ordinal) < 0) return text;
+            return DeVoce.Replace(text, m =>
+            {
+                string art = m.Groups[1].Value;
+                string a = art.ToLowerInvariant();
+                bool plural = a.EndsWith("s");
+                string nucleo = plural ? a.Substring(0, a.Length - 1) : a;
+                bool fem = nucleo.EndsWith("a") || nucleo.EndsWith("à");
+                string poss = fem ? (plural ? "suas" : "sua") : (plural ? "seus" : "seu");
+                return art + " " + poss + " " + m.Groups[2].Value;
+            });
         }
 
         public static string PluralizePortuguese(string word)

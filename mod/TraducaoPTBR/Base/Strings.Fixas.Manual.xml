@@ -54,4 +54,46 @@
   <string Context="Mensagem Fixa" ID="Your companion, *, died. * was killed by *.">Membro do seu grupo, {1}, morreu, vítima de {3}.</string>
   <string Context="Mensagem Fixa" ID="Your companion, *, died.">Membro do seu grupo, {1}, morreu.</string>
   <string Context="Mensagem Fixa" ID="Your companion, *, died. *">Membro do seu grupo, {1}, morreu. {2}</string>
+  <!-- Motivos de interrupção escritos fixos no código (AutoAct.Interrupt("something is shooting at you"...)): chegam
+       dentro da frase já traduzida "Você para de ... porque =because=." -->
+  <string Context="Mensagem Fixa" ID="* porque something is shooting at you.">{1} porque algo está atirando em você.</string>
+  <string Context="Mensagem Fixa" ID="* porque something is shooting at you or *.">{1} porque algo está atirando em você ou em {2}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you see something shooting at *.">{1} porque você vê algo atirando em {2}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you hear something shooting at *.">{1} porque você ouve algo atirando em {2}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you see * fighting.">{1} porque você vê {2} lutando.</string>
+  <string Context="Mensagem Fixa" ID="* porque you hear * fighting.">{1} porque você ouve {2} lutando.</string>
+  <string Context="Mensagem Fixa" ID="* porque you see * fighting *.">{1} porque você vê {2} lutando {3}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you hear * fighting *.">{1} porque você ouve {2} lutando {3}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you are under attack by *.">{1} porque você está sob ataque de {2}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you chose not to enter *.">{1} porque você escolheu não entrar em {2}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you hear a cry of distress from *.">{1} porque você ouve um grito de socorro de {2}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you are in the path of *.">{1} porque você está no caminho de {2}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you are near the path of *.">{1} porque você está perto do caminho de {2}.</string>
+  <string Context="Mensagem Fixa" ID="* porque you are in the path of a decarbonizer's molecular cannon.">{1} porque você está no caminho do canhão molecular de um descarbonizador.</string>
+  <string Context="Mensagem Fixa" ID="* porque you see a decarbonizer targeting beam.">{1} porque você vê o raio de mira de um descarbonizador.</string>
+
+  <!-- Efeito Stuck: Fail/Popup "You are " + adjetivo + "!" (o adjetivo de agarradores já vem traduzido) -->
+  <string Context="Mensagem Fixa" ID="You are stuck!">Você está pres{g:o:a:e}!</string>
+  <string Context="Mensagem Fixa" ID="You are agarrado!">Você está agarrad{g:o:a:e}!</string>
+
+  <!-- Equipar automaticamente (Inventory) -->
+  <string Context="Mensagem Fixa" ID="You can't auto-equip *.">Você não consegue equipar {1} automaticamente.</string>
+
+  <!-- Janela de nível de mutação e de atributo (StatusScreen.cs / BaseMutation.cs), traduzida linha a linha.
+       O "*" inicial das linhas "* This ..." é o próprio asterisco do jogo (casa com o curinga e volta em {1}). -->
+  <string Context="Mensagem Fixa" ID="{{w|This rank}}:">{{w|Este nível}}:</string>
+  <string Context="Mensagem Fixa" ID="{{w|Next rank}}:">{{w|Próximo nível}}:</string>
+  <string Context="Mensagem Fixa" ID="* This *'s base rank is *.">{1} O nível base é {3}.</string>
+  <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to your high *.">+ O nível aumenta em {2} graças ao valor alto de {3}.</string>
+  <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by *.">+ O nível aumenta em {2}.</string>
+  <string Context="Mensagem Fixa" ID="+ All your *' ranks are increased by *.">+ O nível de todas as suas {1} aumenta em {2}.</string>
+  <string Context="Mensagem Fixa" ID="* You do not possess this * inherently, and so you cannot advance its rank.">{1} Você não tem isto de forma inata e, por isso, não pode avançar o nível.</string>
+  <string Context="Mensagem Fixa" ID="It will cost {{C|1}} mutation point to increase *'s rank by 1.">Aumentar o nível de {1} em 1 custa {{C|1}} ponto de mutação.</string>
+  <string Context="Mensagem Fixa" ID="Do you wish to increase this *'s rank?">Deseja aumentar o nível?</string>
+  <string Context="Mensagem Fixa" ID="You have increased *'s base rank to {{C|*}}!">Você aumentou o nível base de {1} para {{C|{2}}}!</string>
+  <string Context="Mensagem Fixa" ID="You do not have enough mutation points to increase that *'s rank.">Você não tem pontos de mutação suficientes para aumentar esse nível.</string>
+  <string Context="Mensagem Fixa" ID="You may not advance this *'s rank yet.">Você ainda não pode avançar esse nível.</string>
+  <string Context="Mensagem Fixa" ID="It will cost {{C|1}} attribute point to increase * by 1.">Aumentar {1} em 1 custa {{C|1}} ponto de atributo.</string>
+  <string Context="Mensagem Fixa" ID="Do you wish to increase this attribute?">Deseja aumentar este atributo?</string>
+  <string Context="Mensagem Fixa" ID="You have increased your * to {{C|*}}!">Você aumentou {1} para {{C|{2}}}!</string>
 </strings>

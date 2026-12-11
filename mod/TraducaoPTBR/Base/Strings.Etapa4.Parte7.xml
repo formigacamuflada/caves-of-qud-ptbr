@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Fogueira: renomear receitas -->
+  <string Context="Campfire CookFromRecipe Rename" ID="You can't rename a recipe that someone else created.">Você não pode renomear uma receita criada por outra pessoa.</string>
+  <string Context="Campfire CookFromRecipe Rename" ID="Enter a new recipe name, or leave blank to return to its original name.">Digite um novo nome para a receita ou deixe em branco para restaurar o nome original.</string>
+  <string Context="Campfire CookFromRecipe Rename Unrename" ID="You rename the recipe to '=originalname='.">Você renomeia a receita para '=originalname='.</string>
+  <string Context="Campfire CookFromRecipe Rename Success" ID="You rename the recipe to '=newname='.">Você renomeia a receita para '=newname='.</string>
+
+  <!-- Fogueira: acender e pontos de interesse -->
+  <string Context="CampfireRemains AttemptLight FailInPool" ID="You cannot light =object.the.name= while =object.itis= in =pool.the.name=.">Você não pode acender =object.the.name= enquanto =object.itis= em =pool.the.name=.</string>
+  <string Context="CampfireRemains AttemptLight AnnounceSuccess" ID="=subject.Does:light= =object.the.name=.">=subject.Does:acende= =object.the.name=.</string>
+  <string Context="Campfire GetPointsOfInterest" ID="nearest">mais próxima</string>
+  <string Context="Campfire PresetMeal CookingActions" ID="Eat =cookingRecipe.name.recolor:Y=">Comer =cookingRecipe.name.recolor:Y=</string>
+
+  <!-- Fogueira: conservar alimentos -->
+  <string Context="Campfire PreserveItems default ServingType" ID="serving">porção</string>
+  <string Context="Campfire PreserveItems default ServingName" ID="=sample.displayNameOnlyDirect=">=sample.displayNameOnlyDirect=</string>
+  <string Context="Campfire PreserveItem item n=1, capitalize" ID="=item.A.name= into =servingNum= =servingType.pluralize#servingNum= of =servingName=">=item.A.name= em =servingNum= =servingType.pluralize#servingNum= de =servingName=</string>
+  <string Context="Campfire PreserveItem item n=1, no capitalize" ID="=item.a.name= into =servingNum= =servingType.pluralize#servingNum= of =servingName=">=item.a.name= em =servingNum= =servingType.pluralize#servingNum= de =servingName=</string>
+  <string Context="Campfire PreserveItem item n!=1, capitalize" ID="=num= =item.pluralize= into =servingNum= =servingType.pluralize#servingNum= of =servingName=">=num= =item.pluralize= em =servingNum= =servingType.pluralize#servingNum= de =servingName=</string>
+  <string Context="Campfire PreserveItem item n!=1, no capitalize" ID="=num= =item.pluralize= into =servingNum= =servingType.pluralize#servingNum= of =servingName=">=num= =item.pluralize= em =servingNum= =servingType.pluralize#servingNum= de =servingName=</string>
+  <string Context="Campfire NotHungry" ID="You aren't hungry. Instead, you relax by the warmth of the fire.">Você não está com fome. Em vez disso, relaxa ao calor do fogo.</string>
+  <string Context="Campfire Preserve error" ID="You don't have the Cooking and Gathering skill.">Você não tem a perícia Culinária e Coleta.</string>
+  <string Context="Campfire Preserve error" ID="You don't have anything to preserve.">Você não tem nada para conservar.</string>
+  <string Context="Campfire Preserve final message" ID="You preserved:&#xA;&#xA;=items.join:.&#xA;=." Value="Você conservou:&#xA;&#xA;=items.join:.&#xA;=." />
+  <string Context="Campfire PreserveExotic error" ID="You don't have the Cooking and Gathering skill.">Você não tem a perícia Culinária e Coleta.</string>
+  <string Context="Campfire PreserveExotic error" ID="You don't have anything to preserve.">Você não tem nada para conservar.</string>
+  <string Context="Campfire PreserveExotic item name" ID="=item.name=">=item.name=</string>
+  <string Context="Campfire PreserveExotic" ID="Choose exotic foods to preserve.">Escolha os alimentos exóticos que deseja conservar.</string>
+  <string Context="Campfire PreserveExotic ConfirmUseImportant verb" ID="preserve">conservar</string>
+  <string Context="Campfire PreserveExotic AskNumber Title" ID="=item.DisplayNameOnlyDirect=: how many do you want to preserve? (max =equals= =item.count=)">=item.DisplayNameOnlyDirect=: quantos você quer conservar? (máx. =equals= =item.count=)</string>
+  <string Context="Campfire PreserveExotic Final Message" ID="You preserved:&#xA;&#xA;=preserveItem=." Value="Você conservou:&#xA;&#xA;=preserveItem=." />
+
+  <!-- Fogueira: cozinhar com ingredientes -->
+  <string Context="Campfire CookPresetMeal Carnivorous Sick" ID="Ugh, you feel sick.">Argh, você passa mal.</string>
+  <string Context="Campfire CookFromIngredients ingredient name" ID="=subject.cookingIngredientName=">=subject.cookingIngredientName=</string>
+  <string Context="Campfire CookFromIngredients Error" ID="You don't have the Cooking and Gathering skill.">Você não tem a perícia Culinária e Coleta.</string>
+  <string Context="Campfire CookFromIngredients remaining, selected &lt; max" ID="&#xA;{{y|[up to =n= remaining]}}" Value="&#xA;{{y|[restam até =n=]}}" />
+  <string Context="Campfire CookFromIngredients remaining, selected = max" ID="&#xA;{{y|[0 remaining]}}" Value="&#xA;{{y|[restam 0]}}" />
+  <string Context="Campfire CookFromIngredients - select ingredients cook action" ID="{{W|Cook with the {{=color=|=n=}} selected ingredients.}}=remaining=">{{W|Cozinhar com os {{=color=|=n=}} ingredientes selecionados.}}=remaining=</string>
+  <string Context="Campfire CookFromIngredients ingredient selector menu" ID="=selected.checkbox.color=  =name= {{K|x=count=}}">=selected.checkbox.color=  =name= {{K|x=count=}}</string>
+  <string Context="Campfire CookFromIngredients ingredient selector menu title" ID="Choose ingredients to cook with.">Escolha os ingredientes para cozinhar.</string>
+  <string Context="Campfire CookFromIngredients Inspired Picker Title" ID="You let inspiration guide you toward a mouthwatering dish.">Você se deixa levar pela inspiração rumo a um prato de dar água na boca.</string>
+  <string Context="Campfire CookFromIngredients Inspired Recipe" ID="You create a new recipe for {{|=recipe.name=}}!">Você cria uma nova receita de {{|=recipe.name=}}!</string>
+  <string Context="Campfire AskFavorite Yes" ID="Yes">Sim</string>
+  <string Context="Campfire AskFavorite No" ID="No">Não</string>
+  <string Context="Campfire CookFromIngredients Inspired Recipe AskFavorite" ID="You create a new recipe for {{|=recipe.name=}}!">Você cria uma nova receita de {{|=recipe.name=}}!</string>
+  <string Context="Campfire AskFavorite" ID="Would you like to add this recipe to your favorites?">Deseja adicionar esta receita às suas favoritas?</string>
+  <string Context="Campfire CookFromIngredients Inspired Recipe Accomplishment" ID="You invented a mouthwatering dish called {{|=recipe.name=}}!">Você inventou um prato de dar água na boca chamado {{|=recipe.name=}}!</string>
+  <string Context="Campfire CookFromIngredients final message" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#xA;&#xA;{{W|=effect=}}" Value="Você começa a metabolizar a refeição e ganha o seguinte efeito pelo resto do dia:&#xA;&#xA;{{W|=effect=}}" />
+
+  <!-- Fogueira: cozinhar a partir de receitas -->
+  <string Context="Campfire CookFromRecipe Error" ID="You don't have the Cooking and Gathering skill.">Você não tem a perícia Culinária e Coleta.</string>
+  <string Context="Campfire CookFromRecipe Error" ID="You don't know any recipes.">Você não conhece nenhuma receita.</string>
+  <string Context="Campfire CookFromRecipe Menu - hidden display" ID="{{K|&lt; =countMissing= hidden for missing ingredients &gt;}}">{{K|&lt; =countMissing= ocultas por falta de ingredientes &gt;}}</string>
+  <string Context="Campfire CookFromRecipe Menu - Show hidden option" ID="Show =countMissing= hidden recipes missing ingredients">Mostrar =countMissing= receitas ocultas por falta de ingredientes</string>
+  <string Context="Campfire CookFromRecipe Menu Title" ID="Choose a recipe">Escolha uma receita</string>
+  <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Add to favorite recipes">Adicionar às receitas favoritas</string>
+  <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Remove from favorite recipes">Remover das receitas favoritas</string>
+  <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Cook">Cozinhar</string>
+  <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Rename">Renomear</string>
+  <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Forget">Esquecer</string>
+  <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Back">Voltar</string>
+  <string Context="Campfire CookFromRecipe Confirm Forget" ID="Are you sure you want to forget this recipe?">Tem certeza de que deseja esquecer esta receita?</string>
+
+  <!-- Fogueira: erros, menu e refeições -->
+  <string Context="Campfire Cook Error" ID="You can't cook with hostile creatures nearby.">Você não pode cozinhar com criaturas hostis por perto.</string>
+  <string Context="Campfire Cook Error" ID="=subject.Does:are= turned off.">=subject.Does:está= desligad=subject.gen:o:a:e=.</string>
+  <string Context="Campfire Cook Error" ID="=subject.Does:do= not have enough charge to operate.">=subject.Does:não tem= carga suficiente para operar.</string>
+  <string Context="Campfire Cook Error" ID="=subject.Does:need= to be hung up first.">=subject.Does:precisa= ser pendurad=subject.gen:o:a:e= primeiro.</string>
+  <string Context="Campfire Cook Error" ID="=subject.Does:do= not seem to be working.">=subject.Does:não parece= funcionar.</string>
+  <string Context="Campfire Cook CookingActions Menu Title" ID="{{W|The fire breathes its warmth on your bones.}}">{{W|O fogo sopra seu calor sobre seus ossos.}}</string>
+  <string Context="Campfire RollTasty" ID="You eat the meal. It's tastier than usual.">Você come a refeição. Está mais saborosa que de costume.</string>
+  <string Context="Campfire RollTasty" ID="You gorge on the succulent meat. It's tastier than usual.">Você se empanturra da carne suculenta. Está mais saborosa que de costume.</string>
+  <string Context="Campfire RollIngredients Failure" ID="a pinch of salt">uma pitada de sal</string>
+  <string Context="Campfire RollIngredients ingredient name" ID="=ingredient.a.cookingIngredientName=">=ingredient.a.cookingIngredientName=</string>
+  <string Context="Campfire RollIngredients random ingredient" ID="=spice:cooking.ingredient.!random=">=spice:cooking.ingredient.!random=</string>
+  <string Context="Campfire DescribeMeal fallback default ingredients" ID="unknown">ingredientes desconhecidos</string>
+  <string Context="Campfire DescribeMeal" ID="=spice:cooking.cookTemplate.!random=">=spice:cooking.cookTemplate.!random=</string>
+
+  <!-- Panaceias: estancar ferimentos -->
+  <string Context="Campfire NostrumsStopBleeding" ID="You try to staunch the wounds of =object.the.name=, but your limbs pass through =object.them=.">Você tenta estancar os ferimentos de =object.the.name=, mas seus membros passam direto, sem tocar em nada.</string>
+  <string Context="Campfire NostrumsStopBleeding" ID="You try to staunch the wounds of =object.the.name=, but cannot affect =object.them=.">Você tenta estancar os ferimentos de =object.the.name=, mas não surte efeito.</string>
+  <string Context="Campfire NostrumsStopBleeding" ID="You staunch your wounds, though some are too deep to treat.">Você estanca seus ferimentos, embora alguns sejam profundos demais para tratar.</string>
+  <string Context="Campfire NostrumsStopBleeding" ID="You staunch the wounds of =object.the.name=, though some are too deep to treat.">Você estanca os ferimentos de =object.the.name=, embora alguns sejam profundos demais para tratar.</string>
+  <string Context="Campfire NostrumsStopBleeding" ID="You staunch your wounds.">Você estanca seus ferimentos.</string>
+  <string Context="Campfire NostrumsStopBleeding" ID="You staunch the wounds of =object.the.name=.">Você estanca os ferimentos de =object.the.name=.</string>
+  <string Context="Campfire NostrumsStopBleeding" ID="=object.name's= wounds are too deep to treat.">Os ferimentos de =object.the.name= são profundos demais para tratar.</string>
+  <string Context="Campfire NostrumsStopBleeding" ID="You are not bleeding.">Você não está sangrando.</string>
+  <string Context="Campfire NostrumsStopBleeding" ID="Neither you nor =object.the.name= are bleeding.">Nem você nem =object.the.name= estão sangrando.</string>
+  <string Context="Campfire NostrumsStopBleeding" ID="Neither you nor any of your nearby companions are bleeding.">Nem você nem nenhum dos seus companheiros próximos estão sangrando.</string>
+
+  <!-- Panaceias: tratar veneno -->
+  <string Context="Campfire NostrumsTreatPoison" ID="Treat whom first?">Tratar quem primeiro?</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="Treat whom next?">Tratar quem em seguida?</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="You have no medicinal ingredients with which to treat the poison coursing through =object.the.name=.">Você não tem ingredientes medicinais para tratar o veneno que percorre o corpo de =object.the.name=.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="Select an ingredient to use.">Selecione um ingrediente para usar.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="You try to cure the poison coursing through =object.the.name=, but your limbs pass through =object.them=.">Você tenta curar o veneno que percorre o corpo de =object.the.name=, mas seus membros passam direto, sem tocar em nada.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="You try to cure the poison coursing through =object.the.name=, but cannot affect =object.them=.">Você tenta curar o veneno que percorre o corpo de =object.the.name=, mas não surte efeito.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="You cure the =result.pluralize:poison= coursing through =object.the.name= with a balm made from =cure.a.name:single=.">Você cura a intoxicação por =result.pluralize:veneno= de =object.the.name= com um bálsamo feito de =cure.a.name:single=.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="You try to cure the poison coursing through =object.the.name=, but your cures are ineffective.">Você tenta curar o veneno que percorre o corpo de =object.the.name=, mas seus remédios não surtem efeito.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="The poison affecting you is too strong to be cured by your nostrums.">O veneno que afeta você é forte demais para ser curado por suas panaceias.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="The poison affecting you and =object.the.name= is too strong to be cured by your nostrums.">O veneno que afeta você e =object.the.name= é forte demais para ser curado por suas panaceias.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="The poison affecting you and your companions is too strong to be cured by your nostrums.">O veneno que afeta você e seus companheiros é forte demais para ser curado por suas panaceias.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="The poison affecting =list.andList= is too strong to be cured by your nostrums.">O veneno que afeta =list.andList= é forte demais para ser curado por suas panaceias.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="You are not poisoned.">Não há veneno no seu corpo.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="Neither you nor =object.the.name= are poisoned.">Nem você nem =object.the.name= estão envenenados.</string>
+  <string Context="Campfire NostrumsTreatPoison" ID="Neither you nor any of your nearby companions are poisoned.">Nem você nem nenhum dos seus companheiros próximos estão envenenados.</string>
+
+  <!-- Panaceias: tratar doença -->
+  <string Context="Campfire NostrumsTreatIllness" ID="Treat whom first?">Tratar quem primeiro?</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="Treat whom next?">Tratar quem em seguida?</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="You have no medicinal ingredients with which to treat =object.name's= illness.">Você não tem ingredientes medicinais para tratar a doença de =object.the.name=.</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="Select an ingredient to use.">Selecione um ingrediente para usar.</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="You try to cure =object.name's= illness, but your limbs pass through =object.them=.">Você tenta curar a doença de =object.the.name=, mas seus membros passam direto, sem tocar em nada.</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="You try to cure =object.name's= illness, but cannot affect =object.them=.">Você tenta curar a doença de =object.the.name=, mas não surte efeito.</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="You cure =object.name's= illness with a balm made from =cure.a.name:single=.">Você cura a doença de =object.the.name= com um bálsamo feito de =cure.a.name:single=.</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="You are not ill.">Você não está doente.</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="Neither you nor =object.the.name= are ill.">Nem você nem =object.the.name= estão doentes.</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="Neither you nor any of your nearby companions are ill.">Nem você nem nenhum dos seus companheiros próximos estão doentes.</string>
+
+  <!-- Panaceias: tratar doença incipiente -->
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="Treat whom first?">Tratar quem primeiro?</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="Treat whom next?">Tratar quem em seguida?</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnest" ID="=object.Doesly:already:have= boosted immunity from a nostrum.">=object.Doesly:já:tem= a imunidade reforçada por uma panaceia.</string>
+  <string Context="Campfire NostrumsTreadDiseaseOnset" ID="You have no medicinal ingredients with which to treat =object.name's= =effect.description=.">Você não tem ingredientes medicinais para tratar =object.the.name= (=effect.description=).</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="Select an ingredient to use.">Selecione um ingrediente para usar.</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="You try to cure =object.name's= disease onset, but your limbs pass through =object.them=.">Você tenta curar a doença incipiente de =object.the.name=, mas seus membros passam direto, sem tocar em nada.</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="You try to cure =object.name's= disease onset, but cannot affect =object.them=.">Você tenta curar a doença incipiente de =object.the.name=, mas não surte efeito.</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="You cure =object.name's= =effect.description= with a balm made from =cure.a.name:single=.">Você cura =object.the.name= (=effect.description=) com um bálsamo feito de =cure.a.name:single=.</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="You boost =object.name's= immunity with a balm made from =cure.a.name:single=.">Você reforça a imunidade de =object.the.name= com um bálsamo feito de =cure.a.name:single=.</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="You try to boost =object.name's= immunity with a balm made from =cure.a.name:single=, but it is ineffective.">Você tenta reforçar a imunidade de =object.the.name= com um bálsamo feito de =cure.a.name:single=, mas não surte efeito.</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="You are not suffering from the onset of a disease.">Você não apresenta sinais de doença incipiente.</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="Neither you nor =object.the.name= are suffering from the onset of a disease.">Nem você nem =object.the.name= apresentam sinais de doença incipiente.</string>
+  <string Context="Campfire NostrumsTreatDiseaseOnset" ID="Neither you nor any of your nearby companions are suffering from the onset of a disease.">Nem você nem nenhum dos seus companheiros próximos apresentam sinais de doença incipiente.</string>
+
+  <!-- Fogueira: apagar -->
+  <string Context="Campfire Extinguish" ID="=subject.Does:extinguish= =object.the.name=.">=subject.Does:apaga= =object.the.name=.</string>
+  <string Context="Campfire Extinguish (no actor)" ID="=subject.Does:are= extinguished by =object.the.name=.">=subject.Does:é= apagad=subject.gen:o:a:e= por =object.the.name=.</string>
+</strings>

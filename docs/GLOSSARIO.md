@@ -192,6 +192,15 @@ Base: **sistema elu** (o mais difundido em PT-BR; usado na tradução oficial de
 
 * **Possessivos:** em português concordam com a coisa possuída ("sua espada"), então os tokens de possessivo viram "seu/sua"
   no texto; para marcar o dono use "de + pronome" (dele, dela, delu, dile).
+* **Artigos (decisão do usuário, 2026-12-11):** o artigo de uma pessoa ou criatura **segue os pronomes**, não o gênero:
+  pronomes neutros (elu, ilu, el, ile, "they" singular, *hartind*, *elverson*, gerados) → **le / les** e **ume / umes**
+  ("Le clone", "ume viajante"); conjunto ele/ela escolhido → o/a, um/uma, mesmo que o gênero seja outro. Coisas e animais
+  "it" seguem o gênero da palavra. Implementado em `TranslatorPortuguese.GeneroPorPronomes`.
+* **"They" padrão de criaturas sem gênero (decisão do usuário, 2026-12-11):** o jogo dá "nonspecific" (they) a toda
+  criatura com cérebro sem gênero no blueprint (plantas como jilted lover e seed-spitting vine, alguns monstros). Em
+  português esses casos seguem o **gênero da palavra** — artigo, pronome e concordância ("a trepadeira", "ela",
+  "estonteada"), não le/ume. Continuam neutros (elu, le/ume): quem tem `Gender`/`RandomGender` no blueprint ou em
+  propriedade, nome próprio, o jogador, clones e aldeões nomeados. Implementado em `PortugueseGender.NaoEspecificoPadrao`.
 * **Termos de tratamento (Genders.xml):** man/woman/person → homem/mulher/pessoa; boy/girl/child → menino/menina/criança;
   friend → amigo/amiga/amigue; son/daughter/child → filho/filha/filhe; brother/sister/sibling → irmão/irmã/irmane;
   father/mother/parent → pai/mãe/progenitore; "sib" (gíria do jogo) → irmane; hindren: faun → filhote, buck → gamo,

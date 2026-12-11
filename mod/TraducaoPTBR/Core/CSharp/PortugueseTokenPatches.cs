@@ -378,4 +378,24 @@ namespace TraducaoPTBR.Language
             catch (Exception) { }
         }
     }
+
+    /// <summary>
+    /// =x.a.number= ("a 15", "an 8"): em português o número vai sem artigo ("15% de chance"). Sem este patch saía
+    /// "a 15% de chance" / "an 8% de chance" (Grammar.AOrAnBeforeNumber é só inglês).
+    /// </summary>
+    [HarmonyPatch]
+    public static class PortugueseNumberWithArticlePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(typeof(NumberReplacers), "GetNumberWithArticle", new[] { typeof(VariableContext), typeof(int) });
+
+        public static bool Prefix(VariableContext Context, int Number)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive) return true;
+            Context.Value.Append(Number);
+            return false;
+        }
+    }
 }

@@ -532,6 +532,7 @@
   <string Context="CleaveOnHit RulesPostfix ChanceCritical" ID="=chance=% chance to cleave armor on critical hit">=chance=% de chance de fender armadura em acerto crítico</string>
   <string Context="CleaveOnHit RulesPostfix ChanceMentalCritical" ID="=chance=% chance to cleave mental armor on critical hit">=chance=% de chance de fender armadura mental em acerto crítico</string>
   <string Context="CloneOnHit AttackerHit Destabilizes" ID="=subject.Does:destabilize=.">=subject.Does:se desestabiliza=.</string>
+  <string Context="Cloning - Renaming a proper name" ID="clone of =subject.refname:withIndefiniteArticle=">clone de =subject.refname:withIndefiniteArticle=</string>
   <string Context="Cloning Accomplishment" ID="On the =day= of =month=, you multiplied.">No =day= de =month=, você se multiplicou.</string>
   <string Context="Cloning Accomplishment muralText" ID="In the month of =month= of =year=, =player.name= immaculately birthed =player.reflexive=.">No mês de =month= de =year=, =player.name= deu à luz a si mesm=player.gen:o:a:e= de forma imaculada.</string>
   <string Context="Cloning detach message log" ID="=subject.A.name= =subject.verb:detach= from =object.the.name=!">=subject.A.name= =subject.verb:se desprende= de =object.the.name=!</string>

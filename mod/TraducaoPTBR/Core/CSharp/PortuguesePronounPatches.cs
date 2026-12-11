@@ -39,6 +39,7 @@ namespace TraducaoPTBR.Language
                 case "hindren female":
                     return GeneroPT.Feminino;
                 case "nonspecific":
+                    return NaoEspecificoPadrao(obj) ? FromWord(obj) : GeneroPT.Neutro;
                 case "hartind":
                     return GeneroPT.Neutro;
                 case "elverson":
@@ -154,6 +155,25 @@ namespace TraducaoPTBR.Language
         public static bool IsDivine(GameObject obj)
         {
             try { var p = obj?.GetPronounProvider(); return p != null && !(p is Gender) && KindOf(p) == PronounKind.Divino; }
+            catch (Exception) { return false; }
+        }
+
+        /// <summary>
+        /// "nonspecific" (they) que o jogo dá POR PADRÃO a toda criatura com cérebro sem gênero definido
+        /// (GameObject.GetGender: plantas, alguns monstros). Decisão do usuário (2026-12-11, GLOSSARIO seção 6):
+        /// nesses casos o português segue o gênero da palavra ("a trepadeira", "o espinheiro"), não le/ume.
+        /// Continuam neutros: quem tem o gênero no blueprint/propriedade (Gender, RandomGender), nome próprio,
+        /// o jogador, clones e aldeões nomeados.
+        /// </summary>
+        public static bool NaoEspecificoPadrao(GameObject obj)
+        {
+            try
+            {
+                if (obj == null || obj.IsPlayer() || obj.IsOriginalPlayerBody() || obj.HasProperName) return false;
+                if (!string.IsNullOrEmpty(obj.GetPropertyOrTag("Gender")) || !string.IsNullOrEmpty(obj.GetPropertyOrTag("RandomGender"))) return false;
+                if (obj.HasProperty("IsClone") || obj.HasProperty("CloneOf") || obj.HasProperty("NamedVillager")) return false;
+                return true;
+            }
             catch (Exception) { return false; }
         }
 

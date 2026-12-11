@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!--
+    Nomes de efeito e textos flutuantes escritos fixos no código (motor: Core/CSharp/PortugueseEffectPatches.cs,
+    mesmo formato das mensagens fixas: * → {1}, {2}...). {g:o:a:e} concorda com quem sofre o efeito
+    (ou com de quem sai o texto): atordoado/atordoada/atordoade.
+    A cor externa ({{C|stunned}}) e códigos "&W" iniciais são tirados antes da busca e devolvidos depois;
+    por isso o ID é só o miolo ("stunned"). Textos flutuantes: os asteriscos de enfeite também são tirados
+    ("*stunned*" → ID "stunned"); sem entrada em "Texto Flutuante", vale a de "Efeito".
+    Efeitos que já usam a tabela do jogo (_S) estão nas Strings.Etapa4.*.xml.
+    Pendente (Etapa 3): nomes de tônicos ("salve tonic", "hulk honey tonic"...) — decidir com os itens.
+  -->
+
+  <!-- Efeito (GetDescription / DisplayName) -->
+  <string Context="Efeito" ID="stunned">atordoad{g:o:a:e}</string>
+  <string Context="Efeito" ID="stunned by gas">atordoad{g:o:a:e} por gás</string>
+  <string Context="Efeito" ID="confused">confus{g:o:a:e}</string>
+  <string Context="Efeito" ID="FURIOUS">FURIOS{g:O:A:E:OS:AS}</string>
+  <string Context="Efeito" ID="crippled">aleijad{g:o:a:e}</string>
+  <string Context="Efeito" ID="bleeding">sangrando</string>
+  <string Context="Efeito" ID="nosebleed">sangramento nasal</string>
+  <string Context="Efeito" ID="hemorrhaging">em hemorragia</string>
+  <string Context="Efeito" ID="nasally bleeding">sangrando pelo nariz</string>
+  <string Context="Efeito" ID="nasally leaking">vazando pelo nariz</string>
+  <string Context="Efeito" ID="cerebrally bleeding">sangrando no cérebro</string>
+  <string Context="Efeito" ID="cerebrally leaking">vazando no cérebro</string>
+  <string Context="Efeito" ID="poisoned">envenenad{g:o:a:e}</string>
+  <string Context="Efeito" ID="poisoned by gas">envenenad{g:o:a:e} por gás</string>
+  <string Context="Efeito" ID="phase spider venom">veneno de aranha de fase</string>
+  <string Context="Efeito" ID="poisoned with phase spider venom">envenenad{g:o:a:e} com veneno de aranha de fase</string>
+  <string Context="Efeito" ID="covered in spores">cobert{g:o:a:e} de esporos</string>
+  <string Context="Efeito" ID="paralyzed">paralisad{g:o:a:e}</string>
+  <string Context="Efeito" ID="immobilized">imobilizad{g:o:a:e}</string>
+  <string Context="Efeito" ID="mobility impaired">com mobilidade reduzida</string>
+  <string Context="Efeito" ID="hampered">tolhid{g:o:a:e}</string>
+  <string Context="Efeito" ID="overburdened">sobrecarregad{g:o:a:e}</string>
+  <string Context="Efeito" ID="prone">caíd{g:o:a:e}</string>
+  <string Context="Efeito" ID="lying on *">deitad{g:o:a:e} em {1}</string>
+  <string Context="Efeito" ID="sitting">sentad{g:o:a:e}</string>
+  <string Context="Efeito" ID="sitting on *">sentad{g:o:a:e} em {1}</string>
+  <string Context="Efeito" ID="stuck">pres{g:o:a:e}</string>
+  <string Context="Efeito" ID="stuck in *">pres{g:o:a:e} em {1}</string>
+  <string Context="Efeito" ID="agarrado">agarrad{g:o:a:e}</string>
+  <string Context="Efeito" ID="agarrado por *">agarrad{g:o:a:e} por {1}</string>
+  <string Context="Efeito" ID="engulfed by *">engolfad{g:o:a:e} por {1}</string>
+  <string Context="Efeito" ID="enclosed in *">encerrad{g:o:a:e} em {1}</string>
+  <string Context="Efeito" ID="latched onto">abocanhad{g:o:a:e}</string>
+  <string Context="Efeito" ID="rooted">enraizad{g:o:a:e}</string>
+  <string Context="Efeito" ID="grounded">impedid{g:o:a:e} de voar</string>
+  <string Context="Efeito" ID="terrified">aterrorizad{g:o:a:e}</string>
+  <string Context="Efeito" ID="shaken">abalad{g:o:a:e}</string>
+  <string Context="Efeito" ID="shamed">envergonhad{g:o:a:e}</string>
+  <string Context="Efeito" ID="stressed">estressad{g:o:a:e}</string>
+  <string Context="Efeito" ID="enraged">enfurecid{g:o:a:e}</string>
+  <string Context="Efeito" ID="frenzied">em frenesi</string>
+  <string Context="Efeito" ID="lost">perdid{g:o:a:e}</string>
+  <string Context="Efeito" ID="marked">marcad{g:o:a:e}</string>
+  <string Context="Efeito" ID="marked by *">marcad{g:o:a:e} por {1}</string>
+  <string Context="Efeito" ID="proselytized">proselitizad{g:o:a:e}</string>
+  <string Context="Efeito" ID="suppressed">suprimid{g:o:a:e}</string>
+  <string Context="Efeito" ID="syphoned">sifonad{g:o:a:e}</string>
+  <string Context="Efeito" ID="drained">esgotad{g:o:a:e}</string>
+  <string Context="Efeito" ID="vitalized">vitalizad{g:o:a:e}</string>
+  <string Context="Efeito" ID="refreshed">revigorad{g:o:a:e}</string>
+  <string Context="Efeito" ID="illuminated">iluminad{g:o:a:e}</string>
+  <string Context="Efeito" ID="phosphorescent">fosforescente</string>
+  <string Context="Efeito" ID="gleaming">reluzente</string>
+  <string Context="Efeito" ID="scintillating">cintilante</string>
+  <string Context="Efeito" ID="floppy">molenga</string>
+  <string Context="Efeito" ID="inhabited">habitad{g:o:a:e}</string>
+  <string Context="Efeito" ID="mutating">mutando</string>
+  <string Context="Efeito" ID="irisdual molting">muda irisdual</string>
+  <string Context="Efeito" ID="prowling">à espreita</string>
+  <string Context="Efeito" ID="coiling">enrolando a língua</string>
+  <string Context="Efeito" ID="springing">impulsionad{g:o:a:e}</string>
+  <string Context="Efeito" ID="sprinting">em disparada</string>
+  <string Context="Efeito" ID="swimming">nadando</string>
+  <string Context="Efeito" ID="wading">vadeando</string>
+  <string Context="Efeito" ID="submerged">submers{g:o:a:e}</string>
+  <string Context="Efeito" ID="covered in liquid">cobert{g:o:a:e} de líquido</string>
+  <string Context="Efeito" ID="stained by liquid">manchad{g:o:a:e} de líquido</string>
+  <string Context="Efeito" ID="camouflaged">camuflad{g:o:a:e}</string>
+  <string Context="Efeito" ID="urban camouflage">camuflagem urbana</string>
+  <string Context="Efeito" ID="camouflage for an urban environment">camuflagem para ambiente urbano</string>
+  <string Context="Efeito" ID="corrected vision">visão corrigida</string>
+  <string Context="Efeito" ID="meditating">meditando</string>
+  <string Context="Efeito" ID="trance">transe</string>
+  <string Context="Efeito" ID="entranced">em transe</string>
+  <string Context="Efeito" ID="war trance">transe de guerra</string>
+  <string Context="Efeito" ID="in a {{r|war trance}}">em {{r|transe de guerra}}</string>
+  <string Context="Efeito" ID="waking dream">sonho desperto</string>
+  <string Context="Efeito" ID="deep dreaming">sonho profundo</string>
+  <string Context="Efeito" ID="deeply dreaming">sonhando profundamente</string>
+  <string Context="Efeito" ID="wakeful">desperto</string>
+  <string Context="Efeito" ID="safe mode">modo de segurança</string>
+  <string Context="Efeito" ID="warming up">aquecendo</string>
+  <string Context="Efeito" ID="stasis">estase</string>
+  <string Context="Efeito" ID="in stasis">em estase</string>
+  <string Context="Efeito" ID="time cubed">tempo ao cubo</string>
+  <string Context="Efeito" ID="time-dilated">com o tempo dilatado</string>
+  <string Context="Efeito" ID="time-dilated ({{C|*}} Quickness)">com o tempo dilatado ({{C|{1}}} de Rapidez)</string>
+  <string Context="Efeito" ID="quantum-locked">em trava quântica</string>
+  <string Context="Efeito" ID="nullphased">com a fase anulada</string>
+  <string Context="Efeito" ID="omniphase">onifase</string>
+  <string Context="Efeito" ID="synapse snap">estalo sináptico</string>
+  <string Context="Efeito" ID="synaptically snappy">sinapticamente ágil</string>
+  <string Context="Efeito" ID="cardiac arrest">parada cardíaca</string>
+  <string Context="Efeito" ID="in cardiac arrest">em parada cardíaca</string>
+  <string Context="Efeito" ID="cybernetic rejection syndrome">síndrome de rejeição cibernética</string>
+  <string Context="Efeito" ID="subject to cybernetic rejection syndrome">sujeit{g:o:a:e} à síndrome de rejeição cibernética</string>
+  <string Context="Efeito" ID="piloting">pilotando</string>
+  <string Context="Efeito" ID="piloting *">pilotando {1}</string>
+  <string Context="Efeito" ID="unpiloted">sem piloto</string>
+  <string Context="Efeito" ID="unpowered">sem energia</string>
+  <string Context="Efeito" ID="rusted">enferrujad{g:o:a:e}</string>
+  <string Context="Efeito" ID="cracked">rachad{g:o:a:e}</string>
+  <string Context="Efeito" ID="cleaved">fendid{g:o:a:e}</string>
+  <string Context="Efeito" ID="cleaved ({{C|-* AV}})">fendid{g:o:a:e} ({{C|-{1} AV}})</string>
+  <string Context="Efeito" ID="psionically cleaved">fendid{g:o:a:e} psionicamente</string>
+  <string Context="Efeito" ID="psionically cleaved (-* MA)">fendid{g:o:a:e} psionicamente (-{1} MA)</string>
+  <string Context="Efeito" ID="shield wall">parede de escudos</string>
+  <string Context="Efeito" ID="En garde!">En garde!</string>
+  <string Context="Efeito" ID="aggressive stance">postura agressiva</string>
+  <string Context="Efeito" ID="in aggressive stance">em postura agressiva</string>
+  <string Context="Efeito" ID="defensive stance">postura defensiva</string>
+  <string Context="Efeito" ID="in defensive stance">em postura defensiva</string>
+  <string Context="Efeito" ID="dueling stance">postura de duelo</string>
+  <string Context="Efeito" ID="in dueling stance">em postura de duelo</string>
+  <string Context="Efeito" ID="well fed (+* *)&amp;y">bem alimentad{g:o:a:e} (+{1} {2})&amp;y</string>
+  <string Context="Efeito" ID="heal 20 hp">cura 20 HP</string>
+  <string Context="Efeito" ID="+10% to natural healing rate">+10% na taxa de cura natural</string>
+  <string Context="Efeito" ID="+1 STR">+1 FOR</string>
+  <string Context="Efeito" ID="+3 Str for the next three hours">+3 FOR pelas próximas três horas</string>
+
+  <!-- Texto Flutuante (ParticleText); ID sem os asteriscos de enfeite -->
+  <string Context="Texto Flutuante" ID="remains stunned">continua atordoad{g:o:a:e}</string>
+  <string Context="Texto Flutuante" ID="made save vs. stun">resistiu ao atordoamento</string>
+  <string Context="Texto Flutuante" ID="critical hit">acerto crítico</string>
+  <string Context="Texto Flutuante" ID="knocked prone">derrubad{g:o:a:e}</string>
+  <string Context="Texto Flutuante" ID="broke free">se soltou</string>
+  <string Context="Texto Flutuante" ID="bonded">vinculad{g:o:a:e}</string>
+  <string Context="Texto Flutuante" ID="block (* AV)">bloqueio ({1} AV)</string>
+  <string Context="Texto Flutuante" ID="cleave (-* AV)">fender (-{1} AV)</string>
+  <string Context="Texto Flutuante" ID="psionic cleave (-* MA)">fender psiônico (-{1} MA)</string>
+  <string Context="Texto Flutuante" ID="synapse snap wore off">fim do estalo sináptico</string>
+  <string Context="Texto Flutuante" ID="* reduced to dust">{1} virou pó</string>
+  <string Context="Texto Flutuante" ID="* rusted">{1} enferrujou</string>
+  <string Context="Texto Flutuante" ID="* cracked">{1} rachou</string>
+
+  <!-- Motivo da Morte (tela de morte; Core/CSharp/PortugueseDeathReasonPatches.cs). ID = categoria montada em
+       Physics.cs ("You were <categoria> by X."); o motor põe "Você foi"/"Você", "acidentalmente", "por dano refletido"
+       e a preposição. Categorias que começam com "morreu"/"sangrou" não levam "foi". -->
+  <string Context="Motivo da Morte" ID="killed">abatid{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="cooked">cozid{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="immolated">imolad{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="vaporized">vaporizad{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="frozen to death">congelad{g:o:a:e} até a morte</string>
+  <string Context="Motivo da Morte" ID="electrocuted">eletrocutad{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="dissolved">dissolvid{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="disintegrated">desintegrad{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="plasma-burned to death">queimad{g:o:a:e} até a morte por plasma</string>
+  <string Context="Motivo da Morte" ID="lased to death">abatid{g:o:a:e} a laser</string>
+  <string Context="Motivo da Morte" ID="illuminated to death">iluminad{g:o:a:e} até a morte</string>
+  <string Context="Motivo da Morte" ID="died of poison">morreu envenenad{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="bled to death">sangrou até a morte</string>
+  <string Context="Motivo da Morte" ID="died of asphyxiation">morreu asfixiad{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="failed">falhou</string>
+  <string Context="Motivo da Morte" ID="drained to extinction">drenada até a extinção</string>
+  <string Context="Motivo da Morte" ID="psychically extinguished">extint{g:o:a:e} psiquicamente</string>
+  <string Context="Motivo da Morte" ID="mentally obliterated">obliterad{g:o:a:e} mentalmente</string>
+  <string Context="Motivo da Morte" ID="pricked to death">espetad{g:o:a:e} até a morte</string>
+  <string Context="Motivo da Morte" ID="bitten to death">mordid{g:o:a:e} até a morte</string>
+  <string Context="Motivo da Morte" ID="obliterated">obliterad{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="destroyed">destruíd{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="Your mind winked out of existence.">Sua mente se apagou da existência.</string>
+</strings>

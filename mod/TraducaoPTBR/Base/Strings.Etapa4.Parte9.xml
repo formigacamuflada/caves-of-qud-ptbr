@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Culinária procedural: domínio medicinal -->
+  <string Context="CookingDomainMedicinal_DiseaseImmunity_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to disease.">=subject.does:fica= imune a doenças.</string>
+  <string Context="CookingDomainMedicinal_DiseaseImmunity_ProceduralCookingTriggeredActionEffect Details" ID="Immune to disease onset.">Imune ao início de doenças.</string>
+  <string Context="CookingDomainMedicinal_OnEatYuckwheat Description" ID="whenever =subject.thisCreature= =subject.verb:eat= an unfermented yuckwheat stem,">sempre que =subject.thisCreature= =subject.verb:come= um talo de trigo-nojento não fermentado,</string>
+  <string Context="CookingDomainMedicinal_OnDrinkHoney Description" ID="whenever =subject.thisCreature= =subject.verb:drink= honey,">sempre que =subject.thisCreature= =subject.verb:bebe= mel,</string>
+  <string Context="CookingDomainMedicinal_IllResistUnit Description" ID="=subject.thisCreature= only =subject.verb:get= Ill for 1/10th the usual length of time.">=subject.thisCreature= só =subject.verb:fica= Doente por 1/10 do tempo normal.</string>
+  <string Context="CookingDomainMedicinal_DiseaseResistUnit Description" ID="+3 to saves vs. disease">+3 nos testes contra doença</string>
+
+  <!-- Culinária: domínio de fase -->
+  <string Context="CookingDomainPhase_Phase_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:phase= out for 20 turns.">=subject.it.does:sai= de fase por 20 turnos.</string>
+  <string Context="CookingDomainPhase_Phase_ProceduralCookingTriggeredAction Notification" ID="=subject.does:phase= out.">=subject.does:sai= de fase.</string>
+  <string Context="CookingDomainPhase_Phase_ProceduralCookingTriggeredAction Description" ID="=subject.they= can't be phased for 2 hours.">=subject.they= não =subject.verb:pode= sair de fase por 2 horas.</string>
+  <string Context="CookingDomainPhase_Phase_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= phase-anchored.">=subject.does:fica= ancorad=subject.gen:o:a:e= na fase.</string>
+  <string Context="NoPhase_ProceduralCookingTriggeredAction_Effect Details" ID="Can't be phased.">Não pode sair de fase.</string>
+  <string Context="NoPhase_ProceduralCookingTriggeredAction_Effect Message" ID="Your phase remains stable.">Sua fase permanece estável.</string>
+  <string Context="CookingDomainPhase_OnPhaseIn Description" ID="whenever =subject.thisCreature= =subject.verb:phase= in,">sempre que =subject.thisCreature= =subject.verb:volta= para a fase,</string>
+  <string Context="CookingDomainPhase_OnPhaseOut Description" ID="whenever =subject.thisCreature= =subject.verb:phase= out,">sempre que =subject.thisCreature= =subject.verb:sai= de fase,</string>
+  <string Context="CookingDomainPhase_UnitDoublePhaseDuration Description" ID="Phase effects last twice as long.">Efeitos de fase duram o dobro do tempo.</string>
+  <string Context="CookingDomainPhase_UnitPhaseOnDamage Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance =subject.they= start phasing for 8-10 turns.">sempre que =subject.thisCreature= =subject.verb:sofre= dano, há =tier.a.number=% de chance de =subject.they= sair de fase por 8-10 turnos.</string>
+  <string Context="CookingDomainPhase_UnitPhaseOnDamage Description - unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's a 15-20% chance =subject.they= start phasing for 8-10 turns.">sempre que =subject.thisCreature= =subject.verb:sofre= dano, há 15-20% de chance de =subject.they= sair de fase por 8-10 turnos.</string>
+
+  <!-- Culinária: Pele Fotossintética e plantas -->
+  <string Context="CookingDomainPhotosyntheticSkin_RegenerationUnit Description" ID="=bonus.signed=% to natural healing rate">=bonus.signed=% na taxa de cura natural</string>
+  <string Context="CookingDomainPhotosyntheticSkin_RegenerationUnit Description - Tier unknown" ID="+20% + (Photosynthetic Skin rank * 10)% to natural healing rate">+20% + (nível de Pele Fotossintética * 10)% na taxa de cura natural</string>
+  <string Context="CookingDomainPhotosyntheticSkin_UnitQuickness Description" ID="=bonus.signed= Quickness">=bonus.signed= de Rapidez</string>
+  <string Context="CookingDomainPhotosyntheticSkin_UnitQuickness Description - Unknown tier" ID="+13 + (Photosynthetic Skin rank * 2) Quickness">+13 + (nível de Pele Fotossintética * 2) de Rapidez</string>
+  <string Context="CookingDomainPlant_BurgeoningHighTier_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:cause= plants to spontaneously grow in a random nearby area.">=subject.it.does:faz= plantas brotarem espontaneamente numa área próxima aleatória.</string>
+  <string Context="CookingDomainPlant_BurgeoningHighTier_ProceduralCookingTriggeredAction Notification" ID="Plants burgeon around =subject.the.name=!">Plantas desabrocham ao redor de =subject.the.name=!</string>
+  <string Context="CookingDomainPlant_OnDamageByPlant Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage from a plant,">sempre que =subject.thisCreature= =subject.verb:sofre= dano de uma planta,</string>
+  <string Context="CookingDomainPlant_UnitPlantReputationLowTier Description" ID="+100 reputation with flowers, roots, succulents, trees, vines, and the Consortium of Phyta">+100 de reputação com flores, raízes, suculentas, árvores, trepadeiras e o Consórcio de Phyta</string>
+  <string Context="CookingDomainPlant_UnitPlantReputationHighTier Description" ID="+200 reputation with flowers, roots, succulents, trees, vines, and the Consortium of Phyta">+200 de reputação com flores, raízes, suculentas, árvores, trepadeiras e o Consórcio de Phyta</string>
+
+  <!-- Culinária: efeito genérico, mutações e composição de gatilhos -->
+  <string Context="ProceduralCookingEffect DisplayName" ID="{{W|metabolizing}}">{{W|metabolizando}}</string>
+  <string Context="ProceduralCookingEffectUnitMutation Snapshot =mutationName=" ID="=mutation.name=">=mutation.name=</string>
+  <string Context="ProceduralCookingEffectUnitMutation - Bonus Zero Description" ID="No effect.">Nenhum efeito.</string>
+  <string Context="ProceduralCookingEffectUnitMutation Description - Mutation added" ID="Can use =mutationName= at rank =tier=.">Pode usar =mutationName= no nível =tier=.</string>
+  <string Context="ProceduralCookingEffectUnitMutation Description - Mutation bonus levels" ID="=tier.signed= =tier.pluralize:rank= to =mutationName=.">=tier.signed= =tier.pluralize:nível= em =mutationName=.</string>
+  <string Context="ProceduralCookingEffectUnitMutation Description - Unknown rolls, with bonus tier" ID="Can use =mutationName= at rank =addedTier=. If =subject.they= already =subject.verb:have= =mutationName=, it's enhanced by =bonusTier= ranks.">Pode usar =mutationName= no nível =addedTier=. Se =subject.they= já =subject.verb:tem= =mutationName=, a mutação é aprimorada em =bonusTier= níveis.</string>
+  <string Context="ProceduralCookingEffectUnitMutation Description - Unknown rolls, no bonus tier" ID="Can use =mutationName= at rank =addedTier=.">Pode usar =mutationName= no nível =addedTier=.</string>
+  <string Context="ProceduralCookingEffectWithTrigger Combine Trigger Description (baseEffects will end with a newline)" ID="=baseEffects==trigger= =triggeredActions.andList=">=baseEffects==trigger= =triggeredActions.andList=</string>
+
+  <!-- Culinária: Rapidez e reflexão de dano -->
+  <string Context="CookingDomainQuickness_UnitQuickness Description" ID="=bonus.signed= Quickness">=bonus.signed= de Rapidez</string>
+  <string Context="CookingDomainQuickness_UnitQuickness Description - Unknown rolls" ID="+4-5 Quickness">+4-5 de Rapidez</string>
+  <string Context="CookingDomainReflect_QuillBurst_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:expel= quills per the Quills mutation at rank =tier=.">=subject.it.does:dispara= espinhos como a mutação Espinhos no nível =tier=.</string>
+  <string Context="CookingDomainReflect_QuillBurst_ProceduralCookingTriggeredAction Description - Unknown rolls" ID="=subject.it.does:expel= quills per the Quills mutation at rank 8-9.">=subject.it.does:dispara= espinhos como a mutação Espinhos no nível 8-9.</string>
+  <string Context="CookingDomainReflect_QuillBurst_ProceduralCookingTriggeredAction Notification" ID="=subject.does:expel= a blast of quills.">=subject.does:dispara= uma rajada de espinhos.</string>
+  <string Context="CookingDomainReflect_Reflect100_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:reflect= 100% damage the next time =subject.it.does:take= damage within 50 turns.">=subject.it.does:reflete= 100% do próximo dano que =subject.verb:sofre= em até 50 turnos.</string>
+  <string Context="CookingDomainReflect_Reflect100_ProceduralCookingTriggeredAction Notification" ID="=subject.does:grow= tiny spines all over =subject.their= body.">=subject.does:desenvolve= espinhos minúsculos por todo o corpo.</string>
+  <string Context="CookingDomainReflect_Reflect100HighTier_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:reflect= 100% damage the next 3 times =subject.it.does:take= damage within 50 turns.">=subject.it.does:reflete= 100% do dano nas próximas 3 vezes em que =subject.verb:sofre= dano em até 50 turnos.</string>
+  <string Context="CookingDomainReflect_Reflect100HighTier_ProceduralCookingTriggeredAction Notification" ID="=subject.does:grow= spines all over =subject.their= body.">=subject.does:desenvolve= espinhos por todo o corpo.</string>
+  <string Context="CookingDomainReflect_Reflect100_ProceduralCookingTriggeredAction_Effect Details - more than one left" ID="Reflect 100% damage the next =times= times =subject.it.does:take= damage.">Reflete 100% do dano nas próximas =times= vezes em que =subject.verb:sofre= dano.</string>
+  <string Context="CookingDomainReflect_Reflect100_ProceduralCookingTriggeredAction_Effect Details" ID="Reflect 100% damage the next time =subject.it.does:take= damage.">Reflete 100% do próximo dano que =subject.verb:sofre=.</string>
+  <string Context="CookingDomainReflect_Reflect100_ProceduralCookingTriggeredAction_Effect Message" ID="=subject.Does:reflect= =amount= damage back at =object.the.name=">=subject.Does:reflete= =amount= de dano contra =object.the.name=</string>
+  <string Context="CookingDomainReflect_OnReflectedDamage Description" ID="whenever =subject.thisCreature= =subject.verb:reflect= damage, there's a 50% chance">sempre que =subject.thisCreature= =subject.verb:reflete= dano, com 50% de chance,</string>
+  <string Context="CookingDomainReflect_OnReflectedDamageHighTier Description" ID="whenever =subject.thisCreature= =subject.verb:reflect= damage, there's a 100% chance">sempre que =subject.thisCreature= =subject.verb:reflete= dano, com 100% de chance,</string>
+  <string Context="CookingDomainReflect_OnDamagedHighTier Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's a 16-20% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano, com 16-20% de chance,</string>
+  <string Context="CookingDomainReflect_OnDamaged Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano, com =tier.a.number=% de chance,</string>
+  <string Context="CookingDomainReflect_OnDamaged Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano, com 8-10% de chance,</string>
+  <string Context="CookingDomainReflect_UnitReflectDamageHighTier Description - unknown rolls" ID="Reflect 15-18% damage back at =subject.their= attackers, rounded up.">Reflete 15-18% do dano de volta contra os atacantes, arredondado para cima.</string>
+  <string Context="CookingDomainReflect_UnitReflectDamage Description" ID="Reflect =tier=% damage back at =subject.their= attackers, rounded up.">Reflete =tier=% do dano de volta contra os atacantes, arredondado para cima.</string>
+  <string Context="CookingDomainReflect_UnitReflectDamage Description - unknown rolls" ID="Reflect 3-4% damage back at =subject.their= attackers, rounded up.">Reflete 3-4% do dano de volta contra os atacantes, arredondado para cima.</string>
+
+  <!-- Culinária: regeneração -->
+  <string Context="CookingDomainLowtierRegen_HealToFull_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:heal= 15-20 HP.">=subject.it.does:recupera= 15-20 HP.</string>
+  <string Context="CookingDomainLowtierRegen_HealToFull_ProceduralCookingTriggeredAction Notification" ID="=subject.the.name's= wounds heal a bit.">=subject.Does:sente= os ferimentos sararem um pouco.</string>
+  <string Context="CookingDomainHightierRegen_Heal40to50_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:heal= 40-50 HP.">=subject.it.does:recupera= 40-50 HP.</string>
+  <string Context="CookingDomainHightierRegen_Heal40to50_ProceduralCookingTriggeredAction Notification" ID="=subject.the.name's= wounds heal significantly.">=subject.Does:sente= os ferimentos sararem consideravelmente.</string>
+  <string Context="CookingDomainLowtierRegen_StopBleeding_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:stop= bleeding.">=subject.it.does:para= de sangrar.</string>
+  <string Context="CookingDomainLowtierRegen_RemoveDebuff_ProceduralCookingTriggeredAction Description" ID="one of =subject.their= minor negative status effects is removed at random.">um dos seus efeitos de status negativos menores é removido aleatoriamente.</string>
+  <string Context="CookingDomainLowtierRegen_RemoveDebuff_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= less afflicted.">=subject.does:sente= as aflições diminuírem.</string>
+  <string Context="CookingDomainHightierRegen_RemoveDebuff_ProceduralCookingTriggeredAction Description" ID="one of =subject.their= major negative status effects is removed at random. If no major effects, then a minor effect is removed instead.">um dos seus efeitos de status negativos maiores é removido aleatoriamente. Se não houver efeitos maiores, um efeito menor é removido no lugar.</string>
+  <string Context="CookingDomainHightierRegen_RemoveDebuff_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= less afflicted.">=subject.does:sente= as aflições diminuírem.</string>
+  <string Context="CookingDomainRegenLowtier_OnDamaged Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano, com =tier.a.number=% de chance,</string>
+  <string Context="CookingDomainRegenLowtier_OnDamaged Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano, com 8-10% de chance,</string>
+  <string Context="CookingDomainRegenHightier_OnDamaged Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's a 30-40% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano, com 30-40% de chance,</string>
+  <string Context="CookingDomainRegenLowtier_OnSalve Description" ID="whenever =subject.thisCreature= =subject.verb:use= a salve or ubernostrum injector,">sempre que =subject.thisCreature= =subject.verb:usa= um injetor de unguento ou de ubernostrum,</string>
+  <string Context="CookingDomainRegenLowtier_BleedResistUnit" ID="=tier.signed= to saves vs. bleeding">=tier.signed= nos testes contra sangramento</string>
+  <string Context="CookingDomainRegenLowtier_BleedResistUnit Description - Unknown rolls" ID="+8-12 to saves vs. bleeding">+8-12 nos testes contra sangramento</string>
+  <string Context="CookingDomainRegenLowtier_RegenerationUnit Description" ID="=tier.signed=% to natural healing rate">=tier.signed=% na taxa de cura natural</string>
+  <string Context="CookingDomainRegenLowtier_RegenerationUnit Description - Unknown Rolls" ID="+10-15% to natural healing rate">+10-15% na taxa de cura natural</string>
+  <string Context="CookingDomainRegenHightier_RegenerationUnit - Description" ID="+100% to natural healing rate">+100% na taxa de cura natural</string>
+
+  <!-- Culinária: borracha (saltos e quedas) -->
+  <string Context="CookingDomainRubber_JumpTwice_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:jump= twice in a row, each time at +1 range.">=subject.it.does:salta= duas vezes seguidas, cada uma com +1 de alcance.</string>
+  <string Context="CookingDomainRubber_JumpTwice_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= a springiness inside.">=subject.does:sente= uma elasticidade por dentro.</string>
+  <string Context="CookingDomainRubber_JumpThrice_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:jump= three times in a row, each time at +2 range.">=subject.it.does:salta= três vezes seguidas, cada uma com +2 de alcance.</string>
+  <string Context="CookingDomainRubber_JumpThrice_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= a overwhelming springiness inside.">=subject.does:sente= uma elasticidade avassaladora por dentro.</string>
+  <string Context="CookingDomainRubber_OnProne Description" ID="whenever =subject.thisCreature= =subject.verb:go= prone,">sempre que =subject.thisCreature= =subject.verb:cai= no chão,</string>
+  <string Context="CookingDomainRubber_OnJump Description" ID="whenever =subject.thisCreature= =subject.verb:jump=,">sempre que =subject.thisCreature= =subject.verb:salta=,</string>
+  <string Context="CookingDomainRubber_ExtraJump Description" ID="Whenever =subject.thisCreature= =subject.verb:jump=, =subject.they= may immediately jump again.">Sempre que =subject.thisCreature= =subject.verb:salta=, =subject.they= =subject.verb:pode= saltar de novo imediatamente.</string>
+  <string Context="CookingDomainRubber_ExtraJump Popup" ID="You bounce.">Você quica.</string>
+  <string Context="CookingDomainRubber_Extra2Jumps Description" ID="Whenever =subject.thisCreature= =subject.verb:jump=, =subject.they= may immediately jump two more times.">Sempre que =subject.thisCreature= =subject.verb:salta=, =subject.they= =subject.verb:pode= saltar mais duas vezes imediatamente.</string>
+  <string Context="CookingDomainRubber_Extra2Jumps Popup" ID="You bounce.">Você quica.</string>
+  <string Context="CookingDomainRubber_ReducedFallDamage Description" ID="Falling damage =subject.thisCreature= =subject.verb:take= is reduced by 50%.">O dano de queda que =subject.thisCreature= =subject.verb:sofre= é reduzido em 50%.</string>
+  <string Context="CookingDomainRubber_ExtraReducedFallDamage Description" ID="Falling damage =subject.thisCreature= =subject.verb:take= is reduced by 90%.">O dano de queda que =subject.thisCreature= =subject.verb:sofre= é reduzido em 90%.</string>
+
+  <!-- Culinária: segredos, autoenvenenamento e transformações especiais (Surpresa da Cloaca, Delícia de Cristal) -->
+  <string Context="CookingDomainSecrets_RevealSecrets Description" ID="Reveals a secret to =subject.thisCreature=.">Revela um segredo para =subject.thisCreature=.</string>
+  <string Context="CookingDomainSelfHarm_UnitSelfPoison Description" ID="Poisons =subject.thisCreature=.">Envenena =subject.thisCreature=.</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform Description" ID="=subject.they= became a slug permanently.">=subject.they= se =subject.verb:transforma= permanentemente em uma lesma.</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform Description - Unknown rolls" ID="?????">?????</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform - Failure" ID="Your genome has already undergone this transformation.">Seu genoma já passou por essa transformação.</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform Popups" ID="...">...</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform Popups" ID="You feel an uncomfortable pressure across the length of your body.">Você sente uma pressão desconfortável ao longo de todo o seu corpo.</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform Popups" ID="Feelers rip through your scalp and shudder with curiosity.">Antenas rasgam seu couro cabeludo e estremecem de curiosidade.</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform Popups" ID="Your arms shrink into your torso.">Seus braços se recolhem para dentro do seu torso.</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform Popups" ID="A bilge hose painted with mucus undulates out of your lower body. It spews the amniotic broth of its birth from its sputtering mouth.">Uma mangueira de sentina coberta de muco ondula para fora da parte inferior do seu corpo. Ela expele o caldo amniótico de seu nascimento pela boca gorgolejante.</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform Popups" ID="You gained the mutation {{w|Bilge Sphincter}}!">Você ganhou a mutação {{w|Esfíncter de Sentina}}!</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform Accomplishment" ID="You ate the Cloaca Surprise.">Você comeu a Surpresa da Cloaca.</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Description" ID="=subject.they= became a crystal being permanently.">=subject.they= se =subject.verb:transforma= permanentemente em um ser cristalino.</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Description - Unknow rolls" ID="?????">?????</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Failure" ID="Your genome has already undergone this transformation.">Seu genoma já passou por essa transformação.</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Popups" ID="...">...</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Popups" ID="You feel an uncomfortable pressure across the length of your body.">Você sente uma pressão desconfortável ao longo de todo o seu corpo.</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Popups" ID="Your limbs suddenly feel perversely round and bumpy before they shrink back into your body.">De repente, seus membros parecem perversamente redondos e cheios de calombos, antes de se recolherem para dentro do seu corpo.</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Popups" ID="An abrading force cuts the surfaces of your torso until you feel polished and perfectly smooth.">Uma força abrasiva desbasta as superfícies do seu torso até que ele fique polido e perfeitamente liso.</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Popups" ID="A quartet of prisms shatter out of you and grow. Each quinfurcates at the tip into five finger prisms.">Um quarteto de prismas irrompe de você em estilhaços e cresce. A ponta de cada um se quinfurca em cinco dedos prismáticos.</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Popups" ID="You gained the mutation {{C|Crystallinity}}!">Você ganhou a mutação {{C|Cristalinidade}}!</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform Accomplishment" ID="You ate some Crystal Delight and became a crystalline being.">Você comeu Delícia de Cristal e se tornou um ser cristalino.</string>
+
+  <!-- Culinária: Força, sabor, teletransporte, língua e Vontade -->
+  <string Context="CookingDomainStrength_LargeStrengthBuff_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= +8 Strength for 50 turns.">=subject.it.does:ganha= +8 de Força por 50 turnos.</string>
+  <string Context="CookingDomainStrength_LargeStrengthBuff_ProceduralCookingTriggeredAction Notification" ID="=subject.the.name's= muscles bulge.">=subject.Does:sente= os músculos se avolumarem.</string>
+  <string Context="CookingDomainStrength_DismemberOrSlam_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:have= a 50% chance to Dismember or Slam =subject.their= opponent.">=subject.it.does:tem= 50% de chance de Desmembrar ou Esmagar o oponente.</string>
+  <string Context="CookingDomainStrength_DismemberOrSlam_ProceduralCookingTriggeredAction Notification" ID="=subject.does:perform= an act of brutal violence.">=subject.does:comete= um ato de violência brutal.</string>
+  <string Context="CookingDomainStrength_UnitStrength Description" ID="+4 Strength">+4 de Força</string>
+  <string Context="CookingDomainTaste_UnitDoNothing Description" ID="Mmmm.">Mmmm.</string>
+  <string Context="CookingDomainTaste_UnitDoNothing Description - Unknown rolls" ID="Guaranteed to be tasty if eaten while hungry.">Sabor garantido se comido com fome.</string>
+  <string Context="CookingDomainTeleport_Teleport_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:teleport=.">=subject.it.does:se teletransporta=.</string>
+  <string Context="CookingDomainTeleport_MassTeleportOther_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:teleport= all creatures surrounding =subject.them=.">=subject.it.does:teletransporta= todas as criaturas ao seu redor.</string>
+  <string Context="CookingDomainTeleport_OnTeleport Description" ID="whenever =subject.thisCreature= =subject.verb:teleport=,">sempre que =subject.thisCreature= =subject.verb:se teletransporta=,</string>
+  <string Context="CookingDomainTeleport_UnitBlink Description" ID="Whenever =subject.thisCreature= =subject.verb:take= avoidable damage, there's =tier.a.number=% chance =subject.it.does:teleport= to a random space on the map instead.">Sempre que =subject.thisCreature= =subject.verb:sofre= dano evitável, há =tier.a.number=% de chance de evitá-lo: =subject.it.does:se teletransporta= para um espaço aleatório do mapa.</string>
+  <string Context="CookingDomainTeleport_UnitBlink Description - Unknown rolls" ID="Whenever =subject.thisCreature= =subject.verb:take= avoidable damage, there's a 20-25% chance =subject.it.does:teleport= to a random space on the map instead.">Sempre que =subject.thisCreature= =subject.verb:sofre= dano evitável, há 20-25% de chance de evitá-lo: =subject.it.does:se teletransporta= para um espaço aleatório do mapa.</string>
+  <string Context="CookingDomainTeleport_UnitBlink Message - Player attacking" ID="Fate intervenes and you deal no damage to =object.the.name=.">O destino intervém e você não causa dano algum a =object.the.name=.</string>
+  <string Context="CookingDomainTongue_ThreeTongues_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:shoot= out up to three sticky tongues per Sticky Tongue at rank 10.">=subject.it.does:dispara= até três línguas pegajosas, como Língua Pegajosa no nível 10.</string>
+  <string Context="CookingDomainTongue_ThreeTongues_ProceduralCookingTriggeredAction Notification" ID="=subject.does:shoot= out a trio of sticky tongues.">=subject.does:dispara= um trio de línguas pegajosas.</string>
+  <string Context="CookingDomainTongue_ThreeTongues_ProceduralCookingTriggeredAction Message" ID="A trio of tongues vegetate from =subject.the.name's= =bodypart:Face=!">Um trio de línguas brota de =subject.the.name= (=bodypart:Face=)!</string>
+  <string Context="CookingDomainTongue_OnStuck Description" ID="whenever =subject.thisCreature= =subject.verb:get= stuck, there's a 50% chance">sempre que =subject.thisCreature= =subject.verb:fica= pres=subject.gen:o:a:e=, com 50% de chance,</string>
+  <string Context="CookingDomainWillpower_UnitWillpower Description" ID="+4 Willpower">+4 de Vontade</string>
+
+  <!-- Ritual da água, ingredientes e porções -->
+  <string Context="WaterRitualDiscount Types TinkerRecipe" ID="learning tinker blueprints">aprender esquemas de artefataria</string>
+  <string Context="Liquid Volume - Cooking effects description appendix" ID="Adds =types.orList= effects to cooked meals.">Adiciona efeitos de =types.orList= às refeições preparadas.</string>
+  <string Context="CookingRecipeComponents Domain ingredientType display name" ID="=amount|color#amountColor= =amount.pluralize:serving= of =ingredientType=">=amount|color#amountColor= =amount.pluralize:porção= de =ingredientType=</string>
+  <string Context="CookingRecipeComponents Domain player tries to cook but doesn't have enough" ID="You don't have enough =ingredientType=.">Você não tem =ingredientType= suficiente.</string>
+  <string Context="CookingRecipeComponents Blueprint ingredient display name" ID="=amount|color#amountColor= =amount.pluralize:serving= of =ingredientDisplayName=">=amount|color#amountColor= =amount.pluralize:porção= de =ingredientDisplayName=</string>
+  <string Context="CookingRecipeComponents Blueprint player tries to cook but doesn't have enough" ID="You don't have enough servings of =ingredientDisplayName=.">Você não tem porções suficientes de =ingredientDisplayName=.</string>
+  <string Context="CookingRecipeComponent UnusualBlueprint ingredient display name" ID="=amount|color#amountColor= =ingredientDisplayName.pluralize#amount=">=amount|color#amountColor= =ingredientDisplayName.pluralize#amount=</string>
+  <string Context="CookingRecipeComponents UnusualBlueprint player tries to cook but doesn't have enough" ID="You don't have enough servings of =ingredientDisplayName=.">Você não tem porções suficientes de =ingredientDisplayName=.</string>
+  <string Context="CookingRecipeComponents Liquid ingredient display name" ID="=liquid.drams.of.liquid#amount#color=">=liquid.drams.of.liquid#amount#color=</string>
+  <string Context="CookingRecipeComponents Liquid player tries to cook but doesn't have enough" ID="You don't have enough =liquid.name=.">Você não tem =liquid.name= suficiente.</string>
+  <string Context="PreparedCookingIngredient DisplayName Tag Serving Count" ID="[=charges|color:C= cooking =charges.pluralize:serving=]" OrderAdjust="0">[=charges|color:C= =charges.pluralize:porção= para cozinhar]</string>
+  <string Context="PreparedCookingIngredient Description Postfix" ID="Adds =ingredientTypes.orList= effects to cooked meals.">Adiciona efeitos de =ingredientTypes.orList= às refeições preparadas.</string>
+  <string Context="PreparedCookingIngredient Stacker Display" ID="[=servings|color:C= =servings.pluralize:serving=] =times.x.multiple=">[=servings|color:C= =servings.pluralize:porção=] =times.x.multiple=</string>
+  <string Context="Cooking .cookingIngredientName - liquid" ID="a dram of =item.liquid.name=">uma dracma de =item.liquid.name=</string>
+  <string Context="Cooking a.cookingIngredientName - liquid" ID="a dram of =item.liquid.name=">uma dracma de =item.liquid.name=</string>
+</strings>

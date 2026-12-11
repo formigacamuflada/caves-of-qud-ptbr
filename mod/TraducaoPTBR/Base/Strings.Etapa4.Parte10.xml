@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Salvamento, saída do jogo, mods e janelas diversas -->
+
+  <!-- Mensagens diversas (bétilo, tocas, infecções, líquidos) -->
+  <string Context="Baetyl Leaving - Explode" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:explode=.">=subject.The.name= =subject.directionIfAny= =subject.verb:explode=.</string>
+  <string Context="Baetyl Leaving - Disappear" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:disappear=.">=subject.The.name= =subject.directionIfAny= =subject.verb:desaparece=.</string>
+  <string Context="occupied burrow" ID="=occupant.name's= burrow">toca de =occupant.name=</string>
+  <string Context="DecoyHologramEmitter Hologram HologramOf" ID="=subject.a.name:withTitles=">=subject.a.name:withTitles=</string>
+  <string Context="QuickenMind SomeCooldowns Success" ID="You are quickened with creative energy! The =cooldowns.pluralize:cooldown= on =cooldowns.andList= =cooldowns.pluralize:is:are= refreshed.">Você se enche de energia criativa! =cooldowns.pluralize:A recarga:As recargas= de =cooldowns.andList= =cooldowns.pluralize:foi renovada:foram renovadas=.</string>
+  <string Context="Liquid Volume - pour popup dialog title" ID="How many drams? (max=equals==pourableVolume=)">Quantas dracmas? (máx=equals==pourableVolume=)</string>
+
+  <!-- Descrições de armas: dano elemental, Ego/Acerto e desempenho de armas à distância -->
+  <string Context="ElementalDamage RulesPostfix Always" ID="This weapon deals =damageroll= =elementaltype|lower= damage on hit.">Esta arma causa =damageroll= de dano de =elementaltype|lower= ao acertar.</string>
+  <string Context="ElementalDamage RulesPostfix Percent Chance" ID="This weapon deals =damageroll= =elementaltype|lower= damage on hit =chance=% of the time.">Esta arma causa =damageroll= de dano de =elementaltype|lower= ao acertar, em =chance=% das vezes.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.">Com energia, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:tem= =modifier.signed= nas suas rolagens de penetração.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:tem= =modifier.signed= nas suas rolagens de penetração.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationCapModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.">Com energia, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:tem= =modifier.signed= no máximo das suas rolagens de penetração.</string>
+  <string Context="MissilePerformance RulesPostfix PenetrationCapModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:tem= =modifier.signed= no máximo das suas rolagens de penetração.</string>
+  <string Context="MissilePerformance RulesPostfix DamageDieModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.">Com energia, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:tem= =modifier.signed= no tamanho dos seus dados de dano.</string>
+  <string Context="MissilePerformance RulesPostfix DamageDieModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:tem= =modifier.signed= no tamanho dos seus dados de dano.</string>
+  <string Context="MissilePerformance RulesPostfix DamageModifier Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.">Com energia, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:tem= =modifier.signed= nas suas rolagens de dano.</string>
+  <string Context="MissilePerformance RulesPostfix DamageModifier" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:tem= =modifier.signed= nas suas rolagens de dano.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveVorpal Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.">Com energia, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:não iguala= sua penetração à armadura dos seus alvos.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveVorpal" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:não iguala= sua penetração à armadura dos seus alvos.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveOther Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.">Com energia, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= o atributo =attribute= dos seus projéteis.</string>
+  <string Context="MissilePerformance RulesPostfix RemoveOther" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= o atributo =attribute= dos seus projéteis.</string>
+  <string Context="MissilePerformance RulesPostfix AddVorpal Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.">Com energia, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:iguala= sua penetração à armadura dos seus alvos.</string>
+  <string Context="MissilePerformance RulesPostfix AddVorpal" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:iguala= sua penetração à armadura dos seus alvos.</string>
+  <string Context="MissilePerformance RulesPostfix AddOther Powered" ID="When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.">Com energia, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:adiciona= o atributo =attribute= aos seus projéteis.</string>
+  <string Context="MissilePerformance RulesPostfix AddOther" ID="=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.">=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:adiciona= o atributo =attribute= aos seus projéteis.</string>
+
+  <!-- Itens e efeitos -->
+
+  <!-- Habilidades: Catapultar, submersão, Repreender, Intimidar, Olhar Ameaçador -->
+  <string Context="Smash_Floor PickTarget Label" ID="Catapult">Catapultar</string>
+  <string Context="Submersion Too Shallow" ID="=pool.Does:are= too shallow for you to submerge in.">=pool.Does:está= ras=pool.gen:o:a:o= demais para você submergir.</string>
+  <string Context="Submersion Wrong Place" ID="You cannot do that right now.">Você não pode fazer isso agora.</string>
+  <string Context="Berate PickTarget Label" ID="Berate whom?">Repreender quem?</string>
+  <string Context="Berate Already Shamed" ID="=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but =object.it.does:are= already shamed.">=subject.Does:tenta= envergonhar =object.the.name= com suas palavras, mas =object.it.does:já está= envergonhad=object.gen:o:a:e=.</string>
+  <string Context="Intimidate Posture" ID="=subject.Does:assume= an intimidating posture.">=subject.Does:assume= uma postura intimidadora.</string>
+  <string Context="MenacingStare PickTarget Label" ID="Menacing Stare">Olhar Ameaçador</string>
+  <string Context="MenacingStare Message" ID="=subject.Does:stare:withTitles= at =targets.andList:withTitles:definiteArticles:reflexive= menacingly.">=subject.Does:encara:withTitles= =targets.andList:withTitles:definiteArticles:reflexive= de modo ameaçador.</string>
+  <string Context="Rebuke Robot PickTarget Label" ID="Rebuke what robot?">Repreender qual robô?</string>
+
+  <!-- Perícias, veículos e desmontagem -->
+  <string Context="VehicleMeleeInfiltration Confirm Dialog" ID="=object.Does:are= occupied.&#xA;&#xA;Attempting to enter is a hostile action and will function as an attack with =chance=% infiltration chance per penetration.&#xA;&#xA;Are you sure you want to proceed?" Value="=object.Does:está= ocupad=object.gen:o:a:e=.&#xA;&#xA;Tentar entrar é uma ação hostil e funcionará como um ataque com =chance=% de chance de infiltração por penetração.&#xA;&#xA;Tem certeza de que deseja prosseguir?" />
+  <string Context="Skill UI PowerEntry Skill Requirement Popup" ID="You may not learn this skill until you have =skill.name=.">Você só pode aprender esta perícia depois de ter =skill.name=.</string>
+
+  <!-- Modificador Gigantesco e categoria do objeto -->
+  <string Context="ModGigantic Description Replacer - Value" ID="=optionalIt==subject.verb:are|when#useIs= much more valuable">=optionalIt==subject.verb:é|when#useIs= de valor muito maior</string>
+  <string Context="ModGigantic Description Replacer - Weight" ID="=optionalIt==subject.verb:are|when#useIs= much heavier than usual">=optionalIt==subject.verb:é|when#useIs= de peso muito acima do normal</string>
+  <string Context="ModGigantic Description Replacer - Cudgel" ID="=optionalIt==subject.verb:are|when#useIs= twice as effective when you Slam with =subject.them=">=optionalIt==subject.verb:é|when#useIs= duas vezes mais eficaz quando você usa Esmagar com =subject.them=</string>
+  <string Context="ModGigantic Description Replacer - Finalize No Other Properties" ID="=subject.isPlural:These:This= =subject.pluralize#what= =weaponProps.andList=.">=subject.isPlural:Tais:Tal= =subject.pluralize#what= =weaponProps.andList=.</string>
+  <string Context="Replacer =GameObject.this.category=" ID="=subject.this= =subject.descriptiveCategory:matchPlurality=">=subject.this= =subject.descriptiveCategory:matchPlurality=</string>
+
+  <!-- Mutações e artefataria -->
+
+  <!-- Tela de facções: reputação, sentimentos, carinho, posto e lugares sagrados -->
+  <string Context="FactionsLine expander" ID="=expand.expanded|color:C=">=expand.expanded|color:C=</string>
+  <string Context="FactionsLine reputation" ID="Reputation: =reputation=">Reputação: =reputation=</string>
+  <string Context="FactionsLine middle box text" ID="=rank|spaceAfter==pet|spaceAfter==holy=">=rank|spaceAfter==pet|spaceAfter==holy=</string>
+  <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:despise:despises= you. Even docile =faction.ifPlural:ones:members= will attack you.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:desprezam:despreza= você. Até =faction.ifPlural:os dóceis:os membros dóceis= atacarão você.</string>
+  <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:dislike:dislikes= you, but docile =faction.ifPlural:ones:members= won't attack you.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:não gostam:não gosta= de você, mas =faction.ifPlural:os dóceis:os membros dóceis= não atacarão você.</string>
+  <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:favor:favors= you. Aggressive =faction.ifPlural:ones:members= won't attack you.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:favorecem:favorece= você. =faction.ifPlural:Os agressivos:Os membros agressivos= não atacarão você.</string>
+  <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:revere:reveres= you and =faction.ifPlural:consider:considers= you one of their own.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:reverenciam:reverencia= você e =faction.ifPlural:consideram:considera= você parte do grupo.</string>
+  <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:don't:doesn't= care about you, but aggressive =faction.ifPlural:ones:members= will attack you.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:não se importam:não se importa= com você, mas =faction.ifPlural:os agressivos:os membros agressivos= atacarão você.</string>
+  <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} will usually let you pet them.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:costumam:costuma= deixar você fazer carinho.</string>
+  <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} won't usually let you pet them.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:não costumam:não costuma= deixar você fazer carinho.</string>
+  <string Context="Faction Rank Text" ID="You hold the =faction.rankTerm= of =rank= among them.">Você tem =faction.rankTerm= de =rank= entre seus membros.</string>
+  <string Context="Faction Holy Place Text" ID="You are welcome in their holy places.">Você é bem-vind=subject.gen:o:a:e= nos lugares sagrados da facção.</string>
+  <string Context="Faction Holy Place Text" ID="You aren't welcome in their holy places.">Você não é bem-vind=subject.gen:o:a:e= nos lugares sagrados da facção.</string>
+  <string Context="Faction Feeling Description" ID="=feelingText=&#xA;&#xA;=fragments.join: =" Value="=feelingText=&#xA;&#xA;=fragments.join: =" />
+  <string Context="Faction Default Rank Term" ID="rank">posto</string>
+
+  <!-- Glotrot, Aparar (Trim) e bônus de reputação -->
+  <string Context="Glotrot Effect World Map Question" ID="Do you want to stop travelling?">Deseja parar de viajar?</string>
+  <string Context="Trim Pick Faction None" ID="none">nenhuma</string>
+  <string Context="Trim Pick Faction Title" ID="Choose a faction to look like.">Escolha uma facção com a qual se parecer.</string>
+  <string Context="Trim Pick Faction Success" ID="=subject.Does:trim= into a shape pleasing to =faction.formattedName=.">=subject.Does:se apara= num formato agradável para =faction.formattedName=.</string>
+  <string Context="AddsRep Description Faction =affected= All" ID="every faction">todas as facções</string>
+  <string Context="AddsRep Faction =affected= Old" ID="every faction that existed during the time of the sultanate">todas as facções que existiam na época do sultanato</string>
+  <string Context="AddsRep Description for Faction (signed, color)" ID="=reputation.signed.color= reputation with =affected=">=reputation.signed.color= de reputação com =affected=</string>
+  <string Context="AddsRep Description for Faction (signed)" ID="=reputation.signed= reputation with =affected=">=reputation.signed= de reputação com =affected=</string>
+
+  <!-- Escritura de facção (FactionDeed) e Anais de Qud -->
+  <string Context="FactionDeed Description Tag" ID="[=faction.name= chapter]" OrderAdjust="-60">[capítulo de =faction.name=]</string>
+  <string Context="FactionDeed Description Tag" ID="[chapter unspecified]" OrderAdjust="-60">[capítulo não especificado]</string>
+  <string Context="FactionDeed Owner Confirm" ID="=object.Does:are= not owned by you, and using =object.them= will consume =object.them=. Are you sure you want to do so?">=object.Does:não pertence= a você, e usá-l=object.gen:o:a:o= vai consumi-l=object.gen:o:a:o=. Tem certeza de que deseja fazer isso?</string>
+  <string Context="FactionDeed Owner Confirm From Container" ID="=container.Does:are= not owned by you, and using =object.the.name= will consume =object.them=. Are you sure you want to do so?">=container.Does:não pertence= a você, e usar =object.the.name= vai consumi-l=object.gen:o:a:o=. Tem certeza de que deseja fazer isso?</string>
+  <string Context="FactionDeed Temporary message" ID="=object.Does:seem= to be behaving as nothing more than an ordinary piece of paper.">=object.Does:parece= se comportar como nada mais que um pedaço de papel comum.</string>
+  <string Context="FactionDeed Pick Faction Option" ID="=faction.name=">=faction.name=</string>
+  <string Context="FactionDeed Pick Faction Title" ID="Choose a faction's chapter to insert your good deed.">Escolha o capítulo de uma facção onde inserir sua boa ação.</string>
+  <string Context="FactionDeed Popup Message" ID="You add the following entry into the {{K|Annals of Qud}}.&#xA;&#xA;&quot;On the =date.day= of =date.month=, {{Y|=subject.basename|strip=}} became =positive.if:admired:despised= by =faction.formattedName= for =reason=.&quot;" Value="Você adiciona o seguinte registro aos {{K|Anais de Qud}}.&#xA;&#xA;&quot;No =date.day= de =date.month=, {{Y|=subject.basename|strip=}} passou a ser =positive.if:admirad:desprezad==subject.gen:o:a:e= por =faction.formattedName= por =reason=.&quot;" />
+
+  <!-- Diário: notas de localização (JournalMapNote) e categorias. "Locations" (=locationPath=) vem fixo do JournalScreen (Etapa 5). -->
+  <string Context="JournalMapNote ShareText" ID="The location of =note.text|lowerArticles=">A localização de =note.text|lowerArticles=</string>
+  <string Context="JournalMapNote Artifact Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Artifacts}} section of your journal.">Você anota a localização de =note.text= na seção {{W|=locationPath= &gt; Artefatos}} do seu diário.</string>
+  <string Context="JournalMapNote Historic Site Reveal" ID="You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= &gt; Historic Sites}} section of your journal.">Você anota a localização de =note.text.plain|title|initLowerIfArticle= na seção {{W|=locationPath= &gt; Sítios Históricos}} do seu diário.</string>
+  <string Context="JournalMapNote Lair Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Lairs}} section of your journal.">Você anota a localização de =note.text= na seção {{W|=locationPath= &gt; Covis}} do seu diário.</string>
+  <string Context="JournalMapNote Merchant Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Merchants}} section of your journal.">Você anota a localização de =note.text= na seção {{W|=locationPath= &gt; Mercadores}} do seu diário.</string>
+  <string Context="JournalMapNote Natural Feature Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Natural Features}} section of your journal.">Você anota a localização de =note.text= na seção {{W|=locationPath= &gt; Acidentes Naturais}} do seu diário.</string>
+  <string Context="JournalMapNote Oddity Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Oddities}} section of your journal.">Você anota a localização de =note.text= na seção {{W|=locationPath= &gt; Curiosidades}} do seu diário.</string>
+  <string Context="JournalMapNote Baetyl Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Baetyls}} section of your journal.">Você anota a localização de =note.text= na seção {{W|=locationPath= &gt; Bétilos}} do seu diário.</string>
+  <string Context="JournalMapNote Ruin Reveal" ID="You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= &gt; Ruins}} section of your journal.">Você anota a localização de =note.text.plain|title|initLowerIfArticle= na seção {{W|=locationPath= &gt; Ruínas}} do seu diário.</string>
+  <string Context="JournalMapNote Settlement Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Settlements}} section of your journal.">Você anota a localização de =note.text= na seção {{W|=locationPath= &gt; Povoados}} do seu diário.</string>
+  <string Context="JournalMapNote Named Location Reveal" ID="You note the location of =note.text.plain= in the {{W|=locationPath= &gt; Named Locations}} section of your journal.">Você anota a localização de =note.text.plain= na seção {{W|=locationPath= &gt; Locais Nomeados}} do seu diário.</string>
+  <string Context="JournalMapNote Forgotten Ruins Reveal" ID="You note the location of some forgotten ruins in the {{W|=locationPath= &gt; Ruins}} section of your journal.">Você anota a localização de algumas ruínas esquecidas na seção {{W|=locationPath= &gt; Ruínas}} do seu diário.</string>
+  <string Context="JournalMapNote Category" ID="Baetyls">Bétilos</string>
+  <string Context="JournalMapNote Category" ID="Merchants">Mercadores</string>
+  <string Context="JournalMapNote Category" ID="Natural Features">Acidentes Naturais</string>
+  <string Context="JournalMapNote Category" ID="Oddities">Curiosidades</string>
+  <string Context="JournalMapNote Category" ID="Settlements">Povoados</string>
+  <string Context="JournalMapNote Category" ID="General">Geral</string>
+  <string Context="JournalMapNote Category" ID="Miscellaneous">Diversos</string>
+  <string Context="journal category" ID="Artifacts">Artefatos</string>
+  <string Context="journal category" ID="Baetyls">Bétilos</string>
+  <string Context="journal category" ID="Historic Sites">Sítios Históricos</string>
+  <string Context="journal category" ID="Lairs">Covis</string>
+  <string Context="journal category" ID="Merchants">Mercadores</string>
+  <string Context="journal category" ID="Natural Features">Acidentes Naturais</string>
+  <string Context="journal category" ID="Oddities">Curiosidades</string>
+  <string Context="journal category" ID="Ruins">Ruínas</string>
+  <string Context="journal category" ID="Settlements">Povoados</string>
+  <string Context="journal category" ID="Ruins with Becoming Nooks">Ruínas com Nichos da Ascensão</string>
+  <string Context="journal category" ID="Gossip">Boatos</string>
+  <string Context="journal category" ID="Dimensions">Dimensões</string>
+</strings>

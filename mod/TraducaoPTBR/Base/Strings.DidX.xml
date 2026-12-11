@@ -34,6 +34,9 @@
   <string Context="DidX" ID="appear">=verb:aparece=</string>
   <string Context="DidX" ID="reappear">=verb:reaparece=</string>
   <string Context="DidX" ID="disappear">=verb:desaparece=</string>
+  <!-- Verbos de teletransporte já traduzidos pela tabela (CellTeleport/TeleportTo default ...Verb) e repassados ao DidX -->
+  <string Context="DidX" ID="aparece">=verb:aparece=</string>
+  <string Context="DidX" ID="desaparece">=verb:desaparece=</string>
   <string Context="DidX" ID="teleport">=verb:se teletransporta=</string>
   <string Context="DidX" ID="teleport [obj] to * lair">=verb:teletransporta= [obj] para seu covil</string>
   <string Context="DidX" ID="blink away from the danger">=verb:se teletransporta= para longe do perigo</string>
@@ -123,7 +126,16 @@
   <string Context="DidX" ID="stop leaking">=verb:para= de vazar</string>
   <!-- "are" + nome de efeito já traduzido (ex.: "agarrado por um ..."); o mais genérico, usado só se nada mais casar -->
   <string Context="DidX" ID="are *">=verb:está= {1}</string>
+  <!-- Efeito Stuck: DidX("are", "<adjetivo> <preposição> <objeto>"); adjetivo de agarradores já vem traduzido ("agarrado por") -->
+  <string Context="DidX" ID="are agarrado por *">=verb:está= agarrad=subject.gen:o:a:e= por {1}</string>
+  <string Context="DidX" ID="are agarrado">=verb:está= agarrad=subject.gen:o:a:e=</string>
+  <string Context="DidX" ID="are stuck in *">=verb:fica= pres=subject.gen:o:a:e= em {1}</string>
+  <string Context="DidX" ID="are stuck">=verb:fica= pres=subject.gen:o:a:e=</string>
   <string Context="DidX" ID="begin meditating">=verb:começa= a meditar</string>
+  <!-- Lâmina Longa: DidX("switch", "to " + postura + " stance") -->
+  <string Context="DidX" ID="switch to aggressive stance">=verb:assume= a postura agressiva</string>
+  <string Context="DidX" ID="switch to defensive stance">=verb:assume= a postura defensiva</string>
+  <string Context="DidX" ID="switch to dueling stance">=verb:assume= a postura de duelo</string>
   <string Context="DidX" ID="enter a trance">=verb:entra= em transe</string>
   <string Context="DidX" ID="enter a berserk fury">=verb:entra= em fúria berserk</string>
   <string Context="DidX" ID="work * into a blood frenzy">=verb:entra= em frenesi sanguinário</string>

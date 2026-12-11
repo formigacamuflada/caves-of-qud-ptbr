@@ -64,6 +64,77 @@
   sai "**A** clone" (o artigo segue o gênero; os adjetivos seguem os pronomes: "Amistose").
 - **Reteste:** reiniciar o jogo; conferir que os verbos voltaram ("se banha", "colhe", "morre", "fica estonteada"), a
   barra "Satisfeite", golpes corpo a corpo em português e, no `Player.log`, que não há "patch ... ignorado".
+- 🔧 Artigo le/ume (pronomes neutros) **instalado** e registrado no GLOSSARIO.md seção 6 → conferir "**Le clone**".
+- 🔍 `Player.log` da rodada anterior (19:45, antes da correção): o único erro era o "Ambiguous match" já corrigido;
+  as 34 mensagens fixas e os DidX "begin/stop leaking" que faltavam já estão na tabela. Novo: verbos de teletransporte
+  chegavam ao DidX já traduzidos ("desaparece") → entradas `aparece`/`desaparece` em `Strings.DidX.xml`.
+  Esperado (Etapas 5/6): nomes de lugar com "the" ("localização de the Bibashan Barrio"), nome de missão em inglês.
+
+**Resultado do reteste (Flor Mutante "Frardirnuleaf", neutra, 2026-12-11 ~19:56)**
+- ✅ Verbos de volta: "se banha ao sol e absorve", "acerta você", "morre!", "fica estonteade/estonteado", "continua
+  atordoado", "não penetra sua armadura", "Você erra com...", "Você bloqueia com o iron buckler! (+2 AV)".
+- ✅ Barra "Satisfeite Saciade"; Olhar: "Amistose, Mediane, Perfeite"; aranha "Hostil, Mediano, Perfeito".
+- ✅ Artigo neutro: "Você perdeu **le** clone ... de vista", "**Le** clone ... se banha".
+- ✅ "Você acerta (x1), causando 4 de dano com o iron long sword!" **sem o nome do alvo é o comportamento original**
+  (conferido pelo usuário sem o mod: "You hit (x1) for 1 damage with your bronze battle axe!").
+- ❌→🔧 "**clone of** Frardirnuleaf": string `Cloning - Renaming a proper name` tinha ficado fora da Etapa 4 → "clone de ...".
+  Vale para clones novos (o nome fica gravado no clone existente).
+- ❌→🔧 "Le clone ... está **agarrado** por ume jilted lover" (sem concordância) e "você está **stuck in** um web" →
+  entradas DidX `are agarrado por *` / `are stuck in *` (agarrade, presa em ...).
+- ❌→🔧 **Nomes de efeito** fixos no código ("defensive stance", "stunned", "bleeding"... ~120) → motor novo
+  `PortugueseEffectPatches.cs` + `Base/Strings.Efeitos.xml` (contexto `Efeito`, com concordância `{g:o:a:e}`).
+- ❌→🔧 **Textos flutuantes** ("*stunned*", "*stuck*", "*critical hit*", "*block (+2 AV)"...) → mesmo motor, contexto
+  `Texto Flutuante` ("*estonteado*" já saía em português porque esse passa pela tabela do jogo).
+- ❌→🔧 "porque **something is shooting at you**" e outros motivos de interrupção fixos → `Strings.Fixas.Manual.xml`.
+- ⚠️ Barra de habilidades "Aggressive Stance"/"Defensive Stance": personagem criado antes da correção (o nome fica
+  gravado no save); conferir num personagem novo.
+- ❌→🔧 Plantas (jilted lover, seed-spitting vine) saíam "**Le**/**ume**": no jogo, criatura com cérebro e sem gênero
+  definido recebe "nonspecific" (they) por padrão. **Decisão do usuário: seguem o gênero da palavra** (GLOSSARIO seção 6)
+  → `PortugueseGender.NaoEspecificoPadrao`. Conferir: "**Uma/Um** jilted lover", "**A/O** seed-spitting vine" (gênero
+  definitivo virá com os nomes da Etapa 3); clone e jogador continuam "le".
+- ⏳ Etapa 3: "iron buckler", "dogthorn tree", "shale", "stairs down", "fangs", "**acesa torch**" (ordem
+  adjetivo+nome: `=adjectives.join=`), descrição da aranha ("Ele is Spindle-limbed..."); "sappy clone" (o original
+  diz "sappy" quando o clone está coberto de seiva — `Liquids.xml`). Etapa 6: "outskirts, Red Rock".
+- 🔍 Levantamento: ~336 strings do `Strings.example.xml` fora das Etapas 5/6 ainda sem tradução (Campfire/culinária
+  ~116, MissilePerformance, ModGigantic, Berate, MenacingStare, Baetyl...): o filtro da Etapa 4 as excluiu por engano.
+  → **464 traduzidas** (`Strings.Etapa4.Parte7..10.xml`, 4 lotes paralelos). Testar: fogueira (cozinhar, receitas,
+  conservar, Panaceias), descrição de refeição na barra de efeitos, tela de reputação (Facções), armas com modificadores.
+  Corrigido no motor: `=x.a.number=` dava "a 15% de chance".
+  **Termos escolhidos pelos tradutores, a confirmar:** preserve → "conservar"; disease onset → "doença incipiente";
+  nostrum (texto corrido) → "panaceia"; dreadroot tuber → "tubérculo de raiz-do-pavor"; lah petal → "pétala de lah";
+  starjuice → "suco estelar"; yuckwheat → "trigo-nojento"; Cloaca Surprise / Crystal Delight → "Surpresa da Cloaca" /
+  "Delícia de Cristal"; salve injector → "injetor de unguento"; faction rank → "posto"; Annals of Qud → "Anais de Qud";
+  Trim → "se apara"; To-Hit segue "para acertar" (padrão já usado no mod). Itens/plantas devem ser revistos na Etapa 3.
+
+**Rodada 20:23–20:28 (personagem novo, feminina) — ⚠️ o jogo NÃO foi reiniciado depois da instalação das 20:14**
+(só "Novo Jogo"): por isso "Uma **clone of** ...", "defensive stance" na barra e "You are stuck!" seguiram em inglês. Os
+patches C# e as tabelas só entram ao **abrir o jogo**. Retestar esses três.
+- ✅ Personagem novo: barra de habilidades "Postura Agressiva / Postura Defensiva", "Disparar Laser (2 cargas)";
+  "Satisfeita Tumescente"; "Ferida, Hostil, Mediana"; "Você acerta em cheio (x4)"; "Você investe contra ... com o escudo!";
+  "Você morreu."; menu de morte em português.
+- ❌→🔧 "se empala nos espinhos **de você**", "dano do feixe de laser **de você**" → motor converte "artigo + coisa +
+  de você" em possessivo depois das contrações ("nos seus espinhos", "do seu feixe de laser") —
+  `PortugueseGrammarHelper.PossessivoDeVoce`.
+- ❌→🔧 Tela de morte "**You were bitten to death by** uma matron weeater." → motor novo
+  `PortugueseDeathReasonPatches.cs` + tabela `Motivo da Morte` em `Strings.Efeitos.xml` ("Você foi mordida até a morte
+  por uma matron weeater."). Ainda em inglês: a versão em 3ª pessoa (lápide/resumo do jogo, `RoughConvertSecondPersonToThirdPerson`).
+- ❌→🔧 "You don't penetrate a {{r|bloody tortoise's}} armor..." (possessivo dentro da cor) → normalizado no motor.
+- ❌→🔧 "You switch to aggressive stance." (DidX) → "assume a postura agressiva"; "You can't auto-equip X." → fixa.
+- ⏳ Etapa 3: "matron weeater", "bite", "salty blood", "rear parasol", "kite sail", "bloody" (líquido na barra de efeitos).
+
+**Prints 20:38 (ainda sem reiniciar o jogo):** "*block (+2 AV)*" e "sappy **clone of**" esperados (correções não
+carregadas). Pelo `Player.log`, corrigido agora:
+- 🔧 Janela de nível de mutação/atributo ("It will cost {{C|1}} mutation point...", "* This mutação's base rank is 2.",
+  "You have increased X's base rank to 2!"): o motor de mensagens fixas agora traduz **linha a linha** as mensagens de
+  várias linhas que não casam inteiras.
+- 🔧 Diário: "You note the location of ... in the Locations > Merchants section of your journal." (contexto
+  `JournalMapNote`, excluído antes como Etapa 5) + nomes das categorias (Mercadores, Sítios Históricos, Covis,
+  Acidentes Naturais, Curiosidades, Povoados, Bétilos, Boatos, Dimensões). "Locations" é fixo do diário (Etapa 5);
+  "Kith and Kin" fica para a Etapa 6.
+- ⏳ "Lyy croaks, '*croak*!'" (mascote, PetsPack/Etapa 3); "bine (body)" (partes do corpo, Bodies.xml);
+  "workshop of Kauun, legendary hatter" (Etapa 6).
+- **Para testar não precisa de jogo novo:** feche e abra o jogo e carregue o save. Só o que é gravado na criação fica como
+  estava (o clone que já existe segue "clone of"; o próximo sai "clone de").
 
 **E. Depois da sessão:** mande o `Player.log`, ou procure nele `Context="Mensagem Fixa"` e `Context="DidX"`: são as frases
 inglesas que o motor encontrou e ainda não tem na tabela.

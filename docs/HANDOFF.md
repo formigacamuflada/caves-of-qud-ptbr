@@ -202,7 +202,20 @@ nos prints são a principal fonte de correções.
   - **DidX (`Strings.DidX.xml`):** ~56 chamadas com complemento calculado ficaram em inglês (ver `Player.log`).
     As de combate dependem das **partes do corpo** ("chop off the snapjaw's left arm"): os nomes vêm de `Bodies.xml`,
     que, como o `Genders.xml`, não está no `ExampleLanguage` — precisa de patch C# (nomes + artigo) antes.
-  - Rótulos de fome/sede ("Satisfeito", "Faminto") e outros status no masculino: testar se a barra aceita `=player.gen=`.
+  - Rótulos de fome/sede: **resolvido** ("Satisfeite Saciade" conferido no jogo em 2026-12-11).
+  - **Nomes de efeito e textos flutuantes (2026-12-11):** ~120 efeitos têm o nome fixo no código ("{{G|defensive
+    stance}}") e ParticleText("*stunned*") idem. `Core/CSharp/PortugueseEffectPatches.cs` faz postfix em
+    `Effect.GetDescription/GetStateDescription` (e em todas as sobrescritas) e prefixo em `ParticleText` (GameObject e
+    Cell), usando o motor de padrões das mensagens fixas (`TabelaDePadroes` em `PortugueseFixedMessages.cs`) com as
+    tabelas `Efeito` e `Texto Flutuante` de `Base/Strings.Efeitos.xml`. Novidade do motor: `{g:o:a:e}` concorda com o
+    "dono" (quem sofre o efeito; nas mensagens fixas, o jogador). Pendentes: nomes de tônicos (Etapa 3).
+  - **Strings da tabela esquecidas pelo filtro da Etapa 4 (2026-12-11):** o filtro por contexto excluiu por engano
+    contextos com "Cooking"/"Faction"/"Naming" no meio (ex.: `Cloning - Renaming a proper name`, toda a fogueira
+    `Campfire`, descrições de efeitos de refeição). 464 traduzidas em `Strings.Etapa4.Parte7..10.xml` (fogueira,
+    refeições A/B, diversos). `=x.a.number=` ("a 15"/"an 8") agora sai só o número em pt-BR
+    (`PortugueseNumberWithArticlePatch`, em `PortugueseTokenPatches.cs`). O que ficou de
+    fora de propósito (Etapas 5/6): HistoricEvent, Sultan*, Village*, Relic*, RandomAltarBaetyl, Faction Secret/Gossip,
+    Hero Naming, Golem Quest, Journal*, GameSummary, Resheph Gospel, CookingRecipe (nomes procedurais), Cookbook.
 - **Etapa 5:** diálogos (ex.: "Let's trade. [begin trade]", "[End]").
 - **Etapa 6:** nomes de facções ("antelopes", "goatfolk", "vines").
 
@@ -231,6 +244,12 @@ nos prints são a principal fonte de correções.
   (verbos de volta, "Satisfeite", golpes, "Le clone"); conferir no `Player.log` se há "patch ... ignorado".
   Pendências anotadas no roteiro: inglês nas telas OPTIONS/Mods ("Version", "Size", "Back", "Save and Reload", "Undo"),
   `GetVerb` obsoleto (3 avisos), jogo atualizado para 2.0.213.20 (reconferir strings novas).
+- **2026-12-11 (noite) — Claude Code (reteste):** artigo le/ume instalado e conferido ("le clone"); verbos de volta.
+  Decisões do usuário: artigo segue os pronomes; **"they" padrão de criaturas sem gênero (plantas) segue o gênero da
+  palavra** (`PortugueseGender.NaoEspecificoPadrao`) — ambas no GLOSSARIO seção 6. Motor de nomes de efeito e textos
+  flutuantes; "clone de"; agarrade/presa (DidX); motivos de interrupção ("algo está atirando em você"); 464 strings
+  esquecidas pelo filtro da Etapa 4 (fogueira, refeições, armas, reputação). **Próximo:** retestar (efeitos na barra e
+  no Olhar, "*atordoade*", fogueira/culinária, plantas com artigo comum), depois passos 3 a 6 do roteiro.
 - **2026-12-10/11 — Claude Code (Etapa 4):** motor de verbos (`PortugueseVerbPatches.cs`), contrações nas mensagens
   (`PortugueseMessagePatches.cs`), correção do plural de -l (nível → níveis), sem artigo antes de número;
   3.689 mensagens traduzidas em 6 partes + `Strings.Etapa4.SemContexto.xml`; validador com regras de tokens de verbo/pronome.

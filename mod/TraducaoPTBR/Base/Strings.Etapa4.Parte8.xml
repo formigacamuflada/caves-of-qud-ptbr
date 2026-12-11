@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Culinária procedural: efeitos de refeições, gatilhos ("sempre que..."), ações disparadas e conquistas. -->
+  <!-- Gatilhos terminam em vírgula e são seguidos pela ação ("=subject.it.does:verbo=" = "você/ele + verbo"). -->
+  <string Context="Recipe UI Name Favorite" ID="=glyph:FavHeart= =recipe.name=">=glyph:FavHeart= =recipe.name=</string>
+  <string Context="Recipe UI Name" ID="=recipe.name=">=recipe.name=</string>
+  <string Context="CookingDomainAcid_UnitResist Description - Amount known" ID="=bonus.signed= Acid Resistance">=bonus.signed= de Resistência a Ácido</string>
+  <string Context="CookingDomainAcid_UnitResist Description" ID="+10-15 Acid Resistance">+10-15 de Resistência a Ácido</string>
+  <string Context="CookingDomainAgility_LargeAgilityBuff_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= +8 Agility for 50 turns.">=subject.it.does:ganha= +8 de Agilidade por 50 turnos.</string>
+  <string Context="CookingDomainAgility_LargeAgilityBuff_ProceduralCookingTriggeredAction Notification" ID="=subject.does:assume= a limber pose.">=subject.does:assume= uma postura ágil.</string>
+  <string Context="CookingDomainAgility_Shank_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:shank= =subject.their= opponent.">=subject.it.does:estoca= seu oponente.</string>
+  <string Context="CookingDomainAgility_Shank_ProceduralCookingTriggeredAction Notification" ID="=subject.does:perform= an act of nimble violence.">=subject.does:comete= um ato de violência ágil.</string>
+  <string Context="CookingDomainAgility_OnPerformCriticalHit Description" ID="whenever =subject.thisCreature= =subject.verb:perform= a critical hit,">sempre que =subject.thisCreature= =subject.verb:desfere= um acerto crítico,</string>
+  <string Context="CookingDomainAgility_UnitAgility Description" ID="+4 Agility">+4 de Agilidade</string>
+  <string Context="CookingDomainArmor_LargeAVBuff_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= +6 AV for 50 turns.">=subject.it.does:ganha= +6 AV por 50 turnos.</string>
+  <string Context="CookingDomainArmor_LargeAVBuff_ProceduralCookingTriggeredAction Notification" ID="=subject.does:stiffen=.">=subject.does:se enrijece=.</string>
+  <string Context="CookingDomainArmor_OnPenetration Description" ID="whenever =subject.thisCreature= =subject.verb:suffer= =tier|article=X or greater physical penetration,">sempre que =subject.thisCreature= =subject.verb:sofre= penetração física de =tier|article=X ou mais,</string>
+  <string Context="CookingDomainArmor_UnitAV Description" ID="+2 AV">+2 AV</string>
+  <string Context="CookingDomainArtifact_IdentifyAllInZone_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:identify= all artifacts on the local map.">=subject.it.does:identifica= todos os artefatos do mapa local.</string>
+  <string Context="CookingDomainArtifact_IdentifyAllInZone_ProceduralCookingTriggeredAction Message log" ID="=subject.Does:flush= with understanding of =object.a.name=.">=subject.Does:se ilumina= com a compreensão de =object.a.name=.</string>
+  <string Context="CookingDomainArtifact_OnIdentify Description" ID="whenever =subject.thisCreature= =subject.verb:identify= an artifact,">sempre que =subject.thisCreature= =subject.verb:identifica= um artefato,</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Description" ID="Nothing happened.">Nada aconteceu.</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Description" ID="=bonus.signed= to all six attributes permanently">=bonus.signed= em todos os seis atributos, permanentemente</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Description - Unrolled" ID="25% chance to gain +1 Strength, Agility, Toughness, Intelligence, Willpower, and Ego permanently.">25% de chance de ganhar +1 de Força, Agilidade, Vigor, Inteligência, Vontade e Ego permanentemente.</string>
+  <string Context="NoThirst_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:don't= thirst for the next 12 hours.">=subject.it.does:não sente= sede pelas próximas 12 horas.</string>
+  <string Context="NoThirst_ProceduralCookingTriggeredAction_Effect Details" ID="=subject.it.does:don't= thirst.">=subject.it.does:não sente= sede.</string>
+  <string Context="OnDrinkWaterProceduralCookingTrigger Description" ID="whenever =subject.thisCreature= =subject.verb:drink= freshwater, there's a 25% chance">sempre que =subject.thisCreature= =subject.verb:bebe= água fresca, com 25% de chance,</string>
+  <string Context="ProceduralCookingEffectUnit_LessThirst Description" ID="=subject.thisCreature= =subject.verb:thirst= at half rate.">=subject.thisCreature= =subject.verb:sente= sede na metade do ritmo normal.</string>
+  <string Context="BasicCookingEffect WellFedMessage" ID="You eat the meal. It's tastier than usual.">Você come a refeição. Está mais saborosa que de costume.</string>
+  <string Context="BasicCookingEffect DisplayName" ID="{{W|well fed}}">{{W|bem alimentado}}</string>
+  <string Context="BasicTriggeredCookingEffect WellFedMessage" ID="You eat the meal. It's tastier than usual.">Você come a refeição. Está mais saborosa que de costume.</string>
+  <string Context="BasicTriggeredCookingEffect DisplayName" ID="{{W|well fed}}">{{W|bem alimentado}}</string>
+  <string Context="BasicTriggeredCookingEffect Description" ID="{{w|metabolized effect}}">{{w|efeito metabolizado}}</string>
+  <string Context="BasicCookingEffect_Regeneration Details" ID="+10% to natural healing rate">+10% na taxa de cura natural</string>
+  <string Context="BasicCookingEffect_Regeneration Popup" ID="=message=&#xA;&#xA;{{W|+10% to natural healing rate for the rest of the day}}" Value="=message=&#xA;&#xA;{{W|+10% na taxa de cura natural pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_ToHit Details" ID="+1 to hit">+1 para acertar</string>
+  <string Context="BasicCookingEffect_ToHit Popup" ID="=message=&#xA;&#xA;{{W|+1 to hit for the rest of the day}}" Value="=message=&#xA;&#xA;{{W|+1 para acertar pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_RandomStat Details" ID="=amount.signed= =stat.Name=">=amount.signed= de =stat.Name=</string>
+  <string Context="BasicCookingEffect_RandomStat Popup" ID="=message=&#xA;&#xA;{{W|=amount.signed= =stat.Name= for the rest of the day}}" Value="=message=&#xA;&#xA;{{W|=amount.signed= de =stat.Name= pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_Hitpoints Details" ID="+10% hit points">+10% de pontos de vida</string>
+  <string Context="BasicCookingEffect_Hitpoints Details Amount Known" ID="=amount.signed= =amount.pluralize:hit point=">=amount.signed= =amount.pluralize:ponto de vida=</string>
+  <string Context="BasicCookingEffect_Hitpoints Popup" ID="=message=&#xA;&#xA;{{W|=amount.signed= =amount.pluralize:hit point= for the rest of the day}}" Value="=message=&#xA;&#xA;{{W|=amount.signed= =amount.pluralize:ponto de vida= pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_MA Details" ID="+1 MA">+1 MA</string>
+  <string Context="BasicCookingEffect_Hitpoints Popup" ID="=message=&#xA;&#xA;{{W|+1 MA for the rest of the day}}" Value="=message=&#xA;&#xA;{{W|+1 MA pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_MS Details" ID="+6% Move Speed">+6% de Velocidade de Movimento</string>
+  <string Context="BasicCookingEffect_MS Details - Amount known" ID="=amount.signed= Move Speed">=amount.signed= de Velocidade de Movimento</string>
+  <string Context="BasicCookingEffect_MS Popup" ID="=message=&#xA;&#xA;{{W|=amount.signed= move speed for the rest of the day}}" Value="=message=&#xA;&#xA;{{W|=amount.signed= de velocidade de movimento pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_Quickness Details" ID="+3% Quickness">+3% de Rapidez</string>
+  <string Context="BasicCookingEffect_Quickness Details - Amount known" ID="=amount.signed= Quickness">=amount.signed= de Rapidez</string>
+  <string Context="BasicCookingEffect_Quickness Popup" ID="=message=&#xA;&#xA;{{W|=amount.signed= quickness for the rest of the day}}" Value="=message=&#xA;&#xA;{{W|=amount.signed= de rapidez pelo resto do dia}}" />
+  <string Context="BasicTriggeredCookingStatEffect Details" ID="=amount.signed= =stat.Name=">=amount.signed= de =stat.Name=</string>
+  <string Context="CookingDomainCloning_UnitMultipleClones" ID="Causes =subject.thisCreature= to multiply 1 to 3 times.">Faz =subject.thisCreature= se multiplicar de 1 a 3 vezes.</string>
+  <string Context="CookingDomainCold_FreezingHandsCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:emit= a ray of frost per Freezing Ray at rank 5-6.">=subject.it.does:emite= um raio de gelo como Raio Congelante no nível 5-6.</string>
+  <string Context="CookingDomainCold_FreezingHandsCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:emit= a powerful ray of frost.">=subject.does:emite= um poderoso raio de gelo.</string>
+  <string Context="CookingDomainCold_CryokinesisCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:freeze= an area per Cryokinesis at rank 5-6.">=subject.it.does:congela= uma área como Criocinese no nível 5-6.</string>
+  <string Context="CookingDomainCold_CryokinesisCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:freeze= an area with cryokinesis.">=subject.does:congela= uma área com criocinese.</string>
+  <string Context="CookingDomainCold_ColdResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 40-50 Cold Resist for 6 hours.">=subject.it.does:ganha= 40-50 de Resistência a Frio por 6 horas.</string>
+  <string Context="CookingDomainCold_ColdResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= fortified against the cold.">=subject.does:ganha= proteção contra o frio.</string>
+  <string Context="CookingDomainCold_LargeColdResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 125-175 Cold Resist for 6 hours.">=subject.it.does:ganha= 125-175 de Resistência a Frio por 6 horas.</string>
+  <string Context="CookingDomainCold_LargeColdResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to cold.">=subject.does:fica= imune ao frio.</string>
+  <string Context="CookingDomainCold_OnSlowedByCold Description" ID="whenever =subject.thisCreature= =subject.verb:are= slowed by cold,">sempre que =subject.thisCreature= =subject.verb:sofre= lentidão pelo frio,</string>
+  <string Context="CookingDomainCold_OnDealingColdDamage Description" ID="whenever =subject.thisCreature= =subject.verb:deal= cold damage, there's a 25% chance">sempre que =subject.thisCreature= =subject.verb:causa= dano de frio, com 25% de chance,</string>
+  <string Context="CookingDomainCold_UnitResist Description - Values known" ID="=bonus.signed= Cold Resistance">=bonus.signed= de Resistência a Frio</string>
+  <string Context="CookingDomainCold_UnitResist Description" ID="+10-15 Cold Resistance">+10-15 de Resistência a Frio</string>
+  <string Context="CookingDomainDarkness_UnitDV Description" ID="+4 DV">+4 DV</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Description" ID="{{R|CRITICAL GRAVITATIONAL COLLAPSE}}">{{R|COLAPSO GRAVITACIONAL CRÍTICO}}</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Description" ID="+1 AV permanently">+1 AV permanentemente</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Description - Unknown roll" ID="+1 AV permanently. Small chance of gravitational collapse.">+1 AV permanentemente. Pequena chance de colapso gravitacional.</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Accomplishment" ID="You became denser.">Sua densidade aumentou.</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Accomplishment" ID="On the =day= of =month=, =name= uncorked the cosmic wine and imbibed the forbidden starjuice. O, the mass within!">No =day= de =month=, =name= desarrolhou o vinho cósmico e sorveu o proibido suco estelar. Ó, a massa interior!</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Accomplishment" ID="Somewhere in =terrain.t=, =name= had a dream that =subject.subjective= imbibed a dram of starjuice. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= always kept some stars in a bottle on =subject.possessive= person.">Em algum lugar de =terrain.t=, =name= sonhou que sorvia uma dracma de suco estelar. =spice:commonPhrases.fromThenOn.!random|capitalize=, passou a levar sempre consigo algumas estrelas numa garrafa.</string>
+  <string Context="CookingDomainDissociation_UnitOtherBodyBonus Description" ID="As long as your body isn't your own, you gain =bonus.signed= Quickness.">Enquanto seu corpo não for seu, você ganha =bonus.signed= de Rapidez.</string>
+  <string Context="CookingDomainDissociation_UnitOtherBodyBonus Description - Unknown roll" ID="As long as your body isn't your own, you gain +40-70 Quickness.">Enquanto seu corpo não for seu, você ganha +40-70 de Rapidez.</string>
+  <string Context="CookingDomainElectric_EMP_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:release= an electromagnetic pulse at rank =tier=.">=subject.it.does:libera= um pulso eletromagnético de nível =tier=.</string>
+  <string Context="CookingDomainElectric_EMP_ProceduralCookingTriggeredAction Description - unknown roll" ID="=subject.it.does:release= an electromagnetic pulse at rank 8-9.">=subject.it.does:libera= um pulso eletromagnético de nível 8-9.</string>
+  <string Context="CookingDomainElectric_EMP_ProceduralCookingTriggeredAction Notification" ID="=subject.does:release= a powerful electromagnetic pulse.">=subject.does:libera= um poderoso pulso eletromagnético.</string>
+  <string Context="CookingDomainElectric_Discharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:release= an electrical discharge per Electrical Generation at rank =tier=.">=subject.it.does:libera= uma descarga elétrica como Geração Elétrica no nível =tier=.</string>
+  <string Context="CookingDomainElectric_Discharge_ProceduralCookingTriggeredAction Description - unknown rolls" ID="=subject.it.does:release= an electrical discharge per Electrical Generation at rank 5-6.">=subject.it.does:libera= uma descarga elétrica como Geração Elétrica no nível 5-6.</string>
+  <string Context="CookingDomainElectric_Discharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:release= a powerful electrical discharge.">=subject.does:libera= uma poderosa descarga elétrica.</string>
+  <string Context="CookingDomainElectric_SmallElectricResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 40-50 Electric Resist for 6 hours.">=subject.it.does:ganha= 40-50 de Resistência Elétrica por 6 horas.</string>
+  <string Context="CookingDomainElectric_SmallElectricResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= fortified against electrical damage.">=subject.does:ganha= proteção contra dano elétrico.</string>
+  <string Context="CookingDomainElectric_LargeElectricResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 125-175 Electric Resist for 50 turns.">=subject.it.does:ganha= 125-175 de Resistência Elétrica por 50 turnos.</string>
+  <string Context="CookingDomainElectric_LargeElectricResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to electrical damage.">=subject.does:fica= imune a dano elétrico.</string>
+  <string Context="CookingDomainElectric_OnElectricDamaged Description" ID="whenever =subject.thisCreature= =subject.verb:take= electric damage, there's a 50% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano elétrico, com 50% de chance,</string>
+  <string Context="CookingDomainElectric_OnDealingElectricDamage Description" ID="whenever =subject.thisCreature= =subject.verb:deal= electric damage, there's a 25% chance">sempre que =subject.thisCreature= =subject.verb:causa= dano elétrico, com 25% de chance,</string>
+  <string Context="CookingDomainElectric_ResistUnit Description" ID="=bonus.signed= Electric Resistance">=bonus.signed= de Resistência Elétrica</string>
+  <string Context="CookingDomainElectric_ResistUnit Description - unknown rolls" ID="+10-15 Electric Resist">+10-15 de Resistência Elétrica</string>
+  <string Context="CookingDomainElectric_ExtraResistUnit Description" ID="=bonus.signed= Electric Resistance">=bonus.signed= de Resistência Elétrica</string>
+  <string Context="CookingDomainElectric_ExtraResistUnit Description - unknown rolls" ID="+50-75 Electric Resist">+50-75 de Resistência Elétrica</string>
+  <string Context="CookingDomainFear_Intimidate_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:intimidate= creatures around =subject.them=.">=subject.it.does:intimida= as criaturas ao redor.</string>
+  <string Context="CookingDomainFear_Intimidate_ProceduralCookingTriggeredAction Notification" ID="=subject.does:intimidate= everyone around =subject.them=.">=subject.does:intimida= todos ao redor.</string>
+  <string Context="CookingDomainFear_FearImmunity_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:become= immune to fear for 6 hours.">=subject.it.does:fica= imune ao medo por 6 horas.</string>
+  <string Context="CookingDomainFear_FearImmunity_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= immune to fear.">=subject.does:fica= imune ao medo.</string>
+  <string Context="CookingDomainFear_FearImmunity_ProceduralCookingTriggeredActionEffect Details" ID="Immune to fear.">Imune ao medo.</string>
+  <string Context="CookingDomainFear_OnFeared Description" ID="whenever =subject.thisCreature= =subject.verb:become= afraid,">sempre que =subject.thisCreature= =subject.verb:fica= com medo,</string>
+  <string Context="CookingDomainFear_OnEatLah Description" ID="whenever =subject.thisCreature= =subject.verb:eat= a dreadroot tuber or lah petal,">sempre que =subject.thisCreature= =subject.verb:come= um tubérculo de raiz-do-pavor ou uma pétala de lah,</string>
+  <string Context="CookingDomainFear_UnitBonusMA Description" ID="+2 MA">+2 MA</string>
+  <string Context="CookingDomainFear_UnitIntimidate Description" ID="Can use =skillName=.">Pode usar =skillName=.</string>
+  <string Context="CookingDomainFear_UnitIntimidate Description - Bonus" ID="=bonus.signed= bonus on Ego roll when using Intimidate.">Bônus de =bonus.signed= na rolagem de Ego ao usar Intimidar.</string>
+  <string Context="CookingDomainFear_UnitIntimidate Description - Roll unknown" ID="Can use =skillName=. If =subject.they= =subject.verb:already:have= =skillName=, gain a =bonus.signed= bonus on the Ego roll when using =skillName=.">Pode usar =skillName=. Se =subject.they= =subject.verb:já tem= =skillName=, ganha um bônus de =bonus.signed= na rolagem de Ego ao usar =skillName=.</string>
+  <string Context="CookingDomainFear_UnitIntimidate Description - Roll unknown" ID="Can use =skillName=.">Pode usar =skillName=.</string>
+  <string Context="CookingDomainHeat_FlamingHandsCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:emit= a ray of flame per Flaming Ray at rank 5-6.">=subject.it.does:emite= um raio de chamas como Raio Flamejante no nível 5-6.</string>
+  <string Context="CookingDomainHeat_FlamingHandsCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:emit= a powerful ray of flame.">=subject.does:emite= um poderoso raio de chamas.</string>
+  <string Context="CookingDomainHeat_PyrokinesisCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:toast= an area per Pyrokinesis at rank 5-6.">=subject.it.does:tosta= uma área como Pirocinese no nível 5-6.</string>
+  <string Context="CookingDomainHeat_PyrokinesisCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:toast= an area with pyrokinesis.">=subject.does:tosta= uma área com pirocinese.</string>
+  <string Context="CookingDomainHeat_HeatResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 40-50 Heat Resist for 6 hours.">=subject.it.does:ganha= 40-50 de Resistência a Calor por 6 horas.</string>
+  <string Context="CookingDomainHeat_HeatResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= fortified against the heat.">=subject.does:ganha= proteção contra o calor.</string>
+  <string Context="CookingDomainHeat_LargeHeatResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 125-175 Heat Resist for 50 turns.">=subject.it.does:ganha= 125-175 de Resistência a Calor por 50 turnos.</string>
+  <string Context="CookingDomainHeat_LargeHeatResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to the heat.">=subject.does:fica= imune ao calor.</string>
+  <string Context="CookingDomainHeat_OnEnflamed Description" ID="whenever =subject.thisCreature= =subject.verb:are= set on fire,">sempre que =subject.thisCreature= =subject.verb:pega= fogo,</string>
+  <string Context="CookingDomainHeat_OnDealingHeatDamage Description" ID="whenever =subject.thisCreature= =subject.verb:deal= fire damage, there's a 10% chance">sempre que =subject.thisCreature= =subject.verb:causa= dano de fogo, com 10% de chance,</string>
+  <string Context="CookingDomainHeat_UnitResist Description" ID="=bonus.signed= Heat Resistance">=bonus.signed= de Resistência a Calor</string>
+  <string Context="CookingDomainHeat_UnitResist Description - Unknown roll" ID="+10-15 Heat Resistance">+10-15 de Resistência a Calor</string>
+  <string Context="CookingDomainFungus_SporeImmunity_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:are= immune to fungal spores for 6 hours.">=subject.it.does:fica= imune a esporos fúngicos por 6 horas.</string>
+  <string Context="CookingDomainFungus_SporeImmunity_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to fungal spores.">=subject.does:fica= imune a esporos fúngicos.</string>
+  <string Context="CookingDomainFungus_SporeImmunity_ProceduralCookingTriggeredActionEffect Details" ID="Immune to fungal spores.">Imune a esporos fúngicos.</string>
+  <string Context="CookingDomainFungus_OnItchy Description" ID="whenever =subject.thisCreature= =subject.verb:get= itchy skin,">sempre que =subject.thisCreature= =subject.verb:fica= com a pele coceirenta,</string>
+  <string Context="CookingDomainFungus_OnItchy Description" ID="whenever =subject.thisCreature= =subject.verb:eat= a mushroom,">sempre que =subject.thisCreature= =subject.verb:come= um cogumelo,</string>
+  <string Context="CookingDomainFungus_FungusReputationUnit Description" ID="+300 reputation with fungi">+300 de reputação com os fungos</string>
+  <string Context="CookingDomainFungus_FungusResistUnit Description" ID="75% chance that itchy skin doesn't develop into a fungal infection">75% de chance de a pele coceirenta não evoluir para uma infecção fúngica</string>
+  <string Context="CookingDomainHP_HealToFull_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:heal= to full 15% of the time.">=subject.it.does:se cura= totalmente 15% das vezes.</string>
+  <string Context="CookingDomainHP_HealToFull_ProceduralCookingTriggeredAction Notification" ID="=subject.does:heal= to full.">=subject.does:se cura= totalmente.</string>
+  <string Context="CookingDomainHP_IncreaseHP_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:get= =bonus.signed=% max HP for 1 hour.">=subject.it.does:ganha= =bonus.signed=% de HP máximo por 1 hora.</string>
+  <string Context="CookingDomainHP_IncreaseHP_ProceduralCookingTriggeredAction Description - unknown rolls" ID="=subject.it.does:get= +30-40% max HP for 1 hour.">=subject.it.does:ganha= +30-40% de HP máximo por 1 hora.</string>
+  <string Context="CookingDomainHP_IncreaseHP_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= heartier.">=subject.does:fica= mais resistente.</string>
+  <string Context="CookingDomainHP_IncreaseHP_ProceduralCookingTriggeredActionEffect Details" ID="=bonus.signed=% max HP">=bonus.signed=% de HP máximo</string>
+  <string Context="CookingDomainHP_OnDamaged Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano, com =tier.a.number=% de chance,</string>
+  <string Context="CookingDomainHP_OnDamaged Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano, com 8-10% de chance,</string>
+  <string Context="CookingDomainHP_OnDamagedMidTier Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's a 12-15% chance">sempre que =subject.thisCreature= =subject.verb:sofre= dano, com 12-15% de chance,</string>
+  <string Context="CookingDomainHP_OnLowHealth Description" ID="whenever =subject.thisCreature= =subject.verb:drop= below 20% HP,">sempre que =subject.thisCreature= =subject.verb:cai= abaixo de 20% de HP,</string>
+  <string Context="CookingDomainHP_OnLowHealthMidTier Description" ID="whenever =subject.thisCreature= =subject.verb:drop= below 30% HP,">sempre que =subject.thisCreature= =subject.verb:cai= abaixo de 30% de HP,</string>
+  <string Context="CookingDomainHP_UnitHP Description" ID="=tier.signed=% max HP">=tier.signed=% de HP máximo</string>
+  <string Context="CookingDomainHP_UnitHP Description - Unknown rolls" ID="+10-15% max HP">+10-15% de HP máximo</string>
+  <string Context="CookingDomainLove_BeguilingCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:beguile= a creature as per Beguiling at rank 7-8 for the duration of this effect.">=subject.it.does:encanta= uma criatura como Encantamento no nível 7-8 enquanto este efeito durar.</string>
+  <string Context="CookingDomainLove_BeguilingCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= the swell of love inside.">=subject.does:sente= o amor crescer por dentro.</string>
+  <string Context="CookingDomainLove_OnGainFollower Description" ID="whenever =subject.thisCreature= =subject.verb:gain= a new follower,">sempre que =subject.thisCreature= =subject.verb:ganha= um novo seguidor,</string>
+  <string Context="CookingDomainLove_UnitEgo Description" ID="+4 Ego">+4 de Ego</string>
+  <string Context="CookingDomainMedicinal_RemoveIll_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:are= cured of the Ill status effect.">=subject.it.does:se cura= do efeito de status Doente.</string>
+  <string Context="CookingDomainMedicinal_RemoveIll_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= better.">=subject.does:se sente= melhor.</string>
+  <string Context="CookingDomainMedicinal_RemoveDiseaseOnset_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:are= cured of an incubating disease with a 25% chance.">=subject.it.does:tem= 25% de chance de se curar de uma doença em incubação.</string>
+  <string Context="CookingDomainMedicinal_RemoveDiseaseOnset_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= like =subject.they= might be fighting off any ailments =subject.it.does:have=.">=subject.does:sente= que pode estar combatendo qualquer enfermidade que tenha.</string>
+  <string Context="CookingDomainMedicinal_DiseaseImmunity_ProceduralCookingTriggeredAction Description" ID="=subject.they= can't acquire new diseases for 6 hours.">=subject.they= não pode contrair novas doenças por 6 horas.</string>
+</strings>
