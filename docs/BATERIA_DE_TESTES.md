@@ -17,6 +17,18 @@
   2. **Opções → Depuração →** marcar **"Mostrar opções de Depuração (Tradução)"**.
   3. **Opções → Depuração (Tradução) →** marcar **"Registrar no Player.log strings ausentes na tradução"**.
 - [x] (Opcional, ajuda muito) **Opções → Depuração →** marcar **"Habilitar salvar e carregar manual"**, para recarregar e repetir testes.
+- [ ] **Ligar a escolha de gênero e pronomes** (o jogo vem com ela desligada; necessária para os passos 1, 4 e 5):
+  1. Conferir que a pasta do mini-mod está em
+     `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Mods\TesteEscolhaPronomes`.
+     Se não estiver, copiar do projeto (PowerShell, na pasta do projeto):
+     `Copy-Item -Recurse tools\mod_teste_pronomes\TesteEscolhaPronomes "$env:USERPROFILE\AppData\LocalLow\Freehold Games\CavesOfQud\Mods\"`
+  2. Menu Principal → **Mods** → habilitar **"[Teste] Escolha de gênero e pronomes"** (deixar a tradução também habilitada).
+  3. **Reiniciar o jogo** (o jogo lê `Genders.xml`/`PronounSets.xml` só ao iniciar).
+  4. Onde aparece: na **última tela da criação de personagem** (a de **Nome:** e **Mascote:**) surgem as linhas
+     **"Gênero:"** e **"Pronomes:"**. Selecione a linha e escolha na janela "Escolher Gênero" / "Escolher Conjunto de Pronomes".
+     Os nomes dos gêneros podem aparecer em inglês (female, male, nonspecific...), pois o `Genders.xml` não é traduzível.
+  5. Já no jogo, dá para trocar os pronomes na **ficha do personagem** (tecla **P** na tela de atributos).
+  6. **Depois de terminar os testes, desabilite o mini-mod** em Mods.
 
 
 **Resultado do passo 0 — ✅ aprovado**
@@ -40,8 +52,10 @@ Comece **Novo Jogo → Mutante → Personalizar**.
   - [ ] Geração de Gás Corrosivo, Geração de Gás Sonífero
   - [ ] Descrição de **Chifres**: "Chifres despontam da sua cabeça" e "Chifres são uma arma natural..." (sem "jut"/"are")
 - [ ] Apertar **[V]** em Chifres: variantes em português (chifre, elmo ósseo, galhada, chifre espiral).
-- [ ] **Escolha de gênero/pronomes** (se a tela de personalização mostrar "Gênero:" / "Conjunto de pronomes:"): escolher **feminino**.
-  Se não houver essa opção, siga com o padrão e anote qual gênero o personagem recebeu.
+- [ ] **Escolha de gênero/pronomes** (com o mini-mod do passo 0 ligado; última tela, linhas "Gênero:" e "Pronomes:"):
+  escolher gênero **female** e Pronomes `<do gênero>` → personagem feminina (usada no passo 4).
+  Para o teste neutro: gênero **nonspecific** ("não especificado") ou Pronomes **elu/delu**.
+  Se as linhas não aparecerem, o mini-mod não está ativo: refazer o passo 0 e reiniciar.
 - [ ] **Local inicial:** os cartões mostram **"colinas / vila"** (local em destaque na 1ª linha) e a barra de cima mostra "colinas", não "vila das".
 
 **Com o DLC Diaspora** (opcional, mais 5 min): Novo Jogo → **Planta Mutante → Trepadeira Mutante**:
