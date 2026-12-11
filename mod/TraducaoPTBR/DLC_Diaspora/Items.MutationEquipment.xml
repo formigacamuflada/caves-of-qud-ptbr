@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Muzzle" Load="Merge">
+    <part Name="Render" DisplayName="focinho" />
+    <tag Name="VariantName" Value="Focinho" />
+  </object>
+  <object Name="Muzzle Reptile" Load="Merge">
+    <tag Name="VariantName" Value="Focinho" />
+  </object>
+  <object Name="Muzzle Croc" Load="Merge">
+    <tag Name="VariantName" Value="Focinho" />
+  </object>
+  <object Name="Muzzle Frog Snout" Load="Merge">
+    <tag Name="VariantName" Value="Focinho Anfíbio" />
+  </object>
+  <object Name="Broad Paw" Load="Merge">
+    <part Name="Render" DisplayName="pata larga" />
+    <tag Name="VariantName" Value="Patas Largas" />
+    <tag Name="BurrowingName" Value="Patas Largas Escavadoras" />
+  </object>
+  <object Name="Broad Fist" Load="Merge">
+    <part Name="Render" DisplayName="punho largo" />
+    <tag Name="VariantName" Value="Punhos Largos" />
+  </object>
+  <object Name="Hoof" Load="Merge">
+    <part Name="Render" DisplayName="casco" />
+    <tag Name="VariantName" Value="Cascos" />
+    <tag Name="BurrowingName" Value="Cascos Escavadores" />
+  </object>
+  <object Name="Hoof Cloven" Load="Merge">
+    <tag Name="VariantName" Value="Cascos" />
+  </object>
+  <object Name="SharpClaws Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+    <tag Name="VariantName" Value="Garras" />
+  </object>
+  <object Name="SharpClaws Reptile" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+    <tag Name="VariantName" Value="Garras" />
+  </object>
+  <object Name="SharpClaws Talon" Load="Merge">
+    <part Name="Render" DisplayName="garra de rapina" />
+    <tag Name="VariantName" Value="Garras de Rapina" />
+    <tag Name="BurrowingName" Value="Garras de Rapina Escavadoras" />
+  </object>
+  <object Name="SharpClaws Talon Alt" Load="Merge">
+    <part Name="Render" DisplayName="garra de rapina" />
+    <tag Name="VariantName" Value="Garras de Rapina" />
+    <tag Name="BurrowingName" Value="Garras de Rapina Escavadoras" />
+  </object>
+  <object Name="GiantClaw Crab" Load="Merge">
+    <part Name="Render" DisplayName="pinça gigante" />
+  </object>
+  <object Name="Tail" Load="Merge">
+    <part Name="Render" DisplayName="cauda" />
+    <tag Name="VariantName" Value="Cauda" />
+  </object>
+  <object Name="Tail Small" Load="Merge">
+    <tag Name="VariantName" Value="Cauda" />
+  </object>
+  <object Name="Tail Bird" Load="Merge">
+    <tag Name="VariantName" Value="Cauda" />
+  </object>
+  <object Name="Tail Reptile" Load="Merge">
+    <tag Name="VariantName" Value="Cauda" />
+  </object>
+  <object Name="TactilePad" Load="Merge">
+    <part Name="Render" DisplayName="almofada tátil" />
+  </object>
+  <object Name="Thick Bark" Load="Merge">
+    <part Name="Render" DisplayName="casca espessa" />
+    <part Name="Description" Short="Casca, espessa." />
+  </object>
+  <object Name="Seed Spitter" Load="Merge">
+    <part Name="Render" DisplayName="cuspidor de sementes" />
+    <part Name="Description" Short="Matéria de sementes compactada, socada na luva-folha de uma gavinha enrolada." />
+  </object>
+  <object Name="ProjectileSeedSlug" Load="Merge">
+    <part Name="Render" DisplayName="bala de semente" />
+  </object>
+  <object Name="ProjectileSeedSpray" Load="Merge">
+    <part Name="Render" DisplayName="semente" />
+  </object>
+</objects>

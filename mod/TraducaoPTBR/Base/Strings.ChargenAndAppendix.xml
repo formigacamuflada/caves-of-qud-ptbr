@@ -114,6 +114,7 @@
   <string Context="Chargen Subtype SingularTitle Default" ID="subtype">subtipo</string>
   <string Context="Chargen Subtype Title Default" ID="choose subtype">escolha o subtipo</string>
   <string Context="Chargen Subtype Faction Info Item" ID="=glyph:ChargenBullet= =reputation.signed= reputation with =faction.formattedName=">=glyph:ChargenBullet= =reputation.signed= de reputação com =faction.formattedName=</string>
+  <string Context="GenotypeReputationModule Origin" ID="=reputation.signed= reputation with =faction.formattedName=.">=reputation.signed= de reputação com =faction.formattedName=.</string>
   <string Context="Chargen Subtype Stat Minimum Info" ID="=glyph:ChargenBullet= minimum =min= =stat.Title=">=glyph:ChargenBullet= mínimo =min= de =stat.Title=</string>
   <string Context="Chargen Subtype Stat Maximum Info" ID="=glyph:ChargenBullet= maximum =max= =stat.Title=">=glyph:ChargenBullet= máximo =max= de =stat.Title=</string>
 

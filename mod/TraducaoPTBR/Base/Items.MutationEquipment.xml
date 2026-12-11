@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Carapace" Load="Merge">
+    <part Name="Render" DisplayName="carapaça" />
+    <part Name="Description" Short="Uma matéria óssea espessa e laminada se curva à forma de seu hospedeiro." />
+  </object>
+  <object Name="Quills" Load="Merge">
+    <part Name="Render" DisplayName="espinhos" />
+    <part Name="Description" Short="Centenas e centenas de pelos fossilizados coroam o corpo num manto protetor." />
+    <tag Name="AbilityName" Value="Arremessar Espinhos" />
+    <tag Name="DisplayNameSingular" Value="espinho" />
+  </object>
+  <object Name="Wings" Load="Merge">
+    <part Name="Render" DisplayName="asas" />
+    <part Name="Description" Short="Largas abas aerodinâmicas, feito barbatanas, batem contra o vento." />
+  </object>
+  <object Name="Stinger" Load="Merge">
+    <part Name="Render" DisplayName="ferrão" />
+    <part Name="Description" Short="Uma coisa-farpa caudal traz na ponta uma joia de orvalho peçonhento." />
+  </object>
+  <object Name="Stinger Poison" Load="Merge">
+    <tag Name="VariantName" Value="Ferrão (Veneno Tóxico)" />
+  </object>
+  <object Name="Stinger Paralysis" Load="Merge">
+    <tag Name="VariantName" Value="Ferrão (Veneno Paralisante)" />
+  </object>
+  <object Name="Stinger Confusion" Load="Merge">
+    <tag Name="VariantName" Value="Ferrão (Veneno Desnorteante)" />
+  </object>
+  <object Name="Horns" Load="Merge">
+    <part Name="Render" DisplayName="chifres" />
+    <part Name="Description" Short="Um par de protuberâncias ósseas, sulcadas de ranhuras, corre rumo a uma ponta simétrica acima da cabeça." />
+  </object>
+  <object Name="Horns Single" Load="Merge">
+    <part Name="Render" DisplayName="chifre" />
+    <part Name="Description" Short="Um espigão de osso, afiado pelos genes, perfura o alto da cabeça." />
+  </object>
+  <object Name="Horns Casque" Load="Merge">
+    <part Name="Render" DisplayName="elmo ósseo" />
+    <part Name="Description" Short="Um adendo de crânio adamantino coroa a cabeça numa realeza litófila." />
+  </object>
+  <object Name="Horns Antlers" Load="Merge">
+    <part Name="Render" DisplayName="galhada" />
+    <part Name="Description" Short="Fractais de osso irrompem da cúpula do crânio numa exibição ampla e deslumbrante." />
+  </object>
+  <object Name="Horns Spiral" Load="Merge">
+    <part Name="Render" DisplayName="chifre espiral" />
+    <part Name="Description" Short="O feitiço de crescimento do tempo esculpiu matéria óssea afiada numa tensão de saca-rolhas." />
+  </object>
+  <object Name="Hooks" Load="Merge">
+    <part Name="Render" DisplayName="ganchos" />
+    <part Name="Description" Short="Ganchos de ferro foram presos aos membros residuais das pernas para dar a quem os porta uma locomoção desajeitada e arrastada." />
+  </object>
+  <object Name="Beak" Load="Merge">
+    <part Name="Render" DisplayName="bico" />
+    <part Name="Description" Short="Um instrumento de alisar plumas brota curvo do crânio, no ângulo de um pintor, salpicado por um par de pontinhos que respiram." />
+  </object>
+  <object Name="Beak Bill" Load="Merge">
+    <part Name="Render" DisplayName="bico chato" />
+    <part Name="Description" Short="Um bico achatado, feito para recolher lama às colheradas, prolonga a parte inferior do rosto." />
+  </object>
+  <object Name="Beak Rostrum" Load="Merge">
+    <part Name="Render" DisplayName="rostro" />
+    <part Name="Description" Short="Um bico se afina numa longa ponta para bicar através de concha e osso." />
+  </object>
+  <object Name="Beak Frill" Load="Merge">
+    <part Name="Render" DisplayName="penacho" />
+    <part Name="Description" Short="Um feixe de penas plumosas desenha os contornos do rosto em cores esplêndidas." />
+  </object>
+  <object Name="Beak Proboscis" Load="Merge">
+    <part Name="Render" DisplayName="probóscide" />
+    <part Name="Description" Short="Um tubo de bico, longo e fino, se estreita numa ponta para perfurar o fosso da flor e sugar o néctar." />
+  </object>
+  <object Name="Burrowing Claws" Load="Merge">
+    <part Name="Render" DisplayName="garras escavadoras" />
+    <part Name="Description" Short="Palmas em forma de pá e longas garras são moldadas para afofar a terra e removê-la." />
+  </object>
+  <object Name="Crystalline Point" Load="Merge">
+    <part Name="Render" DisplayName="ponta cristalina" />
+  </object>
+  <object Name="Burrowing Claws Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+    <tag Name="VariantName" Value="Mãos" />
+  </object>
+  <object Name="Burrowing Claws Foot Claw" Load="Merge">
+    <tag Name="VariantName" Value="Pés" />
+  </object>
+  <object Name="Ghostly Flames" Load="Merge">
+    <part Name="Render" DisplayName="{{fiery|chamas}} {{ghostly|fantasmagóricas}}" />
+    <part Name="Description" Short="Chamas cristalinas estalam e lambem o ar tremeluzente." />
+  </object>
+  <object Name="ProjectileFlamingRay" Load="Merge">
+    <part Name="Render" DisplayName="{{R|jorro de fogo}}" />
+    <part Name="Projectile" PassByVerb="zunir" />
+  </object>
+  <object Name="Icy Vapor" Load="Merge">
+    <part Name="Render" DisplayName="{{cryogenic|vapor gélido}}" />
+    <part Name="Description" Short="Partículas de chuva de gelo velejam em pequenas fitas circulares." />
+  </object>
+  <object Name="ProjectileFreezingRay" Load="Merge">
+    <part Name="Render" DisplayName="{{C|jorro de gelo}}" />
+    <part Name="Projectile" PassByVerb="zunir" />
+  </object>
+  <object Name="ProjectileLightManipulation" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|clarão de luz}}" />
+    <part Name="Projectile" PassByVerb="lampejar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+</objects>

@@ -24,6 +24,8 @@ Mod completo e modular de localização do jogo **Caves of Qud** (incluindo supo
 ```text
 caves-of-qud-ptbr/
 ├── docs/
+│   ├── HANDOFF.md             # Contexto para o próximo agente (estado, armadilhas, pendências) — leia primeiro
+│   ├── PLANO_E_VARREDURA.md   # Plano mestre das 6 etapas e arquitetura de localização do jogo
 │   └── GLOSSARIO.md           # Glossário oficial e diretrizes de estilo da tradução
 ├── mod/
 │   └── TraducaoPTBR/          # Código-fonte do Mod (pronto para deploy na pasta Mods)
