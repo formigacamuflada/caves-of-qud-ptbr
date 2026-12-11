@@ -88,7 +88,7 @@ descompilar por conta própria. Tipos úteis já gerados: `GameObjectReplacers`,
 `PostProcessors`, `Grammar`, `GameText`, `GameObject`. Se faltar algum, peça ao usuário (ver comando no histórico da sessão
 de 2026-12-10 ou adapte: `ilspycmd -t <Tipo> -r <Managed> <Managed>\Assembly-CSharp.dll`).
 
-Histórico de quem fez o quê: `git log`. O usuário testa no jogo e manda prints; os problemas vistos
+Histórico de quem fez o quê: `git log`. Roteiro de teste no jogo: `docs/BATERIA_DE_TESTES.md`. O usuário testa no jogo e manda prints; os problemas vistos
 nos prints são a principal fonte de correções.
 
 ## 2. Como trabalhar
