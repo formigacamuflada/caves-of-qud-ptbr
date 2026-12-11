@@ -3,7 +3,7 @@
   <!-- Substituições genéricas e barra de habilidades -->
   <string Context="=intoWalls#totalWalls= replacer" ID="into =totalWalls.a.or.cardinal.things:wall:walls|color#color=">contra =totalWalls.a.or.cardinal.things:parede:paredes|color#color=</string>
   <string Context="=object.startedBy=" ID="started by =object.the.name:includeAdjunctNoun=">iniciado por =object.the.name:includeAdjunctNoun=</string>
-  <string Context="=object.startedBy= itself" ID="started by =object.itself=">iniciado por si mesmo</string>
+  <string Context="=object.startedBy= itself" ID="started by =object.itself=">iniciado por si mesm=object.gen:o:a:e=</string>
   <string Context="=object.startedBy= player" ID="you started">iniciado por você</string>
   <string Context="Ability Bar paging keys" ID="=commandKey:Ability Page Up= =commandKey:Ability Page Down=">=commandKey:Ability Page Up= =commandKey:Ability Page Down=</string>
   <string Context="Ability Bar target descriptors" ID="=descriptors.commaList=">=descriptors.commaList=</string>
@@ -41,7 +41,7 @@
   <string Context="ActivePart OperationalScope (default)" ID="=subject.its= operating area">sua área de operação</string>
   <string Context="ActivePart OperationalScope - overallItem (relationals)" ID="=subject.its= =relationalItems.orList=">seu =relationalItems.orList=</string>
   <string Context="ActivePart OperationalScope - overallItem (WorksOnEnclosed)" ID="someone enclosed within =subject.them=">alguém encerrado em seu interior</string>
-  <string Context="ActivePart OperationalScope - overallItem (WorksOnSelf)" ID="=subject.reflexive=">si mesmo</string>
+  <string Context="ActivePart OperationalScope - overallItem (WorksOnSelf)" ID="=subject.reflexive=">si mesm=subject.gen:o:a:e=</string>
   <string Context="ActivePart OperationalScope - relationalItem (WorksOnAdjacentCellContents)" ID="nearby vicinity">entorno próximo</string>
   <string Context="ActivePart OperationalScope - relationalItem (WorksOnCarrier)" ID="carrier">carregador</string>
   <string Context="ActivePart OperationalScope - relationalItem (WorksOnCellContents and WorksOnAdjacentCellContents)" ID="vicinity">entorno</string>
@@ -140,7 +140,7 @@
   <string Context="AnimatedObject DisplayName Adjective" ID="animated" OrderAdjust="5">animado</string>
   <string Context="AnimateObject Accomplishment" ID="You imbued =object.a.name= with life. Why?">Você deu vida a =object.a.name=. Por quê?</string>
   <string Context="AnimateObject Already With Brain Fail" ID="You can't animate an object that already has a brain.">Você não pode animar um objeto que já tem cérebro.</string>
-  <string Context="AnimateObject Mural" ID="While traveling in =zone.prosaic=, =name= performed a sacred ritual with =object.a.name=, imbuing =object.them= with life and arranging =object.them= =spice:elements.$domain.babeTrait.!random=. Many of the local denizens declared it a miracle. Some weren't so sure.">Durante uma viagem por =zone.prosaic=, =name= realizou um ritual sagrado com =object.a.name=, dando-lhe vida e arranjando-o =spice:elements.$domain.babeTrait.!random=. Muitos dos habitantes locais declararam um milagre. Alguns não tinham tanta certeza.</string>
+  <string Context="AnimateObject Mural" ID="While traveling in =zone.prosaic=, =name= performed a sacred ritual with =object.a.name=, imbuing =object.them= with life and arranging =object.them= =spice:elements.$domain.babeTrait.!random=. Many of the local denizens declared it a miracle. Some weren't so sure.">Durante uma viagem por =zone.prosaic=, =name= realizou um ritual sagrado com =object.a.name=, dando-lhe vida e arranjando-=object.gen:o:a:o= =spice:elements.$domain.babeTrait.!random=. Muitos dos habitantes locais declararam um milagre. Alguns não tinham tanta certeza.</string>
   <string Context="AnimateObject Nothing Fail" ID="There's nothing viable to animate here.">Não há nada viável para animar aqui.</string>
   <string Context="AnimateObject Popup Title" ID="Choose an object to animate.">Escolha um objeto para animar.</string>
   <string Context="AnimateObject Success Popup" ID="You imbue =object.the.name= with life.">Você infunde vida em =object.the.name=.</string>
@@ -228,7 +228,7 @@
 
   <!-- Machado, curativos, estandartes e líquidos -->
   <string Context="Axe Weapon Critical Description" ID="Axe (cleaves armor on critical hit)">Machado (fende armadura em acerto crítico)</string>
-  <string Context="AxonsDeflated Effect Apply Player Message" ID="You start to feel sluggish.">Você começa a se sentir lento.</string>
+  <string Context="AxonsDeflated Effect Apply Player Message" ID="You start to feel sluggish.">Você começa a se sentir lent=player.gen:o:a:e=.</string>
   <string Context="AxonsDeflated Effect DisplayName" ID="{{r|sluggish}}">{{r|lento}}</string>
   <string Context="AxonsInflated Effect Apply Player Message" ID="The hurdles that separate the will and the way begin to collapse.">Os obstáculos que separam a vontade do caminho começam a desmoronar.</string>
   <string Context="AxonsInflated Effect DisplayName" ID="{{g|hyper-responsive}}">{{g|hiper-responsivo}}</string>
@@ -273,16 +273,16 @@
   <string Context="Beguiled Effect GetDescription" ID="{{m|beguiled}}">{{m|encantado}}</string>
   <string Context="Beguiled Effect Remove Message Log" ID="=subject.Does:lose= interest in =object.the.name=.">=subject.Does:perde= o interesse por =object.the.name=.</string>
   <string Context="Beguiling confirm already beguiled" ID="=object.Does:are|strip= already your follower. Do you want to beguile =object.them= anyway?">=object.Does:já é|strip= seu seguidor. Deseja encantar =object.the.name= mesmo assim?</string>
-  <string Context="Beguiling Fail Self-Target" ID="You can't beguile =player.itself=!">Você não pode encantar a si mesmo!</string>
+  <string Context="Beguiling Fail Self-Target" ID="You can't beguile =player.itself=!">Você não pode encantar a si mesm=player.gen:o:a:e=!</string>
   <string Context="Beguiling failure" ID="Your coquetry infuriates =object.the.name=.">Seu charme enfurece =object.the.name=.</string>
   <string Context="Beguiling failure already beguiled" ID="You have already beguiled =object.the.name=.">Você já encantou =object.the.name=.</string>
   <string Context="Beguiling failure immune" ID="=object.Does:seem= utterly impervious to your charms.">=object.Does:parece= totalmente imune aos seus encantos.</string>
   <string Context="Beguiling failure lost contest" ID="You fail to outshine the current object of =object.the.name's= affection.">Você não consegue superar o atual objeto da afeição de =object.the.name=.</string>
   <string Context="Beguiling Pick Creature" ID="Who would you like to beguile?">Quem você gostaria de encantar?</string>
   <string Context="Beguiling Pick Direction Title" ID="[Select a direction to beguile a creature]">[Selecione uma direção para encantar uma criatura]</string>
-  <string Context="Berate Already Shamed" ID="=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but =object.subjective= =object.verb:are:afterpronoun= already shamed.">=subject.Does:tenta= envergonhar =object.the.name= com suas palavras, mas =object.verb:já está= envergonhado.</string>
+  <string Context="Berate Already Shamed" ID="=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but =object.subjective= =object.verb:are:afterpronoun= already shamed.">=subject.Does:tenta= envergonhar =object.the.name= com suas palavras, mas =object.verb:já está= envergonhad=object.gen:o:a:e=.</string>
   <string Context="Berate Fail" ID="=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but they have no effect.">=subject.Does:tenta= envergonhar =object.the.name= com suas palavras, mas elas não surtem efeito.</string>
-  <string Context="Berate Fail Frozen" ID="You cannot berate =object.the.name= while frozen.">Você não pode repreender =object.the.name= enquanto está congelado.</string>
+  <string Context="Berate Fail Frozen" ID="You cannot berate =object.the.name= while frozen.">Você não pode repreender =object.the.name= enquanto está congelad=player.gen:o:a:e=.</string>
   <string Context="Berate Fail Telepathy" ID="You cannot make telepathic contact with =object.the.name=.">Você não consegue estabelecer contato telepático com =object.the.name=.</string>
   <string Context="Berate Fail Without Tongue" ID="You cannot berate without a tongue.">Você não pode repreender sem língua.</string>
   <string Context="Berate Fail Without Tongue Specific Object" ID="You cannot berate =object.the.name= without a tongue.">Você não pode repreender =object.the.name= sem língua.</string>
@@ -373,7 +373,7 @@
   <string Context="BreakableInMelee Break Message" ID="=subject.Does:break=.">=subject.Does:se quebra=.</string>
   <string Context="BreatherBase Breath Message (other)" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:breathe= a cone of =breathName=!">=subject.The.name= =subject.directionIfAny= =subject.verb:exala= um cone de =breathName=!</string>
   <string Context="BreatherBase Breath Message (player)" ID="You breathe a cone of =breathName=!">Você exala um cone de =breathName=!</string>
-  <string Context="BreatherBase Target Self Confirm" ID="Are you sure you want to target =subject.itself=?">Tem certeza de que deseja mirar em si mesmo?</string>
+  <string Context="BreatherBase Target Self Confirm" ID="Are you sure you want to target =subject.itself=?">Tem certeza de que deseja mirar em si mesm=subject.gen:o:a:e=?</string>
   <string Context="Brittle Bones trigger message log" ID="You feel your bones fracture.">Você sente seus ossos se fraturarem.</string>
   <string Context="Broken Effect DisplayName" ID="{{r|broken}}">{{r|quebrado}}</string>
   <string Context="Broken Effect DisplayName Tag" ID="[{{r|broken}}]" OrderAdjust="20">[{{r|quebrado}}]</string>
@@ -398,13 +398,13 @@
   <string Context="Burning Effect StateDescription" ID="{{R|on fire}}">{{R|em chamas}}</string>
   <string Context="BurnOffGas Message Log" ID="=subject.Does:burn= off =object.a.name=.">=subject.Does:queima= =object.a.name=.</string>
   <string Context="Burrowed Effect Apply" ID="=subject.Does:burrow= into the ground.">=subject.Does:se enterra= no chão.</string>
-  <string Context="Burrowed Effect CannotDoWhileBurrowed Fail" ID="You cannot do that while burrowed.">Você não pode fazer isso enquanto está enterrado.</string>
+  <string Context="Burrowed Effect CannotDoWhileBurrowed Fail" ID="You cannot do that while burrowed.">Você não pode fazer isso enquanto está enterrad=player.gen:o:a:e=.</string>
   <string Context="Burrowed Effect DisplayName" ID="{{w|burrowed}}">{{w|enterrado}}</string>
   <string Context="Burrowed Effect Emerge" ID="=subject.Does:emerge= from the ground.">=subject.Does:sai= do chão.</string>
   <string Context="Burrowed Effect Remove Damaged" ID="=subject.Does:are= forced to the surface.">=subject.Does:volta= à força para a superfície.</string>
-  <string Context="Burrowed Effect Travel Fail" ID="You cannot travel long distances while burrowed.">Você não pode viajar longas distâncias enquanto está enterrado.</string>
+  <string Context="Burrowed Effect Travel Fail" ID="You cannot travel long distances while burrowed.">Você não pode viajar longas distâncias enquanto está enterrad=player.gen:o:a:e=.</string>
   <string Context="Burrowing Claws Missing Weapon Message" ID="No natural weapon on =part.name=">Nenhuma arma natural em =part.name=</string>
-  <string Context="Burrowing Fail Already Burrowed" ID="You are already burrowed.">Você já está enterrado.</string>
+  <string Context="Burrowing Fail Already Burrowed" ID="You are already burrowed.">Você já está enterrad=player.gen:o:a:e=.</string>
   <string Context="BurrowingClaws integral compatibility failure" ID="Must have a natural weapon on a hand or foot.">É preciso ter uma arma natural em uma mão ou em um pé.</string>
   <string Context="Butcherable Butcher Message" ID="=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =amount.cardinal= =result.name|pluralize=.">=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= em =amount.cardinal= =result.name|pluralize=.</string>
   <string Context="Butcherable Butcher Message Amount 1" ID="=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.">=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= em =result.a.name=.</string>
@@ -470,7 +470,7 @@
   <string Context="Charge Maximum Range Fail" ID="You can't charge more than =maxRange.cardinal.things:space=.">Você não pode investir mais de =maxRange.cardinal.things:quadrado=.</string>
   <string Context="Charge Minimum Range Fail" ID="You must charge at least =minRange.cardinal.things:space=.">Você precisa investir pelo menos =minRange.cardinal.things:quadrado=.</string>
   <string Context="Charge Movement Name" ID="Charge">Investida</string>
-  <string Context="Charge Overburdened Fail" ID="You cannot charge while overburdened.">Você não pode investir enquanto está sobrecarregado.</string>
+  <string Context="Charge Overburdened Fail" ID="You cannot charge while overburdened.">Você não pode investir enquanto está sobrecarregad=player.gen:o:a:e=.</string>
   <string Context="Charge Success" ID="=subject.Does:charge= =object.the.name=!">=subject.Does:investe= contra =object.the.name=!</string>
   <string Context="Charge Target Flying Fail" ID="You cannot charge a flying target.">Você não pode investir contra um alvo voador.</string>
   <string Context="Charge Target Not Existing" ID="You must charge at a target!">Você precisa investir contra um alvo!</string>
@@ -533,7 +533,7 @@
   <string Context="CleaveOnHit RulesPostfix ChanceMentalCritical" ID="=chance=% chance to cleave mental armor on critical hit">=chance=% de chance de fender armadura mental em acerto crítico</string>
   <string Context="CloneOnHit AttackerHit Destabilizes" ID="=subject.Does:destabilize=.">=subject.Does:se desestabiliza=.</string>
   <string Context="Cloning Accomplishment" ID="On the =day= of =month=, you multiplied.">No =day= de =month=, você se multiplicou.</string>
-  <string Context="Cloning Accomplishment muralText" ID="In the month of =month= of =year=, =player.name= immaculately birthed =player.reflexive=.">No mês de =month= de =year=, =player.name= deu à luz a si mesmo de forma imaculada.</string>
+  <string Context="Cloning Accomplishment muralText" ID="In the month of =month= of =year=, =player.name= immaculately birthed =player.reflexive=.">No mês de =month= de =year=, =player.name= deu à luz a si mesm=player.gen:o:a:e= de forma imaculada.</string>
   <string Context="Cloning detach message log" ID="=subject.A.name= =subject.verb:detach= from =object.the.name=!">=subject.A.name= =subject.verb:se desprende= de =object.the.name=!</string>
   <string Context="CoatedInPlasma Effect Display Name" ID="{{coated in plasma|coated in plasma}}">{{coated in plasma|coberto de plasma}}</string>
   <string Context="CodaSystem - Prompt to leave village" ID="Leaving the village will end the game.&#10;&#10;Type =prompt= to confirm." Value="Deixar a aldeia encerrará o jogo.&#xA;&#xA;Digite =prompt= para confirmar." />
@@ -568,7 +568,7 @@
   <string Context="ConfirmMoveInto LiquidPool" ID="There =pool.is= =pool.a.name= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.">Nessa direção =pool.verb:há= =pool.a.name=. Mova-se para o =direction.expandedDirection= de novo para entrar e começar a nadar.</string>
   <string Context="ConfirmMoveInto LiquidPool Up or Down" ID="There =pool.is= a dangerous-looking =pool.short= that way. Do you want to go =direction.toward= and start swimming?">Nessa direção =pool.verb:há= algo de aparência perigosa: =pool.short=. Deseja ir =direction.toward= e começar a nadar?</string>
   <string Context="ConfirmMoveInto LiquidPool Up or Down" ID="There =pool.is= =pool.a.name= that way. Do you want to go =direction.toward= and start swimming?">Nessa direção =pool.verb:há= =pool.a.name=. Deseja ir =direction.toward= e começar a nadar?</string>
-  <string Context="Confused Effect Apply" ID="=subject.Does:become= confused!">=subject.Does:fica= confuso!</string>
+  <string Context="Confused Effect Apply" ID="=subject.Does:become= confused!">=subject.Does:fica= confus=subject.gen:o:a:e=!</string>
   <string Context="Confused Effect Companion Status" ID="confused" OrderAdjust="80">confuso</string>
   <string Context="Confusion Resist MessageLog" ID="=subject.Does:resist= being confused.">=subject.Does:resiste= à confusão.</string>
   <string Context="Confusion Unaffected MessageLog" ID="Your attack does not affect =object.the.name=.">Seu ataque não afeta =object.the.name=.</string>
@@ -599,7 +599,7 @@
   <string Context="Core Abandon Text" ID="Abandon Character">Abandonar Personagem</string>
   <string Context="Core AbandonHope Accomplishment" ID="On the =day= of =month=, you abandoned all hope.">No =day= de =month=, você abandonou toda a esperança.</string>
   <string Context="Core AbandonHope DeathReason" ID="You abandoned all hope.">Você abandonou toda a esperança.</string>
-  <string Context="Core Cannot AutoAttack Confused" ID="You cannot autoattack while you are confused.">Você não pode atacar automaticamente enquanto está confuso.</string>
+  <string Context="Core Cannot AutoAttack Confused" ID="You cannot autoattack while you are confused.">Você não pode atacar automaticamente enquanto está confus=player.gen:o:a:e=.</string>
   <string Context="Core Cannot Flee" ID="You can't find a way to flee from =object.the.name=.">Você não encontra um modo de fugir de =object.the.name=.</string>
   <string Context="Core Cannot Reach" ID="You can't find a way to reach =object.the.name=.">Você não encontra um modo de alcançar =object.the.name=.</string>
   <string Context="Core Cannot See Target" ID="You cannot see your target.">Você não consegue ver seu alvo.</string>

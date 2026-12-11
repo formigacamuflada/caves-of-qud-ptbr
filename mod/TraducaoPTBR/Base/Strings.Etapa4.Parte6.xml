@@ -151,14 +151,14 @@
   <string Context="Switch FlipSwitch NothingHappens" ID="Nothing happens.">Nada acontece.</string>
 
   <!-- Alvo, bioma alcatroado e tatuagens -->
-  <string Context="TargetSelfConfirm" ID="Are you sure you want to target =subject.itself=?">Tem certeza de que deseja mirar em si mesmo?</string>
+  <string Context="TargetSelfConfirm" ID="Are you sure you want to target =subject.itself=?">Tem certeza de que deseja mirar em si mesm=player.gen:o:a:e=?</string>
   <string Context="Tarry Biome - Creature Adjective" ID="kindlethumbed" OrderAdjust="0">polegar-de-brasa</string>
   <string Context="Tarry Biome - Creature Adjective" ID="firethumbed" OrderAdjust="0">polegar-de-fogo</string>
   <string Context="Tattooed Apply Text" ID="=markovTattoo|initLower=">=markovTattoo|initLower=</string>
   <string Context="TattooGun Ask Description Popup" ID="Describe your tattoo. For example: &quot;a tiny snail&quot;.">Descreva sua tatuagem. Por exemplo: "um caracol minúsculo".</string>
   <string Context="TattooGun Can't Apply" ID="You can't tattoo =object.the.name's= =part.ordinalName=.">Você não pode tatuar =object.the.name= nesta parte do corpo (=part.ordinalName=).</string>
   <string Context="TattooGun Can't Apply Inappropriate Part" ID="=object.The.name's= =part.ordinalName= can't be tattooed because =part.ifPlural:they don't:it doesn't= have flesh.">Não é possível tatuar =object.the.name= nesta parte do corpo (=part.ordinalName=), pois =part.ifPlural:elas não têm:ela não tem= carne.</string>
-  <string Context="TattooGun Can't Tattoo Strangers" ID="You can only tattoo =subject.itself= and your companions.">Você só pode tatuar a si mesmo e a seus companheiros.</string>
+  <string Context="TattooGun Can't Tattoo Strangers" ID="You can only tattoo =subject.itself= and your companions.">Você só pode tatuar a si mesm=player.gen:o:a:e= e a seus companheiros.</string>
   <string Context="TattooGun Choose Color" ID="Choose a primary color.">Escolha uma cor primária.</string>
   <string Context="TattooGun Choose Color Secondary" ID="Choose a secondary color.">Escolha uma cor secundária.</string>
   <string Context="TattooGun Contaminated" ID="The =liquid.name|colorSafe= in =subject.the.name= is contaminated!">O líquido (=liquid.name|colorSafe=) em =subject.the.name= está contaminado!</string>
@@ -183,7 +183,7 @@
   <!-- Teletransporte -->
   <string Context="Teleportation Fail Message" ID="The teleportation fails!">O teletransporte falha!</string>
   <string Context="Teleportation MovementCapabilities" ID="Teleport">Teletransporte</string>
-  <string Context="Teleportation Shunt Message" ID="You are shunted to another location!">Você é desviado para outro local!</string>
+  <string Context="Teleportation Shunt Message" ID="You are shunted to another location!">Você é desviad=player.gen:o:a:e= para outro local!</string>
   <string Context="Teleportation Success Message" ID="You teleport!">Você se teletransporta!</string>
   <string Context="TeleporterPair AttemptTeleport Cooldown" ID="You must wait =turns.things:turn= before using =object.this= again.">Você precisa esperar =turns.things:turno= antes de usar =object.the.name= de novo.</string>
   <string Context="TeleporterPair AttemptTeleport Hostiles" ID="You can't teleport with hostiles nearby!">Você não pode se teletransportar com inimigos por perto!</string>
@@ -201,7 +201,7 @@
   <string Context="Teleprojector Activate AlreadyDominating" ID="You can't dominate someone you are already dominating.">Você não pode dominar alguém que já está dominando.</string>
   <string Context="Teleprojector Activate CannotApplyRoboDomination" ID="=subject.Does:do= not have a digital mind you can make electronic contact with.">=subject.Does:não tem= uma mente digital com a qual você possa fazer contato eletrônico.</string>
   <string Context="Teleprojector Activate CoolingDown" ID="=subject.Does:are= still cooling down.">=subject.Does:ainda está= em resfriamento.</string>
-  <string Context="Teleprojector Activate CopyRelationshipFail" ID="You can't dominate =subject.itself=!">Você não pode dominar a si mesmo!</string>
+  <string Context="Teleprojector Activate CopyRelationshipFail" ID="You can't dominate =subject.itself=!">Você não pode dominar a si mesm=player.gen:o:a:e=!</string>
   <string Context="Teleprojector Activate NoBrain" ID="There seems to be no digital mind in =object.the.name= to dominate.">Parece não haver mente digital em =object.the.name= para dominar.</string>
   <string Context="Teleprojector Activate NoCharge" ID="=subject.Does:don't= have enough charge to function.">=subject.Does:não tem= carga suficiente para funcionar.</string>
   <string Context="Teleprojector Activate TargetAlreadyDominated" ID="You can't do that.">Você não pode fazer isso.</string>
@@ -314,7 +314,7 @@
   <string Context="Torch Display Name - Tag (unlit)" ID="(mostly burnt)" OrderAdjust="-40">(quase toda queimada)</string>
   <string Context="Torch Display Name - Tag (unlit)" ID="(nearly extinguished)" OrderAdjust="-40">(quase apagada)</string>
   <string Context="Torch Light Fail (covered)" ID="You cannot light =object.the.name= because of the liquid =object.it.is= covered in.">Você não pode acender =object.the.name= enquanto =object.verb:estiver= sob uma camada de líquido.</string>
-  <string Context="Torch Light Fail (submerged)" ID="You cannot light =object.the.name= because of the liquid =object.it.is= submerged in.">Você não pode acender =object.the.name= enquanto =object.verb:estiver= mergulhado em líquido.</string>
+  <string Context="Torch Light Fail (submerged)" ID="You cannot light =object.the.name= because of the liquid =object.it.is= submerged in.">Você não pode acender =object.the.name= enquanto =object.verb:estiver= mergulhad=object.gen:o:a:e= em líquido.</string>
 
   <!-- Tela de troca -->
   <string Context="Total weight panel" ID="=current= / =max= lbs.">=current= / =max= lbs.</string>
@@ -394,12 +394,12 @@
   <string Context="VehicleControl Already In Use" ID="=subject.The.name= is already in use by =object.the.name=.">=subject.The.name= já está em uso por =object.the.name=.</string>
   <string Context="VehicleIntercom NameForStatus" ID="Intercom">Intercomunicador</string>
   <string Context="VehicleMeleeInfiltration Success Message" ID="=subject.Does:infiltrate= =object.the.name=!">=subject.Does:se infiltra= em =object.the.name=!</string>
-  <string Context="VehiclePairBonus Paired Default" ID="=paired.signed= =stat.title= when you are paired with the golem">=paired.signed= =stat.title= quando você está pareado com o golem</string>
-  <string Context="VehiclePairBonus Paired To Object" ID="=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip=">=paired.signed= =stat.title= quando você está pareado com =object.the.name:baseOnly|strip=</string>
-  <string Context="VehiclePairBonus Paired Unpaired Default" ID="=paired.signed= =stat.title= when you are paired with the golem and =unpaired.signed= =stat.title= when you are unpaired with the golem">=paired.signed= =stat.title= quando você está pareado com o golem e =unpaired.signed= =stat.title= quando não está pareado com o golem</string>
-  <string Context="VehiclePairBonus Paired Unpaired To Object" ID="=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip= and =unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip=">=paired.signed= =stat.title= quando você está pareado com =object.the.name:baseOnly|strip= e =unpaired.signed= =stat.title= quando não está pareado com =object.the.name:baseOnly|strip=</string>
-  <string Context="VehiclePairBonus Unpaired Default" ID="=unpaired.signed= =stat.title= when you are unpaired with the golem">=unpaired.signed= =stat.title= quando você não está pareado com o golem</string>
-  <string Context="VehiclePairBonus Unpaired To Object" ID="=unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip=">=unpaired.signed= =stat.title= quando você não está pareado com =object.the.name:baseOnly|strip=</string>
+  <string Context="VehiclePairBonus Paired Default" ID="=paired.signed= =stat.title= when you are paired with the golem">=paired.signed= =stat.title= quando você está paread=player.gen:o:a:e= com o golem</string>
+  <string Context="VehiclePairBonus Paired To Object" ID="=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip=">=paired.signed= =stat.title= quando você está paread=player.gen:o:a:e= com =object.the.name:baseOnly|strip=</string>
+  <string Context="VehiclePairBonus Paired Unpaired Default" ID="=paired.signed= =stat.title= when you are paired with the golem and =unpaired.signed= =stat.title= when you are unpaired with the golem">=paired.signed= =stat.title= quando você está paread=player.gen:o:a:e= com o golem e =unpaired.signed= =stat.title= quando não está paread=player.gen:o:a:e= com o golem</string>
+  <string Context="VehiclePairBonus Paired Unpaired To Object" ID="=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip= and =unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip=">=paired.signed= =stat.title= quando você está paread=player.gen:o:a:e= com =object.the.name:baseOnly|strip= e =unpaired.signed= =stat.title= quando não está paread=player.gen:o:a:e= com =object.the.name:baseOnly|strip=</string>
+  <string Context="VehiclePairBonus Unpaired Default" ID="=unpaired.signed= =stat.title= when you are unpaired with the golem">=unpaired.signed= =stat.title= quando você não está paread=player.gen:o:a:e= com o golem</string>
+  <string Context="VehiclePairBonus Unpaired To Object" ID="=unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip=">=unpaired.signed= =stat.title= quando você não está paread=player.gen:o:a:e= com =object.the.name:baseOnly|strip=</string>
   <string Context="VehicleRecall Destroyed Option" ID="{{R|destroyed}} =vehicle.name=&#10;    {{C|1 dram of =liquid.name= to reshape}}" Value="{{R|destruído}} =vehicle.name=&#xA;    {{C|1 dracma de =liquid.name= para remodelar}}" />
   <string Context="VehicleRecall Insufficient Liquid" ID="You do not have 1 dram of =liquid.name=.">Você não tem 1 dracma de =liquid.name=.</string>
   <string Context="VehicleRecall No Place" ID="There is nowhere for the =vehicleTerm= to be recalled to.">Não há lugar para onde chamar de volta o =vehicleTerm=.</string>
@@ -409,8 +409,8 @@
   <string Context="VehicleRecall Option" ID="=vehicle.name=">=vehicle.name=</string>
   <string Context="VehicleRecall PickOption" ID="Choose a =vehicleTerm= to recall">Escolha um =vehicleTerm= para chamar de volta</string>
   <string Context="VehicleRecall Status Default Message" ID="=subject.The.name= merely =subject.verb:click=.">=subject.The.name= apenas =subject.verb:clica=.</string>
-  <string Context="VehicleRecall Success Message Dead" ID="=subject.Does:are= reshaped at =object.the.name=!">=subject.Does:é= remodelado em =object.the.name=!</string>
-  <string Context="VehicleRecall Success Message Not Dead" ID="=subject.Does:are= transported to =object.the.name=!">=subject.Does:é= transportado para =object.the.name=!</string>
+  <string Context="VehicleRecall Success Message Dead" ID="=subject.Does:are= reshaped at =object.the.name=!">=subject.Does:é= remodelad=subject.gen:o:a:e= em =object.the.name=!</string>
+  <string Context="VehicleRecall Success Message Not Dead" ID="=subject.Does:are= transported to =object.the.name=!">=subject.Does:é= transportad=subject.gen:o:a:e= para =object.the.name=!</string>
   <string Context="VehicleRepair Default Vehicle Term" ID="vehicle">veículo</string>
   <string Context="VehicleRepair Insufficient Liquid" ID="You do not have 1 dram of =liquid.name=.">Você não tem 1 dracma de =liquid.name=.</string>
   <string Context="VehicleRepair No Need" ID="=object.Does:are= in no need of repairs.">=object.Does:não precisa= de reparos.</string>
@@ -481,7 +481,7 @@
   <string Context="Wire DisplayName Clause" ID="(=count=')" OrderAdjust="-60">(=count=')</string>
   <string Context="WorldCreation Canyons" ID="Generating canyons...">Gerando cânions...</string>
   <string Context="WorldCreation Rivers" ID="Generating rivers...">Gerando rios...</string>
-  <string Context="WorldTeleporter Message" ID="You are sucked through the surface of the sphere!">Você é sugado pela superfície da esfera!</string>
+  <string Context="WorldTeleporter Message" ID="You are sucked through the surface of the sphere!">Você é sugad=player.gen:o:a:e= pela superfície da esfera!</string>
   <string Context="WoundingFire Need Reload" ID="You need to reload! (=commandKey:CmdReload=)">Você precisa recarregar! (=commandKey:CmdReload=)</string>
   <string Context="WoundingFire Weapon Type Fail" ID="You do not have a bow or rifle equipped!">Você não está empunhando um arco ou fuzil!</string>
   <string Context="XML stat / statline node - Unit pluralization template" ID="=unit|value.pluralize=">=unit|value.pluralize=</string>
@@ -587,7 +587,7 @@
   <string Context="ZoneManager Zone Name, context only without articles" ID="=context.stripArticle=">=context.stripArticle=</string>
 
   <!-- Strings sem contexto: mensagens gerais -->
-  <string Context="ZoneTeleport default success message" ID="You are transported!">Você é transportado!</string>
+  <string Context="ZoneTeleport default success message" ID="You are transported!">Você é transportad=player.gen:o:a:e=!</string>
   <string ID="=leaderboard|upper= =friendsOnly.if:(friends only)=">=leaderboard|upper= =friendsOnly.if:(só amigos)=</string>
   <string ID="current set [{{=widgetColor=|=currentLoadoutName=}}] | [{{hotkey|~CmdDelete}}] manage sets">conjunto atual [{{=widgetColor=|=currentLoadoutName=}}] | [{{hotkey|~CmdDelete}}] gerenciar conjuntos</string>
   <string Context="" ID="Add how many =subject.name= to trade.">Quantas unidades de =subject.name= adicionar à troca?</string>

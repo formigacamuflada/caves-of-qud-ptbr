@@ -104,7 +104,7 @@
   <object Name="InflatableAxons" Load="Merge">
     <part Name="Description" Short="Stents nanoscópicos inflam os diáfanos fios cerebrais que restringem a condução da vontade." />
     <part Name="Render" DisplayName="{{Y|axônios infláveis}}" />
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativável. Recarga 100.&#10;Você recebe +40 de Rapidez por 10 rodadas e depois fica letárgico por 10 rodadas (-10 de Rapidez)." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativável. Recarga 100.&#10;Você recebe +40 de Rapidez por 10 rodadas e depois fica em letargia por 10 rodadas (-10 de Rapidez)." />
   </object>
   <object Name="NocturnalApex" Load="Merge">
     <part Name="Description" Short="Os ritmos metabólicos dos habitantes da Cidade Sagrada são sincronizados com seus rituais diurnos: durante o dia, repousam em oração à sombra de um zigurate canelado; durante a noite, rondam os arboretos tóxicos em busca de sacrifícios." />
@@ -124,7 +124,7 @@
   <object Name="ReactiveCranialPlating" Load="Merge">
     <part Name="Description" Short="Placas de carboneto são moldadas no formato do crânio e ligadas a uma espuma que infla com o impacto." />
     <part Name="Render" DisplayName="{{Y|blindagem craniana reativa}}" />
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Você não pode ser estonteado nem atordoado por efeitos cinéticos." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você é imune a estonteamento e atordoamento por efeitos cinéticos." />
   </object>
   <object Name="PhaseHarmonicModulator" Load="Merge">
     <part Name="Description" Short="Piões invertidos equilibram a microestrutura de uma unidade de controle alojada num disco biônico. Em seu interior, as fases da realidade são sobrepostas e projetadas para fora." />
@@ -139,7 +139,7 @@
   <object Name="AnchorSpikes" Load="Merge">
     <part Name="Description" Short="Cravos com pontas de cristaço são suturados ao esqueleto e, quando tensionados, disparam através da pele e do chão." />
     <part Name="Render" DisplayName="{{Y|cravos de ancoragem}}" />
-    <part Name="CyberneticsBaseItem" BehaviorDescription="Você não pode ser forçado a se mover por meios físicos." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Nada pode forçar você a se mover por meios físicos." />
   </object>
   <object Name="SkinGlitter2" Load="Merge">
     <part Name="Description" Short="Uma rede fractal de aplique dérmico conduz o brilho interior ao mundo exterior." />

@@ -32,14 +32,14 @@
   <string Context="ProperAndList replacer - regular names" ID="=owner.its= =regularNames.andList=">=regularNames.andList=</string>
 
   <!-- Proselitizar -->
-  <string Context="Proselytize confirm proselytize follower" ID="=object.Does:are= already your follower. Do you want to proselytize =object.them= anyway?">=object.Does:já é= seu seguidor. Deseja proselitizar mesmo assim?</string>
+  <string Context="Proselytize confirm proselytize follower" ID="=object.Does:are= already your follower. Do you want to proselytize =object.them= anyway?">=object.Does:já é= =object.gen:seu:sua:sue= =object.gen:seguidor:seguidora:seguidore=. Deseja proselitizar mesmo assim?</string>
   <string Context="Proselytize Fail Already Done" ID="You have already proselytized =object.the.name=.">Você já proselitizou =object.the.name=.</string>
   <string Context="Proselytize Fail Frozen" ID="Frozen solid, you cannot proselytize =object.t=.">Com o corpo congelado, você não pode proselitizar =object.t=.</string>
   <string Context="Proselytize Fail Glotrot" ID="You cannot proselytize without a tongue.">Você não pode proselitizar sem uma língua.</string>
   <string Context="Proselytize Fail Message" ID="=object.Does:are= unconvinced by your pleas.">=object.Does:não se convence= com suas súplicas.</string>
   <string Context="Proselytize Fail no tongue" ID="Without a tongue, you cannot proselytize =object.t=.">Sem uma língua, você não pode proselitizar =object.t=.</string>
   <string Context="Proselytize Fail no tongue, telepathy failed" ID="Without a tongue, you cannot proselytize =object.t=, as you cannot make telepathic contact with =object.them=.">Sem uma língua, você não pode proselitizar =object.t=, pois não consegue estabelecer contato telepático.</string>
-  <string Context="Proselytize Fail Target Self" ID="You can't proselytize =subject.itself=!">Você não pode proselitizar a si mesmo!</string>
+  <string Context="Proselytize Fail Target Self" ID="You can't proselytize =subject.itself=!">Você não pode proselitizar a si mesm=player.gen:o:a:e=!</string>
   <string Context="Proselytize No Target" ID="There are no valid targets in that square.">Não há alvos válidos nesse quadrado.</string>
   <string Context="Proselytize Select Target" ID="Who would you like to proselytize?">Quem você deseja proselitizar?</string>
 
@@ -495,7 +495,7 @@
   <string Context="Shank No Attackable Target" ID="There's nothing there you can shank.">Não há nada ali que você possa estocar.</string>
   <string Context="Shank No Target" ID="There's nothing there to shank.">Não há nada ali para estocar.</string>
   <string Context="Shank Selection Label" ID="Shank">Estocar</string>
-  <string Context="Shank Self Warning" ID="Are you sure you want to shank =subject.reflexive=?">Tem certeza de que deseja estocar a si mesmo?</string>
+  <string Context="Shank Self Warning" ID="Are you sure you want to shank =subject.reflexive=?">Tem certeza de que deseja estocar a si mesm=player.gen:o:a:e=?</string>
   <string Context="Shank Wrong Weapon Fail" ID="You must have a short blade equipped to shank.">Você precisa ter uma lâmina curta equipada para estocar.</string>
 
   <!-- Estilhaçar e nave estelar (Êxodo) -->
@@ -523,7 +523,7 @@
   <string Context="Shield Slam Other Resists" ID="=object.Does:resist= =subject.the.name's:withTitles= shield slam.">=object.Does:resiste= ao Golpe de Escudo de =subject.the.name:withTitles=.</string>
   <string Context="Shield Slam Picker Label" ID="Shield Slam">Golpe de Escudo</string>
   <string Context="Shield Slam Resist Particle" ID="*resisted*">*resistiu*</string>
-  <string Context="Shield Slam Self" ID="You cannot shield slam =subject.reflexive=.">Você não pode aplicar um Golpe de Escudo em si mesmo.</string>
+  <string Context="Shield Slam Self" ID="You cannot shield slam =subject.reflexive=.">Você não pode aplicar um Golpe de Escudo em si mesm=player.gen:o:a:e=.</string>
   <string Context="Shield Slam Stat Change Reason High" ID="high strength">Força alta</string>
   <string Context="Shield Slam Stat Change Reason Low" ID="low strength">Força baixa</string>
   <string Context="Shield Slam Stat Display No Shield" ID="shield AV">AV do escudo</string>
@@ -652,7 +652,7 @@
   <!-- Vórtice Espaço-Temporal -->
   <string Context="SpaceTimeVortex Appears Message" ID="=subject.A.name= =subject.verb:appear= =subject.to.the.direction=!">=subject.A.name= =subject.verb:aparece= =subject.to.the.direction=!</string>
   <string Context="SpaceTimeVortex Climb Message" ID="=subject.Does:climb:withIndefiniteArticle= through =object.the.name= =object.to.the.direction=!">=subject.Does:sobe:withIndefiniteArticle= através de =object.the.name= =object.to.the.direction=!</string>
-  <string Context="SpaceTimeVortex Companion Message" ID="Your companion, =subject.a.name:withTitles=, =subject.verb:have= been sucked into =object.the.name= =subject.to.the.direction=!">Seu companheiro, =subject.a.name:withTitles=, =subject.verb:cai= em =object.the.name= =subject.to.the.direction=!</string>
+  <string Context="SpaceTimeVortex Companion Message" ID="Your companion, =subject.a.name:withTitles=, =subject.verb:have= been sucked into =object.the.name= =subject.to.the.direction=!">=subject.gen:Seu:Sua:Sue= companheir=subject.gen:o:a:e=, =subject.a.name:withTitles=, =subject.verb:cai= em =object.the.name= =subject.to.the.direction=!</string>
   <string Context="SpaceTimeVortex Destabilize Message" ID="=subject.Does:destabilize=!">=subject.Does:se desestabiliza=!</string>
   <string Context="SpaceTimeVortex Fail Out Of Range" ID="That target is out of range! (5 squares)">Esse alvo está fora de alcance! (5 quadrados)</string>
   <string Context="SpaceTimeVortex Fall Message" ID="=subject.Does:fall:withIndefiniteArticle= through =object.the.name= =object.to.the.direction=!">=subject.Does:cai:withIndefiniteArticle= através de =object.the.name= =object.to.the.direction=!</string>
@@ -661,7 +661,7 @@
   <string Context="SpaceTimeVortex Stabilize Event Message" ID="=subject.Does:collapse= under the pressure of normality.">=subject.Does:colapsa= sob a pressão da normalidade.</string>
   <string Context="SpaceTimeVortex Suck Message" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:are= sucked into =object.a.name=!">=subject.The.name= =subject.directionIfAny= =subject.verb:cai= em =object.a.name=!</string>
   <string Context="SpaceTimeVortex Two Collide (Different Names)" ID="=subject.Does:come= into contact with =object.the.name= and both explode!">=subject.Does:entra= em contato com =object.the.name= e ambos explodem!</string>
-  <string Context="SpaceTimeVortex Two Collide (Same Name)" ID="Two =subject.pluralize= come into contact and both explode!">Dois =subject.pluralize= entram em contato e ambos explodem!</string>
+  <string Context="SpaceTimeVortex Two Collide (Same Name)" ID="Two =subject.pluralize= come into contact and both explode!">=subject.gen:Dois:Duas:Dois:Dois:Duas= =subject.pluralize= entram em contato e amb=subject.gen:os:as:os:os:as= explodem!</string>
 
   <!-- Lança -->
   <string Context="Spear Hedgehog Effect DisplayName" ID="{{C|hedgehogging}}">{{C|em postura de ouriço}}</string>
@@ -682,10 +682,10 @@
   <string Context="SpindleNegotation Lease" ID="Your friends may lease the Spindle, as we agreed.">Seus amigos podem arrendar o Fuso, como combinamos.</string>
   <string Context="SpindleNegotiation 2 Allies" ID="Share the burden between two allies. [-{{C|100}} reputation with two attending factions of your choice]">Dividir o fardo entre dois aliados. [-{{C|100}} de reputação com duas facções presentes à sua escolha]</string>
   <string Context="SpindleNegotiation All Allies" ID="Share the burden across all allies. [-{{C|50}} reputation with each attending faction]">Dividir o fardo entre todos os aliados. [-{{C|50}} de reputação com cada facção presente]</string>
-  <string Context="SpindleNegotiation Asphodel Anger" ID="Asphodel yells, '{{R|You ruined the First Council of Omonporch, you barbaric lout!}}'">Asphodel grita: '{{R|Você arruinou o Primeiro Concílio de Omonporch, seu bárbaro grosseirão!}}'</string>
+  <string Context="SpindleNegotiation Asphodel Anger" ID="Asphodel yells, '{{R|You ruined the First Council of Omonporch, you barbaric lout!}}'">Asphodel grita: '{{R|Você arruinou o Primeiro Concílio de Omonporch, =player.gen:seu:sua:sue= bárbar=player.gen:o:a:e= grosseir=player.gen:ão:ona:one=!}}'</string>
   <string Context="SpindleNegotiation Awful" ID="That was awful!">Isso foi horrível!</string>
   <string Context="SpindleNegotiation Betray An Ally" ID="Spare one faction of all obligation by betraying a second faction and selling their secrets to Asphodel. [-{{C|800}} with the betrayed faction, +{{C|200}} reputation with the spared faction + a faction heirloom]">Poupar uma facção de toda obrigação traindo uma segunda facção e vendendo seus segredos a Asphodel. [-{{C|800}} com a facção traída, +{{C|200}} de reputação com a facção poupada + uma relíquia da facção]</string>
-  <string Context="SpindleNegotiation Betrayal Anger" ID="The delegate for =faction.formattedName= says, 'Betrayer! May you choke on your own spittle! We won't forget this.'">O delegado de =faction.formattedName= diz: 'Traidor! Que você engasgue com o próprio cuspe! Não esqueceremos isso.'</string>
+  <string Context="SpindleNegotiation Betrayal Anger" ID="The delegate for =faction.formattedName= says, 'Betrayer! May you choke on your own spittle! We won't forget this.'">O delegado de =faction.formattedName= diz: '=player.gen:Traidor:Traidora:Traidore=! Que você engasgue com o próprio cuspe! Não esqueceremos isso.'</string>
   <string Context="SpindleNegotiation Chaos Preparation" ID="You ponder how best to sow chaos with your words.">Você pondera a melhor forma de semear o caos com suas palavras.</string>
   <string Context="SpindleNegotiation Chaos Spiel" ID="Invoke the Chaos Spiel. [????????, +{{C|300}} reputation with {{C|highly entropic beings}}]">Invocar o Discurso do Caos. [????????, +{{C|300}} de reputação com {{C|seres altamente entrópicos}}]</string>
   <string Context="SpindleNegotiation Chaos Spiel" ID="You yell, 'I cannot believe =faction1.formattedName|color:C= don't despise =faction2.getFormattedName|color:C= for =hateReason=.">Você grita: 'Não acredito que =faction1.formattedName|color:C= não desprezam =faction2.getFormattedName|color:C= por =hateReason=.</string>

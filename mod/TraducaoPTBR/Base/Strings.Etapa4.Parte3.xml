@@ -35,7 +35,7 @@
   <string Context="GivesRep Death Curse (fragment, appends PlayerReputation Modify Fragments)" ID="You violated the covenant of the water ritual and killed your bonded kith. You are cursed.&#10;&#10;" Value="Você violou o pacto do ritual da água e matou seu parente de água. Você está sob uma maldição.&#10;&#10;" />
   <string Context="GivesRep Death Mural Text" ID="In the month of =month= of =year=, brave =name= slew =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= in single combat.">No mês de =month= do ano =year=, =name=, com bravura, matou =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= em combate singular.</string>
   <string Context="GivesRep DeathCurse Accomplishment" ID="You slew your bonded kith =object.refname:withIndefiniteArticle:withTitles=, violating the covenant of the water ritual and earning the enmity of all.">Você matou seu parente de água =object.refname:withIndefiniteArticle:withTitles=, violando o pacto do ritual da água e conquistando a inimizade de todos.</string>
-  <string Context="GivesRep DeathCurse Mural Text" ID="Blasphemously, the traitor =object.refname:withIndefiniteArticle:withTitles= attacked =name=, =object.its= water-sib, and =name= was forced to slay =object.them=. Deep in grief, =name= wept for one year.">Numa blasfêmia, =object.refname:withIndefiniteArticle:withTitles=, traindo o vínculo, atacou =name=, seu irmão de água, e =name= não teve escolha senão tirar-lhe a vida. Em profundo luto, =name= chorou por um ano.</string>
+  <string Context="GivesRep DeathCurse Mural Text" ID="Blasphemously, the traitor =object.refname:withIndefiniteArticle:withTitles= attacked =name=, =object.its= water-sib, and =name= was forced to slay =object.them=. Deep in grief, =name= wept for one year.">Numa blasfêmia, =object.refname:withIndefiniteArticle:withTitles=, traindo o vínculo, atacou =name=, =player.gen:seu:sua:sue= =player.gen:irmão:irmã:irmane= de água, e =name= não teve escolha senão tirar-lhe a vida. Em profundo luto, =name= chorou por um ano.</string>
   <string Context="GivesRep Description Suffix" ID="Loved by {{C|=faction.factionName=}}=repDebugOption= for =reason=">Amado por {{C|=faction.factionName=}}=repDebugOption= por =reason=</string>
   <string Context="GivesRep Description Suffix" ID="Admired by {{C|=faction.factionName=}}=repDebugOption= for =reason=">Admirado por {{C|=faction.factionName=}}=repDebugOption= por =reason=</string>
   <string Context="GivesRep Description Suffix" ID="Disliked by {{C|=faction.factionName=}}=repDebugOption= for =reason=">Malvisto por {{C|=faction.factionName=}}=repDebugOption= por =reason=</string>
@@ -93,7 +93,7 @@
   <string Context="Growl Dismiss" ID="You scare =object.the.name= away with your growl. =object.They= will no longer follow you.">Você espanta =object.the.name= com seu rosnado. Não vai mais seguir você.</string>
   <string Context="Growl Fail MaxCanines" ID="You are already at your maximum number of canine followers.">Você já tem o número máximo de seguidores caninos.</string>
   <string Context="Growl Fail NoPenetration" ID="=object.Does:are= unconvinced by your growls.">=object.Does:não se convence= com seus rosnados.</string>
-  <string Context="Growl Fail Target Self" ID="You can't growl at =subject.itself=!">Você não pode rosnar para si mesmo!</string>
+  <string Context="Growl Fail Target Self" ID="You can't growl at =subject.itself=!">Você não pode rosnar para si mesm=player.gen:o:a:e=!</string>
   <string Context="Growl Select Target" ID="Who would you like to growl at?">Para quem você quer rosnar?</string>
   <string Context="Growl Success" ID="=subject.Does:subdue= =object.the.name= into joining =subject.them=.">=subject.Does:subjuga= =object.the.name=, que se junta ao grupo.</string>
 
@@ -152,7 +152,7 @@
   <string Context="Hobble Effect Duration" ID="16-20">16-20</string>
   <string Context="Hobble No Target" ID="There's nothing there to hobble.">Não há nada ali para jarretar.</string>
   <string Context="Hobble PickDirection Label" ID="Hobble">Jarretar</string>
-  <string Context="Hobble Self Warning" ID="Are you sure you want to hobble =subject.reflexive=?">Tem certeza de que quer jarretar a si mesmo?</string>
+  <string Context="Hobble Self Warning" ID="Are you sure you want to hobble =subject.reflexive=?">Tem certeza de que quer jarretar a si mesm=player.gen:o:a:e=?</string>
   <string Context="Hobble Stat Change" ID="-50% move speed">-50% de velocidade de movimento</string>
   <string Context="Hobble Wrong Weapon Fail" ID="You must have a short blade equipped in your primary hand to hobble.">Você precisa ter uma lâmina curta empunhada na mão principal para jarretar.</string>
   <string Context="Hobbled Effect Apply Message" ID="=subject.Does:are= hobbled!">=subject.Does:tem= os jarretes cortados!</string>
@@ -177,7 +177,7 @@
   <string Context="Hooked Effect Break Free Message No Weapon" ID="=subject.Does:break= free from the hook maneuver!">=subject.Does:se liberta= da manobra de fisgada!</string>
   <string Context="Hooked Effect Break Free Particle Text" ID="*broke free*">*libertou-se*</string>
   <string Context="Hooked Effect DisplayName" ID="hooked">fisgado</string>
-  <string Context="Hooked Effect Move Failure Message" ID="You are hooked!">Você está fisgado!</string>
+  <string Context="Hooked Effect Move Failure Message" ID="You are hooked!">Você está fisgad=player.gen:o:a:e=!</string>
   <string Context="HookOnMissileHit DraggedToward" ID="=subject.Does:are= dragged toward =object.the.name=.">=subject.Does:sofre= um puxão em direção a =object.the.name=.</string>
   <string Context="HooksForFeet BlueprintName description variable" ID="=blueprint.name=">=blueprint.name=</string>
 
@@ -208,7 +208,7 @@
   <string Context="Ill Effect Remove Player Message" ID="You no longer feel ill.">Você não se sente mais doente.</string>
   <string Context="Immobilized Effect Apply Message" ID="=subject.Does:are= immobilized!">=subject.Does:perde= a capacidade de se mover!</string>
   <string Context="Immobilized Effect Apply Particle Text" ID="*immobilized*">*imobilizado*</string>
-  <string Context="Immobilized Effect Move Failure Message" ID="You are immobilized!">Você está imobilizado!</string>
+  <string Context="Immobilized Effect Move Failure Message" ID="You are immobilized!">Você está imobilizad=player.gen:o:a:e=!</string>
   <string Context="Immobilized Effect Remove Message" ID="=subject.Does:are= no longer immobilized.">=subject.Does:volta= a se mover.</string>
   <string Context="Immobilized Effect Status" ID="immobilized" OrderAdjust="70">imobilizado</string>
 
@@ -220,7 +220,7 @@
   <!-- Infiltração, interdição e interiores -->
   <string Context="Incommunicado Effect DisplayName" ID="incommunicado">incomunicável</string>
   <string Context="Infiltrate Activated Ablity Name" ID="Infiltrate">Infiltrar</string>
-  <string Context="Infiltrate notify player enemy teleported them" ID="You are teleported by =object.the.name=.">Você é teletransportado por =object.the.name=.</string>
+  <string Context="Infiltrate notify player enemy teleported them" ID="You are teleported by =object.the.name=.">Você é teletransportad=player.gen:o:a:e= por =object.the.name=.</string>
   <string Context="Infiltrate targeting" ID="=subject.Does:focus= =subject.its= sensor somewhere else.">=subject.Does:foca= seu sensor em outro lugar.</string>
   <string Context="InitializeLocation History Decorate Generated Name" ID="=spice:history.regions.names.!random=">=spice:history.regions.names.!random=</string>
   <string Context="Insulating RulesPostfix" ID="Severity of cooling effects reduced by =amount=%. Cold damage reduced by =amount=%.">Severidade dos efeitos de resfriamento reduzida em =amount=%. Dano de frio reduzido em =amount=%.</string>
@@ -247,7 +247,7 @@
   <string Context="IntoxicatingFragrance Begin" ID="=subject.Does:begin= radiating a pungent perfume!">=subject.Does:começa= a exalar um perfume pungente!</string>
 
   <!-- Inventário -->
-  <string Context="Inventory AutoAct" ID="=object.T= can't be picked up.">=object.T= não pode ser apanhado.</string>
+  <string Context="Inventory AutoAct" ID="=object.T= can't be picked up.">=object.T= não pode ser apanhad=object.gen:o:a:e=.</string>
   <string Context="Inventory Cannot Equip On Part" ID="You cannot equip =object.the.name= on your =part.ordinalName=.">Você não pode equipar =object.the.name= nesta parte do corpo (=part.ordinalName=).</string>
   <string Context="Inventory CommandEquipObject Error" ID="Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)">Erro ao largar objeto, removendo para a zona de cemitério! (Inventory.cs:CommandEquipObject)</string>
   <string Context="Inventory CommandEquipObject Error" ID="=subject.T=] Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)">=subject.T=] Erro ao largar objeto, removendo para a zona de cemitério! (Inventory.cs:CommandEquipObject)</string>
@@ -257,17 +257,17 @@
   <string Context="Inventory Equip" ID="=subject.Does:equip= =object.indefiniteForOthers#subject=.">=subject.Does:equipa= =object.indefiniteForOthers#subject=.</string>
   <string Context="Inventory Equip Fail" ID="You cannot equip =object.the.name=.">Você não pode equipar =object.the.name=.</string>
   <string Context="Inventory Equip Fail Because Slot Count" ID="You don't have enough =bodyPartType.name= slots to equip =object.the.name=.">Você não tem espaços suficientes de =bodyPartType.name= para equipar =object.the.name=.</string>
-  <string Context="Inventory Equip Fail Stuck" ID="You cannot equip items while stuck!">Você não pode equipar itens enquanto está preso!</string>
+  <string Context="Inventory Equip Fail Stuck" ID="You cannot equip items while stuck!">Você não pode equipar itens enquanto está pres=player.gen:o:a:e=!</string>
   <string Context="Inventory Not Owned Confirm Popup" ID="That is not owned by you. Are you sure you want to take it?">Isso não pertence a você. Tem certeza de que quer pegar?</string>
   <string Context="Inventory Nothing To Interact" ID="There's nothing you can interact with.">Não há nada com que você possa interagir.</string>
   <string Context="Inventory Nothing To Take" ID="There's nothing to take.">Não há nada para pegar.</string>
-  <string Context="Inventory Remove Fail Frozen" ID="You are frozen solid!">Você está completamente congelado!</string>
-  <string Context="Inventory Remove Fail Stuck" ID="You cannot remove items while stuck!">Você não pode remover itens enquanto está preso!</string>
+  <string Context="Inventory Remove Fail Frozen" ID="You are frozen solid!">Você está completamente congelad=player.gen:o:a:e=!</string>
+  <string Context="Inventory Remove Fail Stuck" ID="You cannot remove items while stuck!">Você não pode remover itens enquanto está pres=player.gen:o:a:e=!</string>
   <string Context="Inventory take" ID="=subject.Does:take= =object.the.name=.">=subject.Does:pega= =object.the.name=.</string>
   <string Context="Inventory take from container" ID="=subject.Does:take= =object.the.name= from =container.the.name= =subject.to.its.direction#container=.">=subject.Does:pega= =object.the.name= de =container.the.name= =subject.to.its.direction#container=.</string>
   <string Context="Inventory take from direction" ID="=subject.Does:take= =object.the.name= =subject.from.its.direction#direction=.">=subject.Does:pega= =object.the.name= =subject.from.its.direction#direction=.</string>
   <string Context="inventory unequip" ID="=subject.Does:unequip= =subject.its.item#object=.">=subject.Does:desequipa= =object.the.name=.</string>
-  <string Context="Inventory Unowned Container Confirm" ID="You don't own =container.the.name:withIndicativeProximal=. Are you sure you want to take =object.the.name=?">Você não é dono de =container.the.name:withIndicativeProximal=. Tem certeza de que quer pegar =object.the.name=?</string>
+  <string Context="Inventory Unowned Container Confirm" ID="You don't own =container.the.name:withIndicativeProximal=. Are you sure you want to take =object.the.name=?">Você não possui =container.the.name:withIndicativeProximal=. Tem certeza de que quer pegar =object.the.name=?</string>
 
   <!-- Janela de inventário e habilidades de inventário -->
   <string Context="Inventory Window - Left side item name" ID="=item.long=">=item.long=</string>
@@ -329,7 +329,7 @@
   <string Context="ITeleporter Fail NothingHappens" ID="Nothing happens.">Nada acontece.</string>
   <string Context="ITeleporter Fail Other" ID="You cannot do that here.">Você não pode fazer isso aqui.</string>
   <string Context="ITeleporter Fail PLANE ImprintOfRemotePocketDimension" ID="=subject.Does:are= encoded with the imprint of a remote pocket dimension, =plane=, that is inaccessible from your present vibrational plane.">=subject.Does:traz= a gravação de uma dimensão de bolso remota, =plane=, inacessível a partir do seu plano vibracional atual.</string>
-  <string Context="ITeleporter Fail PLANE RemotePocketDimension" ID="You are stuck in a remote pocket dimension and cannot recoil out.">Você está preso em uma dimensão de bolso remota e não pode retornar dela.</string>
+  <string Context="ITeleporter Fail PLANE RemotePocketDimension" ID="You are stuck in a remote pocket dimension and cannot recoil out.">Você está pres=player.gen:o:a:e= em uma dimensão de bolso remota e não pode retornar dela.</string>
   <string Context="ITeleporter Fail Rusted" ID="=subject.The.name's:withTitles= activation button is rusted in place.">O botão de ativação de =subject.the.name:withTitles= está enferrujado e travado.</string>
   <string Context="ITeleporter Fail THIN NoBodilyTether" ID="You have no bodily tether to recoil.">Você não tem nenhuma amarra corpórea à qual retornar.</string>
   <string Context="ITeleporter Fail THIN NoMeaningPresentContext" ID="=subject.Does:are= encoded with an imprint of the Thin World that has no meaning in your present context.">=subject.Does:traz= uma gravação do Mundo Tênue que não tem significado no seu contexto atual.</string>
@@ -405,11 +405,11 @@
   <!-- Itens que se agarram -->
   <string Context="lair noun" ID="lair">covil</string>
   <string Context="LatchesOn Movement Failure" ID="=subject.Does:stand= =subject.its= ground!">=subject.Does:se mantém= firme!</string>
-  <string Context="LatchesOn SomeoneReleasesItWhenLatchedOnToYou ItHasProperName" ID="Since =subject.does:are= still latched onto you, =object.the.name= releasing =subject.them= leaves =subject.them= in your possession!">Como =subject.does:ainda se agarra= a você, continua em sua posse mesmo que =object.the.name= o solte!</string>
-  <string Context="LatchesOn SomeoneReleasesItWhenLatchedOnToYou NotProperName" ID="Since =subject.does:are= still latched onto you, =object.their= releasing =subject.them= leaves =subject.them= in your possession!">Como =subject.does:ainda se agarra= a você, continua em sua posse mesmo depois de solto!</string>
-  <string Context="LatchesOn Unequipped ThirdParty" ID="Since =subject.does:are= still latched onto =object.the.name=, =actor.the.name= releasing =subject.them= leaves =subject.them= in =object.the.name's:withTitles= possession!">Como =subject.does:ainda se agarra= a =object.the.name=, continua em posse de =object.the.name:withTitles= mesmo que =actor.the.name= o solte!</string>
+  <string Context="LatchesOn SomeoneReleasesItWhenLatchedOnToYou ItHasProperName" ID="Since =subject.does:are= still latched onto you, =object.the.name= releasing =subject.them= leaves =subject.them= in your possession!">Como =subject.does:ainda se agarra= a você, continua em sua posse mesmo que =object.the.name= =subject.gen:o:a:o= solte!</string>
+  <string Context="LatchesOn SomeoneReleasesItWhenLatchedOnToYou NotProperName" ID="Since =subject.does:are= still latched onto you, =object.their= releasing =subject.them= leaves =subject.them= in your possession!">Como =subject.does:ainda se agarra= a você, continua em sua posse mesmo depois de solt=subject.gen:o:a:e=!</string>
+  <string Context="LatchesOn Unequipped ThirdParty" ID="Since =subject.does:are= still latched onto =object.the.name=, =actor.the.name= releasing =subject.them= leaves =subject.them= in =object.the.name's:withTitles= possession!">Como =subject.does:ainda se agarra= a =object.the.name=, continua em posse de =object.the.name:withTitles= mesmo que =actor.the.name= =subject.gen:o:a:o= solte!</string>
   <string Context="LatchesOn WeaponHit Grab" ID="=subject.Does:latch= onto =object.the.name=!">=subject.Does:se agarra= a =object.the.name=!</string>
-  <string Context="LatchesOn YouReleasedLatchedThing" ID="Since =subject.does:are= still latched onto =object.the.name=, releasing =subject.them= leaves =subject.them= in =object.their= possession!">Como =subject.does:ainda se agarra= a =object.the.name=, continua em posse de =object.the.name= mesmo depois de solto!</string>
+  <string Context="LatchesOn YouReleasedLatchedThing" ID="Since =subject.does:are= still latched onto =object.the.name=, releasing =subject.them= leaves =subject.them= in =object.their= possession!">Como =subject.does:ainda se agarra= a =object.the.name=, continua em posse de =object.the.name= mesmo depois de solt=subject.gen:o:a:e=!</string>
 
   <!-- Vazamentos e subida de nível -->
   <string Context="LeaksFluid TellLeakAmount" ID="=subject.Does#verb= =liquid.drams.of.liquid#volume=.">=subject.Does#verb= =liquid.drams.of.liquid#volume=.</string>
@@ -496,7 +496,7 @@
   <string Context="Liquid Volume - pour error (temporary)" ID="It's fizzy.">É efervescente.</string>
   <string Context="Liquid Volume - pour menu option" ID="Pour it into another container.">Despejar em outro recipiente.</string>
   <string Context="Liquid Volume - pour menu option" ID="Pour it nearby.">Despejar aqui perto.</string>
-  <string Context="Liquid Volume - pour menu option (on yourself)" ID="Pour it on =subject.itself=.">Despejar em si mesmo.</string>
+  <string Context="Liquid Volume - pour menu option (on yourself)" ID="Pour it on =subject.itself=.">Despejar em si mesm=player.gen:o:a:e=.</string>
   <string Context="Liquid Volume - pour menu title" ID="Where do you want to pour =object.the.name=?">Onde você quer despejar =object.the.name=?</string>
   <string Context="Liquid Volume - pour on self message" ID="=amount.things:dram= of =volume.liquid.name= pours out all over you!">Você se encharca com =amount.things:dracma= de =volume.liquid.name=!</string>
   <string Context="Liquid Volume - Pour target destination picker title" ID="Pour">Despejar</string>
@@ -586,9 +586,9 @@
   <!-- Efeito: apaixonado -->
   <string Context="Lovesick Effect Accomplishment" ID="Your heart sang at the sight of =object.a.name=.">Seu coração cantou ao ver =object.a.name=.</string>
   <string Context="Lovesick Effect Cured Accomplishment" ID="Though your affection for =object.a.name= endowed you with a certain wisdom, you no longer feel the tug on your heartstrings.">Embora sua afeição por =object.a.name= tenha lhe concedido certa sabedoria, você já não sente o coração apertado.</string>
-  <string Context="Lovesick Effect Cured Mural Text" ID="The call of the sea rang through the troubadour-hero =name= once again, and =player.they= set sail from the familiar shore of =object.a.name=.">O chamado do mar ressoou mais uma vez no herói-trovador =name=, que zarpou da costa familiar de =object.a.name=.</string>
+  <string Context="Lovesick Effect Cured Mural Text" ID="The call of the sea rang through the troubadour-hero =name= once again, and =player.they= set sail from the familiar shore of =object.a.name=.">O chamado do mar ressoou mais uma vez em =name=, =player.gen:trovador:trovadora:trovadore= de alma heroica, que zarpou da costa familiar de =object.a.name=.</string>
   <string Context="Lovesick Effect Display Name" ID="{{lovesickness|lovesick}}">{{lovesickness|apaixonado}}</string>
-  <string Context="Lovesick Effect Mural Text" ID="The troubadour-hero =name= rode the tides of =player.their= passions and shipwrecked on the shores of =object.a.name=.">O herói-trovador =name= cavalgou as marés de suas paixões e naufragou nas costas de =object.a.name=.</string>
+  <string Context="Lovesick Effect Mural Text" ID="The troubadour-hero =name= rode the tides of =player.their= passions and shipwrecked on the shores of =object.a.name=.">=name=, =player.gen:trovador:trovadora:trovadore= de alma heroica, cavalgou as marés de suas paixões e naufragou nas costas de =object.a.name=.</string>
   <string Context="Lovesick message log" ID="=subject.Does:fall= in love with =object.the.name=!">=subject.Does:se apaixona= por =object.the.name=!</string>
 
   <!-- Carregadores de munição -->
@@ -612,12 +612,12 @@
   <string Context="MagazineAmmoLoader SupplyWithAmmo Success (ProperName Ammo)" ID="=subject.Does:transfer= =ammo.name:single= to =host.aForNPCSubject.name=.">=subject.Does:transfere= =ammo.name:single= para =host.aForNPCSubject.name=.</string>
 
   <!-- Pulso Magnético -->
-  <string Context="MagneticPulse AutoAct Interrupt 'because' (from companion)" ID="your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body">seu companheiro, =subject.a.name:withTitles=, =subject.verb:teve= o corpo despojado de =object.a.name=</string>
+  <string Context="MagneticPulse AutoAct Interrupt 'because' (from companion)" ID="your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body">=subject.gen:seu:sua:sue= companheir=subject.gen:o:a:e=, =subject.a.name:withTitles=, =subject.verb:teve= o corpo despojado de =object.a.name=</string>
   <string Context="MagneticPulse AutoAct Interrupt 'because' (from player)" ID="=subject.does:have= been ripped from =object.their= body">=subject.does:se soltou= à força do seu corpo</string>
   <string Context="MagneticPulse Emit" ID="=subject.Does:emit= a powerful magnetic pulse!">=subject.Does:emite= um poderoso pulso magnético!</string>
   <string Context="MagneticPulse Pulls Item" ID="=subject.Does:are= pulled toward something.">=subject.Does:sofre= um puxão em direção a algo.</string>
   <string Context="MagneticPulse Pulls Item (source visible)" ID="=subject.Does:are= pulled toward =object.the.name=.">=subject.Does:sofre= um puxão em direção a =object.the.name=.</string>
-  <string Context="MagneticPulse Rips Item From Companion" ID="Your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body!">Seu companheiro, =subject.a.name:withTitles=, =subject.verb:teve= o corpo despojado de =object.a.name=!</string>
+  <string Context="MagneticPulse Rips Item From Companion" ID="Your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body!">=subject.gen:Seu:Sua:Sue= companheir=subject.gen:o:a:e=, =subject.a.name:withTitles=, =subject.verb:teve= o corpo despojado de =object.a.name=!</string>
   <string Context="MagneticPulse Rips Item From Player" ID="=subject.Does:are= ripped from =object.its= body!">=subject.Does:se desprende= violentamente do seu corpo!</string>
 
   <!-- Listas e separadores -->

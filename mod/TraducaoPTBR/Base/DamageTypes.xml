@@ -96,8 +96,8 @@
     <messageWithOrigin>=target.Does:sofre= =amount= de dano do {{y|gás de normalidade}}!</messageWithOrigin>
   </damage>
   <damage Name="PistonPress">
-    <message>=target.Does:sofre= =amount= de dano ao ser esmagado por uma prensa mecânica.</message>
-    <messageWithOrigin>=target.Does:sofre= =amount= de dano ao ser esmagado por uma prensa mecânica.</messageWithOrigin>
+    <message>=target.Does:sofre= =amount= de dano ao ser esmagad=target.gen:o:a:e= por uma prensa mecânica.</message>
+    <messageWithOrigin>=target.Does:sofre= =amount= de dano ao ser esmagad=target.gen:o:a:e= por uma prensa mecânica.</messageWithOrigin>
   </damage>
   <damage Name="Plasma">
     <message>=target.Does:sofre= =amount= de dano do {{W|plasma}}!</message>
@@ -135,11 +135,11 @@
   </damage>
   <deathCategory Name="Default">
     <deathMessage>=target.Subjective= =accidental.if:acidentalmente= morreu =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= morto(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= abatid=target.gen:o:a:e= =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Acid">
-    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= dissolvido(a) em ácido =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= dissolvido(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= dissolvid=target.gen:o:a:e= em ácido =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= dissolvid=target.gen:o:a:e= =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Asphyxiation">
     <deathMessage>=target.Subjective= =accidental.if:acidentalmente= morreu de asfixia =reflected.if:por dano refletido=.</deathMessage>
@@ -147,48 +147,48 @@
   </deathCategory>
   <deathCategory Name="Cold">
     <deathMessage>=target.Subjective= =accidental.if:acidentalmente= congelou até a morte =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= congelado(a) até a morte =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= congelad=target.gen:o:a:e= até a morte =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Disintegration">
-    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= desintegrado(a) =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= desintegrado(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= desintegrad=target.gen:o:a:e= =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= desintegrad=target.gen:o:a:e= =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Drain">
     <deathMessage>A essência vital de =target.the.name= foi drenada até a extinção =reflected.if:por dano refletido=.</deathMessage>
     <deathMessageWithOrigin>A essência vital de =target.the.name= foi drenada até a extinção =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Electric">
-    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= eletrocutado(a) =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= eletrocutado(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= eletrocutad=target.gen:o:a:e= =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= eletrocutad=target.gen:o:a:e= =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Falling">
     <deathMessage>=target.Subjective= despencou de uma grande altura.</deathMessage>
     <deathMessageWithOrigin>=target.Subjective= caiu dentro de =origin.a.name=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Heat">
-    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= imolado(a) =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= imolado(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= imolad=target.gen:o:a:e= =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= imolad=target.gen:o:a:e= =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="HeatNoBurn">
-    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= cozido(a) vivo(a) =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= cozido(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= cozid=target.gen:o:a:e= viv=target.gen:o:a:e= =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= cozid=target.gen:o:a:e= =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Laser">
-    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= fulminado(a) a laser =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= fulminado(a) a laser =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= fulminad=target.gen:o:a:e= a laser =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= fulminad=target.gen:o:a:e= a laser =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Poison">
-    <deathMessage>=target.Subjective= =accidental.if:acidentalmente= morreu envenenado(a) =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= =accidental.if:acidentalmente= morreu envenenado(a) =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
+    <deathMessage>=target.Subjective= =accidental.if:acidentalmente= morreu envenenad=target.gen:o:a:e= =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= =accidental.if:acidentalmente= morreu envenenad=target.gen:o:a:e= =reflected.if:por dano refletido= por =responsible.a.damage.source:long:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Plasma">
-    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= carbonizado(a) por plasma =reflected.if:por dano refletido=.</deathMessage>
-    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= carbonizado(a) por plasma =reflected.if:por dano refletido= por =responsible.a.damage.source:withTitles=.</deathMessageWithOrigin>
+    <deathMessage>=target.Subjective= foi =accidental.if:acidentalmente= carbonizad=target.gen:o:a:e= por plasma =reflected.if:por dano refletido=.</deathMessage>
+    <deathMessageWithOrigin>=target.Subjective= foi =accidental.if:acidentalmente= carbonizad=target.gen:o:a:e= por plasma =reflected.if:por dano refletido= por =responsible.a.damage.source:withTitles=.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Slam">
-    <deathMessage>=target.Subjective= foi esmagado(a) =intoWalls#totalWalls= por =attacker.a.name:single=.</deathMessage>
+    <deathMessage>=target.Subjective= foi esmagad=target.gen:o:a:e= =intoWalls#totalWalls= por =attacker.a.name:single=.</deathMessage>
   </deathCategory>
   <deathCategory Name="SlamWithWeapon">
-    <deathMessage>=target.Subjective= foi esmagado(a) =intoWalls#totalWalls= por =attacker.a.name:single= com =weapon.a.name:single=.</deathMessage>
+    <deathMessage>=target.Subjective= foi esmagad=target.gen:o:a:e= =intoWalls#totalWalls= por =attacker.a.name:single= com =weapon.a.name:single=.</deathMessage>
   </deathCategory>
 </damageTypes>

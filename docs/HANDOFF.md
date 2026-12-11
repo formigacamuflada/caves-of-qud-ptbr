@@ -46,9 +46,15 @@ O jogo tem dois sistemas, e ambos aparecem em mensagens, descrições e diálogo
   (=x.personTerm/siblingTerm/formalAddressTerm/...=). Só atua no que vem do `Genders.xml`; o que vem do `PronounSets.xml`
   (jogador, neopronomes) é traduzido pelo XML. Coisas "it" recebem ele/ela pelo gênero da palavra.
 - `PronounSets.xml`: ze/zir → el/del (sie → elu, xe → ilu, mantidos).
-- `Core/CSharp/PortugueseConcordReplacer.cs`: token de concordância `=x.gen:o:a:e=` (ferido/ferida/feride; plural opcional
-  `=x.gen:o:a:e:os:as=`). **Confirmado no código** que o jogo registra tokens de mods. Pronto para uso nos textos; falta a
-  revisão que troca os particípios/adjetivos que ficaram no masculino nas Etapas 2 e 4 por esse token.
+- `Core/CSharp/PortugueseConcordReplacer.cs`: token de concordância `=x.gen:o:a:e=` (ferido/ferida/feride; plural automático
+  ou `=x.gen:o:a:e:os:as=`; formas irregulares `=x.gen:bom:boa:boe=`). `player` é alvo global (funciona sem token de sujeito).
+  **Aplicado em 2026-12-11** (~114 ocorrências): Etapa 4 (Partes 1-6), DamageTypes, Tutorial, ActivatedAbilities.
+  Regras: em descrições de habilidade o token vai dentro de `<gametext>`; neutro estranho → reescrever ("morto" → "abatido",
+  "vítima fatal"); grupo misto → masculino plural genérico.
+  **Ficou no masculino (sem alvo garantido):** rótulos de efeito/status ("{{K|cego}}", "*estonteado*", níveis de ferimento),
+  `EffectsDetails.xml` (não confirmado que `<p>` processa tokens), `BehaviorDescription` de implantes (reescrito sem gênero),
+  e descrições exibidas na criação de personagem (Skills, Mutations, HiddenMutations, Subtypes): lá o jogador ainda não
+  existe e `=player.gen=` pode sair cru. Testar no jogo antes de estender.
 
 **Pesquisa (2026-12-11) — linguagem neutra em PT-BR, para decidir os pronomes:**
 - Não há norma oficial. O **sistema elu** (elu/delu/nelu; artigo le/ume; possessivo sue; terminação -e: amigue, cansade) é o mais

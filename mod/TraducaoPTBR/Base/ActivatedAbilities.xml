@@ -5,7 +5,7 @@
   </ability>
   <ability Command="CommandFlyToggle">
     <description>
-      <p>Você passa por cima do terreno e não pode ser atacado corpo a corpo por criaturas terrestres.</p>
+      <p>Você passa por cima do terreno e não pode ser atacad<gametext>=player.gen:o:a:e=</gametext> corpo a corpo por criaturas terrestres.</p>
       <br />
       <p>A cada rodada, há <stat Name="CrashChance" />% de chance de você despencar no chão.</p>
       <br />
@@ -79,7 +79,7 @@
     <description>Você engolfa uma criatura adjacente, consumindo-a viva, entre outros efeitos possíveis.</description>
   </ability>
   <ability Command="CommandToggleAnchorSpikes">
-    <description>Você não pode ser forçado a se mover por meios físicos.</description>
+    <description>Você não pode ser forçad<gametext>=player.gen:o:a:e=</gametext> a se mover por meios físicos.</description>
   </ability>
   <ability Command="CommandToggleAnomalyFumigator">
     <description>Você emite nuvens de gás de normalidade a cada turno.</description>
@@ -136,7 +136,7 @@
   </ability>
   <ability Command="CommandInflateAxons">
     <description>
-      <p>Você recebe +<stat Name="QuicknessBonus" /> de Rapidez por <stat Name="QuicknessDuration" /> rodadas e depois fica letárgico por 10 rodadas.</p>
+      <p>Você recebe +<stat Name="QuicknessBonus" /> de Rapidez por <stat Name="QuicknessDuration" /> rodadas e depois fica letárgic<gametext>=player.gen:o:a:e=</gametext> por 10 rodadas.</p>
       <br />
       <statline Name="Cooldown" DisplayName="Recarga" />
     </description>
@@ -234,7 +234,7 @@
   </ability>
   <ability Command="ToggleHologramEmitter">
     <description>
-      <p>Você gera <gametext>=maxDecoys.a.or.x.things:chamariz holográfico=</gametext> de si mesmo.</p>
+      <p>Você gera <gametext>=maxDecoys.a.or.x.things:chamariz holográfico=</gametext> de si mesm<gametext>=player.gen:o:a:e=</gametext>.</p>
       <br />
       <p>Os chamarizes se movem espelhando você e atraem a atenção dos inimigos.</p>
       <statline Name="Range" DisplayName="Alcance" />
@@ -252,7 +252,7 @@
   </ability>
   <ability Command="CommandQuickenMind">
     <description>
-      <p>Você é acelerado por energia criativa.</p>
+      <p>Você é acelerad<gametext>=player.gen:o:a:e=</gametext> por energia criativa.</p>
       <br />
       <switch Name="AbilityAmount">
         <case Value="1"><p>Zera uma recarga aleatória.</p></case>
@@ -275,7 +275,7 @@
   </ability>
   <ability Command="ConfigureTemperatureController">
     <description>
-      <p>Você define uma temperatura-alvo e é aquecido ou resfriado a cada rodada até alcançá-la.</p>
+      <p>Você define uma temperatura-alvo e é aquecid<gametext>=player.gen:o:a:e=</gametext> ou resfriad<gametext>=player.gen:o:a:e=</gametext> a cada rodada até alcançá-la.</p>
       <br />
       <p>Variação de temperatura por rodada: aproximadamente <stat Name="TemperatureChange" />%</p>
       <p>Consumo de carga por rodada: variação de temperatura x<gametext>=chargeuse:0.??=</gametext></p>
@@ -290,7 +290,7 @@
   </ability>
   <ability Command="ActivateSkyshroud">
     <description>
-      <p>Você começa a arremeter envolto numa nuvem de chamas e fumaça.</p>
+      <p>Você começa a arremeter envolt<gametext>=player.gen:o:a:e=</gametext> numa nuvem de chamas e fumaça.</p>
       <br />
       <p>Enquanto estiver arremetendo, sempre que se mover numa direção, você arremete rumo ao inimigo ou obstáculo mais próximo e realiza um ataque.</p>
       <br />
@@ -318,7 +318,7 @@
   </ability>
   <ability Command="CommandBeguileCreature">
     <description>
-      <p>Você encanta uma criatura adjacente para que ela o sirva lealmente.</p>
+      <p>Você encanta uma criatura adjacente para que ela sirva você lealmente.</p>
       <br />
       <p>Ataque mental contra uma criatura dotada de mente.</p>
       <p>Rolagem de ataque: <stat Name="Attack" /> contra MA + nível do defensor</p>
@@ -375,7 +375,7 @@
       <statline Name="Area" DisplayName="Área" />
       <statline Name="DamageNonStructural" DisplayName="Dano a objetos não estruturais" />
       <statline Name="DamageStructural" DisplayName="Dano a objetos estruturais" />
-      <p>Você fica exausto por 3 rodadas após usar este poder.</p>
+      <p>Você fica exaust<gametext>=player.gen:o:a:e=</gametext> por 3 rodadas após usar este poder.</p>
       <statline Name="Cooldown" DisplayName="Recarga" />
     </description>
   </ability>
@@ -401,7 +401,7 @@
   </ability>
   <ability Command="CommandForceWall">
     <description>
-      <p>Você gera uma parede de força que o protege dos inimigos.</p>
+      <p>Você gera uma parede de força que protege você dos inimigos.</p>
       <br />
       <p>Cria 9 quadrados contíguos de campo de força imóvel.</p>
       <p>Você pode disparar armas de projéteis através do campo de força.</p>
@@ -577,7 +577,7 @@
   </ability>
   <ability Command="CommandTemporalFugue">
     <description>
-      <p>Você vai e volta rapidamente através do tempo, criando várias cópias de si mesmo.</p>
+      <p>Você vai e volta rapidamente através do tempo, criando várias cópias de si mesm<gametext>=player.gen:o:a:e=</gametext>.</p>
       <br />
       <statline Name="Copies" DisplayName="Cópias" />
       <statline Name="Duration" DisplayName="Duração" />
@@ -586,7 +586,7 @@
   </ability>
   <ability Command="CommandQuantumFugue">
     <description>
-      <p>Você vai e volta rapidamente através do tempo, criando várias cópias de si mesmo.</p>
+      <p>Você vai e volta rapidamente através do tempo, criando várias cópias de si mesm<gametext>=player.gen:o:a:e=</gametext>.</p>
       <br />
       <p>Quando o efeito termina, você habita o corpo da cópia mais saudável.</p>
       <statline Name="Copies" DisplayName="Cópias" />

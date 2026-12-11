@@ -55,7 +55,7 @@
   </ability>
   <ability Command="CommandMutatedApeTaunt">
     <description>
-      <p>Você bate no peito e provoca os oponentes que podem vê-lo.</p>
+      <p>Você bate no peito e provoca os oponentes que podem ver você.</p>
     </description>
   </ability>
   <ability Command="CommandMutatedBearRoar">
