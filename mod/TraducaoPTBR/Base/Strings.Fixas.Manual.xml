@@ -96,4 +96,37 @@
   <string Context="Mensagem Fixa" ID="It will cost {{C|1}} attribute point to increase * by 1.">Aumentar {1} em 1 custa {{C|1}} ponto de atributo.</string>
   <string Context="Mensagem Fixa" ID="Do you wish to increase this attribute?">Deseja aumentar este atributo?</string>
   <string Context="Mensagem Fixa" ID="You have increased your * to {{C|*}}!">Você aumentou {1} para {{C|{2}}}!</string>
+
+  <!-- Reputação (Reputation.Modify): uma janela com até 2 linhas; o motor traduz linha a linha.
+       O motivo "Because they <verbo> X" vem do ritual da água (WaterRitual.cs). Nomes de facção: Etapa 6. -->
+  <string Context="Mensagem Fixa" ID="Your reputation with {{C|*}} increased by {{G|*}} to {{*|*}}.">Sua reputação com {{C|{1}}} aumentou em {{G|{2}}}, para {{{3}|{4}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they love *, your reputation with {{C|*}} increased by {{G|*}} to {{*|*}}.">Como amam {1}, sua reputação com {{C|{2}}} aumentou em {{G|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they regard *, your reputation with {{C|*}} increased by {{G|*}} to {{*|*}}.">Como respeitam {1}, sua reputação com {{C|{2}}} aumentou em {{G|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they admire *, your reputation with {{C|*}} increased by {{G|*}} to {{*|*}}.">Como admiram {1}, sua reputação com {{C|{2}}} aumentou em {{G|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they dislike *, your reputation with {{C|*}} increased by {{G|*}} to {{*|*}}.">Como não gostam de {1}, sua reputação com {{C|{2}}} aumentou em {{G|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they despise *, your reputation with {{C|*}} increased by {{G|*}} to {{*|*}}.">Como desprezam {1}, sua reputação com {{C|{2}}} aumentou em {{G|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="Your reputation with {{C|*}} decreased by {{R|*}} to {{*|*}}.">Sua reputação com {{C|{1}}} caiu {{R|{2}}}, para {{{3}|{4}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they love *, your reputation with {{C|*}} decreased by {{R|*}} to {{*|*}}.">Como amam {1}, sua reputação com {{C|{2}}} caiu {{R|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they regard *, your reputation with {{C|*}} decreased by {{R|*}} to {{*|*}}.">Como respeitam {1}, sua reputação com {{C|{2}}} caiu {{R|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they admire *, your reputation with {{C|*}} decreased by {{R|*}} to {{*|*}}.">Como admiram {1}, sua reputação com {{C|{2}}} caiu {{R|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they dislike *, your reputation with {{C|*}} decreased by {{R|*}} to {{*|*}}.">Como não gostam de {1}, sua reputação com {{C|{2}}} caiu {{R|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="Because they despise *, your reputation with {{C|*}} decreased by {{R|*}} to {{*|*}}.">Como desprezam {1}, sua reputação com {{C|{2}}} caiu {{R|{3}}}, para {{{4}|{5}}}.</string>
+  <string Context="Mensagem Fixa" ID="You are now {{*|loved}} by {{C|*}}.">Agora você é {{{1}|amad{g:o:a:e}}} por {{C|{2}}}.</string>
+  <string Context="Mensagem Fixa" ID="You are now {{*|favored}} by {{C|*}}.">Agora você é {{{1}|favorecid{g:o:a:e}}} por {{C|{2}}}.</string>
+  <string Context="Mensagem Fixa" ID="You are now {{*|disliked}} by {{C|*}}.">Agora você é {{{1}|malvist{g:o:a:e}}} por {{C|{2}}}.</string>
+  <string Context="Mensagem Fixa" ID="You are now {{*|despised}} by {{C|*}}.">Agora você é {{{1}|desprezad{g:o:a:e}}} por {{C|{2}}}.</string>
+  <string Context="Mensagem Fixa" ID="* [are] now {{*|indifferent}} to you.">{1} agora {v:é} {{{2}|indiferente}} a você.</string>
+
+  <!-- Ritual da água: Does("gift"/"share") sai sem conjugar em pt-BR (forma "plural" falsa): o [verbo] casa as duas formas e o valor usa o verbo fixo no singular (quem fala é sempre uma pessoa) -->
+  <string Context="Mensagem Fixa" ID="* [gift] you *!">{1} presenteia você com {2}!</string>
+  <string Context="Mensagem Fixa" ID="* [share] some gossip with you.">{1} compartilha um boato com você.</string>
+  <string Context="Mensagem Fixa" ID="* [share] a recipe with you.">{1} compartilha uma receita com você.</string>
+  <string Context="Mensagem Fixa" ID="* [share] the location of *.">{1} compartilha a localização de {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [share] an event from the life of a sultan with you.">{1} compartilha com você um acontecimento da vida de um sultão.</string>
+  <string Context="Mensagem Fixa" ID="* [share] the recipe for {{W|*}}!">{1} compartilha a receita de {{W|{2}}}!</string>
+
+  <!-- Escadas automáticas (XRLCore) e seção de boatos do diário (JournalScreen.STR_OBSERVATIONS, fixo) -->
+  <string Context="Mensagem Fixa" ID="Would you like to walk to the nearest stairway down?">Deseja ir até a escada para baixo mais próxima?</string>
+  <string Context="Mensagem Fixa" ID="Would you like to walk to the nearest stairway up?">Deseja ir até a escada para cima mais próxima?</string>
+  <string Context="Mensagem Fixa" ID="Você anota esta informação na seção {{W|Gossip and Lore}} do seu diário.">Você anota esta informação na seção {{W|Boatos e Saber}} do seu diário.</string>
 </strings>

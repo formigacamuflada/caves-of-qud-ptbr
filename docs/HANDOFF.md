@@ -218,6 +218,8 @@ nos prints são a principal fonte de correções.
     Hero Naming, Golem Quest, Journal*, GameSummary, Resheph Gospel, CookingRecipe (nomes procedurais), Cookbook.
 - **Etapa 5:** diálogos (ex.: "Let's trade. [begin trade]", "[End]").
 - **Etapa 6:** nomes de facções ("antelopes", "goatfolk", "vines").
+  Coluna de segredos da tela de Reputação ("X are interested in trading secrets about the locations of...": contextos
+  `Faction Secret Description*` e `FactionInterest`, ~100 strings) fica para a Etapa 6 (decisão do usuário, 2026-12-11).
 
 ## 5. Registro de sessões
 

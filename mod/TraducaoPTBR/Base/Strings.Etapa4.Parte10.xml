@@ -125,4 +125,13 @@
   <string Context="journal category" ID="Ruins with Becoming Nooks">Ruínas com Nichos da Ascensão</string>
   <string Context="journal category" ID="Gossip">Boatos</string>
   <string Context="journal category" ID="Dimensions">Dimensões</string>
+
+  <!-- Telas do diário, missões e registro (interface) -->
+  <string Context="Journal Map Note, last visitied" ID="Last visited on =time.day= of =time.month=">Última visita: =time.day= de =time.month=</string>
+  <string Context="Journal Map Note, describe directions" ID="=note.location=">=note.location=</string>
+  <string Context="JournalLine category with expander" ID="=expand.expanded= =category=">=expand.expanded= =category=</string>
+  <string Context="JournalLine category no expander" ID="=category=">=category=</string>
+  <string Context="JournalLine StandardNote" ID="{{=tradeablecolor=|$}} =journaltext=">{{=tradeablecolor=|$}} =journaltext=</string>
+  <string Context="JournalLine MapNote" ID="=tracked.checkbox.basic= {{=tradeablecolor=|$}} =journaltext=">=tracked.checkbox.basic= {{=tradeablecolor=|$}} =journaltext=</string>
+  <string Context="Quest UI QuestsLine no active quests" ID="You have no active quests.">Você não tem missões ativas.</string>
 </strings>

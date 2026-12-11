@@ -136,6 +136,23 @@ carregadas). Pelo `Player.log`, corrigido agora:
 - **Para testar não precisa de jogo novo:** feche e abra o jogo e carregue o save. Só o que é gravado na criação fica como
   estava (o clone que já existe segue "clone of"; o próximo sai "clone de").
 
+**Rodada 20:44 (jogo reaberto às ~20:39, antes da instalação das 20:40)**
+- ✅ Efeitos e textos flutuantes: "*presa*"/"*preso*", "postura defensiva" na barra e no Olhar. Tela de Reputação:
+  "não se importam com você, mas os agressivos atacarão você", "Você não é bem-vinda nos lugares sagrados", "Reputação:".
+  Menu de item ("substituir célula", "equipar (auto)"...).
+- ⏳ Instalados às 20:40, ainda não carregados: diário ("Você anota a localização..."), categorias do diário, janela de
+  nível de mutação.
+- ❌→🔧 Reputação: "Your reputation with X decreased by 16 to 84.", "Because they despise X, your reputation with...",
+  "You are now disliked by X." → padrões (com malvista/amada/desprezada concordando com o jogador).
+- ❌→🔧 Ritual da água: "Kauun gift you ...!", "Kauun share some gossip with you." (o `Does()` sai sem conjugar) →
+  "presenteia você com", "compartilha um boato com você"; também receita, localização e evento de sultão.
+- ❌→🔧 "Would you like to walk to the nearest stairway down/up?"; "seção Gossip and Lore" → "Boatos e Saber";
+  "Last visited on ..." → "Última visita: ..."; "You have no active quests.".
+- ⏳ Coluna de segredos da tela de Reputação ("Antelopes are interested in trading secrets about the locations of...":
+  contextos `Faction Secret Description` + `FactionInterest`, ~100 strings) e nomes de facção — **Etapa 6** (decisão do usuário).
+- ⏳ Diário: "Locations" (fixo no `JournalScreen`), "1 parasang north of Joppa" (montado no código) — Etapa 5;
+  "o workshop de Kauun, legendary hatter", boatos ("Somebody gave the villagers of...") — Etapa 6.
+
 **E. Depois da sessão:** mande o `Player.log`, ou procure nele `Context="Mensagem Fixa"` e `Context="DidX"`: são as frases
 inglesas que o motor encontrou e ainda não tem na tabela.
 
