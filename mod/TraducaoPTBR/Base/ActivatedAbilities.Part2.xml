@@ -387,8 +387,8 @@
       <switch Name="DV"><case Value="0" /><default><p><stat Name="DV" /> DV</p></default></switch>
       <p>-10 para acertar em combate corpo a corpo.</p>
       <switch Name="MissileAccuracy">
-        <case Value="Pistol"><p>Precisão reduzida com armas de longo alcance, exceto pistolas.</p></case>
-        <case Value=""><p>Precisão reduzida com armas de longo alcance.</p></case>
+        <case Value="Pistol"><p>Precisão reduzida com armas à distância, exceto pistolas.</p></case>
+        <case Value=""><p>Precisão reduzida com armas à distância.</p></case>
       </switch>
       <p>A Disparada termina antes do tempo se você realizar qualquer ação física que não seja se mover ou passar o turno.</p>
       <switch Name="Gallop">
@@ -731,7 +731,7 @@
     </description>
   </ability>
   <ability Command="CommandDeployTurret">
-    <description>Você instala uma arma de longo alcance como torreta fixa e a abastece com munição.</description>
+    <description>Você instala uma arma à distância como torreta fixa e a abastece com munição.</description>
   </ability>
   <ability Command="CommandLayMine">
     <description>Você posiciona uma granada como mina.</description>

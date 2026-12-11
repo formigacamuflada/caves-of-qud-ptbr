@@ -371,11 +371,11 @@
   <string Context="Run Duration Left" ID="=duration= =duration.pluralize:round= left.">=duration= =duration.pluralize:rodada restante=.</string>
   <string Context="Run Indefinite Duration" ID="Indefinite duration.">Duração indefinida.</string>
   <string Context="Run Melee Hit Stop" ID="Is ended by attacking in melee, by effects that interfere with movement, and by most other actions that have action costs, other than using physical mutations.">Termina ao atacar corpo a corpo, por efeitos que interferem no movimento e pela maioria das outras ações que têm custo de ação, exceto o uso de mutações físicas.</string>
-  <string Context="Run Reduced Accuracy" ID="Reduced accuracy with missile weapons.">Precisão reduzida com armas de longo alcance.</string>
+  <string Context="Run Reduced Accuracy" ID="Reduced accuracy with missile weapons.">Precisão reduzida com armas à distância.</string>
   <string Context="Run Reduced Hit" ID="-10 to hit in melee combat.">-10 para acertar em combate corpo a corpo.</string>
   <string Context="Run Skill Description Postfix (Hurdle)" ID="&#10;DV penalty and no jumping removed due to Hurdle skill." Value="&#xA;Penalidade de DV e impedimento de saltar removidos graças à perícia Transpor." />
   <string Context="Run Skill Description Postfix (Pistol)" ID="&#10;Pistol accuracy penalty removed due to Sling and Run skill." Value="&#xA;Penalidade de precisão com pistolas removida graças à perícia Sacar Correndo." />
-  <string Context="Run Sling And Run Reduced Accuracy" ID="Reduced accuracy with missile weapons, except pistols.">Precisão reduzida com armas de longo alcance, exceto pistolas.</string>
+  <string Context="Run Sling And Run Reduced Accuracy" ID="Reduced accuracy with missile weapons, except pistols.">Precisão reduzida com armas à distância, exceto pistolas.</string>
 
   <!-- Biomas, drenagem e testes de resistência -->
   <string Context="Rusty Biome - Creature Role" ID="{{r|qudzu}} symbiote">simbionte de {{r|qudzu}}</string>
@@ -707,10 +707,10 @@
   <string Context="SpontaneousCombustion triggered message log" ID="=subject.Does:erupt= into flames!">=subject.Does:irrompe= em chamas!</string>
 
   <!-- Avistamentos (exploração automática) -->
-  <string Context="spotmessage" ID="=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.">=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object=, então você evita seguir =autoActDescription=.</string>
-  <string Context="spotmessage" ID="=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object= and stop =autoActDescription=.">=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object= e deixa de seguir =autoActDescription=.</string>
-  <string Context="spotmessage" ID="=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.">=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object=, então você evita seguir =autoActDescription=.</string>
-  <string Context="spotmessage" ID="=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object= and stop =autoActDescription=.">=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object= e deixa de seguir =autoActDescription=.</string>
+  <string Context="spotmessage" ID="=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.">=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object=, então você evita =autoActDescription=.</string>
+  <string Context="spotmessage" ID="=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object= and stop =autoActDescription=.">=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object= e para de =autoActDescription=.</string>
+  <string Context="spotmessage" ID="=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.">=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object=, então você evita =autoActDescription=.</string>
+  <string Context="spotmessage" ID="=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object= and stop =autoActDescription=.">=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object= e para de =autoActDescription=.</string>
 
   <!-- Verbos e nomes padrão -->
   <string Context="spotmessage.defaultVerb" ID="see">vê</string>

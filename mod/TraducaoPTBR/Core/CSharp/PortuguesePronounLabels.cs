@@ -77,6 +77,8 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class PronounPopupOptionsPatch
     {
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
             var type = AccessTools.TypeByName("XRL.UI.Popup");
@@ -104,6 +106,8 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class CustomizeGenderNamePatch
     {
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
             var type = AccessTools.TypeByName("XRL.CharacterBuilds.Qud.QudCustomizeCharacterModule");

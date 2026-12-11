@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Mensagens Fixas (motor: Core/CSharp/PortugueseFixedMessages.cs) — lote 4 -->
+
+  <!-- PetGloaming.cs -->
+  <string Context="Mensagem Fixa" ID="* [start] to gleam with an {{K|unearthly light}}.">{1} {v:começa} a reluzir com uma {{K|luz sobrenatural}}.</string>
+  <string Context="Mensagem Fixa" ID="* snaps and * binal specter substantiates as *.">{1} se rompe, e seu espectro binal ganha substância como {3}.</string>
+  <string Context="Mensagem Fixa" ID="*'s astral tether snaps and * binal specter substantiates as *.">O vínculo astral de {1} se rompe, e seu espectro binal ganha substância como {3}.</string>
+  <string Context="Mensagem Fixa" ID="Your astral tether snaps and * binal specter substantiates as *.">Seu vínculo astral se rompe, e seu espectro binal ganha substância como {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [beat] * wings, and the shattered voices of a trillion worlds ride the current of air and harmonize into one, revealing the following wisdom:&#10;&#10;*">{1} {v:bate} as asas, e as vozes estilhaçadas de um trilhão de mundos cavalgam a corrente de ar e se harmonizam em uma só, revelando a seguinte sabedoria:&#10;&#10;{3}</string>
+  <string Context="Mensagem Fixa" ID="* [stop] gleaming.">{1} {v:para} de reluzir.</string>
+
+  <!-- Pettable.cs -->
+  <string Context="Mensagem Fixa" ID="You lack the means to do that.">Você não tem meios para fazer isso.</string>
+  <string Context="Mensagem Fixa" ID="* [shy] away from you.">{1} {v:se esquiva} de você, com timidez.</string>
+
+  <!-- PlayerDanceRitual.cs -->
+  <string Context="Mensagem Fixa" ID="&amp;GYou executed that step correctly! [*]">&amp;GVocê executou esse passo corretamente! [{1}]</string>
+  <string Context="Mensagem Fixa" ID="&amp;RYou executed that step incorrectly! [*]">&amp;RVocê errou esse passo! [{1}]</string>
+  <string Context="Mensagem Fixa" ID="The dance ended in failure! [*]">A dança terminou em fracasso! [{1}]</string>
+  <string Context="Mensagem Fixa" ID="The dance ended in success! [*]">A dança terminou em sucesso! [{1}]</string>
+
+  <!-- Polygel.cs -->
+  <string Context="Mensagem Fixa" ID="The polygel morphs into another *!">O poligel se transforma em mais um exemplar de {1}!</string>
+  <string Context="Mensagem Fixa" ID="A loud buzz is emitted. The unauthorized glyph flashes on the side of the applicator.">Um zumbido alto ecoa. O glifo de acesso negado pisca na lateral do aplicador.</string>
+
+  <!-- QuantumRippler.cs -->
+  <string Context="Mensagem Fixa" ID="* [collapse] under the pressure of normality and [implode].">{1} {v:colapsa} sob a pressão da normalidade e {v:implode}.</string>
+
+  <!-- RecoilAbility.cs, RefreshAllCooldownsOnEat.cs, RequiresPowerToEquip.cs -->
+  <string Context="Mensagem Fixa" ID="You do not have any recoilers.">Você não tem nenhum teletransportador reativo.</string>
+  <string Context="Mensagem Fixa" ID="You suddenly feel ready to use * again.">De repente, você se sente em condições de usar {1} novamente.</string>
+  <string Context="Mensagem Fixa" ID="* [stop] operating; you unequip *.">{1} {v:para} de funcionar; você remove o equipamento.</string>
+
+  <!-- ReshephsCrypt.cs -->
+  <string Context="Mensagem Fixa" ID="You climb into the sarcophagus.">Você entra no sarcófago.</string>
+  <string Context="Mensagem Fixa" ID="The sarcophagus is inert.">O sarcófago está inerte.</string>
+  <string Context="Mensagem Fixa" ID="You mind swerves from afar, and a force of repulsion from inside the sarcophagus prevents your entry.">Sua mente se desvia ao longe, e uma força de repulsão vinda de dentro do sarcófago impede sua entrada.</string>
+  <string Context="Mensagem Fixa" ID="A force of repulsion from inside the sarcophagus prevents your entry.&#10;&#10;You do not bear the Mark of Death.">Uma força de repulsão vinda de dentro do sarcófago impede sua entrada.&#10;&#10;Você não carrega a Marca da Morte.</string>
+
+  <!-- SixDayZealot.cs, SoupSludge.cs, SpawningEggSac.cs -->
+  <string Context="Mensagem Fixa" ID="The zealot mumbles inaudibly, encased in ice.">O zelote murmura algo inaudível, encerrado no gelo.</string>
+  <string Context="Mensagem Fixa" ID="The * catalyzes * into *.">Pela ação catalisadora de {1}, {2} se transforma em {3}.</string>
+  <string Context="Mensagem Fixa" ID="The membrane of the egg sac snots apart.">A membrana do saco de ovos se desfaz em ranho.</string>
+  <string Context="Mensagem Fixa" ID="The svardym eggs hatch.">Os ovos de svardym eclodem.</string>
+  <string Context="Mensagem Fixa" ID="The svardym egg hatches.">O ovo de svardym eclode.</string>
+
+  <!-- Spraybottle.cs, SupplyableIntegratedHost.cs -->
+  <string Context="Mensagem Fixa" ID="* [are] empty.">{1} {v:não tem} mais nada dentro.</string>
+  <string Context="Mensagem Fixa" ID="* [are] covered in *!">{1} {v:fica} sob uma camada de {2}!</string>
+  <string Context="Mensagem Fixa" ID="* [need] no supplies.">{1} {v:não precisa} de suprimentos.</string>
+  <string Context="Mensagem Fixa" ID="You have no supplies that * [need].">Você não tem os suprimentos de que {1} {v:precisa}.</string>
+
+  <!-- TabulaRasae.cs, TeleportOnEat.cs, TetheredOnboardRecoilerTeleporter.cs -->
+  <string Context="Mensagem Fixa" ID="Your attack does not affect *.">Seu ataque não afeta {1}.</string>
+  <string Context="Mensagem Fixa" ID="The Tabula Rasae adapt to * damage.">As Tabula Rasae se adaptam ao dano do tipo {1}.</string>
+  <string Context="Mensagem Fixa" ID="You are transported!">Num lampejo, você muda de lugar!</string>
+  <string Context="Mensagem Fixa" ID="There is no * at the destination to receive you.">Não há {1} no destino para receber você.</string>
+
+  <!-- ThiefBot.cs (o jogo usa possessivo inglês: "The thief bot's pincers") -->
+  <string Context="Mensagem Fixa" ID="*'s pincers pass through you harmlessly.">As pinças de {1} atravessam você sem causar dano.</string>
+  <string Context="Mensagem Fixa" ID="* pincers pass through you harmlessly.">As pinças de {1} atravessam você sem causar dano.</string>
+  <string Context="Mensagem Fixa" ID="You avoid *'s pincers.">Você evita as pinças de {1}.</string>
+  <string Context="Mensagem Fixa" ID="You avoid * pincers.">Você evita as pinças de {1}.</string>
+
+  <!-- ThinWorld.cs -->
+  <string Context="Mensagem Fixa" ID="The darkness recedes, and a new light breaks on the shores of your mind.">A escuridão recua, e uma nova luz rebenta nas margens da sua mente.</string>
+  <string Context="Mensagem Fixa" ID="The colossal lid slams shut. Darkness engulfs you.">A tampa colossal se fecha com estrondo. A escuridão engole você.</string>
+  <string Context="Mensagem Fixa" ID="The matter of your new body starts to thicken and clot. You're inlaid with ribbons of bone, tissue, nerve, and flesh.">A matéria do seu novo corpo começa a se adensar e coagular. Fitas de osso, tecido, nervo e carne se incrustam em você.</string>
+  <string Context="Mensagem Fixa" ID="The neoteric body is differently charged. Tying inside you is another of the secret knots that bind the world.">O corpo neotérico tem outra carga. Dentro de você se ata mais um dos nós secretos que prendem o mundo.</string>
+  <string Context="Mensagem Fixa" ID="You gain an additional {{rules|Floating Nearby}} slot!">Você ganha um espaço adicional de {{rules|Flutuando por Perto}}!</string>
+  <string Context="Mensagem Fixa" ID="You cannot cross into Brightsheol from this place.">Você não pode atravessar para Brightsheol a partir deste lugar.</string>
+
+  <!-- TinkerItem.cs, Tinkering_Mine.cs, TurretTinker.cs -->
+  <string Context="Mensagem Fixa" ID="You need be near * in order to disassemble *.">Você precisa estar perto de {1} para fazer a desmontagem.</string>
+  <string Context="Mensagem Fixa" ID="You cannot use disassemble all with hostiles nearby.">Você não pode usar "desmontar tudo" com inimigos por perto.</string>
+  <string Context="Mensagem Fixa" ID="You cannot seem to affect * in any way.">Você não parece conseguir afetar {1} de forma alguma.</string>
+  <string Context="Mensagem Fixa" ID="Your * pass through *.">Você não consegue tocar {2}, que está fora de fase com você.</string>
+  <string Context="Mensagem Fixa" ID="You are out of turrets to place.">Você não tem mais torretas para posicionar.</string>
+
+  <!-- Tonic.cs -->
+  <string Context="Mensagem Fixa" ID="* [are] unable to consume tonics.">{1} {v:não consegue} consumir tônicos.</string>
+  <string Context="Mensagem Fixa" ID="There is no one there you can * * to.">Não há ninguém ali em quem você possa usar {2}.</string>
+  <string Context="Mensagem Fixa" ID="If you want to eat * *, you can do so through the eat action.">Se quiser comer {1}, use a ação de comer.</string>
+  <string Context="Mensagem Fixa" ID="If you want to apply * to *, you can do so through the apply action.">Se quiser aplicar {1} em si, use a ação de aplicar.</string>
+  <string Context="Mensagem Fixa" ID="* [do] not want to consume *.">{1} {v:não quer} consumir {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [do] not want * applied to *. You'll need to equip * as a weapon and attack with *.">{1} {v:não quer} receber {2}. Para isso, será preciso equipar {2} como arma e atacar.</string>
+  <string Context="Mensagem Fixa" ID="* [fail] to penetrate *'s armor and* destroyed.">{1} {v:não consegue} penetrar a armadura de {2} e se despedaça.</string>
+  <string Context="Mensagem Fixa" ID="* [fail] to penetrate your armor and* destroyed.">{1} {v:não consegue} penetrar sua armadura e se despedaça.</string>
+
+  <!-- TrainingBook.cs -->
+  <string Context="Mensagem Fixa" ID="Your * is increased by {{G|1}}!">Seu atributo {1} aumenta em {{G|1}}!</string>
+
+  <!-- TrollKing.cs -->
+  <string Context="Mensagem Fixa" ID="The protuberance on *'s back shrinks.">A protuberância nas costas de {1} encolhe.</string>
+  <string Context="Mensagem Fixa" ID="The protuberance on your back shrinks.">A protuberância nas suas costas encolhe.</string>
+  <string Context="Mensagem Fixa" ID="The protuberance on * shrinks.">A protuberância em {1} encolhe.</string>
+  <string Context="Mensagem Fixa" ID="A grotesque protuberance swells from *'s back as * [begin] to bud!">Uma protuberância grotesca incha nas costas de {1}, que {v:começa} a brotar!</string>
+  <string Context="Mensagem Fixa" ID="A grotesque protuberance swells from your back as * [begin] to bud!">Uma protuberância grotesca incha nas suas costas, e {1} {v:começa} a brotar!</string>
+  <string Context="Mensagem Fixa" ID="A grotesque protuberance swells from * as * [begin] to bud!">Uma protuberância grotesca incha em {1}, que {v:começa} a brotar!</string>
+
+  <!-- VehicleSocketSeal.cs, WaterRitualRecord.cs, Windup.cs -->
+  <string Context="Mensagem Fixa" ID="*'s socket is sealed.">O soquete de {1} está selado.</string>
+  <string Context="Mensagem Fixa" ID="You bothered * again.">Você incomodou {1} de novo.</string>
+  <string Context="Mensagem Fixa" ID="You try to * *, but * unresponsive.">Você tenta acionar {2}, mas não há resposta.</string>
+  <string Context="Mensagem Fixa" ID="* [try] to * *, but * unresponsive.">{1} {v:tenta} acionar {3}, mas não há resposta.</string>
+
+  <!-- SpreadPax.cs, AscensionSystem.cs -->
+  <string Context="Mensagem Fixa" ID="The infected crust of skin on your * loosens and breaks away.">A crosta de pele infectada se solta do seu corpo ({1}) e cai.</string>
+  <string Context="Mensagem Fixa" ID="You can't leave the golem while it is ascending.">Você não pode deixar o golem enquanto ele ascende.</string>
+  <string Context="Mensagem Fixa" ID="You can't pilot the golem while it is ascending.">Você não pode pilotar o golem enquanto ele ascende.</string>
+  <string Context="Mensagem Fixa" ID="* [have] left your party.">{1} {v:deixou} o seu grupo.</string>
+
+  <!-- Cell.cs -->
+  <string Context="Mensagem Fixa" ID="There was a duplication glitch involving your player character. It'd be helpful to send the save folder and Player.log to support@freeholdgames.com along with what you were currently doing.">Ocorreu uma falha de duplicação envolvendo seu personagem. Seria útil enviar a pasta do jogo salvo e o Player.log para support@freeholdgames.com, junto com uma descrição do que você estava fazendo.</string>
+
+  <!-- GameObject.cs: renomear, habilidades, falar -->
+  <string Context="Mensagem Fixa" ID="* [don't] want a new name.">{1} {v:não quer} um novo nome.</string>
+  <string Context="Mensagem Fixa" ID="You start calling * by the name '*'.">Você passa a chamar {1} pelo nome '{2}'.</string>
+  <string Context="Mensagem Fixa" ID="Your * ability is now toggled on.">Sua habilidade {1} agora está ligada.</string>
+  <string Context="Mensagem Fixa" ID="Your * ability is now toggled off.">Sua habilidade {1} agora está desligada.</string>
+  <string Context="Mensagem Fixa" ID="*'s * ability is now toggled on.">A habilidade {2} de {1} agora está ligada.</string>
+  <string Context="Mensagem Fixa" ID="*'s * ability is now toggled off.">A habilidade {2} de {1} agora está desligada.</string>
+  <string Context="Mensagem Fixa" ID="* is now toggled *.">{1}: agora {2}.</string>
+  <string Context="Mensagem Fixa" ID="Your * ability cannot be toggled at this time.">Não é possível ligar ou desligar sua habilidade {1} agora.</string>
+  <string Context="Mensagem Fixa" ID="*'s * ability cannot be toggled at this time.">Não é possível ligar ou desligar a habilidade {2} de {1} agora.</string>
+  <string Context="Mensagem Fixa" ID="* cannot be toggled at this time.">Não é possível ligar ou desligar {1} agora.</string>
+  <string Context="Mensagem Fixa" ID="* [can't] hear you!">{1} {v:não consegue} ouvir você!</string>
+
+  <!-- GameObject.cs: movimento e equipamento -->
+  <string Context="Mensagem Fixa" ID="You don't have a missile weapon equipped that uses that ammunition.">Você não tem equipada nenhuma arma de projéteis que use essa munição.</string>
+  <string Context="Mensagem Fixa" ID="You are not a mobile creature.">Você não é uma criatura móvel.</string>
+  <string Context="Mensagem Fixa" ID="You cannot go that way.">Você não pode ir por ali.</string>
+  <string Context="Mensagem Fixa" ID="You are stopped short by *.">Sua passagem é barrada por {1}.</string>
+  <string Context="Mensagem Fixa" ID="* [cannot] be moved.">{1} {v:não pode} sair do lugar.</string>
+  <string Context="Mensagem Fixa" ID="* [are] stuck.">{1} {v:não consegue} se soltar.</string>
+  <string Context="Mensagem Fixa" ID="You have no devices that use energy cells.">Você não tem nenhum dispositivo que use células de energia.</string>
+  <string Context="Mensagem Fixa" ID="You can't budge *.">Você não consegue tirar {1} do lugar.</string>
+  <string Context="Mensagem Fixa" ID="You are carrying too much to move!">Você está carregando peso demais para se mover!</string>
+  <string Context="Mensagem Fixa" ID="You are an aquatic creature and may not move onto land!">Você é uma criatura aquática e não pode ir para a terra firme!</string>
+  <string Context="Mensagem Fixa" ID="Are you sure you want to move into *? Move * again to confirm.">Tem certeza de que quer entrar em {1}? Mova-se outra vez na mesma direção ({2}) para confirmar.</string>
+  <string Context="Mensagem Fixa" ID="Are you sure you want to drop down a level? Move * again to confirm.">Tem certeza de que quer descer um nível? Mova-se outra vez na mesma direção ({1}) para confirmar.</string>
+  <string Context="Mensagem Fixa" ID="You are a wall-dwelling creature and may only move onto walls.">Você é uma criatura que habita paredes e só pode se mover sobre elas.</string>
+
+  <!-- GameObject.cs: ganhos de atributos -->
+  <string Context="Mensagem Fixa" ID="You gain {{C|*}} skill points!">Você ganha {{C|{1}}} pontos de perícia!</string>
+  <string Context="Mensagem Fixa" ID="Your Ego is increased by {{G|*}}!">Seu Ego aumenta em {{G|{1}}}!</string>
+  <string Context="Mensagem Fixa" ID="Your Ego is decreased by {{R|*}}!">Seu Ego diminui em {{R|{1}}}!</string>
+  <string Context="Mensagem Fixa" ID="Your Intelligence is increased by {{G|*}}!">Sua Inteligência aumenta em {{G|{1}}}!</string>
+  <string Context="Mensagem Fixa" ID="Your Willpower is increased by {{G|*}}!">Sua Vontade aumenta em {{G|{1}}}!</string>
+
+  <!-- Gender.cs, PronounAndGenderSets.cs -->
+  <string Context="Mensagem Fixa" ID="That name is already in use.">Esse nome já está em uso.</string>
+  <string Context="Mensagem Fixa" ID="Cannot proceed, no usable base genders">Não é possível prosseguir: nenhum gênero-base utilizável</string>
+
+  <!-- IExamineEvent.cs ("You realize " + descrição anterior + " was/were " + descrição conhecida) -->
+  <string Context="Mensagem Fixa" ID="You realize * [are] *!">Você percebe que {1} {v:é} {2}!</string>
+  <string Context="Mensagem Fixa" ID="You realize * [were] *!">Você percebe que {1} {v:era} {2}!</string>
+  <string Context="Mensagem Fixa" ID="You realize * *!">Você percebe que {1} {2}!</string>
+
+  <!-- PointOfInterest.cs -->
+  <string Context="Mensagem Fixa" ID="You are already * *.">Você já está em {2}.</string>
+  <string Context="Mensagem Fixa" ID="Somehow there seems to be no location for *.">Por algum motivo, parece não haver localização para {1}.</string>
+
+  <!-- Quest.cs, Reputation.cs -->
+  <string Context="Mensagem Fixa" ID="You have received a new quest, *!">Você recebeu uma nova missão, {1}!</string>
+  <string Context="Mensagem Fixa" ID="You have failed the quest *!">Você fracassou na missão {1}!</string>
+  <string Context="Mensagem Fixa" ID="You have failed the step, {{R|*}}, of the quest *!">Você fracassou na etapa {{R|{1}}} da missão {2}!</string>
+  <string Context="Mensagem Fixa" ID="You have completed the quest *!">Você concluiu a missão {1}!</string>
+  <string Context="Mensagem Fixa" ID="*&#10;You gain {{C|*}} XP!">{1}&#10;Você ganha {{C|{2}}} XP!</string>
+  <string Context="Mensagem Fixa" ID="You are promoted to the * of *.">Você ascende ao posto de {2}.</string>
+
+  <!-- ITombAnchorSystem.cs -->
+  <string Context="Mensagem Fixa" ID="You've been recalled to a resting place.">Uma força leva você de volta a um local de repouso.</string>
+  <string Context="Mensagem Fixa" ID="You were not recalled as you're already in a resting place.">O chamado não leva você de volta, pois você já está em um local de repouso.</string>
+  <string Context="Mensagem Fixa" ID="&amp;MThe Bell of Rest tolls! The dead will be recalled in * rounds.">&amp;MO Sino do Repouso dobra! Os mortos serão chamados de volta em {1} rodadas.</string>
+</strings>

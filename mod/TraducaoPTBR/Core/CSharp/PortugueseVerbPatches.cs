@@ -589,6 +589,8 @@ namespace TraducaoPTBR.Language
     [HarmonyLib.HarmonyPatch]
     public static class GenderedNounVerbPatch
     {
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
         public static System.Collections.Generic.IEnumerable<System.Reflection.MethodBase> TargetMethods()
         {
             var type = HarmonyLib.AccessTools.TypeByName("XRL.World.Text.Delegates.GameObjectReplacers");

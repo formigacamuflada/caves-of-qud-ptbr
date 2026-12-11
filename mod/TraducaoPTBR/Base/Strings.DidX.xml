@@ -118,6 +118,9 @@
   <string Context="DidX" ID="begin bleeding">=verb:começa= a sangrar</string>
   <string Context="DidX" ID="begin bleeding from another wound">=verb:começa= a sangrar de outro ferimento</string>
   <string Context="DidX" ID="stop bleeding">=verb:para= de sangrar</string>
+  <string Context="DidX" ID="begin leaking">=verb:começa= a vazar</string>
+  <string Context="DidX" ID="begin leaking from another wound">=verb:começa= a vazar de outro ferimento</string>
+  <string Context="DidX" ID="stop leaking">=verb:para= de vazar</string>
   <!-- "are" + nome de efeito já traduzido (ex.: "agarrado por um ..."); o mais genérico, usado só se nada mais casar -->
   <string Context="DidX" ID="are *">=verb:está= {1}</string>
   <string Context="DidX" ID="begin meditating">=verb:começa= a meditar</string>

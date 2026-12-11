@@ -35,9 +35,9 @@
   <string ID="Meds">Remédios</string>
   <string ID="Melee Weapons">Armas Corpo a Corpo</string>
   <string ID="Miscellaneous">Diversos</string>
-  <string ID="Missile Weapons">Armas de Disparo</string>
+  <string ID="Missile Weapons">Armas à Distância</string>
   <string ID="Natural Armor">Armadura Natural</string>
-  <string ID="Natural Missile Weapon">Arma de Disparo Natural</string>
+  <string ID="Natural Missile Weapon">Arma à Distância Natural</string>
   <string ID="Natural Weapons">Armas Naturais</string>
   <string ID="Nest">Ninho</string>
   <string ID="Plants">Plantas</string>
@@ -55,4 +55,32 @@
   <string ID="Water Containers">Recipientes de Água</string>
   <string ID="By Class">Por Classe</string>
   <string ID="Rocket Jump">Salto a Jato</string>
+  <!-- Nomes de habilidade fixos no código (AddMyActivatedAbility("...")); traduzidos por AbilityNamePatch -->
+  <string ID="Aggressive Stance">Postura Agressiva</string>
+  <string ID="Defensive Stance">Postura Defensiva</string>
+  <string ID="Dueling Stance">Postura de Duelo</string>
+  <string ID="Boost Agility">Aumentar Agilidade</string>
+  <string ID="Boost Strength">Aumentar Força</string>
+  <string ID="Boost Toughness">Aumentar Vigor</string>
+  <string ID="Clone">Clonar</string>
+  <string ID="Death From Above">Morte Vinda de Cima</string>
+  <string ID="Decarbonize">Descarbonizar</string>
+  <string ID="Deploy Turret">Implantar Torreta</string>
+  <string ID="Engulf">Engolfar</string>
+  <string ID="Excavate down">Escavar para baixo</string>
+  <string ID="Excavate up">Escavar para cima</string>
+  <string ID="Irisdual Beam">Raio Irisdual</string>
+  <string ID="Lay Mine">Armar Mina</string>
+  <string ID="Set Bomb">Armar Bomba</string>
+  <string ID="Ley Shift">Deslocamento Ley</string>
+  <string ID="Lunge">Estocada</string>
+  <string ID="Recoil">Retornar</string>
+  <string ID="Run Over">Atropelar</string>
+  <string ID="Scrounge">Fuçar</string>
+  <string ID="Serenity">Serenidade</string>
+  <string ID="Spew">Expelir</string>
+  <string ID="Spit Acid">Cuspir Ácido</string>
+  <string ID="Surface">Emergir</string>
+  <string ID="Swipe">Varredura</string>
+  <string ID="Wrecking Charge">Investida Demolidora</string>
 </strings>

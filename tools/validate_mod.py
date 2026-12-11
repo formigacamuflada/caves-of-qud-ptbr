@@ -141,6 +141,20 @@ def validate() -> int:
                             if f"{{{i}}}" in trans_val and i > stars:
                                 errors.append(f"{rel}: DidX usa {{{i}}} mas o ID só tem {stars} '*' em ID={orig_id[:60]!r}")
                         continue
+                    if elem.attrib.get("Context") == "Mensagem Fixa":
+                        # Mensagens montadas no código (PortugueseFixedMessages.cs): * → {n}, [verbo] → {v:...}.
+                        stars = orig_id.count("*")
+                        for i in range(1, 30):
+                            if f"{{{i}}}" in trans_val and i > stars:
+                                errors.append(f"{rel}: Mensagem Fixa usa {{{i}}} mas o ID só tem {stars} '*' em ID={orig_id[:60]!r}")
+                        if "{v:" in trans_val and not re.search(r"\[[a-z' ]+\]", orig_id):
+                            errors.append(f"{rel}: Mensagem Fixa com {{v:...}} sem [verbo] no ID={orig_id[:60]!r}")
+                        if re.search(r"=[A-Za-z][\w.]*(:[^=]*)?=", trans_val):
+                            errors.append(f"{rel}: Mensagem Fixa não processa tokens =...= em ID={orig_id[:60]!r}")
+                        for i in range(1, stars + 1):
+                            if f"{{{i}}}" not in trans_val:
+                                warnings.append(f"{rel}: Mensagem Fixa sem {{{i}}} em ID={orig_id[:60]!r}")
+                        continue
                     orig_tokens = {normalize_token(t) for t in TOKEN_RE.findall(orig_id)}
                     trans_tokens = {normalize_token(t) for t in TOKEN_RE.findall(trans_val)}
                     missing = {t for t in orig_tokens - trans_tokens if not OPTIONAL_TOKEN_RE.search(t.split('|')[0])}

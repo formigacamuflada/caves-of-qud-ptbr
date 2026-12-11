@@ -131,6 +131,9 @@ namespace TraducaoPTBR.Language
             }
 
             ResolveGenderAndNumber(Params.Object, Params.Word, out bool isFeminine, out bool isPlural);
+            int pessoa = GeneroPorPronomes(Params.Object);
+            if (pessoa == 2) return ApplyCapitalAndSpace(isPlural ? "les" : "le", Params.Capital);
+            if (pessoa >= 0) isFeminine = pessoa == 1;
             string art = isFeminine
                 ? (isPlural ? "as" : "a")
                 : (isPlural ? "os" : "o");
@@ -161,11 +164,43 @@ namespace TraducaoPTBR.Language
             }
 
             ResolveGenderAndNumber(Params.Object, Params.Word, out bool isFeminine, out bool isPlural);
+            int pessoa = GeneroPorPronomes(Params.Object);
+            if (pessoa == 2) return ApplyCapitalAndSpace(isPlural ? "umes" : "ume", Params.Capital);
+            if (pessoa >= 0) isFeminine = pessoa == 1;
             string art = isFeminine
                 ? (isPlural ? "umas" : "uma")
                 : (isPlural ? "uns" : "um");
 
             return ApplyCapitalAndSpace(art, Params.Capital);
+        }
+
+        /// <summary>
+        /// Artigo de criaturas/pessoas pelos PRONOMES (decisão do usuário, 2026-12-11; GLOSSARIO.md seção 6):
+        /// neutros (elu, ilu, el, ile, "they" singular, hartind, elverson, gerados) → 2 (le/les, ume/umes);
+        /// conjunto de pronomes ele/ela escolhido (não vindo do Genders.xml) → 0/1, com prioridade sobre o gênero.
+        /// Coisas e animais "it" (e gêneros comuns) → -1: segue a regra da palavra/gênero (ResolveGenderAndNumber).
+        /// </summary>
+        private static int GeneroPorPronomes(GameObject obj)
+        {
+            if (obj == null) return -1;
+            try
+            {
+                GeneroPT g = PortugueseGender.Classify(obj);
+                if (g == GeneroPT.Neutro || g == GeneroPT.NeutroIle) return 2;
+                IPronounProvider p = obj.GetPronounProvider(false, false);
+                if (p != null && !(p is Gender))
+                {
+                    if (g == GeneroPT.Feminino || g == GeneroPT.PluralFeminino) return 1;
+                    if (g == GeneroPT.Masculino || g == GeneroPT.PluralMasculino)
+                    {
+                        // "it" vindo de conjunto de pronomes segue a palavra; só "ele" escolhido força masculino
+                        var kind = PortugueseGender.KindOf(p);
+                        return kind == PortugueseGender.PronounKind.Coisa ? -1 : 0;
+                    }
+                }
+            }
+            catch (Exception) { }
+            return -1;
         }
 
         public override string CardinalNo(long num)

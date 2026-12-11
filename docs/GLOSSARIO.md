@@ -154,6 +154,7 @@
 
 ### Interface, Artefataria e Cibernética
 * `Activated Abilities` **Habilidades Ativáveis** | `Maneuvers / Stances / Onboard Systems / Tonics` **Manobras / Posturas / Sistemas Embarcados / Tônicos** | `Toggled on/off` **Ligada / Desligada**
+* `Missile Weapon(s)` **Arma(s) à Distância** *(decisão do usuário, 2026-12-11: substitui "arma de longo alcance", "arma de projétil" e "Armas de Disparo"; categoria de inventário "Armas à Distância", "Arma à Distância Natural")*
 * `Equipment Set (loadout)` **Conjunto de Equipamento** | `schematic` **esquema** | `Bit Locker` **Cofre de Bits** | `Compute Power (CP)` **Poder de Computação (CP)** | `Grand Unification` **Grande Unificação**
 * `domecast astrolabe` **astrolábio de redoma** *(coerente com as Redomas de Iber)* | `Holographic Decoy` **Chamariz Holográfico** | `Social Coprocessor` **Coprocessador Social** | `smart / homing bow` **arco inteligente / teleguiado**
 * **Mantidos como nomes próprios (provisório, rever na Etapa 3):** `Stopsvalinn`, `Flume-Flier` (*do Urso-Celeste*)

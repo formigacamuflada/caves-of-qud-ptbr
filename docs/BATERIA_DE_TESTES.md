@@ -7,6 +7,69 @@
 
 ---
 
+## ▶ Próxima rodada — o que testar agora (atualizado 2026-12-11, depois do motor de mensagens fixas)
+
+**Antes de tudo: feche e abra o jogo** (os patches C# só entram ao iniciar). Mini-mod de pronomes ligado.
+
+**A. Criação de personagem** (Novo Jogo → Mutante → até a última tela)
+- [ ] Janela **"Escolher Gênero"**: opções em português ("feminino (ela)", "masculino (ele)", "não especificado (elu)"...).
+- [ ] Janela **"Escolher Conjunto de Pronomes"**: "ela/dela/si mesma/mulher/menina/amiga/filha/irmã/mãe"; os neopronomes
+  com "pessoa/criança/amigue/filhe/irmane/progenitore"; **ilu** com "si mesme".
+- [ ] As linhas **"Gênero:"** e **"Pronomes:"** mostram o rótulo em português.
+- Escolha **feminino** (ou neutro) e entre em Joppa.
+
+**B. Olhar (L) — concordância com quem é olhado**
+- [ ] Você mesma: "**Perfeita**", "**Amistosa**" (neutro: Perfeite / Amistose).
+- [ ] Uma NPC feminina (ex.: **Warden Yrame**, em Joppa): "**Neutra**"; reputação "**Amada / Admirada / Odiada / Malvista
+  por** ..."; "Mediana" se for o caso. **"Equipado:" fica como está.**
+- [ ] Um mascote/companheiro: "**Estilo de combate: agressivo**" (antes "Engagement style: aggressive").
+
+**C. Exploração** (autoexplorar)
+- [ ] "Você vê um ... ao norte **e para de** explorar / se mover" (antes "deixa de seguir se mover").
+- [ ] Notas de diário: "**Você anota esta informação na seção** ... **do seu diário**."
+
+**D. Combate — passo 3 abaixo, com atenção às frases que eram montadas no código**
+- [ ] Corpo a corpo e arremesso: "**Você acerta** X com Y (x2), **causando** 5 **de dano**!"; NPC: "**O snapjaw acerta** ...";
+  grupo: "**Os snapjaws acertam** ...".
+- [ ] Armadura: "**Você não penetra a armadura de** X com Y." / "**O snapjaw não penetra sua armadura** ...".
+- [ ] Arma à distância (revólver do Pistoleiro): barra de mira "**selecionar | travar (F1) | Disparar Arma à Distância**";
+  acerto "**Você acerta** X (x3) com Y, causando N de dano!"; tiro perdido "**... dispara a esmo!**".
+- [ ] Bicho voando: "**O glowcrow começa a voar.**"
+- [ ] Morte de companheiro (ex.: o clone de planta): "**Membro do seu grupo, ..., morreu** ...".
+- [ ] Inventário: categoria "**Armas à Distância**" (antes "Armas de Disparo").
+- [ ] Barra de status: "**Faminta / Satisfeita**" (ou "Satisfeite") conforme o gênero.
+
+**Resultado da rodada (Flor Mutante, gênero feminino + pronomes ilu, 2026-12-11) — ⚠️ bug grave corrigido**
+- ✅ A: rótulos de gênero/pronomes ("Gênero: feminino (ela)", lista "ela/dela/si mesma/...", neopronomes com
+  "pessoa/criança/amigue...", ilu com "si mesme"). B: "Amistose, Mediane, Perfeite" (você, ilu); Yrame "Neutra,
+  Perfeita"; lavradores com gêneros sorteados ("Neutra, Perfeita" / "Neutro, Perfeito"). C: "Você vê uma croc ao oeste e
+  **para de** explorar"; "Você anota esta informação na seção ... do seu diário". D: "Membro do seu grupo, ..., morreu",
+  "A baboon acerta o baboon com um small stone (x2), causando 3 de dano!", "não penetra sua armadura", "Armas à
+  Distância"/"Nenhuma arma à distância equipada".
+- ❌→🔧 **Verbos na 2ª pessoa** ("se banha**s**", "grita**s**", "colhe**s**", "morre**s**", "fica**s** estonteada",
+  "acerta**s**", "esta**s**"): o patch novo de reputação (`GivesRepDescriptionPatch`) achou 2 versões do método
+  ("Ambiguous match"), o Harmony parou e **os patches seguintes não foram aplicados** (conjugação, barra de fome
+  "Satisfeito", rótulos da barra de mira...). Corrigido + proteção `PortuguesePatchGuard`: agora um patch com falha só
+  pula a si mesmo e grava "TraducaoPTBR: patch X ignorado" no `Player.log`.
+- ❌→🔧 "O giant dragonfly **begins flying**" seguia em inglês (filtro de otimização do motor de mensagens fixas) → removido.
+- ❌→🔧 Golpe corpo a corpo e bloqueio ("You hit (x2) for 5 damage with...", "A croc hits (x1) for 4 damage with o
+  bite.", "You critically hit...", "You block with o iron buckler! (+2 AV)", "takes no damage from bleeding",
+  "begins/stops leaking") → padrões novos.
+- ❌→🔧 Barra de habilidades: "Aggressive Stance", "Defensive Stance" e mais 25 nomes fixos no código → traduzidos
+  (Postura Agressiva/Defensiva/de Duelo, Estocada, Varredura...). Vale para personagens novos.
+- ⏳ Etapa 3/5/6 (esperado): nomes de itens/criaturas, descrições, partes do corpo na tela de equipamento ("Right Leaf",
+  "Thrown Weapon"), "Ilu was bitten to death by..." (motivo da morte), histórias dos sultões, "You note the location of
+  ... in the Locations > Historic Sites" (diário, contexto JournalMapNote).
+- ⚠️ Decisão pendente: artigo para personagens neutros — hoje o clone de uma personagem "gênero feminino + pronomes ilu"
+  sai "**A** clone" (o artigo segue o gênero; os adjetivos seguem os pronomes: "Amistose").
+- **Reteste:** reiniciar o jogo; conferir que os verbos voltaram ("se banha", "colhe", "morre", "fica estonteada"), a
+  barra "Satisfeite", golpes corpo a corpo em português e, no `Player.log`, que não há "patch ... ignorado".
+
+**E. Depois da sessão:** mande o `Player.log`, ou procure nele `Context="Mensagem Fixa"` e `Context="DidX"`: são as frases
+inglesas que o motor encontrou e ainda não tem na tabela.
+
+---
+
 ## 0. Preparação (5 min)
 
 - [x] Abrir o jogo pela Steam. **Se aparecer qualquer janela ou texto vermelho de erro ao carregar, tire print** (é o teste mais importante: o motor C# mudou bastante).
@@ -17,7 +80,7 @@
   2. **Opções → Depuração →** marcar **"Mostrar opções de Depuração (Tradução)"**.
   3. **Opções → Depuração (Tradução) →** marcar **"Registrar no Player.log strings ausentes na tradução"**.
 - [x] (Opcional, ajuda muito) **Opções → Depuração →** marcar **"Habilitar salvar e carregar manual"**, para recarregar e repetir testes.
-- [ ] **Ligar a escolha de gênero e pronomes** (o jogo vem com ela desligada; necessária para os passos 1, 4 e 5):
+- [x] **Ligar a escolha de gênero e pronomes** (o jogo vem com ela desligada; necessária para os passos 1, 4 e 5):
   1. Conferir que a pasta do mini-mod está em
      `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Mods\TesteEscolhaPronomes`.
      Se não estiver, copiar do projeto (PowerShell, na pasta do projeto):
@@ -46,22 +109,22 @@
 
 Comece **Novo Jogo → Mutante → Personalizar**.
 
-- [ ] **Tela de mutações:** os nomes abaixo devem estar em português:
-  - [ ] Chifres [V], Bico [V], Garras Escavadoras [V]
-  - [ ] Ferrão (Veneno Desnorteante / Paralisante / Tóxico)
-  - [ ] Geração de Gás Corrosivo, Geração de Gás Sonífero
-  - [ ] Descrição de **Chifres**: "Chifres despontam da sua cabeça" e "Chifres são uma arma natural..." (sem "jut"/"are")
-- [ ] Apertar **[V]** em Chifres: variantes em português (chifre, elmo ósseo, galhada, chifre espiral).
-- [ ] **Escolha de gênero/pronomes** (com o mini-mod do passo 0 ligado; última tela, linhas "Gênero:" e "Pronomes:"):
+- [x] **Tela de mutações:** os nomes abaixo devem estar em português:
+  - [x] Chifres [V], Bico [V], Garras Escavadoras [V]
+  - [x] Ferrão (Veneno Desnorteante / Paralisante / Tóxico)
+  - [x] Geração de Gás Corrosivo, Geração de Gás Sonífero
+  - [x] Descrição de **Chifres**: "Chifres despontam da sua cabeça" e "Chifres são uma arma natural..." (sem "jut"/"are")
+- [x] Apertar **[V]** em Chifres: variantes em português (chifre, elmo ósseo, galhada, chifre espiral).
+- [x] **Escolha de gênero/pronomes** (com o mini-mod do passo 0 ligado; última tela, linhas "Gênero:" e "Pronomes:"):
   escolher gênero **female** e Pronomes `<do gênero>` → personagem feminina (usada no passo 4).
   Para o teste neutro: gênero **nonspecific** ("não especificado") ou Pronomes **elu/delu**.
   Se as linhas não aparecerem, o mini-mod não está ativo: refazer o passo 0 e reiniciar.
-- [ ] **Local inicial:** os cartões mostram **"colinas / vila"** (local em destaque na 1ª linha) e a barra de cima mostra "colinas", não "vila das".
+- [x] **Local inicial:** os cartões mostram **"colinas / vila"** (local em destaque na 1ª linha) e a barra de cima mostra "colinas", não "vila das".
 
 **Com o DLC Diaspora** (opcional, mais 5 min): Novo Jogo → **Planta Mutante → Trepadeira Mutante**:
-- [ ] Vocações humanoides em português (**Arconauta**, Pistoleiro, Saqueador... e "Alastradora"/"Traidora" para a trepadeira).
+- [x] Vocações humanoides em português (**Arconauta**, Pistoleiro, Saqueador... e "Alastradora"/"Traidora" para a trepadeira).
 - [ ] Na origem "ermos": linha "**+200 de reputação com** ..." (o nome da facção ainda pode estar em inglês).
-- [ ] Barra de habilidades no jogo: **Enraizar** e **Banhar-se ao Sol** (antes: "Take Root", "Bask").
+- [x] Barra de habilidades no jogo: **Enraizar** e **Banhar-se ao Sol** (antes: "Take Root", "Bask").
 
 
 **Resultado do passo 1 (1ª rodada) — ⚠️ aprovado com correções**
@@ -80,6 +143,18 @@ Comece **Novo Jogo → Mutante → Personalizar**.
   a opção aparece em **Personalizar**. Desligue-o depois dos testes.
 - **Reteste** (após reiniciar o jogo): descrição de Chifres e variantes, "rodadas", título "Escolher variante",
   informações do genótipo, e criação com gênero **feminino**.
+
+**Reteste do passo 1 (3ª rodada, jogo reiniciado, commit `05cb04d`) — ✅ aprovado**
+- Mutações: Elmo Ósseo / Chifre Espiral "… desponta da sua cabeça", "Chifradas podem causar sangramento", janela
+  **"Escolher variante"** (Chifres, Chifre, Elmo Ósseo, Galhada, Chifre Espiral); gases "Libera gás por 3 **rodadas**",
+  "Recarga: 40 **rodadas**".
+- Personagem **neutra** (Jaspesewood, Trepadeira): barra "**Satisfeite** Tumescente", olhar a si "**Perfeite**",
+  habilidades "**Enraizar**" e "**Banhar-se ao Sol**". Mascote Gloaming (*they*): descrição com "**elu**" e "seu".
+- ⏳ "+100 de reputação com antelopes e goatfolk" (facções, Etapa 6); "acesa torch" (item, Etapa 3 + ordem do adjetivo).
+- ❌→🔧 Ao olhar (L): atitude ("Amistoso", "Neutro"), dificuldade ("Mediano") e reputação ("Amado/Admirado/
+  Malvisto/Odiado por ...") ficavam no masculino (ex.: Warden Yrame, feminina: "Perfeita" certo, mas "Neutro",
+  "Malvisto"). Corrigido em `PortugueseStatusPatches.cs` (`FeelingDifficultyPatch`, `GivesRepDescriptionPatch`).
+  Reteste após reiniciar: Yrame → "Neutra", "Amada/Admirada/Odiada/Malvista por"; personagem neutra → "Amistose".
 
 **Resultado do reteste do passo 1 / início do passo 2 (2ª rodada, print da chegada em Joppa) — ⚠️ correção no motor**
 - ✅ Registro de chegada em português (Joppa, Alvorada da Colheita, "Você parte rumo às cavernas de Qud", introdução).
@@ -159,13 +234,24 @@ Comece **Novo Jogo → Mutante → Personalizar**.
 
 ---
 
+**Motor de mensagens fixas (2026-12-11, antes do passo 3)** — `PortugueseFixedMessages.cs` + `Strings.Fixas.*.xml`
+(~575 padrões: 4 lotes gerados do código + `Manual.xml`). Simulado com frases reais dos prints: "Você não penetra a
+armadura de Man Opener com o torch.", "Os glowcrows começam a voar.", "Você acerta ... (x3) com ..., causando 12 de dano!",
+"O snapjaw hunter dispara a esmo!", "Membro do seu grupo, ..., morreu, vítima acidental de você.". Também: barra de mira
+("selecionar | travar", "Disparar Arma à Distância", modos de tiro), "Estilo de combate: agressivo", e "e **para de** se
+mover" (antes "deixa de seguir se mover"). **Reteste no passo 3** (combate); no `Player.log`, procurar
+`Context="Mensagem Fixa"` para frases inglesas ainda sem padrão.
+- ✅ Decisão do usuário: "missile weapon" → **arma à distância** (18 trocas em 9 arquivos; glossário atualizado).
+- ⚠️ Decisões de termo pendentes (usuário): "Death From Above" (perícia nova, sem tradução no mod) → provisório "Morte Vinda de Cima";
+  "glitch" → "começa a falhar"; "life drain" → "dreno de vida".
+
 ## 2. Primeiros passos e registro de mensagens (10 min)
 
-- [ ] **Autoexplorar** (tecla de explorar): mensagens "**Você passa por** ..." (o objeto ainda em inglês é esperado).
-- [ ] Quando aparecer uma criatura: "**Você vê** ... **a leste/ao norte** ... e para de explorar" — direção em português.
+- [x] **Autoexplorar** (tecla de explorar): mensagens "**Você passa por** ..." (o objeto ainda em inglês é esperado).
+- [x] Quando aparecer uma criatura: "**Você vê** ... **a leste/ao norte** ... e para de explorar" — direção em português.
 - [ ] Ouvir/perceber algo à distância: "**do norte**", "**de cima**" etc. (nada de "to the north"/"from above").
-- [ ] **Contrações:** em nenhuma mensagem deve aparecer "**de o**", "**em a**", "**a o**" — devem sair "do", "na", "ao", "à".
-- [ ] Barra de status (topo): data "**23º de Kisu Ux**" (o "º" pode parecer "°" pela fonte — está certo).
+- [x] **Contrações:** em nenhuma mensagem deve aparecer "**de o**", "**em a**", "**a o**" — devem sair "do", "na", "ao", "à".
+- [x] Barra de status (topo): data "**23º de Kisu Ux**" (o "º" pode parecer "°" pela fonte — está certo).
 
 ---
 
@@ -176,9 +262,9 @@ Lute com um **grupo** (snapjaws perto de Joppa são ideais) e depois com uma cri
 - [ ] Singular: "**O snapjaw sofre** X de dano..." (não "sofres").
 - [ ] Plural/grupo ou "conjoined": "**Os ... sofrem** X de dano" (não "sofre").
 - [ ] Você: "**Você sofre** X de dano..." (não "Você take").
-- [ ] Morte de inimigo: "**... morre!**" / plural "**... morrem!**".
+- [x] Morte de inimigo: "**... morre!**" / plural "**... morrem!**".
 - [ ] Erros/esquivas: nenhuma frase com "misses", "dodges", "you" em inglês.
-- [ ] **Subir de nível:** "**Você subiu de nível!** Agora você está no nível 2!" (ou equivalente) e "**Você ganha** 1 Ponto de Vida" (antes: "Você gain").
+- [x] **Subir de nível:** "**Você subiu de nível!** Agora você está no nível 2!" (ou equivalente) e "**Você ganha** 1 Ponto de Vida" (antes: "Você gain").
 - [ ] "**níveis**" escrito corretamente onde houver plural (antes saía "nívéis").
 - [ ] Chance em porcentagem: "**há 25% de chance**" (sem "um 25%").
 
@@ -212,7 +298,7 @@ Levantamento feito nos arquivos do jogo (`Creatures.xml`, pets do DLC) + wiki. P
   - [ ] **Shem -1** — robô chromeling, *they* (**elu/delu**)
   - [ ] **Euclid** — planta na sala de estudos de Barathrum, *it* (**ele**)
   - [ ] Demais Barathrumitas: gênero sorteado (podem ter "they"/neopronome)
-- [ ] **Mascotes** (DLC *Pets of Harvest Dawn*; escolha em "Escolher Mascote" na criação). Pronomes conforme os arquivos do jogo:
+- [x] **Mascotes** (DLC *Pets of Harvest Dawn*; escolha em "Escolher Mascote" na criação). Pronomes conforme os arquivos do jogo:
 
   | Pronome no jogo | Mascotes | Esperado em PT |
   | :--- | :--- | :--- |

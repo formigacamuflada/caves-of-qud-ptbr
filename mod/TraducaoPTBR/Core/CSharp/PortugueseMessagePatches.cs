@@ -14,6 +14,8 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class PortugueseMessageContractionPatch
     {
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
             var targets = new List<MethodBase>();
@@ -36,7 +38,7 @@ namespace TraducaoPTBR.Language
         public static void Prefix(ref string Message)
         {
             if (PortugueseGrammarHelper.IsPortugueseActive && !string.IsNullOrEmpty(Message))
-                Message = PortugueseGrammarHelper.ApplyContractions(Message);
+                Message = PortugueseGrammarHelper.ApplyContractions(PortugueseFixedMessages.Traduzir(Message));
         }
     }
 }
@@ -52,6 +54,8 @@ namespace TraducaoPTBR.Language
             {
                 { "Choose variant", "Escolher variante" },
             };
+
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
 
         public static System.Collections.Generic.IEnumerable<System.Reflection.MethodBase> TargetMethods()
         {

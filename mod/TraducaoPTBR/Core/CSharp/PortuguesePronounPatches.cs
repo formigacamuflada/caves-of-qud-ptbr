@@ -189,6 +189,8 @@ namespace TraducaoPTBR.Language
         private static readonly string[] TermMethods =
             { "PersonTerm", "ImmaturePersonTerm", "FormalAddressTerm", "OffspringTerm", "SiblingTerm", "ParentTerm" };
 
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
             var type = AccessTools.TypeByName("XRL.World.Text.Delegates.GameObjectReplacers");

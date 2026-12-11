@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!--
+    Mensagens Fixas escritas à mão (motor: Core/CSharp/PortugueseFixedMessages.cs).
+    Casos que o levantamento automático não pegou direito: Does("...") sem objeto dentro do GameObject.cs,
+    Poss("...") com maiúscula, texto montado com TextBuilder (morte de companheiro).
+    Padrões mais específicos (mais texto fixo) vencem os genéricos dos arquivos Strings.Fixas.ParteN.xml.
+  -->
+
+  <!-- Golpe corpo a corpo (Combat.cs). Cor embutida no "(xN)": {{cor|(xN)}} -->
+  <string Context="Mensagem Fixa" ID="You hit {{*|(x*)}} for * damage with your bare hands! [*]">Você acerta {{{1}|(x{2})}}, causando {3} de dano com as mãos nuas! [{4}]</string>
+  <string Context="Mensagem Fixa" ID="You critically hit {{*|(x*)}} for * damage with your bare hands! [*]">Você acerta em cheio {{{1}|(x{2})}}, causando {3} de dano com as mãos nuas! [{4}]</string>
+  <string Context="Mensagem Fixa" ID="You hit {{*|(x*)}} for * damage with *! [*]">Você acerta {{{1}|(x{2})}}, causando {3} de dano com {4}! [{5}]</string>
+  <string Context="Mensagem Fixa" ID="You critically hit {{*|(x*)}} for * damage with *! [*]">Você acerta em cheio {{{1}|(x{2})}}, causando {3} de dano com {4}! [{5}]</string>
+  <string Context="Mensagem Fixa" ID="You hit {{*|(x*)}} with *! [*]">Você acerta {{{1}|(x{2})}} com {3}! [{4}]</string>
+  <string Context="Mensagem Fixa" ID="You critically hit {{*|(x*)}} with *! [*]">Você acerta em cheio {{{1}|(x{2})}} com {3}! [{4}]</string>
+  <string Context="Mensagem Fixa" ID="* [hit] {{*|(x*)}} for * damage with *. [*]">{1} {v:acerta} você {{{2}|(x{3})}}, causando {4} de dano com {5}. [{6}]</string>
+  <string Context="Mensagem Fixa" ID="* critically [hit] {{*|(x*)}} for * damage with *. [*]">{1} {v:acerta} você em cheio {{{2}|(x{3})}}, causando {4} de dano com {5}. [{6}]</string>
+  <string Context="Mensagem Fixa" ID="* [hit] {{*|(x*)}} for * damage barehanded. [*]">{1} {v:acerta} você {{{2}|(x{3})}}, causando {4} de dano com as mãos nuas. [{5}]</string>
+  <string Context="Mensagem Fixa" ID="* critically [hit] {{*|(x*)}} for * damage barehanded. [*]">{1} {v:acerta} você em cheio {{{2}|(x{3})}}, causando {4} de dano com as mãos nuas. [{5}]</string>
+  <string Context="Mensagem Fixa" ID="* [hit] {{*|(x*)}} with *. [*]">{1} {v:acerta} você {{{2}|(x{3})}} com {4}. [{5}]</string>
+  <string Context="Mensagem Fixa" ID="* [hit] {{*|(x*)}} barehanded. [*]">{1} {v:acerta} você {{{2}|(x{3})}} com as mãos nuas. [{4}]</string>
+  <string Context="Mensagem Fixa" ID="You block with *! (+* AV)">Você bloqueia com {1}! (+{2} AV)</string>
+  <string Context="Mensagem Fixa" ID="* [take] no damage from bleeding.">{1} {v:não sofre} dano do sangramento.</string>
+  <string Context="Mensagem Fixa" ID="* [take] no damage from *.">{1} {v:não sofre} dano de {2}.</string>
+
+  <!-- Golpes de arremesso/arma (GameObject.cs) -->
+  <string Context="Mensagem Fixa" ID="You hit * with * (x*) for * damage!">Você acerta {1} com {2} (x{3}), causando {4} de dano!</string>
+  <string Context="Mensagem Fixa" ID="* [hit] with * (x*) for * damage!">{1} {v:acerta} você com {2} (x{3}), causando {4} de dano!</string>
+  <string Context="Mensagem Fixa" ID="* [hit] * with * (x*) for * damage!">{1} {v:acerta} {2} com {3} (x{4}), causando {5} de dano!</string>
+
+  <!-- Golpes de arma à distância (MissileWeapon.cs: ordem "alvo (xN) with projétil") -->
+  <string Context="Mensagem Fixa" ID="You hit * (x*) with * for * damage!">Você acerta {1} (x{2}) com {3}, causando {4} de dano!</string>
+  <string Context="Mensagem Fixa" ID="* [hit] * (x*) with * for * damage!">{1} {v:acerta} {2} (x{3}) com {4}, causando {5} de dano!</string>
+  <string Context="Mensagem Fixa" ID="Something hits * (x*) with * for * damage!">Algo acerta {1} (x{2}) com {3}, causando {4} de dano!</string>
+  <string Context="Mensagem Fixa" ID="* [hit] something *!">{1} {v:acerta} algo {2}!</string>
+
+  <!-- Planta Mutante: membro novo (MutatedPlant.cs; nome da parte do corpo ainda em inglês) -->
+  <string Context="Mensagem Fixa" ID="A * sprouts from your *!">Um novo membro brota em você: {1} ({2})!</string>
+  <string Context="Mensagem Fixa" ID="An * sprouts from your *!">Um novo membro brota em você: {1} ({2})!</string>
+  <string Context="Mensagem Fixa" ID="A set of * sprout from your *!">Novos membros brotam em você: {1} ({2})!</string>
+  <string Context="Mensagem Fixa" ID="Some * sprout from your *!">Novos membros brotam em você: {1} ({2})!</string>
+
+  <!-- Diário (JournalSultanNote/VillageNote/Observation.cs) -->
+  <string Context="Mensagem Fixa" ID="You note this piece of information in the {{W|*}} section of your journal.">Você anota esta informação na seção {{W|{1}}} do seu diário.</string>
+  <string Context="Mensagem Fixa" ID="*&#10;&#10;You note this piece of information in the {{W|*}} section of your journal.">{1}&#10;&#10;Você anota esta informação na seção {{W|{2}}} do seu diário.</string>
+
+  <!-- Disparo que se perde (MissileWeapon.cs) -->
+  <string Context="Mensagem Fixa" ID="Your shot goes wild!">Seu disparo sai sem rumo!</string>
+  <string Context="Mensagem Fixa" ID="*'s shot goes wild!">{1} dispara a esmo!</string>
+
+  <!-- Morte de companheiro (GameObject.cs: "Your companion, " + nome + ", " + verbo + "." + motivo) -->
+  <string Context="Mensagem Fixa" ID="Your companion, *, died. * was accidentally killed by *.">Membro do seu grupo, {1}, morreu, vítima acidental de {3}.</string>
+  <string Context="Mensagem Fixa" ID="Your companion, *, died. * was killed by *.">Membro do seu grupo, {1}, morreu, vítima de {3}.</string>
+  <string Context="Mensagem Fixa" ID="Your companion, *, died.">Membro do seu grupo, {1}, morreu.</string>
+  <string Context="Mensagem Fixa" ID="Your companion, *, died. *">Membro do seu grupo, {1}, morreu. {2}</string>
+</strings>

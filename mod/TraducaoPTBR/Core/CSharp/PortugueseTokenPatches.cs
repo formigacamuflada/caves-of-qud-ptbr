@@ -230,6 +230,8 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class ItIsHasPatch
     {
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
             foreach (string n in new[] { "get_Itis", "get_itis", "get_Ithas", "get_ithas" })
@@ -290,6 +292,8 @@ namespace TraducaoPTBR.Language
             "IndicativeProximal", "IndicativeProximalSubjective", "IndicativeProximalObjective",
             "IndicativeDistal", "IndicativeDistalSubjective", "IndicativeDistalObjective"
         };
+
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
 
         public static IEnumerable<MethodBase> TargetMethods()
         {

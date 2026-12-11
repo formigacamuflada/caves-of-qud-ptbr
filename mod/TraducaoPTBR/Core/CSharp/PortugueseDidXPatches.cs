@@ -250,6 +250,8 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class XDidYPatch
     {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
         public static MethodBase TargetMethod() => AccessTools.Method(AccessTools.TypeByName("XRL.World.Capabilities.Messaging"), "XDidY");
 
         public static bool Prefix(GameObject Actor, string Verb, string Extra, string EndMark, string SubjectOverride, string Color,
@@ -290,6 +292,8 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class XDidYToZPatch
     {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
         public static MethodBase TargetMethod() => AccessTools.Method(AccessTools.TypeByName("XRL.World.Capabilities.Messaging"), "XDidYToZ");
 
         public static bool Prefix(GameObject Actor, string Verb, string Preposition, GameObject Object, string Extra, string EndMark,
@@ -334,6 +338,8 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class WDidXToYWithZPatch
     {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
         public static MethodBase TargetMethod() => AccessTools.Method(AccessTools.TypeByName("XRL.World.Capabilities.Messaging"), "WDidXToYWithZ");
 
         public static bool Prefix(GameObject Actor, string Verb, string DirectPreposition, GameObject DirectObject,

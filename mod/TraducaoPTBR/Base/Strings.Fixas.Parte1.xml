@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Mensagens Fixas (motor: Core/CSharp/PortugueseFixedMessages.cs) — lote 1 -->
+
+  <!-- XRLCore -->
+  <string Context="Mensagem Fixa" ID="You can only set your checkpoint in settlements.">Você só pode definir seu ponto de controle em assentamentos.</string>
+  <string Context="Mensagem Fixa" ID="You can only restore your checkpoint outside settlements.">Você só pode restaurar seu ponto de controle fora de assentamentos.</string>
+  <string Context="Mensagem Fixa" ID="This saved game predates world seed info.">Este jogo salvo é anterior às informações de semente do mundo.</string>
+  <string Context="Mensagem Fixa" ID="You haven't found any points of interest nearby.">Você não encontrou nenhum ponto de interesse por perto.</string>
+  <string Context="Mensagem Fixa" ID="There are hostiles nearby!">Há inimigos por perto!</string>
+  <string Context="Mensagem Fixa" ID="It is already daytime.">Já é dia.</string>
+  <string Context="Mensagem Fixa" ID="You cannot examine things while you are enraged.">Você não pode examinar coisas enquanto está em fúria.</string>
+  <string Context="Mensagem Fixa" ID="You cannot examine things while you are confused.">Você não pode examinar coisas enquanto está sob confusão.</string>
+
+  <!-- Líquido glitch -->
+  <string Context="Mensagem Fixa" ID="* starts to glitch.">{1} começa a falhar.</string>
+  <string Context="Mensagem Fixa" ID="The liquid mixture inside * starts to glitch.">A mistura líquida dentro de {1} começa a falhar.</string>
+
+  <!-- Interface -->
+  <string Context="Mensagem Fixa" ID="You have no abilities to manage!">Você não tem habilidades para gerenciar!</string>
+  <string Context="Mensagem Fixa" ID="You must wait {{C|*}} to use that ability again.">Você precisa esperar {{C|{1}}} para usar essa habilidade de novo.</string>
+  <string Context="Mensagem Fixa" ID="You ask about your location and are no longer lost.">Você pergunta onde está e reencontra o caminho.</string>
+  <string Context="Mensagem Fixa" ID="* [ask] about * location and [are] no longer lost.">{1} {v:pede} orientações e {v:reencontra} o caminho.</string>
+  <string Context="Mensagem Fixa" ID="You don't have anything to use in that slot.">Você não tem nada para usar nesse espaço.</string>
+  <string Context="Mensagem Fixa" ID="You have no inventory!">Você não tem inventário!</string>
+  <string Context="Mensagem Fixa" ID="Your tombstone file was saved:&#10;&#10;*">Seu arquivo de lápide foi salvo:&#10;&#10;{1}</string>
+  <string Context="Mensagem Fixa" ID="There was an error saving: *">Houve um erro ao salvar: {1}</string>
+  <string Context="Mensagem Fixa" ID="Ereshkigal delivers insight from the Thin World:&#10;&#10;*">Ereshkigal transmite uma revelação do Mundo Tênue:&#10;&#10;{1}</string>
+  <string Context="Mensagem Fixa" ID="Alarms blare across the enclave.">Alarmes soam por todo o enclave.</string>
+  <!-- o código usa \r\n nas primeiras quebras; a variante só com \n fica como reserva -->
+  <string Context="Mensagem Fixa" ID="Inventory quick keys&#13;&#10;&#13;&#10;&amp;WCtrl+D&amp;y - Drop&#13;&#10;&amp;WCtrl+A&amp;y - Eat&#13;&#10;&amp;WCtrl+E&amp;y - Auto-equip&#13;&#10;&amp;WCtrl+R&amp;y - Drink&#13;&#10;&amp;WCtrl+P&amp;y - Apply&#10;&amp;WCtrl+F or ,&amp;y - Filter">Atalhos do inventário&#10;&#10;&amp;WCtrl+D&amp;y - Largar&#10;&amp;WCtrl+A&amp;y - Comer&#10;&amp;WCtrl+E&amp;y - Equipar automaticamente&#10;&amp;WCtrl+R&amp;y - Beber&#10;&amp;WCtrl+P&amp;y - Aplicar&#10;&amp;WCtrl+F ou ,&amp;y - Filtrar</string>
+  <string Context="Mensagem Fixa" ID="Inventory quick keys&#10;&#10;&amp;WCtrl+D&amp;y - Drop&#10;&amp;WCtrl+A&amp;y - Eat&#10;&amp;WCtrl+E&amp;y - Auto-equip&#10;&amp;WCtrl+R&amp;y - Drink&#10;&amp;WCtrl+P&amp;y - Apply&#10;&amp;WCtrl+F or ,&amp;y - Filter">Atalhos do inventário&#10;&#10;&amp;WCtrl+D&amp;y - Largar&#10;&amp;WCtrl+A&amp;y - Comer&#10;&amp;WCtrl+E&amp;y - Equipar automaticamente&#10;&amp;WCtrl+R&amp;y - Beber&#10;&amp;WCtrl+P&amp;y - Aplicar&#10;&amp;WCtrl+F ou ,&amp;y - Filtrar</string>
+  <string Context="Mensagem Fixa" ID="You can't delete automatically recorded chronology entries.">Você não pode apagar entradas da cronologia registradas automaticamente.</string>
+  <string Context="Mensagem Fixa" ID="This place already has a name.">Este lugar já tem um nome.</string>
+  <string Context="Mensagem Fixa" ID="You stop calling this location '*' and start calling it '*'.">Você deixa de chamar este local de '{1}' e passa a chamá-lo de '{2}'.</string>
+  <string Context="Mensagem Fixa" ID="You start calling this location '*'.">Você passa a chamar este local de '{1}'.</string>
+  <string Context="Mensagem Fixa" ID="You have all available *.">Não há mais {1} disponíveis para você.</string>
+  <string Context="Mensagem Fixa" ID="You have all available mutations.">Você já tem todas as mutações disponíveis.</string>
+  <string Context="Mensagem Fixa" ID="*You may not raise an attribute above 100.">{1}Você não pode elevar um atributo acima de 100.</string>
+  <string Context="Mensagem Fixa" ID="You have increased your * to {{C|*}}!">Você elevou o atributo {1} para {{C|{2}}}!</string>
+  <string Context="Mensagem Fixa" ID="*You have no attribute points to raise this attribute.">{1}Você não tem pontos de atributo para elevar este atributo.</string>
+
+  <!-- IA -->
+  <string Context="Mensagem Fixa" ID="* [drop] * down *.">{1} {v:joga} {2} por {3} abaixo.</string>
+  <string Context="Mensagem Fixa" ID="You are fleeing from *!">Você está fugindo de {1}!</string>
+  <string Context="Mensagem Fixa" ID="Something chirps *.">Algo chilreia {1}.</string>
+
+  <!-- Voo -->
+  <string Context="Mensagem Fixa" ID="You can't fly underground!">Você não pode voar no subsolo!</string>
+  <string Context="Mensagem Fixa" ID="You begin flying!">Você começa a voar!</string>
+  <string Context="Mensagem Fixa" ID="* [begin] flying.">{1} {v:começa} a voar.</string>
+  <string Context="Mensagem Fixa" ID="You begin using an additional flight capability.">Você passa a usar uma capacidade de voo adicional.</string>
+  <string Context="Mensagem Fixa" ID="You return to the ground.">Você volta ao chão.</string>
+  <string Context="Mensagem Fixa" ID="* [return] to the ground.">{1} {v:volta} ao chão.</string>
+  <string Context="Mensagem Fixa" ID="You cease using one of your flight capabilities.">Você deixa de usar uma de suas capacidades de voo.</string>
+  <string Context="Mensagem Fixa" ID="You fall to the ground!">Você cai no chão!</string>
+  <string Context="Mensagem Fixa" ID="* [fall] to the ground.">{1} {v:cai} no chão.</string>
+  <string Context="Mensagem Fixa" ID="One of your flight capabilities fails.">Uma de suas capacidades de voo falha.</string>
+
+  <!-- Capacidades diversas -->
+  <string Context="Mensagem Fixa" ID="You have no ammunition to supply * with. * may be ineffective unless stocked.">Você não tem munição para abastecer {1}. Sem munição, a arma pode se mostrar ineficaz.</string>
+  <string Context="Mensagem Fixa" ID="* [seem] to have taken on new qualities.">{1} {v:parece} ter adquirido novas qualidades.</string>
+
+  <!-- Cintilação Psíquica -->
+  <string Context="Mensagem Fixa" ID="{{K|You are being watched.&#10;&#10;It's a familiar feeling. When someone has watched you in the past, when it's light that's betrayed your presence, you made a friend of the darkness. You pulled your hat brim low over your eyes. You stepped behind the cover of a thatched wall. But those who watch you now watch in spite of such simple obstructions. Their sight isn't mediated by the rays of a gleaming star or torch but by something much older. If there are ways to conceal * from these seeing eyes, if there are new kinds of darknesses to befriend, you know nothing of them.}}">{{K|Alguém está observando você.&#10;&#10;É uma sensação familiar. Quando alguém observou você no passado, quando foi a luz que traiu sua presença, você fez da escuridão uma amiga. Baixou a aba do chapéu sobre os olhos. Recuou para trás de uma parede de sapê. Mas aqueles que observam você agora o fazem apesar de obstáculos tão simples. A visão deles não é mediada pelos raios de uma estrela reluzente ou de uma tocha, mas por algo muito mais antigo. Se há maneiras de se ocultar desses olhos que tudo veem, se há novos tipos de escuridão com que fazer amizade, você nada sabe sobre eles.}}</string>
+  <string Context="Mensagem Fixa" ID="{{K|You've discovered a way to conceal *. For now.}}">{{K|Você descobriu um jeito de se ocultar. Por ora.}}</string>
+  <string Context="Mensagem Fixa" ID="{{K|What you understood to be the psychic sea was only a pond. There are other watchers now, countless in number, beyond the gulf of materiality. Points of light glimmer in all directions, but what are directions on a space that cannot be ordered? All you know now is of an aether vaster than the very mathematics that describe it. And you are not nor will you ever be again alone.}}">{{K|O que você entendia como o mar psíquico era apenas uma lagoa. Agora há outros observadores, incontáveis, além do abismo da materialidade. Pontos de luz cintilam em todas as direções, mas o que são direções num espaço que não pode ser ordenado? Tudo o que você conhece agora é um éter mais vasto que a própria matemática que o descreve. E você não está, nem jamais voltará a estar, a sós.}}</string>
+  <string Context="Mensagem Fixa" ID="{{K|You've discovered a way to conceal * from extradimensional watchers. For now.}}">{{K|Você descobriu um jeito de se ocultar dos observadores extradimensionais. Por ora.}}</string>
+
+  <!-- Conversas: bibliotecária, Pax Klanq, itens -->
+  <string Context="Mensagem Fixa" ID="* some insightful commentary on *.">{1}: comentários perspicazes sobre {2}.</string>
+  <!-- extra: o primeiro * acima é "Fulano provides" (Does("provide")); esta entrada mais específica tem prioridade -->
+  <string Context="Mensagem Fixa" ID="* [provide] some insightful commentary on *.">{1} {v:oferece} comentários perspicazes sobre {2}.</string>
+  <string Context="Mensagem Fixa" ID="You gain {{C|*}} XP.">Você ganha {{C|{1}}} de XP.</string>
+  <string Context="Mensagem Fixa" ID="You've contracted * on your *.">Você contraiu {1} na seguinte parte do corpo: {2}.</string>
+  <string Context="Mensagem Fixa" ID="The limb rejects the infection!">O membro rejeita a infecção!</string>
+  <string Context="Mensagem Fixa" ID="You receive *!">Você recebe {1}!</string>
+  <string Context="Mensagem Fixa" ID="You cannot give *!">Você não pode dar {1}!</string>
+
+  <!-- Ritual da Água -->
+  <string Context="Mensagem Fixa" ID="You share your * with * and begin the water ritual.">Você compartilha um pouco de {1} com {2} e inicia o Ritual da Água.</string>
+  <string Context="Mensagem Fixa" ID="You are too far from * to perform the water ritual.">Você está longe demais de {1} para realizar o Ritual da Água.</string>
+  <string Context="Mensagem Fixa" ID="You don't have enough * to begin the ritual.">Você não tem {1} suficiente para iniciar o ritual.</string>
+  <string Context="Mensagem Fixa" ID="* has no more secrets to share.">{1} não tem mais segredos para compartilhar.</string>
+  <string Context="Mensagem Fixa" ID="* [share] a recipe with you.">{1} {v:compartilha} uma receita com você.</string>
+  <string Context="Mensagem Fixa" ID="* [share] the location of *.">{1} {v:compartilha} a localização de {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [share] an event from the life of a sultan with you.&#10;&#10;&quot;*&quot;">{1} {v:compartilha} com você um acontecimento da vida de um sultão.&#10;&#10;&quot;{2}&quot;</string>
+  <string Context="Mensagem Fixa" ID="* [share] the recipe for {{W|*}}!">{1} {v:compartilha} a receita de {{W|{2}}}!</string>
+  <string Context="Mensagem Fixa" ID="Despite your genetic limitations, * [teach] you to improvise {{M|*}}!">Apesar de suas limitações genéticas, {1} {v:ensina} você a improvisar {{M|{2}}}!</string>
+  <string Context="Mensagem Fixa" ID="You don't have enough skill points.">Você não tem pontos de perícia suficientes.</string>
+  <string Context="Mensagem Fixa" ID="You can't be mutated.">Você não pode sofrer mutações.</string>
+  <string Context="Mensagem Fixa" ID="You can't gain * mutations.">Você não pode ganhar mutações do tipo {1}.</string>
+  <string Context="Mensagem Fixa" ID="You can't gain physical mutations.">Você não pode ganhar mutações físicas.</string>
+  <string Context="Mensagem Fixa" ID="You can't gain mental mutations.">Você não pode ganhar mutações mentais.</string>
+  <string Context="Mensagem Fixa" ID="* can't grant you any more reputation.">{1} não pode lhe conceder mais reputação.</string>
+  <string Context="Mensagem Fixa" ID="Talking to * rouses in you an inert truth. You once wore the frock of a child. You poured salt through the cracks of your fingers, and you watched worlds form. Can it be all so simple still?">Conversar com {1} desperta em você uma verdade adormecida. Um dia você vestiu a bata de uma criança. Deixou o sal escorrer pelas frestas dos dedos e viu mundos se formarem. Será que tudo ainda pode ser tão simples?</string>
+  <string Context="Mensagem Fixa" ID="You gained {{C|*}} skill points!">Você ganhou {{C|{1}}} pontos de perícia!</string>
+  <string Context="Mensagem Fixa" ID="* [teach] you to craft the item modification {{W|*}}.">{1} {v:ensina} você a fabricar a modificação de item {{W|{2}}}.</string>
+  <string Context="Mensagem Fixa" ID="* [teach] you to craft *.">{1} {v:ensina} você a fabricar {2}.</string>
+
+  <!-- Efeitos -->
+  <string Context="Mensagem Fixa" ID="*&#10;&#10;{{W|+5% XP gained for the rest of the day}}">{1}&#10;&#10;{{W|+5% de XP ganho pelo resto do dia}}</string>
+  <!-- Sangramento: o 2º * é "bleeding"/"leaking" (inglês); fixado em "sangrar", como em Strings.DidX.xml -->
+  <string Context="Mensagem Fixa" ID="One of *'s wounds stops *.">Um dos ferimentos de {1} para de sangrar.</string>
+  <string Context="Mensagem Fixa" ID="One of your wounds stops *.">Um dos seus ferimentos para de sangrar.</string>
+  <string Context="Mensagem Fixa" ID="{{G|Your hearts restart!}}">{{G|Seus corações voltam a bater!}}</string>
+  <string Context="Mensagem Fixa" ID="{{G|Your heart restarts!}}">{{G|Seu coração volta a bater!}}</string>
+  <string Context="Mensagem Fixa" ID="You are crippled for *!">Um ferimento incapacitante aflige você por {1}!</string>
+  <string Context="Mensagem Fixa" ID="Your feverish feeling eases up a bit.">Sua sensação febril alivia um pouco.</string>
+  <string Context="Mensagem Fixa" ID="Your feverish feeling is getting worse.">Sua sensação febril está piorando.</string>
+  <string Context="Mensagem Fixa" ID="You feel feverish.">Você se sente febril.</string>
+  <string Context="Mensagem Fixa" ID="You feel less feverish.">Você se sente menos febril.</string>
+  <string Context="Mensagem Fixa" ID="You have the feeling of waking from a dream.">Você tem a sensação de despertar de um sonho.</string>
+  <string Context="Mensagem Fixa" ID="You cannot do that while engulfed by *.">Você não pode fazer isso enquanto {1} envolve você.</string>
+  <string Context="Mensagem Fixa" ID="You're too famished to travel long distances.">Sua fome é grande demais para viajar longas distâncias.</string>
+  <string Context="Mensagem Fixa" ID="You can't fly right now.">Você não pode voar agora.</string>
+  <string Context="Mensagem Fixa" ID="Your mutant physiology reacts adversely to the tonic. You feel awfully frigid.">Sua fisiologia mutante reage mal ao tônico. Um frio terrível toma conta de você.</string>
+  <string Context="Mensagem Fixa" ID="The tonics you ingested react adversely to each other. You feel awfully frigid.">Os tônicos que você ingeriu reagem mal entre si. Um frio terrível toma conta de você.</string>
+  <string Context="Mensagem Fixa" ID="You feel a cool swelling as your organs start to glow through your skin.">Você sente um inchaço fresco enquanto seus órgãos começam a brilhar através da pele.</string>
+  <string Context="Mensagem Fixa" ID="The cool swelling deflates as your organs dim.">O inchaço fresco diminui à medida que seus órgãos perdem o brilho.</string>
+  <string Context="Mensagem Fixa" ID="Your muscles deflate to their usual size.">Seus músculos murcham até o tamanho de sempre.</string>
+  <string Context="Mensagem Fixa" ID="Your mutant physiology reacts adversely to the tonic. Aaaaaaaaargh!">Sua fisiologia mutante reage mal ao tônico. Aaaaaaaaargh!</string>
+  <string Context="Mensagem Fixa" ID="The tonics you ingested react adversely to each other. Aaaaaaaaargh!">Os tônicos que você ingeriu reagem mal entre si. Aaaaaaaaargh!</string>
+  <string Context="Mensagem Fixa" ID="Your muscles bulge grotesquely.">Seus músculos incham grotescamente.</string>
+  <string Context="Mensagem Fixa" ID="* [resist] your life drain!">{1} {v:resiste} ao seu dreno de vida!</string>
+  <string Context="Mensagem Fixa" ID="You resist *'s life drain!">Você resiste ao dreno de vida de {1}!</string>
+  <string Context="Mensagem Fixa" ID="You resist your life drain!">Você resiste ao seu próprio dreno de vida!</string>
+  <string Context="Mensagem Fixa" ID="You are lost!">Você se perdeu!</string>
+  <string Context="Mensagem Fixa" ID="Your mutant physiology reacts adversely to the tonic. You erupt into flames!">Sua fisiologia mutante reage mal ao tônico. Você irrompe em chamas!</string>
+  <string Context="Mensagem Fixa" ID="The tonics you ingested react adversely to each other. You erupt into flames!">Os tônicos que você ingeriu reagem mal entre si. Você irrompe em chamas!</string>
+  <string Context="Mensagem Fixa" ID="Your heart swells with a burning sensation.">Seu coração se enche de uma sensação ardente.</string>
+  <string Context="Mensagem Fixa" ID="Your heart rate slows again.">Seus batimentos cardíacos voltam a desacelerar.</string>
+  <string Context="Mensagem Fixa" ID="You stop meditating and feel refreshed.">Você para de meditar e sente as energias renovadas.</string>
+  <string Context="Mensagem Fixa" ID="You stop meditating.">Você para de meditar.</string>
+  <string Context="Mensagem Fixa" ID="You feel increasingly unstable.">Você se sente cada vez mais instável.</string>
+  <string Context="Mensagem Fixa" ID="Your genome destabilizes and you gain a new mutation:&#10;&#10;{{W|*}}">Seu genoma se desestabiliza e você ganha uma nova mutação:&#10;&#10;{{W|{1}}}</string>
+  <string Context="Mensagem Fixa" ID="Your genome destabilizes and you gain a new defect:&#10;&#10;{{W|*}}">Seu genoma se desestabiliza e você ganha um novo defeito:&#10;&#10;{{W|{1}}}</string>
+  <!-- 1º * = número por extenso em inglês (Grammar.Cardinal), 2º * = point/points; extras exatas para os valores comuns -->
+  <string Context="Mensagem Fixa" ID="Your genome destabilizes and you gain * mutation *.">Seu genoma se desestabiliza e você ganha pontos de mutação ({1}).</string>
+  <string Context="Mensagem Fixa" ID="Your genome destabilizes and you gain one mutation point.">Seu genoma se desestabiliza e você ganha um ponto de mutação.</string>
+  <string Context="Mensagem Fixa" ID="Your genome destabilizes and you gain two mutation points.">Seu genoma se desestabiliza e você ganha dois pontos de mutação.</string>
+  <string Context="Mensagem Fixa" ID="Your genome destabilizes and you gain three mutation points.">Seu genoma se desestabiliza e você ganha três pontos de mutação.</string>
+  <string Context="Mensagem Fixa" ID="Your genome destabilizes and you gain four mutation points.">Seu genoma se desestabiliza e você ganha quatro pontos de mutação.</string>
+  <string Context="Mensagem Fixa" ID="You start to feel unstable.">Você começa a se sentir instável.</string>
+  <string Context="Mensagem Fixa" ID="You start to prowl.">Você começa a rondar à espreita.</string>
+  <!-- Sangramento nasal: o 1º * é "Your nose(s)"/"X's nose(s)" (Poss em inglês), o 2º é "bleeding"/"leaking".
+       Extras mais específicas cobrem os possessivos; o ID genérico fica como rede de segurança. -->
+  <string Context="Mensagem Fixa" ID="* begins * more heavily.">{1} começa a sangrar com mais intensidade.</string>
+  <string Context="Mensagem Fixa" ID="* begin * more heavily.">{1} começam a sangrar com mais intensidade.</string>
+  <string Context="Mensagem Fixa" ID="* stop * quite so heavily.">{1} já não sangram com tanta intensidade.</string>
+  <string Context="Mensagem Fixa" ID="* stops * quite so heavily.">{1} já não sangra com tanta intensidade.</string>
+  <string Context="Mensagem Fixa" ID="Your nose begins * more heavily.">Seu nariz começa a sangrar com mais intensidade.</string>
+  <string Context="Mensagem Fixa" ID="Your noses begin * more heavily.">Seus narizes começam a sangrar com mais intensidade.</string>
+  <string Context="Mensagem Fixa" ID="Your noses stop * quite so heavily.">Seus narizes já não sangram com tanta intensidade.</string>
+  <string Context="Mensagem Fixa" ID="Your nose stops * quite so heavily.">Seu nariz já não sangra com tanta intensidade.</string>
+  <string Context="Mensagem Fixa" ID="*'s nose begins * more heavily.">O nariz de {1} começa a sangrar com mais intensidade.</string>
+  <string Context="Mensagem Fixa" ID="*'s noses begin * more heavily.">Os narizes de {1} começam a sangrar com mais intensidade.</string>
+  <string Context="Mensagem Fixa" ID="*'s noses stop * quite so heavily.">Os narizes de {1} já não sangram com tanta intensidade.</string>
+  <string Context="Mensagem Fixa" ID="*'s nose stops * quite so heavily.">O nariz de {1} já não sangra com tanta intensidade.</string>
+  <string Context="Mensagem Fixa" ID="You can't fly while overburdened.">Você não pode voar carregando tanto peso.</string>
+  <string Context="Mensagem Fixa" ID="You are paralyzed!">A paralisia toma conta de você!</string>
+  <string Context="Mensagem Fixa" ID="You are {{C|paralyzed}}.">Você está sob {{C|paralisia}}.</string>
+  <string Context="Mensagem Fixa" ID="You are {{C|paralyzed}}!">Você está sob {{C|paralisia}}!</string>
+  <string Context="Mensagem Fixa" ID="Your skin flattens out and stretches tautly around your body once again.">Sua pele se alisa e volta a se esticar firme ao redor do corpo.</string>
+  <string Context="Mensagem Fixa" ID="Your mutant physiology reacts adversely to the tonic. Your skin starts to knot and misshape.">Sua fisiologia mutante reage mal ao tônico. Sua pele começa a se encher de nós e a se deformar.</string>
+  <string Context="Mensagem Fixa" ID="The tonics you ingested react adversely to each other. Your skin starts to knot and misshape.">Os tônicos que você ingeriu reagem mal entre si. Sua pele começa a se encher de nós e a se deformar.</string>
+  <string Context="Mensagem Fixa" ID="Your skin shrivels and dimples.">Sua pele se enruga e se enche de covinhas.</string>
+  <string Context="Mensagem Fixa" ID="Your mutant physiology reacts adversely to the tonic. The soothing tingle fades.">Sua fisiologia mutante reage mal ao tônico. O formigamento calmante desaparece.</string>
+  <string Context="Mensagem Fixa" ID="The tonics you ingested react adversely to each other. The soothing tingle fades.">Os tônicos que você ingeriu reagem mal entre si. O formigamento calmante desaparece.</string>
+  <string Context="Mensagem Fixa" ID="You feel a soothing tingle in your chest as your wounds start to close.">Você sente um formigamento calmante no peito enquanto seus ferimentos começam a se fechar.</string>
+  <string Context="Mensagem Fixa" ID="The soothing tingle fades.">O formigamento calmante desaparece.</string>
+  <string Context="Mensagem Fixa" ID="Your mutant physiology reacts adversely to the tonic. You flicker through spacetime uncontrollably.">Sua fisiologia mutante reage mal ao tônico. Você tremeluz pelo espaço-tempo sem controle.</string>
+  <string Context="Mensagem Fixa" ID="The tonics you ingested react adversely to each other. You flicker through spacetime uncontrollably.">Os tônicos que você ingeriu reagem mal entre si. Você tremeluz pelo espaço-tempo sem controle.</string>
+  <string Context="Mensagem Fixa" ID="* [were] cracked.">{1} {v:sofre} uma rachadura.</string>
+  <string Context="Mensagem Fixa" ID="Your hearts begin to beat faster and your pupils dilate.">Seus corações começam a bater mais rápido e suas pupilas se dilatam.</string>
+</strings>

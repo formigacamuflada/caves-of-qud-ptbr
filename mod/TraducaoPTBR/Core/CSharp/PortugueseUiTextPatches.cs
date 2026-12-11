@@ -1,0 +1,111 @@
+using System;
+using System.Collections.Generic;
+using System.Reflection;
+using HarmonyLib;
+
+namespace TraducaoPTBR.Language
+{
+    /// <summary>
+    /// Textos de interface montados no código, fora da tabela de strings e que não são mensagens do registro:
+    /// - barra da mira de arma à distância (PickTargetWindow.currentText: "Space-select | lock (F1) | Fire Missile Weapon",
+    ///   modos de tiro "Sure Fire", "Ultra Fire"...);
+    /// - linhas da descrição ao olhar uma criatura do grupo (Brain: "Engagement style: aggressive", "Fighting X").
+    /// Trocas de trechos fixos; nomes dos modos conforme o GLOSSARIO.md (perícias de Arco e Fuzil).
+    /// </summary>
+    public static class PortugueseUiText
+    {
+        public static readonly KeyValuePair<string, string>[] Mira =
+        {
+            new KeyValuePair<string, string>("}}-select | unlock (", "}}-selecionar | destravar ("),
+            new KeyValuePair<string, string>("}}-select | lock (", "}}-selecionar | travar ("),
+            new KeyValuePair<string, string>("Fire Missile Weapon", "Disparar Arma à Distância"),
+            new KeyValuePair<string, string>(" - Suppressive Fire", " - Fogo de Supressão"),
+            new KeyValuePair<string, string>(" - Flattening Fire", " - Fogo Arrasador"),
+            new KeyValuePair<string, string>(" - Wounding Fire", " - Fogo Dilacerante"),
+            new KeyValuePair<string, string>(" - Disorienting Fire", " - Fogo Desorientador"),
+            new KeyValuePair<string, string>(" - Sure Fire", " - Tiro Certeiro"),
+            new KeyValuePair<string, string>(" - Beacon Fire", " - Fogo Sinalizador"),
+            new KeyValuePair<string, string>(" - Ultra Fire", " - Ultrafogo"),
+            new KeyValuePair<string, string>("(not marked)", "(sem marca)"),
+        };
+
+        public static readonly KeyValuePair<string, string>[] Descricao =
+        {
+            new KeyValuePair<string, string>("Engagement style: {{g|defensive}}", "Estilo de combate: {{g|defensivo}}"),
+            new KeyValuePair<string, string>("Engagement style: {{r|aggressive}}", "Estilo de combate: {{r|agressivo}}"),
+            new KeyValuePair<string, string>("Base demeanor: {{r|aggressive}}", "Temperamento: {{r|agressivo}}"),
+            new KeyValuePair<string, string>("Base demeanor: {{g|docile}}", "Temperamento: {{g|dócil}}"),
+            new KeyValuePair<string, string>("\nFighting {{r|", "\nLutando contra {{r|"),
+        };
+
+        public static string Trocar(string s, KeyValuePair<string, string>[] tabela)
+        {
+            if (string.IsNullOrEmpty(s)) return s;
+            foreach (var kv in tabela)
+                if (s.IndexOf(kv.Key, StringComparison.Ordinal) >= 0) s = s.Replace(kv.Key, kv.Value);
+            return s;
+        }
+    }
+
+    [HarmonyPatch]
+    public static class PickTargetWindowTextPatch
+    {
+        private static FieldInfo Campo;
+        private static string UltimoIn, UltimoOut;
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("Qud.UI.PickTargetWindow");
+            Campo = t == null ? null : AccessTools.Field(t, "currentText");
+            return t == null ? null : AccessTools.Method(t, "Update");
+        }
+
+        public static void Prefix()
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || Campo == null) return;
+            try
+            {
+                string s = Campo.GetValue(null) as string;
+                if (s == null || s == UltimoOut) return;
+                if (s != UltimoIn)
+                {
+                    UltimoIn = s;
+                    UltimoOut = PortugueseUiText.Trocar(s, PortugueseUiText.Mira);
+                }
+                if (UltimoOut != s) Campo.SetValue(null, UltimoOut);
+            }
+            catch (Exception) { }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class BrainDescriptionPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var brain = AccessTools.TypeByName("XRL.World.Parts.Brain");
+            var ev = AccessTools.TypeByName("XRL.World.GetShortDescriptionEvent");
+            return brain == null || ev == null ? null : AccessTools.Method(brain, "HandleEvent", new[] { ev });
+        }
+
+        public static void Postfix(object E)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || E == null) return;
+            try
+            {
+                var tb = Traverse.Create(E).Field("Postfix").GetValue<XRL.World.Text.TextBuilder>();
+                if (tb == null || tb.Length == 0) return;
+                string s = tb.ToString();
+                string n = PortugueseUiText.Trocar(s, PortugueseUiText.Descricao);
+                if (n == s) return;
+                tb.Remove(0, tb.Length);
+                tb.Append(n);
+            }
+            catch (Exception) { }
+        }
+    }
+}

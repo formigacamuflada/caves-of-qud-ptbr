@@ -189,10 +189,16 @@ nos prints são a principal fonte de correções.
   - O mesmo `=verb=` às vezes é usado conjugado e "cru" (salto, açougue, implantar): os textos usam a 3ª pessoa nos dois casos.
   - Verbos definidos em objetos (Etapa 3: `fabricateVerb`, verbos de granada/implantação) devem vir na 3ª pessoa do singular.
   - Palavras que o jogador digita para confirmar: APOSENTAR, DESISTO, SAIR, ABRIR ARCA, ENCERRAR JOGO, DECOLAR.
-  - **Mensagens fixas no código (3ª categoria, ~530 chamadas):** `AddPlayerMessage("You don't penetrate " +
-    Defender.poss("armor") + ...)`, `Popup.Show("You have received a new quest, " + ...)` etc. Não passam pela tabela
-    nem pelo DidX. Proposta: tabela de padrões com `*` (mesmo formato do DidX) aplicada no prefixo que já existe em
-    `AddPlayerMessage`/`Popup.Show*` (`PortugueseMessagePatches.cs`). Levantamento: grep em `.decomp/full`.
+  - **Mensagens fixas no código (3ª categoria) — motor implementado em 2026-12-11:** `AddPlayerMessage("You don't
+    penetrate " + Defender.poss("armor") + ...)` etc. não passam pela tabela nem pelo DidX.
+    `Core/CSharp/PortugueseFixedMessages.cs` (chamado no prefixo de `AddPlayerMessage`/`Popup.Show*`, antes das
+    contrações) compara a mensagem com padrões da tabela `Base/Strings.Fixas.*.xml` (contexto `Mensagem Fixa`):
+    `*` → `{1}..{n}`; `[hit]` = verbo inglês conjugado pelo jogo → `{v:acerta}` no valor (o motor conjuga no plural e
+    usa "Você"). Sem concordância de gênero (não há objeto sujeito) e sem tokens `=...=`. Mensagem inglesa sem padrão
+    vai ao `Player.log` como `Context="Mensagem Fixa"`. Levantamento automático (~533 padrões) gerado do `.decomp/full`
+    por script; casos que ele não pega (`Does(` sem objeto, `Poss(`, TextBuilder) ficam em `Strings.Fixas.Manual.xml`.
+    Fora do alcance (não são mensagens): barra de mira "Fire Missile Weapon" (`PickTargetWindow.currentText`),
+    "Engagement style:" (`Brain.cs`, sufixo da descrição) — precisam de patch próprio.
   - **DidX (`Strings.DidX.xml`):** ~56 chamadas com complemento calculado ficaram em inglês (ver `Player.log`).
     As de combate dependem das **partes do corpo** ("chop off the snapjaw's left arm"): os nomes vêm de `Bodies.xml`,
     que, como o `Genders.xml`, não está no `ExampleLanguage` — precisa de patch C# (nomes + artigo) antes.
@@ -209,7 +215,20 @@ nos prints são a principal fonte de correções.
   `docs/BATERIA_DE_TESTES.md`: passos 0 e 1 feitos e corrigidos (Templates.xml, Chifres, "Escolher variante", genótipos do
   Diaspora); 2ª rodada: motor DidX (`PortugueseDidXPatches.cs` + `Strings.DidX.xml`, ~300 frases) a partir do
   "You pet"; jogo inteiro descompilado em `.decomp/full/`. **Próximo: reteste (acariciar mascote, matar algo) com o
-  mini-mod `tools/mod_teste_pronomes` ligado e passos 2 a 6.**
+  mini-mod `tools/mod_teste_pronomes` ligado e passos 2 a 6.** 3ª–4ª rodadas: criação do Diaspora consertada
+  (`PortugueseChargenPatches.cs`), rótulos de gênero/pronomes, concordância de status/ferimento/atitude/reputação,
+  motor de **mensagens fixas** (`PortugueseFixedMessages.cs` + `Strings.Fixas.*.xml`, ~575 padrões, traduzidos em 4
+  lotes paralelos) e textos de UI (`PortugueseUiTextPatches.cs`). Passo 1 aprovado; passo 2 quase todo; **próximo:
+  passo 3 (combate) para testar as mensagens fixas.** Termos pendentes listados no roteiro (seção do motor).
+  5ª rodada (fim da sessão): um patch com alvo ambíguo (`GivesRep.AppendReputationDescription`) fez o Harmony parar e
+  desligou a conjugação ("se banhas", "acertas") → corrigido + `PortuguesePatchGuard.cs` (todo patch por reflexão tem
+  `Prepare()`: se falhar, só ele é pulado e o log mostra "TraducaoPTBR: patch X ignorado"). Golpes corpo a corpo/
+  bloqueio nas mensagens fixas; 27 nomes de habilidade fixos no código (`Strings.Etapa4.SemContexto.xml`);
+  "missile weapon" → "arma à distância" (decisão do usuário). **Decisão do usuário: artigo de quem tem pronomes
+  neutros = le/les, ume/umes (sistema elu), seguindo os pronomes** — implementado em
+  `TranslatorPortuguese.GeneroPorPronomes`, compilado, **ainda não instalado nem testado e falta registrar no
+  GLOSSARIO.md seção 6**. **Próxima sessão:** instalar, reiniciar o jogo e retestar a seção "▶ Próxima rodada" do roteiro
+  (verbos de volta, "Satisfeite", golpes, "Le clone"); conferir no `Player.log` se há "patch ... ignorado".
   Pendências anotadas no roteiro: inglês nas telas OPTIONS/Mods ("Version", "Size", "Back", "Save and Reload", "Undo"),
   `GetVerb` obsoleto (3 avisos), jogo atualizado para 2.0.213.20 (reconferir strings novas).
 - **2026-12-10/11 — Claude Code (Etapa 4):** motor de verbos (`PortugueseVerbPatches.cs`), contrações nas mensagens

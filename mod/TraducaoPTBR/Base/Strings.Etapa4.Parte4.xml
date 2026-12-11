@@ -515,9 +515,9 @@
   <string Context="Physics (Inventory) Category" ID="Meds">Remédios</string>
   <string Context="Physics (Inventory) Category" ID="Melee Weapons">Armas Corpo a Corpo</string>
   <string Context="Physics (Inventory) Category" ID="Miscellaneous">Diversos</string>
-  <string Context="Physics (Inventory) Category" ID="Missile Weapons">Armas de Disparo</string>
+  <string Context="Physics (Inventory) Category" ID="Missile Weapons">Armas à Distância</string>
   <string Context="Physics (Inventory) Category" ID="Natural Armor">Armadura Natural</string>
-  <string Context="Physics (Inventory) Category" ID="Natural Missile Weapon">Arma de Disparo Natural</string>
+  <string Context="Physics (Inventory) Category" ID="Natural Missile Weapon">Arma à Distância Natural</string>
   <string Context="Physics (Inventory) Category" ID="Natural Weapons">Armas Naturais</string>
   <string Context="Physics (Inventory) Category" ID="Nest">Ninho</string>
   <string Context="Physics (Inventory) Category" ID="Plants">Plantas</string>

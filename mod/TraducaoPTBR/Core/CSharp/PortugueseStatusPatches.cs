@@ -18,6 +18,8 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class AbilityNamePatch
     {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
         public static MethodBase TargetMethod() =>
             AccessTools.Method(AccessTools.TypeByName("XRL.World.Parts.ActivatedAbilities"), "AddAbility");
 
@@ -51,6 +53,104 @@ namespace TraducaoPTBR.Language
     }
 
     /// <summary>
+    /// Ao olhar (L): atitude ("Amistoso", "Neutro") e dificuldade ("Mediano") concordam com quem é olhado
+    /// (Amistosa / Amistose, Mediana / Mediane). A tabela do jogo (DifficultyTranslations) fica intacta, pois também
+    /// é usada para ler opções.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FeelingDifficultyPatch
+    {
+        private static readonly Regex Palavras = new Regex(@"\b(Amistos|Neutr|Median)o\b", RegexOptions.Compiled);
+
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            var desc = AccessTools.Method(AccessTools.TypeByName("XRL.World.Parts.Description"), "GetFeelingDescription");
+            if (desc != null) yield return desc;
+            var de = AccessTools.TypeByName("XRL.World.Capabilities.DifficultyEvaluation");
+            if (de == null) yield break;
+            foreach (var m in de.GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.DeclaredOnly))
+                if (m.Name == "GetDifficultyDescription" && m.ReturnType == typeof(string)) yield return m;
+        }
+
+        public static string Ajustar(GameObject alvo, string texto)
+        {
+            if (alvo == null || string.IsNullOrEmpty(texto)) return texto;
+            string fim = PortugueseGender.Pick(PortugueseGender.Classify(alvo), "o", "a", "e", "e", "o", "a");
+            return fim == "o" ? texto : Palavras.Replace(texto, m => m.Groups[1].Value + fim);
+        }
+
+        public static void Postfix(object __instance, object[] __args, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __result == null) return;
+            try
+            {
+                GameObject alvo = (__instance as XRL.World.IPart)?.ParentObject
+                    ?? (__args.Length > 0 ? __args[0] as GameObject : null);
+                __result = Ajustar(alvo, __result);
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// Linhas de reputação na descrição (GivesRep): "Amado/Admirado/Malvisto/Odiado por ..." concordam com quem é descrito.
+    /// O jogo não passa o dono como sujeito do texto, então o trecho acrescentado é ajustado depois.
+    [HarmonyPatch]
+    public static class GivesRepDescriptionPatch
+    {
+        private static readonly Regex Palavras = new Regex(@"\b(Amad|Admirad|Malvist|Odiad)o por\b", RegexOptions.Compiled);
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(AccessTools.TypeByName("XRL.World.Parts.GivesRep"), "AppendReputationDescription",
+                new[] { typeof(XRL.World.Text.TextBuilder) });
+
+        public static void Prefix(XRL.World.Text.TextBuilder SB, out int __state) => __state = SB?.Length ?? 0;
+
+        public static void Postfix(XRL.World.IPart __instance, XRL.World.Text.TextBuilder SB, int __state)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || SB == null || SB.Length <= __state) return;
+            try
+            {
+                GameObject dono = __instance?.ParentObject;
+                if (dono == null) return;
+                string fim = PortugueseGender.Pick(PortugueseGender.Classify(dono), "o", "a", "e", "e", "os", "as");
+                if (fim == "o") return;
+                string trecho = SB.ToString(__state, SB.Length - __state);
+                string novo = Palavras.Replace(trecho, m => m.Groups[1].Value + fim + " por");
+                if (novo == trecho) return;
+                SB.Remove(__state, SB.Length - __state);
+                SB.Append(novo);
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// Sobrecarga de GetDifficultyDescription que devolve o texto em "out string Description".
+    [HarmonyPatch]
+    public static class DifficultyOutPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var de = AccessTools.TypeByName("XRL.World.Capabilities.DifficultyEvaluation");
+            if (de == null) return null;
+            foreach (var m in de.GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.DeclaredOnly))
+                if (m.Name == "GetDifficultyDescription" && m.ReturnType == typeof(void)) return m;
+            return null;
+        }
+
+        public static void Postfix(ref string Description, GameObject Subject)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || Description == null) return;
+            try { Description = FeelingDifficultyPatch.Ajustar(Subject, Description); } catch (Exception) { }
+        }
+    }
+
+    /// <summary>
     /// Barra de status: rótulos de fome/sede ("Satisfeito", "Sedento"...) são calculados uma vez, sem tokens.
     /// Aqui a terminação concorda com o gênero do jogador (Satisfeita / Satisfeite), na hora de exibir.
     /// </summary>
@@ -61,6 +161,8 @@ namespace TraducaoPTBR.Language
         private static readonly Regex Palavras = new Regex(
             @"\b(Satisfeit|Famint|Esfomead|Saciad|Sedent|Ressequid|Desidratad|Murch|Dessecad|Sec|Úmid|Encharcad|Molhad)o\b",
             RegexOptions.Compiled);
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
 
         public static MethodBase TargetMethod()
         {

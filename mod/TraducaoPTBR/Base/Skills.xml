@@ -135,7 +135,7 @@
     <power Name="Hurdle" DisplayName="Transpor" Description="Você não sofre penalidade de DV durante a Disparada e pode Saltar sem interrompê-la." Snippet="transpor obstáculos" />
     <power Name="Deft Throwing" DisplayName="Arremesso Hábil" Description="Seu alcance de arremesso aumenta em 3 e o desvio cai pela metade ao arremessar dentro do alcance." Snippet="arremesso" />
     <power Name="Charge" DisplayName="Investida" Description="Você avança em linha reta por dois ou três quadrados e desfere um ataque corpo a corpo com +1 na rolagem de penetração." Snippet="investida" />
-    <power Name="Kickback" DisplayName="Coice de Recuo" Description="Sempre que disparar uma arma de longo alcance contra um alvo adjacente, você tenta chutá-lo para trás." Snippet="chute de afastamento" />
+    <power Name="Kickback" DisplayName="Coice de Recuo" Description="Sempre que disparar uma arma à distância contra um alvo adjacente, você tenta chutá-lo para trás." Snippet="chute de afastamento" />
     <power Name="Juke" DisplayName="Finta" Description="Ativável; recarga 40. Você se move um quadrado sem custo de ação, podendo trocar de lugar com um oponente hostil." Snippet="finta" />
   </skill>
   <skill Name="Tinkering" DisplayName="Artefataria" Description="Você é habilidoso em examinar, fabricar, reparar e modificar artefatos." Snippet="artefataria">
@@ -144,7 +144,7 @@
     <power Name="Reverse Engineer" DisplayName="Engenharia Reversa" Description="Sempre que você desmonta um item, há 25% de chance de aprender seu diagrama de fabricação. Se o item possuir modificações, há também 15% de chance por modificação de aprender a fabricá-la." Snippet="engenharia reversa" />
     <power Name="Scavenger" DisplayName="Sucateiro" Description="Ao caminhar sobre pilhas de lixo, você as vasculha com olhar treinado e ocasionalmente encontra sucata. Além disso, coleta sucata extra de robôs destruídos." Snippet="coleta de sucata" />
     <power Name="Repair" DisplayName="Reparar" Description="Você pode consertar itens quebrados ou enferrujados usando bits." Snippet="reparo" />
-    <power Name="Deploy Turret" DisplayName="Implantar Torreta" Description="Você pode instalar armas de longo alcance do seu inventário como torretas autônomas fixas." Snippet="implantação de torretas" />
+    <power Name="Deploy Turret" DisplayName="Implantar Torreta" Description="Você pode instalar armas à distância do seu inventário como torretas autônomas fixas." Snippet="implantação de torretas" />
     <power Name="Lay Mine / Set Bomb" DisplayName="Armar Mina / Bomba" Description="Você pode posicionar granadas como minas de proximidade ou bombas com temporizador." Snippet="armar minas e bombas" />
     <power Name="Tinker I" DisplayName="Artífice I" Description="Você pode fabricar itens de diagramas básicos, recebe 1 diagrama gratuito e aprende a recarregar células de energia e capacitores." Snippet="artefataria" />
     <power Name="Tinker II" DisplayName="Artífice II" Description="Você pode fabricar itens de diagramas intermediários e recebe 1 diagrama gratuito." Snippet="artefataria avançada" />

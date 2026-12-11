@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Mensagens Fixas (motor: Core/CSharp/PortugueseFixedMessages.cs) — lote 3 -->
+  <!-- Cibernética: sistema de supressão de incêndio (variantes dram/drams são mais específicas e vencem o padrão genérico) -->
+  <string Context="Mensagem Fixa" ID="Your * discharges * * of * all over you.">Seu {1} descarrega {2} {3} de {4} sobre você.</string>
+  <string Context="Mensagem Fixa" ID="Your * discharges * dram of * all over you.">Seu {1} descarrega {2} dracma de {3} sobre você.</string>
+  <string Context="Mensagem Fixa" ID="Your * discharges * drams of * all over you.">Seu {1} descarrega {2} dracmas de {3} sobre você.</string>
+  <string Context="Mensagem Fixa" ID="* * discharges * * of * all over *.">{1} {2} descarrega {3} {4} de {5} pelo corpo todo.</string>
+  <string Context="Mensagem Fixa" ID="* * discharges * dram of * all over *.">{1} {2} descarrega {3} dracma de {4} pelo corpo todo.</string>
+  <string Context="Mensagem Fixa" ID="* * discharges * drams of * all over *.">{1} {2} descarrega {3} dracmas de {4} pelo corpo todo.</string>
+  <string Context="Mensagem Fixa" ID="You can only teleport to a place you have seen before!">Você só pode se teletransportar para um lugar que já viu antes!</string>
+  <string Context="Mensagem Fixa" ID="You may only teleport into an empty square!">Você só pode se teletransportar para um quadrado vazio!</string>
+  <string Context="Mensagem Fixa" ID="There are no places to escape to safely!">Não há lugar para onde escapar em segurança!</string>
+  <string Context="Mensagem Fixa" ID="You slot * into *.">Você encaixa {1} em {2}.</string>
+  <string Context="Mensagem Fixa" ID="You have no tonics to load.">Você não tem tônicos para carregar.</string>
+  <string Context="Mensagem Fixa" ID="You eject * from *.">Você ejeta {1} de {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [inject] you with *.">{1} {v:aplica} {2} em você.</string>
+  <string Context="Mensagem Fixa" ID="The injection fails.">A injeção falha.</string>
+  <string Context="Mensagem Fixa" ID="You can't imprint yet.">Você ainda não pode gravar um local.</string>
+  <string Context="Mensagem Fixa" ID="You can't recoil yet.">Você ainda não pode retornar.</string>
+  <string Context="Mensagem Fixa" ID="Something went wrong.">Algo deu errado.</string>
+  <string Context="Mensagem Fixa" ID="There is no one there for you to entangle.">Não há ninguém ali para você entrelaçar.</string>
+  <string Context="Mensagem Fixa" ID="* appear all around.">{1} surgem por toda parte.</string>
+  <string Context="Mensagem Fixa" ID="Several * appear nearby.">Um punhado de {1} surge nas proximidades.</string>
+  <!-- O jogo cola "The X" + " is" sem espaço separável: a variante com [are] pega o verbo -->
+  <string Context="Mensagem Fixa" ID="* busy dancing!">{1} no meio de uma dança!</string>
+  <string Context="Mensagem Fixa" ID="* [are] busy dancing!">{1} {v:está} no meio de uma dança!</string>
+  <string Context="Mensagem Fixa" ID="The gates are sealed for eternity.">Os portões estão selados por toda a eternidade.</string>
+  <string Context="Mensagem Fixa" ID="The gates swing wide.">Os portões se escancaram.</string>
+  <string Context="Mensagem Fixa" ID="It doesn't seem to do anything.">Não parece surtir efeito algum.</string>
+  <!-- Enclosing / Engulfing -->
+  <string Context="Mensagem Fixa" ID="You cannot enter *.">Você não pode entrar em seu próprio corpo.</string>
+  <string Context="Mensagem Fixa" ID="You are too large to enter *.">Você é grande demais para entrar em {1}.</string>
+  <string Context="Mensagem Fixa" ID="* [are] sealed.">{1} {v:está} sob lacre.</string>
+  <string Context="Mensagem Fixa" ID="You are already in *.">Você já está em {1}.</string>
+  <string Context="Mensagem Fixa" ID="You fail to get * into *.">Você não consegue entrar em {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [try] to get * into *, but [fail].">{1} {v:tenta} entrar em {3}, mas {v:fracassa}.</string>
+  <string Context="Mensagem Fixa" ID="You are not enclosed.">Você não está dentro de nada.</string>
+  <string Context="Mensagem Fixa" ID="It is not * that you are enclosed by.">Não é em {1} que você está.</string>
+  <string Context="Mensagem Fixa" ID="You fail to extricate * from *!">Você não consegue se desvencilhar de {2}!</string>
+  <string Context="Mensagem Fixa" ID="* [try] to extricate * from *, but [fail]!">{1} {v:tenta} se desvencilhar de {3}, mas {v:fracassa}!</string>
+  <string Context="Mensagem Fixa" ID="You extricate * from *.">Você se desvencilha de {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [extricate] * from *.">{1} {v:se desvencilha} de {3}.</string>
+  <string Context="Mensagem Fixa" ID="You cannot do that while enclosed by *.">Você não pode fazer isso enquanto estiver dentro de {1}.</string>
+  <string Context="Mensagem Fixa" ID="You cannot fly while engulfing *.">Você não pode voar enquanto engolfa {1}.</string>
+  <string Context="Mensagem Fixa" ID="* [are] too large for you to engulf.">{1} {v:é} grande demais para você engolfar.</string>
+  <string Context="Mensagem Fixa" ID="You cannot do that while * [are] in * present situation.">Você não pode fazer isso com {1} na situação atual.</string>
+  <string Context="Mensagem Fixa" ID="You fail to engulf *.">Você não consegue engolfar {1}.</string>
+  <string Context="Mensagem Fixa" ID="* [try] to engulf you, but [fail].">{1} {v:tenta} engolfar você, mas {v:fracassa}.</string>
+  <string Context="Mensagem Fixa" ID="* [try] to engulf *, but [fail].">{1} {v:tenta} engolfar {2}, mas {v:fracassa}.</string>
+  <string Context="Mensagem Fixa" ID="You melt through the floor and descend with your meal.">Você derrete o piso e desce com sua refeição.</string>
+  <string Context="Mensagem Fixa" ID="*&amp;y engulfing you melts through the floor! You fall to the level below.">{1}&amp;y que engolfa você derrete o piso! Você cai para o nível de baixo.</string>
+  <string Context="Mensagem Fixa" ID="Suddenly * [start] flailing around and battering *!">De repente, {1} {v:começa} a se debater e a golpear {2}!</string>
+  <string Context="Mensagem Fixa" ID="* [drop] *, and by sheer chance * [quantum tunnel] and fully [materialize] in this dimension.">{1} {v:deixa} cair {2} e, por puro acaso, {3} {v:atravessa} por tunelamento quântico e {v:se materializa} por completo nesta dimensão.</string>
+  <!-- Sistema de supressão de incêndio (item) -->
+  <string Context="Mensagem Fixa" ID="* * of * discharges all over you.">{1} {2} de {3} se derramam sobre você.</string>
+  <string Context="Mensagem Fixa" ID="* dram of * discharges all over you.">{1} dracma de {2} se derrama sobre você.</string>
+  <string Context="Mensagem Fixa" ID="* drams of * discharges all over you.">{1} dracmas de {2} se derramam sobre você.</string>
+  <string Context="Mensagem Fixa" ID="* * of * discharges all over *.">{1} {2} de {3} se derramam sobre {4}.</string>
+  <string Context="Mensagem Fixa" ID="* dram of * discharges all over *.">{1} dracma de {2} se derrama sobre {3}.</string>
+  <string Context="Mensagem Fixa" ID="* drams of * discharges all over *.">{1} dracmas de {2} se derramam sobre {3}.</string>
+  <!-- Spray de reparo -->
+  <string Context="Mensagem Fixa" ID="You can't repair that.">Você não pode reparar isso.</string>
+  <string Context="Mensagem Fixa" ID="Some sticky goop passes through *.">Um pouco de gosma pegajosa atravessa {1}.</string>
+  <string Context="Mensagem Fixa" ID="Some sticky goop mixes in with *.">Um pouco de gosma pegajosa se mistura a {1}.</string>
+  <string Context="Mensagem Fixa" ID="You are covered in sticky goop!">Gosma pegajosa cobre você por inteiro!</string>
+  <string Context="Mensagem Fixa" ID="* [are] covered in sticky goop!">Gosma pegajosa cobre {1} por inteiro!</string>
+  <!-- Comida / água -->
+  <string Context="Mensagem Fixa" ID="You are unable to consume food.">Você não consegue consumir comida.</string>
+  <string Context="Mensagem Fixa" ID="You eat *.&#10;*You are now {{|*}} and {{|*}}.">Você come {1}.&#10;{2}Seu estado agora: {{|{3}}} e {{|{4}}}.</string>
+  <string Context="Mensagem Fixa" ID="Ugh, you feel sick.">Urgh, o enjoo toma conta de você.</string>
+  <string Context="Mensagem Fixa" ID="* [are] unresponsive.">{1} {v:não responde}.</string>
+  <string Context="Mensagem Fixa" ID="You step on * and vibrate through spacetime.">Você pisa em {1} e vibra através do espaço-tempo.</string>
+  <string Context="Mensagem Fixa" ID="* [step] on * and [vibrate] through spacetime.">{1} {v:pisa} em {2} e {v:vibra} através do espaço-tempo.</string>
+  <string Context="Mensagem Fixa" ID="You rifle through *, and find *.">Você revira {1} e encontra {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [rifle] through *.">{1} {v:revira} {2}.</string>
+  <string Context="Mensagem Fixa" ID="Somebody rifles through *.">Alguém revira {1}.</string>
+  <string Context="Mensagem Fixa" ID="* [are] lost in the goop!">{1} {v:se perde} na gosma!</string>
+  <!-- Molusco gigante (dimensão do molusco) -->
+  <string Context="Mensagem Fixa" ID="You hear a shloop and then a hitch. Nothing happens.">Você ouve um shloop e depois um engasgo. Nada acontece.</string>
+  <string Context="Mensagem Fixa" ID="You hear a shloop, and the world around you warps and shifts violently.">Você ouve um shloop, e o mundo ao seu redor se distorce e se desloca violentamente.</string>
+  <string Context="Mensagem Fixa" ID="One dram of {{neutronic|neutron}} flux evaporates from your inventory.">Uma dracma de fluxo de {{neutronic|nêutrons}} evapora do seu inventário.</string>
+  <string Context="Mensagem Fixa" ID="In the midst of your disorientation, you find a passageway to another dimension.">Em meio à sua desorientação, você encontra uma passagem para outra dimensão.</string>
+  <string Context="Mensagem Fixa" ID="You find a passageway back to your home dimension.">Você encontra uma passagem de volta à sua dimensão natal.</string>
+  <string Context="Mensagem Fixa" ID="You hear a shloop and the world around you shifts.">Você ouve um shloop e o mundo ao seu redor se desloca.</string>
+  <!-- "The X" + " is" colado: o padrão "* [are] unresponsive." acima pega o verbo; este é só o reserva -->
+  <string Context="Mensagem Fixa" ID="* unresponsive.">{1} sem resposta.</string>
+  <string Context="Mensagem Fixa" ID="Two tubular sections of * flail around and batter *!">Duas seções tubulares de {1} se debatem e golpeiam {2}!</string>
+  <string Context="Mensagem Fixa" ID="* passes harmlessly through *.">{1} atravessa {2} sem causar dano.</string>
+  <string Context="Mensagem Fixa" ID="Your attack passes harmlessly through *.">Seu ataque atravessa {1} sem causar dano.</string>
+  <string Context="Mensagem Fixa" ID="*'s attack passes harmlessly through *.">O ataque de {1} atravessa {2} sem causar dano.</string>
+  <string Context="Mensagem Fixa" ID="You are drying out!">Sua pele está ressecando!</string>
+  <string Context="Mensagem Fixa" ID="You are dying of thirst!">Você está morrendo de sede!</string>
+  <string Context="Mensagem Fixa" ID="You are nut currently in a landmark location.">Você não está num ponto de referência no momento.</string>
+  <string Context="Mensagem Fixa" ID="The gates are secured shut until the threat to Omonporch is eliminated.">Os portões estão trancados até que a ameaça a Omonporch seja eliminada.</string>
+  <string Context="Mensagem Fixa" ID="Your * [have] consumed all of * *.">O combustível acabou: {1} {v:consumiu} até a última gota de {3}.</string>
+  <!-- Lâmina Longa -->
+  <string Context="Mensagem Fixa" ID="* until your guard is down.">{1} até sua guarda baixar.</string>
+  <string Context="Mensagem Fixa" ID="* turns remain until your guard is down.">Faltam {1} turnos para sua guarda baixar.</string>
+  <string Context="Mensagem Fixa" ID="* turn remains until your guard is down.">Falta {1} turno para sua guarda baixar.</string>
+  <string Context="Mensagem Fixa" ID="You must have a long blade equipped to switch stances.">Você precisa ter uma lâmina longa equipada para trocar de postura.</string>
+  <string Context="Mensagem Fixa" ID="You must have a long blade equipped in your primary hand to lunge.">Você precisa ter uma lâmina longa equipada na mão principal para dar uma estocada.</string>
+  <string Context="Mensagem Fixa" ID="You can't aggressively lunge through *.">Você não pode atravessar {1} com uma estocada agressiva.</string>
+  <string Context="Mensagem Fixa" ID="There's nothing there to lunge at.">Não há nada ali contra o que dar uma estocada.</string>
+  <string Context="Mensagem Fixa" ID="There's nothing there you can lunge at.">Não há nada ali em que você possa dar uma estocada.</string>
+  <string Context="Mensagem Fixa" ID="Your lunge is interrupted.">Sua estocada é interrompida.</string>
+  <string Context="Mensagem Fixa" ID="* lunge is interrupted.">A estocada de {1} é interrompida.</string>
+  <string Context="Mensagem Fixa" ID="*'s lunge is interrupted.">A estocada de {1} é interrompida.</string>
+  <string Context="Mensagem Fixa" ID="Your lunge passes through *.">Sua estocada atravessa {1}.</string>
+  <string Context="Mensagem Fixa" ID="* lunge passes through *.">A estocada de {1} atravessa {2}.</string>
+  <string Context="Mensagem Fixa" ID="*'s lunge passes through *.">A estocada de {1} atravessa {2}.</string>
+  <string Context="Mensagem Fixa" ID="There's nothing there to lunge away from.">Não há nada ali de que se afastar com uma estocada.</string>
+  <string Context="Mensagem Fixa" ID="You must be in a long blade stance to use that ability.">Você precisa estar em uma postura de lâmina longa para usar essa habilidade.</string>
+  <string Context="Mensagem Fixa" ID="You must have a long blade equipped in your primary hand to swipe.">Você precisa ter uma lâmina longa equipada na mão principal para fazer uma varredura.</string>
+  <string Context="Mensagem Fixa" ID="You aggressively swipe your blade in the air.">Você golpeia o ar agressivamente com sua lâmina.</string>
+  <string Context="Mensagem Fixa" ID="* aggressively [swipe] * blade in the air.">{1} {v:golpeia} o ar agressivamente com a lâmina.</string>
+  <string Context="Mensagem Fixa" ID="You swipe your blade in the air, pushing your enemies backward.">Você varre o ar com sua lâmina, empurrando seus inimigos para trás.</string>
+  <string Context="Mensagem Fixa" ID="* [swipe] * blade in the air, pushing * foes backward.">{1} {v:varre} o ar com a lâmina, empurrando os inimigos para trás.</string>
+  <string Context="Mensagem Fixa" ID="There's nothing there to swipe at.">Não há nada ali contra o que fazer uma varredura.</string>
+  <string Context="Mensagem Fixa" ID="There's nothing there you can swipe at.">Não há nada ali em que você possa fazer uma varredura.</string>
+  <string Context="Mensagem Fixa" ID="You must have a long blade equipped to effectively yell out 'En garde!'">Você precisa ter uma lâmina longa equipada para gritar 'En garde!' com convicção.</string>
+  <string Context="Mensagem Fixa" ID="* [look] you over and [metabolize] the love tonic with no effect.">{1} {v:examina} você de cima a baixo e {v:metaboliza} o tônico do amor sem efeito algum.</string>
+  <string Context="Mensagem Fixa" ID="You gain * mutation *!">Você ganha {1} ponto(s) de mutação!</string>
+  <string Context="Mensagem Fixa" ID="You gain * mutation point!">Você ganha {1} ponto de mutação!</string>
+  <string Context="Mensagem Fixa" ID="You gain * mutation points!">Você ganha {1} pontos de mutação!</string>
+  <!-- Aplicador magnetizante -->
+  <string Context="Mensagem Fixa" ID="* [do] nothing.">{1} {v:não faz} nada.</string>
+  <string Context="Mensagem Fixa" ID="You have no items that can be magnetized.">Você não tem itens que possam ser magnetizados.</string>
+  <string Context="Mensagem Fixa" ID="Nothing happens.">Nada acontece.</string>
+  <string Context="Mensagem Fixa" ID="* [lose] its magnetic charge and crumbles to powder.">{1} {v:perde} a carga magnética e {v:se desfaz} em pó.</string>
+  <!-- Armas à distância -->
+  <string Context="Mensagem Fixa" ID="You may only select a visible square!">Você só pode selecionar um quadrado visível!</string>
+  <string Context="Mensagem Fixa" ID="You may only select an explored square!">Você só pode selecionar um quadrado explorado!</string>
+  <string Context="Mensagem Fixa" ID="* [hit] * in a vital area.">{1} {v:acerta} {2} em um ponto vital.</string>
+  <string Context="Mensagem Fixa" ID="You hit * in a vital area.">Você acerta {1} em um ponto vital.</string>
+  <string Context="Mensagem Fixa" ID="* [fail] to penetrate *'s armor with *!">{1} {v:não consegue} penetrar a armadura de {2} com {3}!</string>
+  <string Context="Mensagem Fixa" ID="* [fail] to penetrate your armor with *!">{1} {v:não consegue} penetrar sua armadura com {2}!</string>
+  <string Context="Mensagem Fixa" ID="* [fail] to penetrate *'s armor*!">{1} {v:não consegue} penetrar a armadura de {2}{3}!</string>
+  <string Context="Mensagem Fixa" ID="* [fail] to penetrate your armor*!">{1} {v:não consegue} penetrar sua armadura{2}!</string>
+  <string Context="Mensagem Fixa" ID="* goes wild!">{1} se perde!</string>
+  <!-- Mutações -->
+  <string Context="Mensagem Fixa" ID="Your genome enters an excited state!">Seu genoma entra em um estado de excitação!</string>
+  <string Context="Mensagem Fixa" ID="You have rapidly advanced * by * ranks to rank {{C|*}}!">Você avançou rapidamente {1} em {2} níveis, até o nível {{C|{3}}}!</string>
+  <string Context="Mensagem Fixa" ID="You have no physical * to rapidly advance!">Você não tem {1} físicas para avançar rapidamente!</string>
+  <string Context="Mensagem Fixa" ID="You have no physical mutations to rapidly advance!">Você não tem mutações físicas para avançar rapidamente!</string>
+  <string Context="Mensagem Fixa" ID="Your species traits become more pronounced!">Os traços da sua espécie se tornam mais pronunciados!</string>
+  <string Context="Mensagem Fixa" ID="You have advanced * by one additional rank to rank {{C|*}}!">Você avançou {1} em um nível adicional, até o nível {{C|{2}}}!</string>
+  <string Context="Mensagem Fixa" ID="* grows out of * *!">{1} brota de {2} {3}!</string>
+  <string Context="Mensagem Fixa" ID="* grows out of your *!">{1} brota em você ({2})!</string>
+  <string Context="Mensagem Fixa" ID="* grows out of *'s *!">{1} brota em {2} ({3})!</string>
+  <!-- Nefilins -->
+  <string Context="Mensagem Fixa" ID="A sphere of light in the chord of * radiates away.&#10;&#10;You feel it absorbed elsewhere.">Uma esfera de luz no acorde de {1} se irradia para longe.&#10;&#10;Você a sente ser absorvida em outro lugar.</string>
+  <string Context="Mensagem Fixa" ID="* [slouch] in pacification and radiates a chord of light.">{1} {v:se curva} em pacificação e {v:irradia} um acorde de luz.</string>
+  <string Context="Mensagem Fixa" ID="* [are] * and cannot be poured into.">{1} {v:está} {2} e {v:não pode} receber líquido.</string>
+  <string Context="Mensagem Fixa" ID="* [are] * and cannot be poured from.">{1} {v:está} {2}, e não é possível despejar líquido dali.</string>
+  <!-- Mascote Ou-Isso-Ou-Aquilo (PetEitherOr) -->
+  <string Context="Mensagem Fixa" ID="* starts to flicker.">{1} começa a tremeluzir.</string>
+  <string Context="Mensagem Fixa" ID="* implodes.">{1} implode.</string>
+  <string Context="Mensagem Fixa" ID="* is smeared into stone by the rasp of time.">A grosa do tempo esfrega {1} até que vire pedra.</string>
+  <string Context="Mensagem Fixa" ID="* [crumble] into beetles.">{1} {v:se desfaz} em besouros.</string>
+  <string Context="Mensagem Fixa" ID="* is vacuumed to another place and time. The void that remains is filled with three important objects from one of your side lives.">O vácuo arrasta {1} para outro lugar e outro tempo. O vazio que resta se preenche com três objetos importantes de uma de suas vidas paralelas.</string>
+  <string Context="Mensagem Fixa" ID="* [atomize] and [recombine] into *.">{1} {v:se atomiza} e {v:se recombina} em {2}.</string>
+  <string Context="Mensagem Fixa" ID="* consciousness dissipates.">A consciência de {1} se dissipa.</string>
+  <string Context="Mensagem Fixa" ID="*'s consciousness dissipates.">A consciência de {1} se dissipa.</string>
+  <string Context="Mensagem Fixa" ID="* consciousness dissipates into *.">A consciência de {1} se dissipa em {2}.</string>
+  <string Context="Mensagem Fixa" ID="*'s consciousness dissipates into *.">A consciência de {1} se dissipa em {2}.</string>
+  <string Context="Mensagem Fixa" ID="* liquifies into several pools of*&amp;y.">{1} se liquefaz em várias poças de{2}&amp;y.</string>
+  <string Context="Mensagem Fixa" ID="* is folded a trillion times by the pressure of the nether, causing the local region of spacetime to lose contiguity.">A pressão do abismo dobra {1} um trilhão de vezes, e a região local do espaço-tempo perde a contiguidade.</string>
+  <string Context="Mensagem Fixa" ID="* is vectorized into a line of force.">{1} se vetoriza em uma linha de força.</string>
+  <string Context="Mensagem Fixa" ID="* is vectorized into a line of normality.">{1} se vetoriza em uma linha de normalidade.</string>
+  <string Context="Mensagem Fixa" ID="* is vectorized into a line of plants.">{1} se vetoriza em uma linha de plantas.</string>
+</strings>

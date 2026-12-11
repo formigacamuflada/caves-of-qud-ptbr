@@ -630,7 +630,7 @@
   <string Context="Core Need To Reload" ID="You need to reload! (=commandKey:CmdReload=)">Você precisa recarregar! (=commandKey:CmdReload=)</string>
   <string Context="Core No Companions" ID="You have no companions.">Você não tem companheiros.</string>
   <string Context="Core No Companions Nearby" ID="None of your companions are nearby.">Nenhum de seus companheiros está por perto.</string>
-  <string Context="Core No Missile" ID="You do not have a missile weapon equipped!">Você não tem uma arma de longo alcance equipada!</string>
+  <string Context="Core No Missile" ID="You do not have a missile weapon equipped!">Você não tem uma arma à distância equipada!</string>
   <string Context="Core No SavedGame" ID="You have no existing saved games.">Você não tem jogos salvos.</string>
   <string Context="Core No Target" ID="You don't have a target.">Você não tem um alvo.</string>
   <string Context="Core NoAutoattack NonHostile" ID="You do not autoattack =object.the.name= because =object.it.is= not hostile to you.">Você não ataca automaticamente =object.the.name= porque =object.verb:não é= hostil a você.</string>

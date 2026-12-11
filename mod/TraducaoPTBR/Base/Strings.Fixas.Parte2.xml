@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Mensagens Fixas (motor: Core/CSharp/PortugueseFixedMessages.cs) — lote 2 -->
+
+  <!-- Efeitos: tônicos e estados -->
+  <string Context="Mensagem Fixa" ID="Your heart begins to beat faster and your pupils dilate.">Seu coração começa a bater mais rápido e suas pupilas se dilatam.</string>
+  <string Context="Mensagem Fixa" ID="Your heart rate returns to normal and your pupils shrink.">Seus batimentos voltam ao normal e suas pupilas se contraem.</string>
+  <string Context="Mensagem Fixa" ID="Your mutant physiology reacts adversely to the tonic. Your field of vision erupts into a plane of blinding, white light.">Sua fisiologia mutante reage mal ao tônico. Seu campo de visão irrompe num plano de luz branca e ofuscante.</string>
+  <string Context="Mensagem Fixa" ID="The tonics you ingested react adversely to each other. Your field of vision erupts into a plane of blinding, white light.">Os tônicos que você ingeriu reagem mal entre si. Seu campo de visão irrompe num plano de luz branca e ofuscante.</string>
+  <string Context="Mensagem Fixa" ID="You sense a subtle psychic disturbance.">Você sente uma sutil perturbação psíquica.</string>
+  <string Context="Mensagem Fixa" ID="Your mind clouds over once again.">Sua mente se turva mais uma vez.</string>
+  <string Context="Mensagem Fixa" ID="Your mutant physiology reacts adversely to the tonic. You cannot see to see -- your mind cracks as a bell struck by a hammer.">Sua fisiologia mutante reage mal ao tônico. Você não consegue ver para ver -- sua mente racha como um sino golpeado por um martelo.</string>
+  <string Context="Mensagem Fixa" ID="The tonics you ingested react adversely to each other. You cannot see to see -- your mind cracks as a bell struck by a hammer.">Os tônicos que você ingeriu reagem mal entre si. Você não consegue ver para ver -- sua mente racha como um sino golpeado por um martelo.</string>
+  <string Context="Mensagem Fixa" ID="The clouds part in your mind and a ray of clarity strikes through.">As nuvens se abrem em sua mente e um raio de clareza as atravessa.</string>
+  <string Context="Mensagem Fixa" ID="Your attack bounces harmlessly off of *.">Seu ataque ricocheteia inofensivamente em {1}.</string>
+  <string Context="Mensagem Fixa" ID="* bounces harmlessly off of *.">{1} ricocheteia inofensivamente em {2}.</string>
+  <string Context="Mensagem Fixa" ID="Your body flushes with adrenaline!">Uma onda de adrenalina inunda seu corpo!</string>
+  <string Context="Mensagem Fixa" ID="Your adrenaline level returns to normal!">Seu nível de adrenalina volta ao normal!</string>
+  <string Context="Mensagem Fixa" ID="You cannot do that while submerged.">Você não pode fazer isso debaixo d'água.</string>
+  <string Context="Mensagem Fixa" ID="You cannot do that while swimming.">Você não pode fazer isso enquanto nada.</string>
+  <string Context="Mensagem Fixa" ID="{{G|You are filled with the true vision! The {{B|Cubic Form}} is {{M|Infinite}}, {{W|Harmonic}} and transcends the {{R|1 Day rotation}}!}}">{{G|A verdadeira visão preenche você! A {{B|Forma Cúbica}} é {{M|Infinita}}, {{W|Harmônica}} e transcende a {{R|rotação de 1 Dia}}!}}</string>
+  <string Context="Mensagem Fixa" ID="Your mutant physiology reacts adversely to the tonic. The torrent of life sweeps away.">Sua fisiologia mutante reage mal ao tônico. A torrente de vida se esvai.</string>
+  <string Context="Mensagem Fixa" ID="The tonics you ingested react adversely to each other. The torrent of life sweeps away.">Os tônicos que você ingeriu reagem mal entre si. A torrente de vida se esvai.</string>
+  <string Context="Mensagem Fixa" ID="A torrent of life rushes over you.">Uma torrente de vida se derrama sobre você.</string>
+  <string Context="Mensagem Fixa" ID="The torrent of life sweeps away.">A torrente de vida se esvai.</string>
+  <string Context="Mensagem Fixa" ID="You cannot do that while wading.">Você não pode fazer isso enquanto caminha pela água.</string>
+  <string Context="Mensagem Fixa" ID="{{r|You wake in a fitful start.}}">{{r|Você desperta num sobressalto agitado.}}</string>
+
+  <!-- Mutações -->
+  <string Context="Mensagem Fixa" ID="That is out of range! (* squares)">Fora de alcance! ({1} quadrados)</string>
+  <string Context="Mensagem Fixa" ID="You are healed for * by the cold.">O frio restaura {1} de seus Pontos de Vida.</string>
+  <string Context="Mensagem Fixa" ID="You feel drowsy.">Você sente sonolência.</string>
+  <string Context="Mensagem Fixa" ID="* goes offline.">{1} se desliga.</string>
+  <string Context="Mensagem Fixa" ID="That is out of range! (8 squares)">Fora de alcance! (8 quadrados)</string>
+  <string Context="Mensagem Fixa" ID="&amp;CA flash of insight overcomes you!">&amp;CUm lampejo de discernimento toma conta de você!</string>
+  <string Context="Mensagem Fixa" ID="You must wait {{C|*}} before you can enable ambient light.">Você precisa esperar {{C|{1}}} antes de poder ativar a luz ambiente.</string>
+  <string Context="Mensagem Fixa" ID="Your laser beam doesn't penetrate *'s armor.">Seu feixe de laser não penetra a armadura de {1}.</string>
+  <string Context="Mensagem Fixa" ID="Your laser beam doesn't penetrate your armor.">Seu feixe de laser não penetra sua armadura.</string>
+  <string Context="Mensagem Fixa" ID="* doesn't penetrate your armor.">{1} não penetra sua armadura.</string>
+  <string Context="Mensagem Fixa" ID="You can't do that here.">Você não pode fazer isso aqui.</string>
+  <string Context="Mensagem Fixa" ID="&amp;RYou must collect more junk! (minimum: * lbs.)">&amp;RVocê precisa juntar mais tralha! (mínimo: {1} lbs.)</string>
+  <string Context="Mensagem Fixa" ID="That wouldn't leave you with NEARLY enough junk! You can't drop that!">Assim não sobraria tralha NEM DE LONGE suficiente! Você não pode largar isso!</string>
+  <string Context="Mensagem Fixa" ID="You must wait * to work up the willpower to drop something!">Você precisa esperar {1} para reunir força de vontade e largar alguma coisa!</string>
+  <string Context="Mensagem Fixa" ID="You are startled!">Você se sobressalta!</string>
+  <string Context="Mensagem Fixa" ID="Your bilge sphincter is missing.">Seu esfíncter de sentina está faltando.</string>
+  <string Context="Mensagem Fixa" ID="There is no liquid here for you to spew.">Não há líquido aqui para você expelir.</string>
+  <string Context="Mensagem Fixa" ID="That is out of range! (10 squares)">Fora de alcance! (10 quadrados)</string>
+  <string Context="Mensagem Fixa" ID="You do not budge.">Você não sai do lugar.</string>
+  <string Context="Mensagem Fixa" ID="* [do] not budge.">{1} {v:não sai} do lugar.</string>
+  <string Context="Mensagem Fixa" ID="Your psyche is too exhausted.">Sua psique está exausta demais.</string>
+  <string Context="Mensagem Fixa" ID="There is nothing you can telekinetically manipulate there.">Não há nada ali que você possa manipular por telecinese.</string>
+  <string Context="Mensagem Fixa" ID="{{r|Unwelcome images of {{G|budding plants}} fill your mind.}}">{{r|Imagens indesejadas de {{G|plantas brotando}} enchem sua mente.}}</string>
+
+  <!-- Perícias -->
+  <string Context="Mensagem Fixa" ID="You must have an axe equipped in your primary hand to go berserk.">Você precisa ter um machado empunhado na mão principal para entrar em fúria berserk.</string>
+  <string Context="Mensagem Fixa" ID="You can't go berserk until Dismember is off cooldown.">Você não pode entrar em fúria berserk até que Desmembrar saia da recarga.</string>
+  <string Context="Mensagem Fixa" ID="You cannot perform Death From Above while overburdened.">Você não pode usar Morte Vinda de Cima com excesso de carga.</string>
+  <string Context="Mensagem Fixa" ID="There is nobody there to perform Death From Above on.">Não há ninguém ali para receber Morte Vinda de Cima.</string>
+  <string Context="Mensagem Fixa" ID="While flying, you can only perform Death From Above on nearby targets.">Em voo, você só pode usar Morte Vinda de Cima em alvos próximos.</string>
+  <string Context="Mensagem Fixa" ID="To perform Death From Above from the ground, you must select a target at least * away.">Para usar Morte Vinda de Cima a partir do chão, você precisa escolher um alvo a pelo menos {1} de distância.</string>
+  <string Context="Mensagem Fixa" ID="To perform Death From Above from the ground, you must select a target no more than * away.">Para usar Morte Vinda de Cima a partir do chão, você precisa escolher um alvo a no máximo {1} de distância.</string>
+  <string Context="Mensagem Fixa" ID="You cannot perform Death From Above on *.">Você não pode usar Morte Vinda de Cima contra si.</string>
+  <string Context="Mensagem Fixa" ID="You cannot perform Death From Above on a wall.">Você não pode usar Morte Vinda de Cima em uma parede.</string>
+  <string Context="Mensagem Fixa" ID="You cannot perform Death From Above on a door.">Você não pode usar Morte Vinda de Cima em uma porta.</string>
+  <string Context="Mensagem Fixa" ID="You have no missile weapons to deploy.">Você não tem armas à distância para implantar.</string>
+  <string Context="Mensagem Fixa" ID="You can't deploy there!">Você não pode implantar ali!</string>
+  <string Context="Mensagem Fixa" ID="You have no explosives to deploy!">Você não tem explosivos para implantar!</string>
+  <string Context="Mensagem Fixa" ID="You repair *.">Você conserta {1}.</string>
+  <string Context="Mensagem Fixa" ID="You receive tinkering bits &lt;{{|*}}&gt;">Você recebe bits de artefataria &lt;{{|{1}}}&gt;</string>
+  <string Context="Mensagem Fixa" ID="You make some progress repairing *.">Você faz algum progresso no conserto de {1}.</string>
+  <string Context="Mensagem Fixa" ID="You can't figure out how to fix *.">Você não consegue descobrir como consertar {1}.</string>
+  <string Context="Mensagem Fixa" ID="You're too confused to do that.">A confusão impede você de fazer isso.</string>
+  <string Context="Mensagem Fixa" ID="You cannot reach * to repair *.">Você não consegue alcançar {1} para fazer o reparo.</string>
+  <string Context="Mensagem Fixa" ID="You are out of phase with * and cannot repair *.">Você está fora de fase com {1} e não pode fazer o reparo.</string>
+  <string Context="Mensagem Fixa" ID="You can't repair with hostile creatures nearby.">Você não pode consertar nada com criaturas hostis por perto.</string>
+  <string Context="Mensagem Fixa" ID="You cannot repair * until you understand *.">Você não pode consertar {1} até entender como funciona.</string>
+  <string Context="Mensagem Fixa" ID="You cannot repair *.">Você não pode consertar {1}.</string>
+  <string Context="Mensagem Fixa" ID="You don't have &lt;*&gt; to repair *. You have:&#10;&#10;*">Você não tem &lt;{1}&gt; para consertar {2}. Você tem:&#10;&#10;{3}</string>
+
+  <!-- Partes de objetos -->
+  <string Context="Mensagem Fixa" ID="You encode the psyche of * and gain +{{C|1}} {{Y|Ego}}!">Você codifica a psique de {1} e ganha +{{C|1}} {{Y|Ego}}!</string>
+  <string Context="Mensagem Fixa" ID="You pause as the psyche of * radiates into nothingness.">Você faz uma pausa enquanto a psique de {1} se irradia para o nada.</string>
+  <string Context="Mensagem Fixa" ID="You toggle * *.">Você alterna {1}: {2}.</string>
+  <string Context="Mensagem Fixa" ID="You toggle * on.">Você liga {1}.</string>
+  <string Context="Mensagem Fixa" ID="You toggle * off.">Você desliga {1}.</string>
+  <string Context="Mensagem Fixa" ID="The sprayer head won't move.">O bico do borrifador não se mexe.</string>
+  <string Context="Mensagem Fixa" ID="There's nothing viable to animate here.">Não há nada viável para animar aqui.</string>
+  <string Context="Mensagem Fixa" ID="You can't animate an object that already has a brain.">Você não pode animar um objeto que já tem cérebro.</string>
+  <string Context="Mensagem Fixa" ID="You imbue * with life.">Você infunde vida em {1}.</string>
+  <string Context="Mensagem Fixa" ID="You don't have the capacity to descend *.">Você não tem capacidade de descer {1}.</string>
+  <string Context="Mensagem Fixa" ID="You can't safely descend * right now.">Você não pode descer {1} com segurança agora.</string>
+  <string Context="Mensagem Fixa" ID="You don't have the capacity to ascend *.">Você não tem capacidade de subir {1}.</string>
+  <string Context="Mensagem Fixa" ID="You can't safely ascend * right now.">Você não pode subir {1} com segurança agora.</string>
+  <string Context="Mensagem Fixa" ID="You don't know how to use *.">Você não sabe usar {1}.</string>
+  <string Context="Mensagem Fixa" ID="There is no one there to use * on.">Não há ninguém ali em quem usar {1}.</string>
+  <string Context="Mensagem Fixa" ID="There is no one there you can use * on.">Não há ninguém ali em quem você possa usar {1}.</string>
+  <string Context="Mensagem Fixa" ID="You cannot sleep on *.">Você não pode dormir em {1}.</string>
+  <string Context="Mensagem Fixa" ID="* must be laid out before you can do that.">É preciso estender {1} antes de fazer isso.</string>
+  <string Context="Mensagem Fixa" ID="* [don't] seem to be working.">{1} {v:não parece} funcionar.</string>
+  <string Context="Mensagem Fixa" ID="* must be hung up before you can do that.">É preciso pendurar {1} antes de fazer isso.</string>
+  <string Context="Mensagem Fixa" ID="You cannot do that while sitting.">Você não pode fazer isso sem se levantar.</string>
+  <string Context="Mensagem Fixa" ID="You cannot do that while flying.">Você não pode fazer isso enquanto voa.</string>
+  <string Context="Mensagem Fixa" ID="You cannot reach *.">Você não consegue alcançar {1}.</string>
+  <string Context="Mensagem Fixa" ID="You are out of phase with *.">Você está fora de fase com {1}.</string>
+  <string Context="Mensagem Fixa" ID="You can't go to sleep right now.">Você não pode dormir agora.</string>
+  <string Context="Mensagem Fixa" ID="You think you broke *...">Você acha que acabou de quebrar isso...</string>
+  <string Context="Mensagem Fixa" ID="* [are] extinguished by *.">{1} {v:se apaga} com {2}.</string>
+  <string Context="Mensagem Fixa" ID="You cannot sit on *.">Você não pode se sentar em {1}.</string>
+  <string Context="Mensagem Fixa" ID="You are already sitting down.">Você já está em um assento.</string>
+  <string Context="Mensagem Fixa" ID="You cannot do that while enclosed.">Você não pode fazer isso dentro de um compartimento fechado.</string>
+  <string Context="Mensagem Fixa" ID="You cannot unequip *.">Você não pode desequipar {1}.</string>
+  <string Context="Mensagem Fixa" ID="You cannot set * down!">Você não pode largar {1}!</string>
+  <string Context="Mensagem Fixa" ID="You are not sitting down.">Você não está em um assento.</string>
+  <string Context="Mensagem Fixa" ID="It is not * that you are sitting on.">Seu assento não é {1}.</string>
+  <string Context="Mensagem Fixa" ID="* * tears itself apart!">{1} {2} se despedaça!</string>
+  <string Context="Mensagem Fixa" ID="You do not have 1 dram of *.">Você não tem 1 dracma de {1}.</string>
+  <string Context="Mensagem Fixa" ID="Your cloning capacity is refreshed.">Sua capacidade de clonagem foi restaurada.</string>
+  <string Context="Mensagem Fixa" ID="Your onboard systems are out of *.">Seus sistemas embarcados estão sem {1}.</string>
+  <string Context="Mensagem Fixa" ID="Your onboard cloning systems are offline.">Seus sistemas embarcados de clonagem estão desligados.</string>
+  <string Context="Mensagem Fixa" ID="There is nothing there for you to clone.">Não há nada ali para você clonar.</string>
+  <string Context="Mensagem Fixa" ID="You cannot make contact with *.">Você não consegue fazer contato com {1}.</string>
+  <string Context="Mensagem Fixa" ID="You cannot clone *.">Você não pode clonar {1}.</string>
+  <string Context="Mensagem Fixa" ID="* cannot be cloned.">Não é possível clonar {1}.</string>
+  <string Context="Mensagem Fixa" ID="You fail to clone *.">Você não consegue clonar {1}.</string>
+
+  <!-- Combate -->
+  <string Context="Mensagem Fixa" ID="You stagger * with your shield block!">Você faz {1} cambalear com seu bloqueio de escudo!</string>
+  <string Context="Mensagem Fixa" ID="You are staggered by *'s block!">O bloqueio de {1} faz você cambalear!</string>
+  <string Context="Mensagem Fixa" ID="You are staggered by your block!">Seu próprio bloqueio faz você cambalear!</string>
+  <string Context="Mensagem Fixa" ID="Your mental attack does not affect *.">Seu ataque mental não afeta {1}.</string>
+  <string Context="Mensagem Fixa" ID="You fail to deal damage with your attack! [*]">Você não consegue causar dano com seu ataque! [{1}]</string>
+  <string Context="Mensagem Fixa" ID="* [fail] to deal damage with * attack! [*]">{1} {v:não consegue} causar dano com o ataque! [{3}]</string>
+  <string Context="Mensagem Fixa" ID="You don't penetrate *'s armor.">Você não penetra a armadura de {1}.</string>
+  <string Context="Mensagem Fixa" ID="You don't penetrate your armor.">Você não penetra sua própria armadura.</string>
+  <string Context="Mensagem Fixa" ID="You don't penetrate *'s armor with *. {{y|[*]}}">Você não penetra a armadura de {1} com {2}. {{y|[{3}]}}</string>
+  <string Context="Mensagem Fixa" ID="You don't penetrate your armor with *. {{y|[*]}}">Você não penetra sua própria armadura com {1}. {{y|[{2}]}}</string>
+  <string Context="Mensagem Fixa" ID="You don't penetrate *'s armor. {{y|[*]}}">Você não penetra a armadura de {1}. {{y|[{2}]}}</string>
+  <string Context="Mensagem Fixa" ID="You don't penetrate your armor. {{y|[*]}}">Você não penetra sua própria armadura. {{y|[{1}]}}</string>
+  <string Context="Mensagem Fixa" ID="* [don't] penetrate your armor.">{1} {v:não penetra} sua armadura.</string>
+  <string Context="Mensagem Fixa" ID="* [don't] penetrate your armor with *! [*]">{1} {v:não penetra} sua armadura com {2}! [{3}]</string>
+  <string Context="Mensagem Fixa" ID="* [don't] penetrate your armor! [*]">{1} {v:não penetra} sua armadura! [{2}]</string>
+  <string Context="Mensagem Fixa" ID="You do not have a thrown weapon equipped.">Você não tem uma arma de arremesso equipada.</string>
+  <string Context="Mensagem Fixa" ID="You do not have * missile weapon equipped!">Você não tem uma arma à distância adequada equipada!</string>
+  <string Context="Mensagem Fixa" ID="* [lock] firmly into the socket, preventing removal.">{1} {v:se trava} firmemente no soquete, impedindo a remoção.</string>
+  <string Context="Mensagem Fixa" ID="* burns into bright slag.">{1} se funde em escória incandescente.</string>
+</strings>

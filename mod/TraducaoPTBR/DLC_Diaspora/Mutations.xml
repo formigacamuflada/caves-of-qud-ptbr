@@ -83,7 +83,7 @@
       <description>
         <p>Você pode manipular objetos com a cauda.</p>
         <p>Funciona como uma mão.</p>
-        <p>Concede um espaço para arma de projétil.</p>
+        <p>Concede um espaço para arma à distância.</p>
       </description>
       <leveltext>
         <p><stat Name="AttackChance" />% de chance de sua cauda preênsil desferir um ataque corpo a corpo adicional sempre que você realizar um ataque corpo a corpo</p>
@@ -137,7 +137,7 @@
         <p>Você cospe matéria de sementes compactada em seus inimigos.</p>
       </description>
       <leveltext>
-        <p>Você recebe um espaço adicional para arma de projétil, ocupado pelo seu cuspidor de sementes.</p>
+        <p>Você recebe um espaço adicional para arma à distância, ocupado pelo seu cuspidor de sementes.</p>
         <p>O cuspe de sementes pode ser ajustado para 'dispersão', disparando uma rajada de projéteis, ou 'projétil único', disparando um só projétil com +2 de penetração.</p>
         <p>PV: <stat Name="PV" /></p>
         <p>Dano da semente: <stat Name="SeedDamage" /></p>
@@ -147,7 +147,7 @@
         <p>Número máximo de sementes: <stat Name="MaxSeeds" /></p>
         <p>O Cuspidor de Sementes conta como um fuzil.</p>
         <p>Precisão da arma: <stat Name="Accuracy" /></p>
-        <p>Se você não disparar nenhuma outra arma de projétil ao disparar seu cuspidor de sementes, suas sementes recebem +2 adicional de penetração.</p>
+        <p>Se você não disparar nenhuma outra arma à distância ao disparar seu cuspidor de sementes, suas sementes recebem +2 adicional de penetração.</p>
       </leveltext>
     </mutation>
     <mutation Name="Thick Bark" DisplayName="Casca Espessa" BearerDescription="os de casca grossa">
