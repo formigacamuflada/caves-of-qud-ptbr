@@ -1,0 +1,8 @@
+{
+  "ID": "TesteEscolhaPronomes",
+  "Title": "[Teste] Escolha de gênero e pronomes",
+  "Description": "Liga a escolha de gênero e de conjunto de pronomes na criação de personagem (EnableSelection), que o jogo traz desligada. Mod auxiliar de teste do projeto de tradução PT-BR; não altera textos.",
+  "Version": "0.1.0",
+  "Author": "formigacamuflada",
+  "Tags": "Teste,Pronomes,Gênero"
+}

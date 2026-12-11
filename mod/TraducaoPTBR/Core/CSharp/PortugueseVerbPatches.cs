@@ -581,3 +581,37 @@ namespace TraducaoPTBR.Language
         }
     }
 }
+
+namespace TraducaoPTBR.Language
+{
+    /// =x.verb:...= quando x é um "GenderedNoun" (ex.: variantes de mutação na criação de personagem, antes de existir
+    /// o objeto). O jogo devolve o verbo cru no plural; aqui geramos o plural em português ("despontam", "são").
+    [HarmonyLib.HarmonyPatch]
+    public static class GenderedNounVerbPatch
+    {
+        public static System.Collections.Generic.IEnumerable<System.Reflection.MethodBase> TargetMethods()
+        {
+            var type = HarmonyLib.AccessTools.TypeByName("XRL.World.Text.Delegates.GameObjectReplacers");
+            if (type == null) yield break;
+            foreach (var m in type.GetMethods(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.DeclaredOnly))
+            {
+                var ps = m.GetParameters();
+                if (m.Name == "Verb" && m.ReturnType == typeof(string) && ps.Length == 2 && ps[1].ParameterType.Name == "GenderedNoun")
+                    yield return m;
+            }
+        }
+
+        public static void Postfix(object Object, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || Object == null || string.IsNullOrEmpty(__result)
+                || PortugueseVerbs.LooksEnglish(__result))
+                return;
+            try
+            {
+                bool plural = HarmonyLib.Traverse.Create(Object).Property("Pronouns").Property("Plural").GetValue<bool>();
+                if (plural) __result = PortugueseVerbs.Conjugate(__result.Trim(), true);
+            }
+            catch (System.Exception) { }
+        }
+    }
+}

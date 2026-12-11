@@ -111,4 +111,11 @@
   <string Context="ApplyIberTraits Custom Chargen - Maneuvers" ID="Can sprint and charge in deep water">Pode correr em disparada e investir em águas profundas</string>
   <string ID="Algae colony symbiote occupies back">Colônia simbiótica de algas ocupa as costas</string>
   <string ID="Algae colony can puff sea breath and absorb melee attacks">A colônia de algas sopra hálito marinho e absorve ataques corpo a corpo</string>
+  <!-- Informações de genótipo redefinidas pelo Diaspora (faltavam) -->
+  <string ID="Mutations + 12 mutation points">Mutações + 12 pontos de mutação</string>
+  <string ID="Balanced attribute progression">Progressão equilibrada de atributos</string>
+  <string ID="Hands make it easy to wield guns">Mãos facilitam o uso de armas de fogo</string>
+  <string ID="12 mutation points">12 pontos de mutação</string>
+  <string ID="Species traits: Night Vision, Thick Fur, and Carnivorous.">Traços de espécie: Visão Noturna, Pelagem Espessa e Carnívoro.</string>
+  <string ID="Can camouflage to avoid detection by hostile creatures.">Pode se camuflar para escapar da detecção de criaturas hostis.</string>
 </strings>

@@ -1,6 +1,6 @@
 # Bateria de testes no jogo — Etapas 1, 2 e 4 + motor (pronomes, concordância, tokens)
 
-> Versão do mod: commit `9ecca28` ou posterior (já instalado na pasta Mods em 2026-12-11).
+> Versão do mod: commit `5409c56` (instalado em 2026-12-11). **Teste em andamento: 2026-12-11** — jogo build **2.0.213.20** (Diaspora Beta).
 > Tempo estimado: 40–60 min. Marque `[x]` no que passar e anote o que falhar (print + passo).
 > Ainda **é esperado** ver em inglês: nomes de itens, criaturas, líquidos, terrenos e zonas (Etapa 3), diálogos e missões
 > (Etapa 5), nomes de facções e lugares lendários (Etapa 6). Não precisa anotar esses.
@@ -9,14 +9,24 @@
 
 ## 0. Preparação (5 min)
 
-- [ ] Abrir o jogo pela Steam. **Se aparecer qualquer janela ou texto vermelho de erro ao carregar, tire print** (é o teste mais importante: o motor C# mudou bastante).
-- [ ] Menu Principal → **Mods**: "Tradução Português (Brasil)" habilitado.
-- [ ] Idioma: **Português (Brasil)** (coluna da direita do menu).
-- [ ] Ligar o registro de textos sem tradução:
+- [x] Abrir o jogo pela Steam. **Se aparecer qualquer janela ou texto vermelho de erro ao carregar, tire print** (é o teste mais importante: o motor C# mudou bastante).
+- [x] Menu Principal → **Mods**: "Tradução Português (Brasil)" habilitado.
+- [x] Idioma: **Português (Brasil)** (coluna da direita do menu).
+- [x] Ligar o registro de textos sem tradução:
   1. **Opções → Aplicativo →** marcar **"Mostrar opções avançadas"**.
   2. **Opções → Depuração →** marcar **"Mostrar opções de Depuração (Tradução)"**.
   3. **Opções → Depuração (Tradução) →** marcar **"Registrar no Player.log strings ausentes na tradução"**.
-- [ ] (Opcional, ajuda muito) **Opções → Depuração →** marcar **"Habilitar salvar e carregar manual"**, para recarregar e repetir testes.
+- [x] (Opcional, ajuda muito) **Opções → Depuração →** marcar **"Habilitar salvar e carregar manual"**, para recarregar e repetir testes.
+
+
+**Resultado do passo 0 — ✅ aprovado**
+- Sem tela de erro; mod com "# SCRIPTS" e "# PATCHES DO HARMONY". `Player.log`: tradutor carregado
+  (`Loaded translator provider ... TranslatorPortuguese pt-BR`), nenhuma exceção.
+- ⚠️ 3 avisos de compilação: `GameObject.GetVerb` obsoleto em `PortugueseTokenPatches.cs` (funciona; trocar pelo replacer
+  `=object.verb:...=` numa próxima rodada).
+- ⚠️ Jogo atualizado para **2.0.213.20** (a varredura foi na .19): conferir se há strings novas no `ExampleLanguage`.
+- ❌ Inglês na interface (corrigir): título **"OPTIONS"** da tela de opções; tela de **Mods**: "Version", "Size",
+  "Location", "Tags", **"[Esc] Back"**, **"[r] Save and Reload"**, **"[u] Undo"**.
 
 ---
 
@@ -38,6 +48,24 @@ Comece **Novo Jogo → Mutante → Personalizar**.
 - [ ] Vocações humanoides em português (**Arconauta**, Pistoleiro, Saqueador... e "Alastradora"/"Traidora" para a trepadeira).
 - [ ] Na origem "ermos": linha "**+200 de reputação com** ..." (o nome da facção ainda pode estar em inglês).
 - [ ] Barra de habilidades no jogo: **Enraizar** e **Banhar-se ao Sol** (antes: "Take Root", "Bask").
+
+
+**Resultado do passo 1 (1ª rodada) — ⚠️ aprovado com correções**
+- ✅ Nomes de mutações e variantes (Chifres/Chifre/Elmo Ósseo/Galhada/Chifre Espiral, Bico, Ferrões, Gerações de Gás,
+  Garras/Garras Escavadoras, incompatibilidade "Garras é incompatível com Garras Escavadoras"), vocações (Arconauta,
+  Pistoleiro...), barra de navegação e local de origem (Joppa). Chegada em Joppa e registro em português.
+- ❌→🔧 Descrição dos Chifres mostrava `=horns.isPlural:...=` cru e "A/An chifre": na criação o chifre não é objeto ainda.
+  Corrigido com `=horns.verb:desponta=`/`=horns.verb:é=` + patch de plural para esse caso (`GenderedNounVerbPatch`).
+- ❌→🔧 "rounds" (Duração/Recarga): faltava `Templates.xml` (unidade padrão) → criado com "rodada".
+- ❌→🔧 Janela "Choose variant" → patch de títulos de `Popup.PickOption` ("Escolher variante").
+- ❌→🔧 Informações do genótipo redefinidas pelo Diaspora ("Mutations + 12 mutation points", "Balanced attribute
+  progression", "Hands make it easy to wield guns" + 3) → traduzidas.
+- ⏳ Nomes de facção (birds, antelopes, goatfolk, mysterious strangers) → Etapa 6. "chrome revolver" → Etapa 3.
+- ℹ️ **Não há escolha de gênero/pronomes**: o jogo vem com `EnableSelection="false"`. Para testar, instalei o mini-mod
+  **"[Teste] Escolha de gênero e pronomes"** (fonte em `tools/mod_teste_pronomes/`): habilite-o em **Mods** e reinicie;
+  a opção aparece em **Personalizar**. Desligue-o depois dos testes.
+- **Reteste** (após reiniciar o jogo): descrição de Chifres e variantes, "rodadas", título "Escolher variante",
+  informações do genótipo, e criação com gênero **feminino**.
 
 ---
 
@@ -94,9 +122,20 @@ Levantamento feito nos arquivos do jogo (`Creatures.xml`, pets do DLC) + wiki. P
   - [ ] **Shem -1** — robô chromeling, *they* (**elu/delu**)
   - [ ] **Euclid** — planta na sala de estudos de Barathrum, *it* (**ele**)
   - [ ] Demais Barathrumitas: gênero sorteado (podem ter "they"/neopronome)
-- [ ] **Pets** (se tiver o DLC *Pets of Harvest Dawn* ou códigos de pet; escolha o pet ao criar o personagem):
-  - [ ] **Frondzie** — **xe/xem/xyr** (**ilu/dilu**): o melhor teste de neopronome
-  - [ ] **Ercolano** (cadeira), **Moldfella** (fungo), **Herman** — *they* (**elu/delu**)
+- [ ] **Mascotes** (DLC *Pets of Harvest Dawn*; escolha em "Escolher Mascote" na criação). Pronomes conforme os arquivos do jogo:
+
+  | Pronome no jogo | Mascotes | Esperado em PT |
+  | :--- | :--- | :--- |
+  | xe/xem/xyr | **Frondzie** | ilu / dilu |
+  | *they* | **Ercolano**, **Gloaming**, **Herman**, **Moldfella** | elu / delu |
+  | *it* | important fish, Lorent Epsome | ele/ela (gênero da palavra) |
+  | sorteado | Snakelite | varia |
+  | masculino | Esbear, Hylaeus, Iopinax the Younger, Lyy, Uthabatafah | ele |
+  | feminino | **Man Opener** | ela |
+  | padrão da criatura | E-Ros, Ebenshabat, either / or, NaN-N/A | varia |
+
+  Melhores para testar: **Frondzie**, **Ercolano** ou **Moldfella**, e **Man Opener**. Olhe o mascote (**L**) e veja as
+  mensagens de ações dele ("ilu ataca", "elu segue você"...).
 
 **Um pouco mais adiante (opcional, nível ~8–20)**
 - [ ] **Bey Lah** (vila dos hindren, missão opcional *Kith and Kin*): hindren têm gênero sorteado entre fêmea, macho e

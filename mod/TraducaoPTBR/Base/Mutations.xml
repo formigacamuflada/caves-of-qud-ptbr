@@ -179,7 +179,7 @@
     </mutation>
     <mutation Name="Horns" DisplayName="Chifres" BearerDescription="os chifrudos">
       <description>
-        <p><gametext>=horns.A.name.or.plural= =horns.isPlural:despontam:desponta= da sua cabeça.</gametext></p>
+        <p><gametext>=horns.Name= =horns.verb:desponta= da sua cabeça.</gametext></p>
       </description>
       <leveltext>
         <p>20% de chance, ao atacar corpo a corpo, de chifrar o oponente</p>
@@ -190,7 +190,7 @@
           <case Value="LevelUp"><p>{{rules|Maior dificuldade do teste contra sangramento}}</p></case>
           <default><p>Chifradas podem causar sangramento</p></default>
         </switch>
-        <p><gametext>=horns.Name= =horns.isPlural:são:é= uma arma natural da classe lâmina curta.</gametext></p>
+        <p><gametext>=horns.Name= =horns.verb:é= uma arma natural da classe lâmina curta.</gametext></p>
         <p>+<stat Name="AV" /> AV</p>
         <p>Não pode usar elmos</p>
         <p><gametext>+100 de reputação com {{w|=faction:Antelopes=}} e {{w|=faction:Goatfolk=}}</gametext></p>

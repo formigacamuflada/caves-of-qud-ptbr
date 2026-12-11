@@ -40,3 +40,35 @@ namespace TraducaoPTBR.Language
         }
     }
 }
+
+namespace TraducaoPTBR.Language
+{
+    /// Títulos de janelas de escolha (Popup.PickOption) que o jogo escreve direto no código, fora da tabela de strings.
+    [HarmonyLib.HarmonyPatch]
+    public static class PortuguesePopupTitlePatch
+    {
+        private static readonly System.Collections.Generic.Dictionary<string, string> Titulos =
+            new System.Collections.Generic.Dictionary<string, string>
+            {
+                { "Choose variant", "Escolher variante" },
+            };
+
+        public static System.Collections.Generic.IEnumerable<System.Reflection.MethodBase> TargetMethods()
+        {
+            var type = HarmonyLib.AccessTools.TypeByName("XRL.UI.Popup");
+            if (type == null) yield break;
+            foreach (var m in type.GetMethods(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.DeclaredOnly))
+            {
+                if (!m.Name.StartsWith("PickOption") || m.IsGenericMethodDefinition) continue;
+                foreach (var p in m.GetParameters())
+                    if (p.Name == "Title" && p.ParameterType == typeof(string)) { yield return m; break; }
+            }
+        }
+
+        public static void Prefix(ref string Title)
+        {
+            if (PortugueseGrammarHelper.IsPortugueseActive && Title != null && Titulos.TryGetValue(Title, out string pt))
+                Title = pt;
+        }
+    }
+}

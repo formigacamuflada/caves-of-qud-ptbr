@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates Lang="pt-BR" Encoding="utf-8">
+  <!-- Unidade padrão dos <stat Name="Cooldown|Duration"/> sem Unit (ex.: "Recarga: 40 rodadas") -->
+  <statDefaultUnit Name="Cooldown" Unit="rodada" />
+  <statDefaultUnit Name="Duration" Unit="rodada" />
+</templates>
