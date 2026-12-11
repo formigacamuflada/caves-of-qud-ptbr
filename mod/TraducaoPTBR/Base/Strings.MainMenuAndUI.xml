@@ -237,4 +237,8 @@
   <string Context="Missile Weapon Area fire" ID="{{W|[=commandKey:CmdFire=]}} fire">{{W|[=commandKey:CmdFire=]}} disparar</string>
   <string Context="Missile Weapon Area reload" ID="{{W|[=commandKey:CmdReload=]}} reload">{{W|[=commandKey:CmdReload=]}} recarregar</string>
   <string Context="Missile Weapon Area no weapon equipped" ID="{{K|You have no missile weapons equipped.}}">{{K|Nenhuma arma à distância equipada.}}</string>
+  <!-- Tela de livro (botões; o texto dos livros é da Etapa 5) -->
+  <string Context="BookScreen - Prev Page Button" ID="Prev Page">Página Anterior</string>
+  <string Context="BookScreen - Prev Page Button" ID="Next Page">Próxima Página</string>
+  <string Context="BookScreen - Prev Page Button" ID="Close Book">Fechar Livro</string>
 </strings>

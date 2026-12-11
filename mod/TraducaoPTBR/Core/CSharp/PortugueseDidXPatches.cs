@@ -52,6 +52,19 @@ namespace TraducaoPTBR.Language
             catch (Exception) { return null; }
         }
 
+        /// Busca na tabela de strings de um contexto (null = sem contexto) sem registrar "miss" no Player.log.
+        public static bool BuscarSemLog(string contexto, string id, out string valor)
+        {
+            valor = null;
+            if (string.IsNullOrEmpty(id)) return false;
+            try
+            {
+                var t = ContextStrings?.Invoke(null, new object[] { contexto }) as IDictionary<string, string>;
+                return t != null && t.TryGetValue(id, out valor) && !string.IsNullOrEmpty(valor);
+            }
+            catch (Exception) { return false; }
+        }
+
         public static bool Ativo => PortugueseGrammarHelper.IsPortugueseActive && ContextStrings != null && HandleMessage != null;
 
         public static string Chave(string verb, string prep, GameObject obj, bool objPoss, string iprep, GameObject iobj, bool iobjPoss, string extra)

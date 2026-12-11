@@ -189,6 +189,10 @@ nos prints são a principal fonte de correções.
   - O mesmo `=verb=` às vezes é usado conjugado e "cru" (salto, açougue, implantar): os textos usam a 3ª pessoa nos dois casos.
   - Verbos definidos em objetos (Etapa 3: `fabricateVerb`, verbos de granada/implantação) devem vir na 3ª pessoa do singular.
   - Palavras que o jogador digita para confirmar: APOSENTAR, DESISTO, SAIR, ABRIR ARCA, ENCERRAR JOGO, DECOLAR.
+  - **Mensagens fixas no código (3ª categoria, ~530 chamadas):** `AddPlayerMessage("You don't penetrate " +
+    Defender.poss("armor") + ...)`, `Popup.Show("You have received a new quest, " + ...)` etc. Não passam pela tabela
+    nem pelo DidX. Proposta: tabela de padrões com `*` (mesmo formato do DidX) aplicada no prefixo que já existe em
+    `AddPlayerMessage`/`Popup.Show*` (`PortugueseMessagePatches.cs`). Levantamento: grep em `.decomp/full`.
   - **DidX (`Strings.DidX.xml`):** ~56 chamadas com complemento calculado ficaram em inglês (ver `Player.log`).
     As de combate dependem das **partes do corpo** ("chop off the snapjaw's left arm"): os nomes vêm de `Bodies.xml`,
     que, como o `Genders.xml`, não está no `ExampleLanguage` — precisa de patch C# (nomes + artigo) antes.

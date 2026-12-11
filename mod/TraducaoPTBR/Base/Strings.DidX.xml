@@ -115,6 +115,11 @@
   <string Context="DidX" ID="feel less stiff">=verb:se sente= menos rígid=subject.gen:o:a:e=</string>
   <string Context="DidX" ID="feel a bit glitchy">=verb:se sente= meio instável</string>
   <string Context="DidX" ID="begin healing">=verb:começa= a se curar</string>
+  <string Context="DidX" ID="begin bleeding">=verb:começa= a sangrar</string>
+  <string Context="DidX" ID="begin bleeding from another wound">=verb:começa= a sangrar de outro ferimento</string>
+  <string Context="DidX" ID="stop bleeding">=verb:para= de sangrar</string>
+  <!-- "are" + nome de efeito já traduzido (ex.: "agarrado por um ..."); o mais genérico, usado só se nada mais casar -->
+  <string Context="DidX" ID="are *">=verb:está= {1}</string>
   <string Context="DidX" ID="begin meditating">=verb:começa= a meditar</string>
   <string Context="DidX" ID="enter a trance">=verb:entra= em transe</string>
   <string Context="DidX" ID="enter a berserk fury">=verb:entra= em fúria berserk</string>

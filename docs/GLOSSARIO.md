@@ -183,7 +183,7 @@ Base: **sistema elu** (o mais difundido em PT-BR; usado na tradução oficial de
 | it (*neuter*) | coisas, animais | **ele/ela conforme o gênero da palavra** |
 | they (plural) | grupos | **eles / elas / si mesmos(as)** |
 | sie / hir | neopronome (jogador/opção) | **elu / delu** |
-| xe / xem / xyr | neopronome | **ilu / dilu** |
+| xe / xem / xyr | neopronome | **ilu / dilu / si mesme** |
 | ze / zir | neopronome | **el / del** (distinto de sie) |
 | qe / qem / qyr | Ehalcodon | **elu / delu** |
 | neopronomes **gerados** pelo jogo | NPCs com pronome sorteado ("generate") | **elu / delu** |

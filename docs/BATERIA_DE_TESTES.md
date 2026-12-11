@@ -112,6 +112,51 @@ Comece **Novo Jogo → Mutante → Personalizar**.
 - ✅ **Reteste aprovado (Gato Mutante → Vocações Humanoides):** ícones de gato, vocações traduzidas e opção de voltar
   **"Vocações Animais"**. Criação do Diaspora corrigida.
 
+**Escolha de gênero e pronomes (mini-mod ligado) — ❌→🔧**
+- ✅ As linhas "Gênero:" / "Pronomes:" aparecem em Personalizar; títulos "Escolher Gênero" / "Escolher Conjunto de Pronomes".
+- ❌→🔧 Opções em inglês: gêneros (nonspecific, neuterperson, male, female, collective, males, females) e conjuntos
+  ("she/her/her/hers/herself/woman/girl/..."); nos neopronomes, termos em inglês ("elu/.../si mesme/human/child/friend/
+  child/sib/progenitor"). Corrigido: `PortuguesePronounLabels.cs` (só o texto exibido; o nome interno é chave) e
+  termos de tratamento no `PronounSets.xml` (pessoa/criança/amigue/filhe/irmane/progenitore — também valem nos diálogos).
+- **Reteste:** abrir as duas janelas; esperado "feminino (ela)", "não especificado (elu)"... e
+  "ela/dela/si mesma/mulher/menina/amiga/filha/irmã/mãe"; a linha "Gênero:" mostra o rótulo em português.
+- ✅ Decisão do usuário: o conjunto **ilu** passa a usar o reflexivo "**si mesme**" (antes "si mesmu"), como elu e el.
+
+**Passo 2 (Trepadeira Mutante feminina, Joppa) — ⚠️**
+- ✅ Motor DidX no jogo: "**Você acaricia sappy Man Opener.**"; "Você passa por...", "Você vadeia uma poça de...",
+  "O watervine farmer colhe um vinewafer.", "Você descobre a localização de Kinip.", "É você." (olhar a si mesma),
+  hora do dia "Sol de Sal Crescente".
+- ❌→🔧 Barra de habilidades: "**Bask**" (mutação Photosynthesis do Diaspora passa o nome fixo no código) → patch
+  `AbilityNamePatch` (nome procurado na tabela sem contexto). Vale para **personagens novos**.
+- ❌→🔧 Barra de status: "**Satisfeito**" com personagem feminina → `SustenanceLabelPatch` (Satisfeita/Satisfeite,
+  Sedenta, Faminta...). Esperado já no save atual.
+- ❌→🔧 Nível de ferimento ao olhar (L): "Perfeito" para personagem feminina → `WoundLevelPatch` (Perfeita/Perfeite,
+  Ferida, Machucada, Danificada...), conforme quem é olhado. **Os patches C# só valem depois de reiniciar o jogo.**
+- ❌→🔧 Livro: "[←] Prev Page / Next Page / Close Book" → "Página Anterior / Próxima Página / Fechar Livro".
+- ⏳ Etapa 3: "sappy clone of ...", nomes de itens/criaturas/móveis, descrição do vaso, "Sappy Man Opener gives você a
+  playful shove." (tag `PetResponse` do mascote), "gravado vase" (ordem adjetivo+nome, pendência do motor de nomes).
+- ⏳ Etapa 5: diálogos ("Let's trade. [begin trade]", "Don't want trouble.", "*Man Opener ducks her head...*"), livro
+  "Good Things Don't Last", diário ("You note the location of ... section of your journal", contexto JournalMapNote),
+  missões ("You have received a new quest, X!" e "You note this piece of information..." — **fixos no código**:
+  `Quest.cs` e `JournalSultanNote/VillageNote/Observation.cs`, vão precisar de patch C#).
+- ℹ️ Os patches C# desta rodada não apareceram porque o jogo foi aberto às 17:31 e eles foram instalados às 17:45:
+  **reiniciar o jogo** para ver "Satisfeita"/"Faminta", "Perfeita" e "Banhar-se ao Sol" (personagem novo).
+- ✅ Gênero de NPC funcionando: animais herdam `RandomGender="male,female"` (cada indivíduo sorteia) → "**A** weeater",
+  "**A** glowcrow" / "**O** glowcrow"; clone de personagem feminina → "**A** clone"; descrição da Man Opener (texto
+  da Etapa 3) já com "**ela**". Bom teste de pronome sem diálogos: olhar (L) NPCs e mascotes.
+- ❌→🔧 DidX ausentes no `Player.log`: "begin bleeding", "stop bleeding", "are agarrado por..." → adicionados.
+- ❌ **Mensagens fixas no código** (3ª categoria, ~500): o código cola pedaços em inglês e manda direto ao registro,
+  sem tabela e sem DidX — "You don't penetrate X's armor with...", "You hit X with Y (x1) for N damage!",
+  "X begins flying", "X's shot goes wild!", "Engagement style: aggressive". Precisa de motor próprio (ver HANDOFF).
+  Mais exemplos (nível 2, deserto): "Your companion, a clone of X, died. She was accidentally killed by você."
+  (`GameObject.cs`), "Man Opener slips on the slime!", "A central lobe sprouts from your body!", barra de mira
+  "Space-select | unlock (F1) | Fire Missile Weapon" (`MissileWeapon.cs`).
+- ✅ Subir de nível: "Você subiu de nível! Agora está no nível 2!", "Você ganha 7 de Pontos de Vida / 50 de Pontos de
+  Perícia / 1 de Ponto de Mutação", "Você começa a produzir um novo broto!", "Disparar Laser (4 cargas)", "Pós-Sol".
+- ⚠️ `MODERROR [Diaspora] NullReferenceException em HistoryKit.HistoricSpice.Init` ao gerar o mundo: vem do
+  HistorySpice do próprio DLC (o mod não tem HistorySpice); conferir com o mod desligado se também ocorre.
+- ⏳ Etapa 6: gravação histórica do vaso ("While traveling through Kinip..."), "Stained Lure Khothridukhtgift".
+
 ---
 
 ## 2. Primeiros passos e registro de mensagens (10 min)
