@@ -337,7 +337,7 @@
   <string Context="Dominate Ability Name" ID="Dominate Creature">Dominar Criatura</string>
   <string Context="Domination Target Picker Label" ID="Dominate">Dominar</string>
   <string Context="ForceBubble ActivatedAbility Name" ID="Force Bubble">Bolha de Força</string>
-  <string Context="ForceWall ActivatedAbility Name" ID="Force Wall">Muro de Força</string>
+  <string Context="ForceWall ActivatedAbility Name" ID="Force Wall">Muralha de Força</string>
   <string Context="Kindle TargetPicker Label" ID="Kindle">Atear Fogo</string>
   <string Context="Kindle ActivatedAbility Name" ID="Kindle">Atear Fogo</string>
   <string Context="LeyShifting Ability Name" ID="Ley Shift">Deslocamento Ley</string>
@@ -495,4 +495,39 @@
 
   <!-- Locais -->
   <string ID="Recoming nook at Gyl">Nicho da Reascensão em Gyl</string>
+  <!-- Entradas sem contexto (valem para qualquer tela que use o mesmo texto) -->
+  <string ID="Bask">Banhar-se ao Sol</string>
+  <string Context="AbilityTakeRootActivate" ID="Take Root">Enraizar</string>
+  <string ID="Take Root">Enraizar</string>
+  <string Context="ZoneManager Build Zone UI Status String" ID="Building zone...">Construindo zona...</string>
+  <string Context="Search Input - Placeholder text" ID="{{K|&lt;search&gt;}}">{{K|&lt;buscar&gt;}}</string>
+  <string ID="Deactivate Holographic Decoy">Desativar Chamariz Holográfico</string>
+  <string ID="Activate Holographic Decoy">Ativar Chamariz Holográfico</string>
+  <string ID="Activate Flume-Flier">Ativar Flume-Flier</string>
+  <string ID="Activate Stopsvalinn">Ativar Stopsvalinn</string>
+  <string ID="Change Grip">Mudar Empunhadura</string>
+  <string ID="Confusion">Confusão</string>
+  <string ID="Chill">Resfriar</string>
+  <string ID="Disintegration">Desintegração</string>
+  <string ID="Force Bubble">Bolha de Força</string>
+  <string ID="Force Wall">Muralha de Força</string>
+  <string ID="Kindle">Atear Fogo</string>
+  <string ID="Syphon Vim">Sifonar Vitalidade</string>
+  <string ID="Toast">Tostar</string>
+  <string ID="Stunning Force">Força Atordoante</string>
+  <string ID="Teleport">Teletransportar</string>
+  <string ID="Teleport Other">Teletransportar Outro</string>
+  <string ID="Teleport Others">Teletransportar Outros</string>
+  <string ID="Time Dilation">Dilatação Temporal</string>
+  <string ID="Discharge">Descarregar</string>
+  <string ID="Power Devices">Energizar Dispositivos</string>
+  <string ID="Metamorphosis">Metamorfose</string>
+  <string ID="Decapitate">Decapitar</string>
+  <string ID="Dismember">Desmembrar</string>
+  <string ID="Butcher Corpses">Carnear Cadáveres</string>
+  <string ID="Flurry">Rajada de Golpes</string>
+  <string ID="Make Camp">Acampar</string>
+  <string ID="Charge">Investida</string>
+  <string ID="Juke">Finta</string>
+  <string ID="Sprint">Disparada</string>
 </strings>
