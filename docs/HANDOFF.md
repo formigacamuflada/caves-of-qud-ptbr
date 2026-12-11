@@ -61,6 +61,9 @@ nos prints são a principal fonte de correções.
 8. **Ordinais:** o motor gera `23º`. A fonte do jogo desenha o `º` parecido com `°`, mas está certo.
 9. **Títulos de origem:** a barra de navegação da criação de personagem mostra só a 1ª linha do `<title>`.
    Decisão do usuário: a palavra que distingue vem em destaque na 1ª linha (`{{G|colinas}}&#xA;ermos`), como no original.
+10. **Contexto das strings:** uma `<string Context="X" ID="Y">` só vale para aquele contexto. O mesmo texto pode ser
+    pedido por outro código com outro Context (ex.: "Bask" de plantas do Diaspora) e cair no inglês. Para nomes curtos
+    e inequívocos, crie também uma entrada sem `Context`.
 
 ## 4. Pendências conhecidas
 
