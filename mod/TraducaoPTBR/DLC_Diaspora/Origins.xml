@@ -6,7 +6,7 @@
 
   <origin Name="WildsDesertCanyon">
     <displayName>ermos dos cânions desérticos</displayName>
-    <title>ermos dos&#xA;{{G|cânions desérticos}}</title>
+    <title>{{G|cânions desérticos}}&#xA;ermos</title>
     <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila nos cânions do deserto.</text>
@@ -20,7 +20,7 @@
 
   <origin Name="WildsHills">
     <displayName>ermos das colinas</displayName>
-    <title>ermos das&#xA;{{G|colinas}}</title>
+    <title>{{G|colinas}}&#xA;ermos</title>
     <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila nas colinas.</text>
@@ -34,7 +34,7 @@
 
   <origin Name="WildsSaltmarsh">
     <displayName>ermos do pântano salgado</displayName>
-    <title>ermos do&#xA;{{G|pântano salgado}}</title>
+    <title>{{G|pântano salgado}}&#xA;ermos</title>
     <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila nos pântanos salgados.</text>
@@ -48,7 +48,7 @@
 
   <origin Name="WildsSaltdunes">
     <displayName>ermos das dunas de sal</displayName>
-    <title>ermos das&#xA;{{G|dunas de sal}}</title>
+    <title>{{G|dunas de sal}}&#xA;ermos</title>
     <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila nas dunas de sal.</text>
@@ -62,7 +62,7 @@
 
   <origin Name="WildsJungle">
     <displayName>ermos da selva</displayName>
-    <title>ermos da&#xA;{{G|selva}}</title>
+    <title>{{G|selva}}&#xA;ermos</title>
     <description Load="Replace">
       <line>
         <text>Ermos aleatórios próximos a uma vila na selva.</text>

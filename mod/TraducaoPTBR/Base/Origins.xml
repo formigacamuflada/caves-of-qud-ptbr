@@ -30,7 +30,7 @@
   </origin>
   <origin Name="VillageSaltmarsh">
     <displayName>vila do pântano salgado</displayName>
-    <title>vila do&#xA;{{G|pântano salgado}}</title>
+    <title>{{G|pântano salgado}}&#xA;vila</title>
     <description Load="Replace">
       <line>
         <text>Vila aleatória nos pântanos salgados.</text>
@@ -53,7 +53,7 @@
   </origin>
   <origin Name="VillageSaltdunes">
     <displayName>vila das dunas de sal</displayName>
-    <title>vila das&#xA;{{Y|dunas de sal}}</title>
+    <title>{{Y|dunas de sal}}&#xA;vila</title>
     <description Load="Replace">
       <line>
         <text>Vila aleatória nas dunas de sal.</text>
@@ -76,7 +76,7 @@
   </origin>
   <origin Name="VillageDesertCanyon">
     <displayName>vila dos cânions desérticos</displayName>
-    <title>vila dos&#xA;{{W|cânions desérticos}}</title>
+    <title>{{W|cânions desérticos}}&#xA;vila</title>
     <description Load="Replace">
       <line>
         <text>Vila aleatória nos cânions do deserto.</text>
@@ -96,7 +96,7 @@
   </origin>
   <origin Name="VillageHills">
     <displayName>vila das colinas</displayName>
-    <title>vila das&#xA;{{Y|colinas}}</title>
+    <title>{{Y|colinas}}&#xA;vila</title>
     <description Load="Replace">
       <line>
         <text>Vila aleatória nas colinas.</text>
