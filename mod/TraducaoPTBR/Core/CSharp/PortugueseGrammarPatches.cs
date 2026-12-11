@@ -88,7 +88,16 @@ namespace TraducaoPTBR.Language
             (new Regex(@"\bPor os\b", RegexOptions.Compiled), "Pelos"),
             (new Regex(@"\bPor as\b", RegexOptions.Compiled), "Pelas"),
             (new Regex(@"\bPor o\b", RegexOptions.Compiled), "Pelo"),
-            (new Regex(@"\bPor a\b", RegexOptions.Compiled), "Pela")
+            (new Regex(@"\bPor a\b", RegexOptions.Compiled), "Pela"),
+
+            (new Regex(@"\ba os\b", RegexOptions.Compiled), "aos"),
+            (new Regex(@"\ba as\b", RegexOptions.Compiled), "às"),
+            (new Regex(@"\ba o\b", RegexOptions.Compiled), "ao"),
+            (new Regex(@"\ba a\b", RegexOptions.Compiled), "à"),
+            (new Regex(@"\bA os\b", RegexOptions.Compiled), "Aos"),
+            (new Regex(@"\bA as\b", RegexOptions.Compiled), "Às"),
+            (new Regex(@"\bA o\b", RegexOptions.Compiled), "Ao"),
+            (new Regex(@"\bA a\b", RegexOptions.Compiled), "À")
         };
 
         public static string ApplyContractions(string text)

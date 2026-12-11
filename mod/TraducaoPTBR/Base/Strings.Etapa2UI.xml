@@ -183,7 +183,7 @@
   <string Context="Tinkering Can'tUseTheIngredient" ID="You cannot use the ingredient!">Você não pode usar o ingrediente!</string>
   <string Context="Tinkering Snapshot =oldname=" ID="=item.the.name|strip=">=item.the.name|strip=</string>
   <string Context="Tinkering YouModXToBeY" ID="You mod =oldname= to be =modtype|color:C=.">Você aplica a modificação =modtype|color:C= em =oldname=.</string>
-  <string Context="Tinkering TookOnNewQualities" ID="=subject.Does:seem= to have taken on new qualities.">=subject.Does:seem= ter adquirido novas qualidades.</string>
+  <string Context="Tinkering TookOnNewQualities" ID="=subject.Does:seem= to have taken on new qualities.">=subject.Does:parece= ter adquirido novas qualidades.</string>
   <string Context="Tinkering Don'tHaveRequiredSkill" ID="You don't have the required skill: =skill=!">Você não tem a perícia necessária: =skill=!</string>
   <string Context="Tinkering YouTinkerUp" ID="You tinker up =num.a.or.x.things#object=!">Você fabrica =num.a.or.x.things#object=!</string>
 
@@ -311,12 +311,12 @@
   <string Context="Stopsvaalinn ActivatedAbility Name" ID="Activate Stopsvalinn">Ativar Stopsvalinn</string>
   <string Context="SummoningCurio TargetPicker Label" ID="Fabricate =creature.displayNameOnlyDirect|strip=">Fabricar =creature.displayNameOnlyDirect|strip=</string>
   <string Context="TemperatureController Ability Name" ID="Set Target Temperature">Definir Temperatura-Alvo</string>
-  <string Context="Toolbox WarnTinkeringBonus UnpoweredBonusAvailable" ID="=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= full benefits?">=subject.The.name= =subject.is= sem energia. Deseja continuar sem aproveitar =subject.its= bônus por completo?</string>
-  <string Context="Toolbox WarnTinkeringBonus UnpoweredBonusNotAvailable" ID="=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= benefits?">=subject.The.name= =subject.is= sem energia. Deseja continuar sem =subject.its= bônus?</string>
-  <string Context="Toolbox WarnTinkeringBonus BootingBonusAvailable" ID="=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= full benefits?">=subject.The.name= ainda =subject.is= inicializando. Deseja continuar sem aproveitar =subject.its= bônus por completo?</string>
-  <string Context="Toolbox WarnTinkeringBonus BootingBonusNotAvailable" ID="=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= benefits?">=subject.The.name= ainda =subject.is= inicializando. Deseja continuar sem =subject.its= bônus?</string>
-  <string Context="Toolbox WarnTinkeringBonus InoperativeBonusAvailable" ID="=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= full benefits?">=subject.The.name= =subject.is= inoperante. Deseja continuar sem aproveitar =subject.its= bônus por completo?</string>
-  <string Context="Toolbox WarnTinkeringBonus InoperativeBonusNotAvailable" ID="=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= benefits?">=subject.The.name= =subject.is= inoperante. Deseja continuar sem =subject.its= bônus?</string>
+  <string Context="Toolbox WarnTinkeringBonus UnpoweredBonusAvailable" ID="=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= full benefits?">=subject.The.name= =subject.verb:está= sem energia. Deseja continuar sem aproveitar todos os seus bônus?</string>
+  <string Context="Toolbox WarnTinkeringBonus UnpoweredBonusNotAvailable" ID="=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= benefits?">=subject.The.name= =subject.verb:está= sem energia. Deseja continuar sem os seus bônus?</string>
+  <string Context="Toolbox WarnTinkeringBonus BootingBonusAvailable" ID="=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= full benefits?">=subject.The.name= ainda =subject.verb:está= inicializando. Deseja continuar sem aproveitar todos os seus bônus?</string>
+  <string Context="Toolbox WarnTinkeringBonus BootingBonusNotAvailable" ID="=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= benefits?">=subject.The.name= ainda =subject.verb:está= inicializando. Deseja continuar sem os seus bônus?</string>
+  <string Context="Toolbox WarnTinkeringBonus InoperativeBonusAvailable" ID="=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= full benefits?">=subject.The.name= =subject.verb:está= inoperante. Deseja continuar sem aproveitar todos os seus bônus?</string>
+  <string Context="Toolbox WarnTinkeringBonus InoperativeBonusNotAvailable" ID="=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= benefits?">=subject.The.name= =subject.verb:está= inoperante. Deseja continuar sem os seus bônus?</string>
   <string Context="BandageMedication TargetPicker Label" ID="Bandage whom?">Enfaixar quem?</string>
   <string Context="GripChange ActivatedAbility Name" ID="Change Grip">Mudar Empunhadura</string>
   <string Context="ModSmartNock Ability Name" ID="Smart Nock">Entalhe Inteligente</string>

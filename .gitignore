@@ -22,3 +22,6 @@ Caves of Qud/
 *.exe
 *.rpm
 LibraryCorpus.json
+
+# Codigo descompilado do jogo (consulta local; nunca publicar)
+.decomp/

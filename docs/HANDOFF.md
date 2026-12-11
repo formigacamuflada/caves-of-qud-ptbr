@@ -1,7 +1,7 @@
 # HANDOFF — Contexto para o próximo agente
 
-> Leia isto primeiro. Depois leia `README.md`, `docs/GLOSSARIO.md` (terminologia obrigatória)
-> e `docs/PLANO_E_VARREDURA.md` (plano mestre das 6 etapas e a arquitetura descoberta no jogo).
+> Leia isto primeiro. Depois leia `README.md` e `docs/GLOSSARIO.md` (terminologia obrigatória).
+> Este arquivo é a fonte única do estado do projeto: substitui o antigo plano/varredura do Antigravity (no histórico do Git).
 > Mantenha este arquivo atualizado ao terminar cada sessão de trabalho.
 
 ## 1. Estado atual
@@ -14,6 +14,31 @@
 | 4 — Conjugação verbal e logs de combate | Não iniciada |
 | 5 — Diálogos, missões, livros, manual | Não iniciada |
 | 6 — História procedural, nomes, facções, Markov | Não iniciada |
+
+### Escopo de cada etapa (arquivos do jogo e volume)
+
+Fontes em `...\StreamingAssets\Base\ExampleLanguage\` (salvo indicação). Linhas aproximadas.
+
+| Etapa | Arquivos | Volume |
+| :--- | :--- | :--- |
+| 3 — Mundo material | `Items` (4.051), `Creatures` (4.377), `Furniture` (1.886), `HiddenObjects` (1.301), `Walls` (679), `Foods` (626), `ZoneTerrain` (496), `Data` (481), `Liquids` (370), `WorldTerrain` (271), `Mods` (69), `Widgets` (61), `Biomes` (59) + *Diaspora* `Objects/` (Items, Creatures, Terrain, Data) + *PetsPack1* (57 mini-XMLs, ~1.500; pasta condicional `"Dependency": "PetsPack1"` ainda a criar) | ~16.000 |
+| 4 — Verbos e mensagens | `Strings.example.xml`, contextos que não são das Etapas 5/6 (~3.700 strings) | em andamento |
+| 5 — Campanha | `Strings.Conversations` (15.992), `Books` (1.860), `Manual` (565), `Quests` (345) + strings com contexto Quest/Conversation/Book/Journal/Tutorial (~280) | ~19.000 |
+| 6 — Procedural | `HistorySpice.jsonc` (Base) + `HistorySpice.jsonc` do *Diaspora*, `Naming` (4.453), `Factions` (108), `ChiliadFactions` (181), `Relics` (75), `SparkingBaetyls`, `Corpus/` (livros de Markov), `Genders.xml` (pronomes de NPC) + strings com contexto HistoricEvent/Naming/Faction/Cooking/Gospel/KithAndKin (~1.230) | ~10.000 + corpus |
+
+Já feitos fora da etapa "natural": `Items.Cybernetics.xml` e `Items.MutationEquipment.xml` (excluir na Etapa 3);
+`PhysicalPhenomena.xml` (gases, Etapa 2).
+
+### Ferramentas de depuração do jogo
+`Options.xml` do jogo tem `OptionDebugTranslations` e `OptionDebugStringTableMisses`: ligadas, gravam no `Player.log`
+(`%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Player.log`) cada string exibida que não está na tabela.
+É o melhor jeito de achar o que falta depois de cada etapa.
+
+### Código do jogo (consulta)
+O usuário gera código descompilado do jogo em `.decomp/` (fora do Git, nunca publicar) com o `ilspycmd`; o agente não deve
+descompilar por conta própria. Tipos úteis já gerados: `GameObjectReplacers`, `StringReplacers`, `ListReplacers`,
+`PostProcessors`, `Grammar`, `GameText`, `GameObject`. Se faltar algum, peça ao usuário (ver comando no histórico da sessão
+de 2026-12-10 ou adapte: `ilspycmd -t <Tipo> -r <Managed> <Managed>\Assembly-CSharp.dll`).
 
 Histórico de quem fez o quê: `git log`. O usuário testa no jogo e manda prints; os problemas vistos
 nos prints são a principal fonte de correções.
@@ -53,9 +78,13 @@ nos prints são a principal fonte de correções.
    Nos arquivos crus do Diaspora, inclua `DisplayName` traduzido mesmo quando a origem não o tem.
 4. **Tokens `=...=`:** a chave (antes do primeiro `:`) não muda; o argumento depois do `:` é texto exibível e DEVE ser
    traduzido (`=number.pluralize:square=` → `=number.pluralize:quadrado=`). O validador compara só a chave.
-5. **Verbos:** `=x.verb:...=`, `=subject.Does:...=`, `=subject.is=` ainda saem em inglês, porque o motor C# não conjuga.
-   Quando der, contorne com `=obj.isPlural:plural:singular=` (ex.: Chifres em `Base/Mutations.xml`). O resto fica para a Etapa 4.
-   `Base/DamageTypes.xml` usa `=target.Does:sofre=` e precisa ser revisto na Etapa 4.
+5. **Verbos (Etapa 4):** nos tokens, escreva o verbo em português na 3ª pessoa do singular: `=subject.Does:sofre=`,
+   `=object.verb:cai=`, `=x.verb:ganha:perde=`. O motor (`Core/CSharp/PortugueseVerbPatches.cs`) gera o plural quando o sujeito
+   é plural. O "singular they" fica no singular. Verbos em inglês (textos não traduzidos) seguem a regra original do jogo.
+   **Não use** `=x.is=` (é o "are" inglês), `=x.has=` nem `=x.it.does=` (escreve "you" fixo): troque por `=x.verb:é/está/tem=`.
+   O verbo português não pode coincidir com um verbo inglês da lista do patch (ex.: "come" → use "devora").
+   **Possessivos** (`=x.its=`, `=x.name's=`): reescreva com "seu/sua" ou "de =x.the.name=".
+   **Contrações:** escreva "de =x.the.name="; o motor contrai na tela (`PortugueseMessagePatches.cs`).
 6. **Unidades:** escreva-as no singular (`Unit="rodada"`); o motor pluraliza via `PortugueseGrammarPatches.cs`.
 7. **Cores:** `{{rules|Aumento de <stat .../>}}` é válido; a cor envolve o elemento filho.
 8. **Ordinais:** o motor gera `23º`. A fonte do jogo desenha o `º` parecido com `°`, mas está certo.

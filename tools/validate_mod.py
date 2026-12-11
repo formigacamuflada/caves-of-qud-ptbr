@@ -19,6 +19,27 @@ from pathlib import Path
 TOKEN_RE = re.compile(r"=([A-Za-z][A-Za-z0-9_.!|\-\[\]]*)(?::[^=<>\n]*)?=")
 
 
+# Tokens de verbo são intercambiáveis na tradução: =x.is= / =x.has= / =x.it.does= etc. devem virar
+# =x.verb:é= ou =x.Does:sofre= (o motor PT-BR conjuga só verbos em português).
+VERB_TOKEN_RE = re.compile(r"^(.*?)\.?(is|are|has|have|it\.does|it\.is|itis|ithas|verb|does|did|doesly|doesly\.if|didly)$", re.IGNORECASE)
+
+
+# Pronomes ingleses (its/his/her/their/it/they...): em português o possessivo concorda com o objeto possuído
+# e o sujeito costuma ser omitido, então a tradução pode dispensar esses tokens.
+OPTIONAL_TOKEN_RE = re.compile(
+    r"(^|\.)(its|Its|his|His|her|Her|their|Their|it|It|they|They|he|He|she|She|them|Them|him|Him|"
+    r"itself|Itself|themselves|himself|herself|possessive|Possessive|subjective|Subjective|objective|Objective|"
+    r"reflexive|Reflexive|theirs|substantivePossessive|poss|Poss)$"
+)
+
+
+def normalize_token(key: str) -> str:
+    m = VERB_TOKEN_RE.match(key)
+    if m:
+        return (m.group(1) or "") + "<verbo>"
+    return key
+
+
 def check_shader_balance(text: str) -> str | None:
     depth = 0
     i = 0
@@ -105,9 +126,9 @@ def validate() -> int:
                     trans_val = elem.attrib.get("Value")
                     if trans_val is None:
                         trans_val = elem.text or ""
-                    orig_tokens = set(TOKEN_RE.findall(orig_id))
-                    trans_tokens = set(TOKEN_RE.findall(trans_val))
-                    missing = orig_tokens - trans_tokens
+                    orig_tokens = {normalize_token(t) for t in TOKEN_RE.findall(orig_id)}
+                    trans_tokens = {normalize_token(t) for t in TOKEN_RE.findall(trans_val)}
+                    missing = {t for t in orig_tokens - trans_tokens if not OPTIONAL_TOKEN_RE.search(t)}
                     extra = trans_tokens - orig_tokens
                     if missing:
                         errors.append(
