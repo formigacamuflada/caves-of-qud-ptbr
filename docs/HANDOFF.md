@@ -56,6 +56,15 @@ O jogo tem dois sistemas, e ambos aparecem em mensagens, descrições e diálogo
   e descrições exibidas na criação de personagem (Skills, Mutations, HiddenMutations, Subtypes): lá o jogador ainda não
   existe e `=player.gen=` pode sair cru. Testar no jogo antes de estender.
 
+**Levantamento de NPCs (2026-12-11, `Creatures.xml` + PetsPack1):** pronomes fixos ou sorteados por tag
+`Gender` / `PronounSet` / `RandomGender` / `RandomPronounSet`. Casos ainda **sem tradução**:
+- `PronounSet="qe/qem/qyr"` (Ehalcodon, nível 60) — não existe no `PronounSets.xml`.
+- `RandomPronounSet` com **`generate`** (lavradores de Joppa, Barathrumitas, Mecanimistas, Buscadores, alquimistas,
+  pistoleiro misterioso): o jogo **inventa** conjuntos de neopronomes, em inglês. Decidir: manter as formas inventadas
+  (são palavras novas de qualquer jeito) ou mapear para elu/ilu/el no patch.
+- `PronounSet="He/Him/His/His/Himself/god/godling/lord/Son/Brother/Father"` (Oboroqoru): pronomes divinos com maiúscula.
+Roteiro de teste com os NPCs acessíveis cedo: `docs/BATERIA_DE_TESTES.md`, seção 5.
+
 **Pesquisa (2026-12-11) — linguagem neutra em PT-BR, para decidir os pronomes:**
 - Não há norma oficial. O **sistema elu** (elu/delu/nelu; artigo le/ume; possessivo sue; terminação -e: amigue, cansade) é o mais
   difundido na escrita e foi o usado na localização oficial PT-BR de **Baldur's Gate 3** (Altagram). O segundo mais comum é o

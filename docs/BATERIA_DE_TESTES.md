@@ -81,11 +81,34 @@ Opcional: repetir alguns itens com personagem de **pronome neutro** (se disponí
 
 ---
 
-## 5. Pronomes e NPCs (5 min)
+## 5. Pronomes e NPCs (10–15 min)
 
-- [ ] Olhar (**L**) NPCs em Joppa e ler descrições: pronomes **ele/ela** (e **elu** se houver alguém com "they").
-- [ ] Mensagens sobre ações de NPCs: "**ele/ela** + verbo" (sem "it"/"he"/"she").
-- [ ] (Se passar por um povoado de **hindren**, como Bey Lah): termos como "gamo", "minha corça", "hartind" e pronomes neutros — só se cruzar com eles.
+Levantamento feito nos arquivos do jogo (`Creatures.xml`, pets do DLC) + wiki. Pronome esperado em português entre parênteses.
+
+**Acessíveis logo no início**
+- [ ] **Joppa — lavradores de vinha-d'água** (*watervine farmers*): o gênero deles é sorteado e pode incluir "they"
+  ou **neopronomes gerados pelo jogo**. Olhe (**L**) vários e leia a descrição/mensagens. Esperado: ele/ela/**elu**.
+  Se algum mostrar um pronome inventado (ex.: "fae", "vae"), **anote/print**: é um caso que ainda não traduzimos.
+- [ ] **Grit Gate** (enclave dos Barathrumitas, a nordeste de Joppa; missão principal logo depois de Joppa):
+  - [ ] **Neek** — *they* (**elu/delu**)
+  - [ ] **Shem -1** — robô chromeling, *they* (**elu/delu**)
+  - [ ] **Euclid** — planta na sala de estudos de Barathrum, *it* (**ele**)
+  - [ ] Demais Barathrumitas: gênero sorteado (podem ter "they"/neopronome)
+- [ ] **Pets** (se tiver o DLC *Pets of Harvest Dawn* ou códigos de pet; escolha o pet ao criar o personagem):
+  - [ ] **Frondzie** — **xe/xem/xyr** (**ilu/dilu**): o melhor teste de neopronome
+  - [ ] **Ercolano** (cadeira), **Moldfella** (fungo), **Herman** — *they* (**elu/delu**)
+
+**Um pouco mais adiante (opcional, nível ~8–20)**
+- [ ] **Bey Lah** (vila dos hindren, missão opcional *Kith and Kin*): hindren têm gênero sorteado entre fêmea, macho e
+  **hartind** (**elu**); **Lulihart**, pária hindren, é *hartind*. Termos: "gamo", "minha corça", "filhote".
+- [ ] **Mecanimistas** (Six Day Stilt) e **Buscadores da Senda sem Vista**: gênero/pronome sorteado, incluindo gerados.
+
+**Só no meio/fim do jogo (não precisa testar agora):** mopango (*elverson* → **ile**), Asphodel, Sixshrew e Santalalotze
+(*xe* → **ilu**), Haddas, Pax Klanq, Une, Rainwater (*they* → **elu**), Ehalcodon (*qe/qem/qyr* — ainda sem tradução),
+Oboroqoru (pronomes divinos com maiúscula — ainda sem tradução).
+
+**O que observar:** descrição ao olhar (L), mensagens de combate/ações do NPC ("**elu** ataca", "**delu**"),
+concordância ("ferid**e**") e termos de tratamento ("amigu**e**", "irman**e**") nos diálogos que já estiverem traduzidos.
 
 ---
 
