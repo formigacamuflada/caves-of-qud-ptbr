@@ -164,3 +164,10 @@
 * **Outros:** `hooks` **ganchos** | `claw` **garra** | `crystalline point` **ponta cristalina** | `quill` **espinho** (`Quill Fling` **Arremessar Espinhos**) | `talon` **garra de rapina** | `hoof` **casco** | `tactile pad` **almofada tátil**
 * **Gases:** `poison gas` **gás venenoso** | `confusion gas` **gás de confusão** | `sleep gas` **gás sonífero** | `stun gas` **gás atordoante** | `steam / scalding steam` **vapor / vapor escaldante** | `cryogenic mist` **névoa criogênica** | `osseous ash` **cinza óssea** | `miasma` **miasma** | `fungal spores` **esporos fúngicos**
 * **Fenômenos:** `ghostly flames` **chamas fantasmagóricas** | `icy vapor` **vapor gélido** | `normality field` **campo de normalidade** | `ley lines` **linhas ley**
+
+
+---
+
+## 6. Pronomes e Gêneros (a definir — ver `HANDOFF.md`, "Pronomes e gêneros de NPCs")
+* **Já definidos (Etapa 1):** jogador `você` / plural `vocês`; neopronomes `sie/hir` → **elu/delu**, `xe/xem` → **ilu/dilu**, `ze/zir` → **elu/delu**.
+* **Pendentes de decisão:** `they` singular (*nonspecific*, *hartind*), `ey/em/eir` (*elverson*), termos de tratamento dos *hindren* (`my doe`, `buck`, `faun`) e `sib`/`progenitor`.

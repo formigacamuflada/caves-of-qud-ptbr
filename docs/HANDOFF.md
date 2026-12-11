@@ -29,6 +29,28 @@ Fontes em `...\StreamingAssets\Base\ExampleLanguage\` (salvo indicação). Linha
 Já feitos fora da etapa "natural": `Items.Cybernetics.xml` e `Items.MutationEquipment.xml` (excluir na Etapa 3);
 `PhysicalPhenomena.xml` (gases, Etapa 2).
 
+### Pronomes e gêneros de NPCs (lembrete do usuário, 2026-12-11)
+
+O jogo tem dois sistemas, e ambos aparecem em mensagens, descrições e diálogos via tokens (`=x.they=`, `=x.its=`, `=x.himself=`, `=x.personTerm=`...):
+- `Base/PronounSets.xml` (5 conjuntos): jogador, jogador plural e neopronomes sie/hir, xe/xem, ze/zir.
+  **Já traduzido** (Etapa 1, `Base/PronounSets.xml`: você/vocês; elu/delu, ilu/dilu).
+- `Base/Genders.xml` (13 gêneros) — **NÃO está no `ExampleLanguage`** e as palavras não estão na tabela de strings:
+  neuter (it), nonspecific (they singular, *PseudoPlural*), neuterperson, male, female, plural, collective, males, females,
+  **hindren male/female, hartind** (3º gênero dos hindren, they), **elverson** (ey/em/eir). Cada gênero traz também
+  termos de tratamento usados em diálogos: PersonTerm (man/woman/person), ImmaturePersonTerm (boy/girl/faun),
+  FormalAddressTerm (friend, "my doe", buck), OffspringTerm, SiblingTerm (sib), ParentTerm (progenitor).
+- Wiki: página "Gender and Pronouns" (https://wiki.cavesofqud.com/wiki/Nonspecific). O deus símio Oboroqoru usa it/its fora desses arquivos.
+
+**A fazer (antes ou durante a Etapa 5, pois diálogos usam muito):**
+1. Descobrir se um `Genders.xml` com `Lang="pt-BR"` no mod substitui os atributos (testar no jogo); se não, patch Harmony nas
+   propriedades do gênero (Subjective/Objective/...) quando pt-BR.
+2. **Decisão do usuário:** como verter "they" singular (nonspecific, hartind) e elverson (ey/em/eir) — seguir o padrão neutro
+   da Etapa 1 ("elu/delu") ou outro.
+3. Em português o possessivo concorda com a coisa possuída, não com o dono: `PossessiveAdjective` não tem tradução única
+   ("seu/sua/seus/suas"). Por isso os textos traduzidos evitam `=x.its=`; um patch poderia devolver "seu" como padrão.
+4. Termos de tratamento: man/woman → homem/mulher; boy/girl → menino/menina; friend → amigo/amiga; sib → irmão/irmã/irme?;
+   progenitor → progenitor(a); "my doe"/buck (hindren) → ver lore (cervos).
+
 ### Ferramentas de depuração do jogo
 `Options.xml` do jogo tem `OptionDebugTranslations` e `OptionDebugStringTableMisses`: ligadas, gravam no `Player.log`
 (`%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Player.log`) cada string exibida que não está na tabela.
