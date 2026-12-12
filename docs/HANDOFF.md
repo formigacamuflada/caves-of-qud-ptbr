@@ -4,14 +4,27 @@
 > Este arquivo é a fonte única do estado do projeto: substitui o antigo plano/varredura do Antigravity (no histórico do Git).
 > Mantenha este arquivo atualizado ao terminar cada sessão de trabalho.
 
+## 0. ▶ Próxima sessão — por onde começar (atualizado 2026-12-12)
+
+1. **Planejar os lotes do resto da Etapa 3** (itens, criaturas, terreno, objetos; ~16 mil linhas, arquivos na tabela
+   "Escopo" abaixo). Para cada lote: levantar os termos principais (nomes de criaturas, materiais, tipos de arma),
+   **pesquisar o lore na wiki** e **trazer a lista para o usuário aprovar ANTES de traduzir** (modelo:
+   `docs/ETAPA3_LIQUIDOS_PROPOSTA.md`). Depois traduzir em lotes paralelos (agentes), cada um num arquivo próprio.
+2. Nos XML de objetos da Etapa 3: definir o **gênero** de cada item/criatura (`<xtagGrammar Gender="F">` etc.) — o
+   motor de nomes usa isso para concordar os adjetivos ("tocha acesa", "árvore manchada").
+3. Pendências decididas para depois: **partes do corpo** (Bodies.xml, patch C#: "Left Pinnule", "Body", "(right hand)");
+   decisão do usuário sobre o **jogador com pronome plural** (seção 4); coluna de segredos da Reputação (Etapa 6).
+4. Fluxo de trabalho: o usuário testa e manda prints → corrigir → `tools\deploy_mod.ps1` → registrar em
+   `docs/BATERIA_DE_TESTES.md` → commit + push **só quando o usuário pedir**. O jogo só carrega o mod ao ABRIR.
+
 ## 1. Estado atual
 
 | Etapa | Situação |
 | :--- | :--- |
 | 1 — Fundação, motor C#, menu e criação de personagem | Concluída (Antigravity) |
-| 2 — Mutações, perícias, habilidades, cibernética e interface | Concluída (Antigravity + Claude Code); em teste no jogo |
-| 3 — Mundo material (itens, criaturas, terreno) | Não iniciada |
-| 4 — Conjugação verbal e logs de combate | Motor C# + 3.689 mensagens traduzidas (Claude Code); **aguardando teste no jogo** |
+| 2 — Mutações, perícias, habilidades, cibernética e interface | Concluída e **testada no jogo** (bateria 2026-12-12) |
+| 3 — Mundo material (itens, criaturas, terreno) | **Em andamento:** motor de nomes + `Liquids.xml` feitos e testados (2026-12-12); falta o resto em lotes |
+| 4 — Conjugação verbal e logs de combate | Concluída e **testada no jogo** (bateria 2026-12-12) + motores de mensagens fixas, efeitos, textos flutuantes, morte |
 | 5 — Diálogos, missões, livros, manual | Não iniciada |
 | 6 — História procedural, nomes, facções, Markov | Não iniciada |
 
@@ -272,6 +285,14 @@ nos prints são a principal fonte de correções.
   (verbos de volta, "Satisfeite", golpes, "Le clone"); conferir no `Player.log` se há "patch ... ignorado".
   Pendências anotadas no roteiro: inglês nas telas OPTIONS/Mods ("Version", "Size", "Back", "Save and Reload", "Undo"),
   `GetVerb` obsoleto (3 avisos), jogo atualizado para 2.0.213.20 (reconferir strings novas).
+- **2026-12-12 — Claude Code (bateria concluída + início da Etapa 3):** bateria de testes das Etapas 1, 2 e 4
+  concluída no jogo (passos 0–6; Neek "Neutre"/elu via desejo Ctrl+W). Correções: rótulos de efeito com concordância
+  (~30), lápide/resumo do jogo, dano com origem, "de você" → possessivo (nomes longos e coloridos), falas do zelote,
+  títulos fixos de tela (`UITextSkin.Apply` + tabela "Rótulo de Tela"), rótulos de escolha de direção, painel e
+  motivos de nível de mutação, `DisplayType` das categorias, tabela "Termo" (nomes de atributo). **Etapa 3:** motor de
+  nomes (`PortugueseDescriptionBuilder`), `Liquids.xml` (termos aprovados após pesquisa de lore), misturas de líquidos.
+  Último commit da sessão: `859d377`. Decisões: Disparada não causa exaustão (item do roteiro corrigido); dois
+  "cobertos" juntos ficam sem "e" (usuário aprovou como está).
 - **2026-12-11 (noite) — Claude Code (reteste):** artigo le/ume instalado e conferido ("le clone"); verbos de volta.
   Decisões do usuário: artigo segue os pronomes; **"they" padrão de criaturas sem gênero (plantas) segue o gênero da
   palavra** (`PortugueseGender.NaoEspecificoPadrao`) — ambas no GLOSSARIO seção 6. Motor de nomes de efeito e textos
