@@ -109,3 +109,43 @@ namespace TraducaoPTBR.Language
         }
     }
 }
+
+namespace TraducaoPTBR.Language
+{
+    /// <summary>
+    /// Títulos fixos do layout das telas (texto gravado no próprio componente UITextSkin, fora do código e da tabela:
+    /// "SECONDARY ATTRIBUTES", "RESISTANCES" na ficha). Prefixo em UITextSkin.Apply: se o texto inteiro (ou o miolo
+    /// de uma cor) estiver na tabela "Rótulo de Tela" (Base/Strings.Efeitos.xml), troca antes de desenhar.
+    /// Só textos exatos: frases montadas continuam com seus próprios motores.
+    /// </summary>
+    [HarmonyPatch]
+    public static class PortugueseScreenLabelPatch
+    {
+        internal static readonly TabelaDePadroes Tabela = new TabelaDePadroes("Rótulo de Tela");
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(AccessTools.TypeByName("XRL.UI.UITextSkin"), "Apply");
+
+        private static AccessTools.FieldRef<XRL.UI.UITextSkin, string> _formatado;
+        private static AccessTools.FieldRef<XRL.UI.UITextSkin, string> Formatado =>
+            _formatado ?? (_formatado = AccessTools.FieldRefAccess<XRL.UI.UITextSkin, string>("formattedText"));
+
+        public static void Prefix(XRL.UI.UITextSkin __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null) return;
+            try
+            {
+                string t = __instance.text;
+                if (string.IsNullOrEmpty(t) || t.Length > 60) return;
+                if (Tabela.TentarTraduzir(t, null, out string pt) && pt != t)
+                {
+                    __instance.text = pt;
+                    Formatado(__instance) = null;
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+}

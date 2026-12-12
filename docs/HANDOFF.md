@@ -208,6 +208,9 @@ nos prints são a principal fonte de correções.
   - **DidX (`Strings.DidX.xml`):** ~56 chamadas com complemento calculado ficaram em inglês (ver `Player.log`).
     As de combate dependem das **partes do corpo** ("chop off the snapjaw's left arm"): os nomes vêm de `Bodies.xml`,
     que, como o `Genders.xml`, não está no `ExampleLanguage` — precisa de patch C# (nomes + artigo) antes.
+  - **Títulos fixos do layout das telas** (texto gravado no componente, ex.: "SECONDARY ATTRIBUTES", "RESISTANCES"):
+    `PortugueseScreenLabelPatch` (prefixo em `UITextSkin.Apply`) + tabela `Rótulo de Tela` em `Strings.Efeitos.xml`.
+    Para outro título fixo, basta acrescentar uma linha com o texto exato.
   - Rótulos de fome/sede: **resolvido** ("Satisfeite Saciade" conferido no jogo em 2026-12-11).
   - **Nomes de efeito e textos flutuantes (2026-12-11):** ~120 efeitos têm o nome fixo no código ("{{G|defensive
     stance}}") e ParticleText("*stunned*") idem. `Core/CSharp/PortugueseEffectPatches.cs` faz postfix em

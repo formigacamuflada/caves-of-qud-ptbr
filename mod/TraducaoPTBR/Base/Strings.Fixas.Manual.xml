@@ -151,4 +151,18 @@
   <string Context="Mensagem Fixa" ID="The zealot yells {{W|'Cast down your artifacts! You are not worthy of their make!'}}">O zelote grita {{W|'Abandone seus artefatos! Você não merece obra tão sagrada!'}}</string>
   <string Context="Mensagem Fixa" ID="The zealot yells {{W|'Piety compels you to deliver your sacred relics to the priests in the cathedral! Cleanse them of your filth!'}}">O zelote grita {{W|'A piedade exige que você entregue suas relíquias sagradas aos sacerdotes da catedral! Purifique-as da sua imundície!'}}</string>
   <string Context="Mensagem Fixa" ID="The zealot yells {{W|'The Machine commands that you exorcise robots and bring their sacred husks here!'}}">O zelote grita {{W|'A Máquina ordena que você exorcize os robôs e traga para cá suas carcaças sagradas!'}}</string>
+
+  <!-- Demais motivos de nível de mutação (BaseMutation.cs, CalculateLevel) -->
+  <string Context="Mensagem Fixa" ID="- This *'s rank is capped at * due to your level.">- O nível está limitado a {2} pelo seu nível de personagem.</string>
+  <string Context="Mensagem Fixa" ID="- This *'s rank is decreased by * due to your low *.">- O nível diminui {2} por causa do valor baixo de {3}.</string>
+  <string Context="Mensagem Fixa" ID="- All your *' ranks are decreased by *.">- O nível de todas as suas {1} diminui {2}.</string>
+  <string Context="Mensagem Fixa" ID="+ All your * *' ranks are increased by *.">+ O nível de todas as suas {2} ({1}) aumenta em {3}.</string>
+  <string Context="Mensagem Fixa" ID="- All your * *' ranks are decreased by *.">- O nível de todas as suas {2} ({1}) diminui {3}.</string>
+  <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to your high adrenaline.">+ O nível aumenta em {2} graças à sua adrenalina alta.</string>
+  <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to a metabolizing effect.">+ O nível aumenta em {2} por causa de um efeito de metabolização.</string>
+  <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to a tonic effect.">+ O nível aumenta em {2} por causa de um efeito de tônico.</string>
+  <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to your equipped item, *.">+ O nível aumenta em {2} por causa do item equipado: {3}.</string>
+  <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to your *.">+ O nível aumenta em {2} por causa de: {3}.</string>
+  <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to *.">+ O nível aumenta em {2} por causa de {3}.</string>
+  <string Context="Mensagem Fixa" ID="+ * ranks cannot be reduced below 1.">+ O nível de {1} não pode ficar abaixo de 1.</string>
 </strings>

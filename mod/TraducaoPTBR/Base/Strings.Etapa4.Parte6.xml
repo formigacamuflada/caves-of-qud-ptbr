@@ -12,7 +12,7 @@
   <string Context="StairsUp LockedNoKey" ID="=object.Does:are= locked, and you don't have the key.">=object.Does:está= sob tranca, e você não tem a chave.</string>
 
   <!-- Corrida, depuração de testes e modificação de atributos -->
-  <string Context="Start Running" ID="=subject.Does:begin= =message=!">=subject.Does:começa= =message=!</string>
+  <string Context="Start Running" ID="=subject.Does:begin= =message=!">=subject.Does:entra= =message=!</string>
   <string Context="Stat Debug Didn't Penetrate" ID="Didn't pen with Roll:=roll= Final:=result=">Não penetrou com Rolagem:=roll= Final:=result=</string>
   <string Context="Stat Debug Penetrated" ID="Penned with Roll:=roll= Final:=result=">Penetrou com Rolagem:=roll= Final:=result=</string>
   <string Context="Stat Debug Penetration Summary" ID="Penning Bonus: =bonus= Max: =maxbonus= Used: =used= Target: =target= (Penned =pens.things:time=)">Bônus de Penetração: =bonus= Máx.: =maxbonus= Usado: =used= Alvo: =target= (Penetrou =pens.things:vez=)</string>
@@ -55,7 +55,7 @@
   <string Context="Stinger VenomType" ID="paralyzing">paralisante</string>
 
   <!-- Corrida (fim) e Stopsvaalinn -->
-  <string Context="Stop Running" ID="=subject.Does:stop= =message=.">=subject.Does:para= =message=.</string>
+  <string Context="Stop Running" ID="=subject.Does:stop= =message=.">=subject.Does:deixa= de estar =message=.</string>
   <string Context="Stopsvaalinn DirectionPicker Label" ID="Activate Stopsvaalinn">Ativar Stopsvaalinn</string>
   <string Context="Stopsvaalinn Not Enough Charge" ID="=subject.Does:don't= have enough charge to sustain the field!">=subject.Does:não tem= carga suficiente para sustentar o campo!</string>
   <string Context="Stopsvaalinn Silent Fail" ID="Nothing happens.">Nada acontece.</string>

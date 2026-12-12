@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <mutations Lang="pt-BR" Encoding="utf-8">
-  <category Name="Morphotypes" DisplayName="{{W|Morfotipos}}">
+  <category Name="Morphotypes" DisplayName="{{W|Morfotipos}}" DisplayType="Morfotipo">
     <mutation Name="Chimera" DisplayName="Quimera">
       <description>
         <p>Você só manifesta mutações físicas, e todas as opções ao manifestar uma nova mutação são físicas.</p>
@@ -23,7 +23,7 @@
       <leveltext></leveltext>
     </mutation>
   </category>
-  <category Name="Physical" DisplayName="{{G|Mutações Físicas}}">
+  <category Name="Physical" DisplayName="{{G|Mutações Físicas}}" DisplayType="Mutação Física">
     <mutation Name="Adrenal Control" DisplayName="Controle Adrenal" BearerDescription="aqueles que controlam suas glândulas suprarrenais">
       <description>
         <p>Você regula a liberação de adrenalina pelo seu corpo.</p>
@@ -453,7 +453,7 @@
       </leveltext>
     </mutation>
   </category>
-  <category Name="PhysicalDefects" DisplayName="{{R|Defeitos Físicos}}">
+  <category Name="PhysicalDefects" DisplayName="{{R|Defeitos Físicos}}" DisplayType="Defeito Físico">
     <mutation Name="Albino" DisplayName="Albino" BearerDescription="albinos">
       <description>
         <p>Sua pele, seus cabelos e seus olhos não têm pigmento.</p>
@@ -562,7 +562,7 @@
       <leveltext></leveltext>
     </mutation>
   </category>
-  <category Name="Mental" DisplayName="{{G|Mutações Mentais}}">
+  <category Name="Mental" DisplayName="{{G|Mutações Mentais}}" DisplayType="Mutação Mental">
     <mutation Name="Beguiling" DisplayName="Encantamento" BearerDescription="encantadores" BiomeEpithet="encômio">
       <description>
         <p>Você encanta uma criatura próxima para que ela o sirva lealmente.</p>
@@ -879,7 +879,7 @@
       </leveltext>
     </mutation>
   </category>
-  <category Name="MentalDefects" DisplayName="{{R|Defeitos Mentais}}">
+  <category Name="MentalDefects" DisplayName="{{R|Defeitos Mentais}}" DisplayType="Defeito Mental">
     <mutation Name="Amnesia" DisplayName="Amnésia" BearerDescription="aqueles que não conseguem se lembrar" BiomeAdjective="sem passado">
       <description>
         <p>Você esquece coisas e lugares.</p>

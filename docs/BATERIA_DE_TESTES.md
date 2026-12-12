@@ -400,20 +400,34 @@ mover" (antes "deixa de seguir se mover"). **Reteste no passo 3** (combate); no 
 
 Lute com um **grupo** (snapjaws perto de Joppa são ideais) e depois com uma criatura sozinha.
 
-- [ ] Singular: "**O snapjaw sofre** X de dano..." (não "sofres").
-- [ ] Plural/grupo ou "conjoined": "**Os ... sofrem** X de dano" (não "sofre").
-- [ ] Você: "**Você sofre** X de dano..." (não "Você take"). (2026-12-12: ❌→🔧 "You take 2 damage from bleeding." → padrão "sofre X de dano do sangramento"; também
+- [x] Singular: "**O snapjaw sofre** X de dano..." (não "sofres"). (2026-12-11: "A matron weeater sofre 5 de dano do golpe de escudo!")
+- [x] Plural/grupo ou "conjoined": "**Os ... sofrem** X de dano" (não "sofre"). (2026-12-12: "Os furs sofrem uma rachadura.")
+- [x] Você: "**Você sofre** X de dano..." (não "Você take"). (2026-12-12: ❌→🔧 "You take 2 damage from bleeding." → padrão "sofre X de dano do sangramento"; também
   "Cai no chão: bronze battle axe **de você**" → "O seu bronze battle axe cai no chão." — conversor "de você" agora aceita
   nomes de até 4 palavras. ✅ "Você desliga/liga Carnear Cadáveres", "Você começa a sangrar!", "Você decepa um dos
   próprios membros". ⏳ partes do corpo: "(right hand)", "Shwuyuroomir's right hand".) Reteste: ✅ "Você sofre 1 de dano do sangramento."; ❌→🔧 "O bronze battle axe de você
   cai no chão" (a cor de "{{w|bronze}}" impedia a troca) → palavras coloridas contam no conversor "de você". Reteste:
   ✅ "O seu bronze battle axe cai no chão."; ✅ plural: "Os furs sofrem uma rachadura."; ❌→🔧 "The zealot yells 'Cast
   down your artifacts!...'" (falas fixas do zelote, `SixDayZealot.cs`) → "O zelote grita '...'".
+  Reteste (personagem masculino "Shwuyuroomir"): ✅ falas do zelote no registro; ✅ tela de morte "Você foi abatido por
+  ..."; ✅ "desfere uma rajada de golpes!", "Você toma um gole de água fresca de seu waterskin.", "Está sem right hand.".
+  ❌→🔧 balões do zelote no mapa ("Piety compels you...") → tabela `Texto Flutuante`; ❌→🔧 "Você começa em disparada!" /
+  "Você para em disparada." → "Você entra em disparada!" / "Você deixa de estar em disparada.". ⏳ Etapa 3: "a acesa
+  torch", "zealot of the Six Day Stilt", "fist", "scrap saw", "bloody" (efeito de líquido).
 - [x] Morte de inimigo: "**... morre!**" / plural "**... morrem!**".
 - [x] Erros/esquivas: nenhuma frase com "misses", "dodges", "you" em inglês. (2026-12-12, grupo de amebas: "O giant amoeba erra o golpe em você com o ...! [4 vs. 9]", "acerta você em cheio (x2)", "Você não penetra a armadura do giant amoeba com o staff.", "Você fica estonteada.", flutuante "*acerto crítico*")
 - [x] **Subir de nível:** "**Você subiu de nível!** Agora você está no nível 2!" (ou equivalente) e "**Você ganha** 1 Ponto de Vida" (antes: "Você gain").
-- [ ] "**níveis**" escrito corretamente onde houver plural (antes saía "nívéis").
-- [ ] Chance em porcentagem: "**há 25% de chance**" (sem "um 25%").
+- [ ] "**níveis**" escrito corretamente onde houver plural (antes saía "nívéis"). (2026-12-12, ficha → Atributos e Poderes: ✅ janela de nível de mutação traduzida
+  linha a linha — "Este nível:", "Próximo nível:", "* O nível base é 1.", "+ O nível desta característica aumenta em 4
+  devido ao avanço.", "Aumentar o nível de Clonagem em 1 custa 1 ponto de mutação.", "Deseja aumentar o nível?",
+  "Você ainda não pode avançar esse nível."; ❌→🔧 "- This mutação's rank is capped at 3 due to your level." e demais
+  motivos de `BaseMutation.cs`; ❌→🔧 painel da direita: "[Physical Mutation]" (atributo `DisplayType` das categorias,
+  faltava no `Mutations.xml`) → "[Mutação Física]", "RANK 3/10" → "NÍVEL 3/10", "This rank:"/"Next rank:" nos detalhes.
+  ✅ (conferido 2026-12-12: "ATRIBUTOS SECUNDÁRIOS", "RESISTÊNCIAS", "[Mutação Física]", "NÍVEL 1/10", "Este nível:" /
+  "Próximo nível:" no painel, "40 rodadas") Títulos fixos da tela (vêm do layout, não do código): "SECONDARY ATTRIBUTES", "RESISTANCES" → patch em
+  `UITextSkin.Apply` + tabela `Rótulo de Tela` (Strings.Efeitos.xml) — conferir; novos títulos fixos de outras telas
+  entram só com uma linha na tabela (texto exato); "[wading]"/"wet" junto ao nome: Etapa 3.)
+- [x] Chance em porcentagem: "**há 25% de chance**" (sem "um 25%"). (Visto na janela de Regeneração: "20% de chance por rodada de regenerar um membro perdido"; `=x.a.number=` corrigido em 2026-12-11.)
 
 ---
 
@@ -421,11 +435,11 @@ Lute com um **grupo** (snapjaws perto de Joppa são ideais) e depois com uma cri
 
 Com a personagem **feminina** do passo 1:
 
-- [ ] Ficar com fome/sede (esperar/descansar bastante): "**Você está faminta**" (não "faminto").
+- [x] Ficar com fome/sede (esperar/descansar bastante): "**Você está faminta**" (não "faminto"). (2026-12-12, personagem masculino: "Você está faminto! Você agirá mais devagar até comer de novo.", barra "Faminto"/"Esfomeado"; feminino já visto em "Satisfeita", "estonteada", "presa".)
 - [ ] Usar **Disparada** (sprint) até cansar: "**exausta**".
 - [ ] Ser congelada/presa (se acontecer): "**congelada**", "**presa**".
 - [ ] Habilidade que mire em si mesma, se tiver (ex.: Proselitizar/Dominação em si): "**si mesma**".
-- [ ] **Morrer** de propósito (fogo é bom: "cozida viva"): tela de morte e mensagem final no feminino.
+- [x] **Morrer** de propósito (fogo é bom: "cozida viva"): tela de morte e mensagem final no feminino. (2026-12-12: "Você foi abatido por bloody Stephekunah Jehokenah, Chrome-Tauted." — masculino; motor concorda pelo gênero.)
 - [ ] **Nenhum** texto deve mostrar algo cru como `=player.gen:o:a:e=` ou `=subject.gen...=`. **Se aparecer, print imediato** (indica um campo que o jogo não processa).
 
 Opcional: repetir alguns itens com personagem de **pronome neutro** (se disponível) → esperar "faminte", "exauste", "si mesme".

@@ -246,3 +246,27 @@ namespace TraducaoPTBR.Language
         }
     }
 }
+
+namespace TraducaoPTBR.Language
+{
+    /// <summary>
+    /// Painel de detalhes da mutação na ficha (CharacterStatusScreen.HandleHighlightMutation): "RANK 3/10" vem fixo de
+    /// BaseMutation.UpdateLine, e os detalhes repetem as linhas "{{w|This rank}}:" / "{{w|Next rank}}:" e os motivos
+    /// ("* This X's base rank is 1.") — passam pelo motor de mensagens fixas, linha a linha.
+    /// </summary>
+    [HarmonyLib.HarmonyPatch]
+    public static class PortugueseMutationDetailsPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static System.Reflection.MethodBase TargetMethod() =>
+            HarmonyLib.AccessTools.Method(HarmonyLib.AccessTools.TypeByName("Qud.UI.CharacterStatusScreen"), "HandleHighlightMutation");
+
+        public static void Prefix(object element)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || !(element is Qud.UI.CharacterStatusLineData d)) return;
+            if (d.Rank != null && d.Rank.Contains("RANK ")) d.Rank = d.Rank.Replace("RANK ", "NÍVEL ");
+            if (!string.IsNullOrEmpty(d.Details)) d.Details = PortugueseFixedMessages.Traduzir(d.Details);
+        }
+    }
+}

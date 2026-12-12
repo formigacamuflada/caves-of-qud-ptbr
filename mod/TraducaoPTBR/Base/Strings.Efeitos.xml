@@ -173,4 +173,16 @@
   <string Context="Motivo da Morte" ID="obliterated">obliterad{g:o:a:e}</string>
   <string Context="Motivo da Morte" ID="destroyed">destruíd{g:o:a:e}</string>
   <string Context="Motivo da Morte" ID="Your mind winked out of existence.">Sua mente se apagou da existência.</string>
+
+  <!-- Balões de fala do zelote dos Mecanimistas (SixDayZealot.cs, ParticleText "{{W|...}}"); mesmas falas de Strings.Fixas.Manual.xml -->
+  <string Context="Texto Flutuante" ID="Make an offering at the Argent Well! Pay homage to your Fathers!">Faça uma oferenda no Argent Well! Preste homenagem aos seus Pais!</string>
+  <string Context="Texto Flutuante" ID="Cast down your artifacts! You are not worthy of their make!">Abandone seus artefatos! Você não merece obra tão sagrada!</string>
+  <string Context="Texto Flutuante" ID="Piety compels you to deliver your sacred relics to the priests in the cathedral! Cleanse them of your filth!">A piedade exige que você entregue suas relíquias sagradas aos sacerdotes da catedral! Purifique-as da sua imundície!</string>
+  <string Context="Texto Flutuante" ID="The Machine commands that you exorcise robots and bring their sacred husks here!">A Máquina ordena que você exorcize os robôs e traga para cá suas carcaças sagradas!</string>
+
+  <!-- Rótulo de Tela: títulos fixos do layout (UITextSkin.Apply; Core/CSharp/PortugueseUiTextPatches.cs). Texto exato. -->
+  <string Context="Rótulo de Tela" ID="SECONDARY ATTRIBUTES">ATRIBUTOS SECUNDÁRIOS</string>
+  <string Context="Rótulo de Tela" ID="Secondary Attributes">Atributos Secundários</string>
+  <string Context="Rótulo de Tela" ID="RESISTANCES">RESISTÊNCIAS</string>
+  <string Context="Rótulo de Tela" ID="Resistances">Resistências</string>
 </strings>
