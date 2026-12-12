@@ -6,10 +6,11 @@
 
 ## 0. ▶ Próxima sessão — por onde começar (atualizado 2026-12-12)
 
-1. **Planejar os lotes do resto da Etapa 3** (itens, criaturas, terreno, objetos; ~16 mil linhas, arquivos na tabela
-   "Escopo" abaixo). Para cada lote: levantar os termos principais (nomes de criaturas, materiais, tipos de arma),
-   **pesquisar o lore na wiki** e **trazer a lista para o usuário aprovar ANTES de traduzir** (modelo:
-   `docs/ETAPA3_LIQUIDOS_PROPOSTA.md`). Depois traduzir em lotes paralelos (agentes), cada um num arquivo próprio.
+1. **Etapa 3 planejada em 10 lotes (A–J): `docs/ETAPA3_PLANO_LOTES.md`.** As 10 propostas de termos (com lore e
+   gênero) estão em `docs/ETAPA3_LOTE_<X>_PROPOSTA.md`, **aguardando aprovação do usuário** (ordem sugerida: A, H, D
+   primeiro). Ao aprovar: termos → `GLOSSARIO.md` seção 7; depois traduzir em agentes paralelos, um arquivo por lote.
+   Ler a seção "Situação das propostas" do plano: conflitos entre lotes e achados técnicos (bug do baú "Examinando",
+   `Worlds.xml`, patches de bioma/marcos, sexo sorteado das criaturas, ID do PetsPack1).
 2. Nos XML de objetos da Etapa 3: definir o **gênero** de cada item/criatura (`<xtagGrammar Gender="F">` etc.) — o
    motor de nomes usa isso para concordar os adjetivos ("tocha acesa", "árvore manchada").
 3. Pendências decididas para depois: **partes do corpo** (Bodies.xml, patch C#: "Left Pinnule", "Body", "(right hand)");
@@ -34,7 +35,7 @@ Fontes em `...\StreamingAssets\Base\ExampleLanguage\` (salvo indicação). Linha
 
 | Etapa | Arquivos | Volume |
 | :--- | :--- | :--- |
-| 3 — Mundo material | `Items` (4.051), `Creatures` (4.377), `Furniture` (1.886), `HiddenObjects` (1.301), `Walls` (679), `Foods` (626), `ZoneTerrain` (496), `Data` (481), `Liquids` (370), `WorldTerrain` (271), `Mods` (69), `Widgets` (61), `Biomes` (59) + *Diaspora* `Objects/` (Items, Creatures, Terrain, Data) + *PetsPack1* (57 mini-XMLs, ~1.500; pasta condicional `"Dependency": "PetsPack1"` ainda a criar) | ~16.000 |
+| 3 — Mundo material | `Items` (4.051), `Creatures` (4.377), `Furniture` (1.886), `HiddenObjects` (1.301), `Walls` (679), `Foods` (626), `ZoneTerrain` (496), `Data` (481), `Liquids` (370), `WorldTerrain` (271), `Mods` (69), `Widgets` (61), `Biomes` (59) + *Diaspora* `Objects/` (Items, Creatures, Terrain, Data) + *PetsPack1* (18 pastas, 57 XMLs; pasta condicional a criar com o ID de dependência `FreeholdGames_DLC_PetsPack1`) + `Worlds` (nomes de zona) | ~16.000 (≈7.400 textos; lotes em `docs/ETAPA3_PLANO_LOTES.md`) |
 | 4 — Verbos e mensagens | `Strings.example.xml`, contextos que não são das Etapas 5/6 (3.689 strings) → `Base/Strings.Etapa4.Parte1..6.xml` | feito |
 | 5 — Campanha | `Strings.Conversations` (15.992), `Books` (1.860), `Manual` (565), `Quests` (345) + strings com contexto Quest/Conversation/Book/Journal/Tutorial (~280) | ~19.000 |
 | 6 — Procedural | `HistorySpice.jsonc` (Base) + `HistorySpice.jsonc` do *Diaspora*, `Naming` (4.453), `Factions` (108), `ChiliadFactions` (181), `Relics` (75), `SparkingBaetyls`, `Corpus/` (livros de Markov), `Genders.xml` (pronomes de NPC) + strings com contexto HistoricEvent/Naming/Faction/Cooking/Gospel/KithAndKin (~1.230) | ~10.000 + corpus |
@@ -240,6 +241,9 @@ nos prints são a principal fonte de correções.
     tratar o jogador SEMPRE como "você" singular (plural/player → você/seu/si mesmo; desfazer o plural do jogador em
     `GameObjectGetVerbPatch`, que hoje conjuga "Vocês acariciam"). Alternativa ("vocês" em tudo) inviável. Aguardando
     o usuário.
+  - **Recipiente "in" → "dentro"** (`Strings.Etapa4.Parte1.xml`, contexto `Container part - default =preposition=`):
+    `Container.cs` testa `Preposition == "in"`, então o título sai sempre "Examinando" (nunca "Abrindo"), e "Não há
+    nada =preposition=." ficou sem complemento. Achado em 2026-12-12 pelo código; confirmar no jogo e corrigir.
   - Habilidade "Expose Berries" (Diaspora) sem tradução — conferir com as habilidades do Diaspora.
   - Rótulos de fome/sede: **resolvido** ("Satisfeite Saciade" conferido no jogo em 2026-12-11).
   - **Nomes de efeito e textos flutuantes (2026-12-11):** ~120 efeitos têm o nome fixo no código ("{{G|defensive
@@ -293,6 +297,10 @@ nos prints são a principal fonte de correções.
   nomes (`PortugueseDescriptionBuilder`), `Liquids.xml` (termos aprovados após pesquisa de lore), misturas de líquidos.
   Último commit da sessão: `859d377`. Decisões: Disparada não causa exaustão (item do roteiro corrigido); dois
   "cobertos" juntos ficam sem "e" (usuário aprovou como está).
+- **2026-12-12 (2ª sessão) — Claude Code (planejamento da Etapa 3):** objetos divididos em 10 lotes por
+  `tools/etapa3_lotes.py` (listas em `.decomp/etapa3_lotes/`, fora do Git); propostas de termos dos 10 lotes escritas
+  por agentes paralelos com pesquisa na wiki (API MediaWiki via curl). Nada traduzido ainda. Achados no plano
+  (bug da preposição do baú na Etapa 4, `Worlds.xml`, versão 2.0.213.22 do jogo).
 - **2026-12-11 (noite) — Claude Code (reteste):** artigo le/ume instalado e conferido ("le clone"); verbos de volta.
   Decisões do usuário: artigo segue os pronomes; **"they" padrão de criaturas sem gênero (plantas) segue o gênero da
   palavra** (`PortugueseGender.NaoEspecificoPadrao`) — ambas no GLOSSARIO seção 6. Motor de nomes de efeito e textos

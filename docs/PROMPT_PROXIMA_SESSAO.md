@@ -1,17 +1,20 @@
-# Texto para abrir a próxima sessão (copie e cole)
+# Texto para abrir a próxima sessão (copie e cole — serve para Claude Code ou Antigravity)
 
 Projeto: tradução PT-BR do Caves of Qud (pasta H:\IA\Antigravity\Projeto Traducao PTBR QUD).
-Leia docs/HANDOFF.md (comece pela seção "0. Próxima sessão"), docs/GLOSSARIO.md e docs/ETAPA3_LIQUIDOS_PROPOSTA.md
-(modelo de proposta de termos) antes de tudo.
+Leia, nesta ordem, antes de tudo: AGENTS.md, docs/HANDOFF.md (comece pela seção "0. Próxima sessão"),
+docs/GLOSSARIO.md e docs/ETAPA3_PLANO_LOTES.md (lotes da Etapa 3, conflitos entre lotes e achados técnicos).
 
-Situação: a bateria de testes das Etapas 1, 2 e 4 está concluída e a Etapa 3 começou (motor de nomes com adjetivo
-depois do nome + Liquids.xml, testados no jogo). Último commit: 859d377.
+Situação: Etapas 1, 2 e 4 testadas no jogo. Etapa 3: motor de nomes e Liquids.xml prontos; o resto foi dividido em
+10 lotes (A–J) e cada lote tem uma proposta de termos com lore e gênero em docs/ETAPA3_LOTE_<X>_PROPOSTA.md,
+AGUARDANDO MINHA APROVAÇÃO. Nada desses lotes foi traduzido ainda.
 
-Hoje: planejar os lotes do resto da Etapa 3 (itens, criaturas, terreno, objetos). Para cada lote, levante os termos
-principais, pesquise o lore na wiki oficial e me traga a lista para aprovar ANTES de traduzir. Inclua o gênero dos
-nomes (xtagGrammar) para o motor concordar os adjetivos.
+Hoje: vamos aprovar os lotes, começando por A (materiais), H (lugares) e D (espécies). Para cada lote, me mostre as
+"Decisões para o usuário" da proposta e os conflitos listados no plano; depois de eu decidir, registre os termos no
+GLOSSARIO.md seção 7 e só então traduza o lote (um arquivo do mod por lote, com <xtagGrammar Gender="M|F|MP|FP"> em
+cada objeto). A lista de objetos de cada lote é gerada por: python -I -X utf8 tools\etapa3_lotes.py .decomp\etapa3_lotes
 
 Vou testar no jogo e mandar prints. Para cada um: diga a qual etapa pertence cada texto em inglês, corrija o que for
-das Etapas 1/2/3/4 ou do motor, registre no docs/BATERIA_DE_TESTES.md, reinstale com tools/deploy_mod.ps1 e faça
-commit + push quando eu pedir. O código descompilado do jogo está em .decomp/full/ (fora do Git) e você pode rodar o
-ilspycmd por conta própria (ver HANDOFF).
+das Etapas 1/2/3/4 ou do motor, registre no docs/BATERIA_DE_TESTES.md, valide com python -I -X utf8
+tools\validate_mod.py, reinstale com tools\deploy_mod.ps1 e faça commit + push quando eu pedir. Primeiro teste
+pendente: abrir um baú cheio e um vazio (suspeita de bug "Examinando"/"Não há nada dentro.", ver HANDOFF seção 4).
+O código descompilado do jogo está em .decomp/full/ (fora do Git; ver HANDOFF).
