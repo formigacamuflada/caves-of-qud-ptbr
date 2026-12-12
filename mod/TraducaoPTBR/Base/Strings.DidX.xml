@@ -269,6 +269,10 @@
   <string Context="DidX" ID="bandage [obj's] wounds">=verb:enfaixa= os ferimentos de [obj]</string>
   <string Context="DidX" ID="staunch [obj] wounds with [iobj]">=verb:estanca= os ferimentos de [obj] com [iobj]</string>
   <string Context="DidX" ID="staunch [obj's] wounds with [iobj]">=verb:estanca= os ferimentos de [obj] com [iobj]</string>
+  <!-- Projétil que passa perto (MissileWeapon.cs): "flinch out of the way of" + projétil + direção -->
+  <string Context="DidX" ID="flinch out of the way of [obj] *">=verb:se esquiva= de [obj], que vem {1}</string>
+  <string Context="DidX" ID="flinch out of the way of [obj]">=verb:se esquiva= de [obj]</string>
+  <string Context="DidX" ID="flinch away as [obj] * past *">=verb:se esquiva= enquanto [obj] passa zunindo, vindo {2}</string>
   <string Context="DidX" ID="attempt to flinch away, but [obj] is too wide">=verb:tenta= se esquivar, mas [obj] é larg=object.gen:o:a:o= demais</string>
   <string Context="DidX" ID="attempt to flinch out of the way of [obj], but it's too wide">=verb:tenta= sair do caminho de [obj], mas é larg=object.gen:o:a:o= demais</string>
   <string Context="DidX" ID="attempt to burrow a channel through the psychic aether and sunder [obj] mind, but the attack has no effect">=verb:tenta= abrir um canal pelo éter psíquico e dilacerar a mente de [obj], mas o ataque não tem efeito</string>

@@ -165,4 +165,10 @@
   <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to your *.">+ O nível aumenta em {2} por causa de: {3}.</string>
   <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to *.">+ O nível aumenta em {2} por causa de {3}.</string>
   <string Context="Mensagem Fixa" ID="+ * ranks cannot be reduced below 1.">+ O nível de {1} não pode ficar abaixo de 1.</string>
+
+  <!-- Projétil passando (verbo de passagem do projétil: "whiz" vem do dado do item; "zune" é a tradução do padrão) -->
+  <string Context="Mensagem Fixa" ID="* [whiz] past *.">{1} {v:passa} zunindo, vindo {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [whiz] past *!">{1} {v:passa} zunindo, vindo {2}!</string>
+  <string Context="Mensagem Fixa" ID="* zune past *!">{1} passa zunindo, vindo {2}!</string>
+  <string Context="Mensagem Fixa" ID="* zunem past *!">{1} passam zunindo, vindo {2}!</string>
 </strings>

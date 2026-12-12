@@ -264,7 +264,7 @@ Comece **Novo Jogo → Mutante → Personalizar**.
 
 **Com o DLC Diaspora** (opcional, mais 5 min): Novo Jogo → **Planta Mutante → Trepadeira Mutante**:
 - [x] Vocações humanoides em português (**Arconauta**, Pistoleiro, Saqueador... e "Alastradora"/"Traidora" para a trepadeira).
-- [ ] Na origem "ermos": linha "**+200 de reputação com** ..." (o nome da facção ainda pode estar em inglês).
+- [x] Na origem "ermos": linha "**+200 de reputação com** ..." (o nome da facção ainda pode estar em inglês). (Player.log 2026-12-11: "+200 de reputação com the Consortium of Phyta.")
 - [x] Barra de habilidades no jogo: **Enraizar** e **Banhar-se ao Sol** (antes: "Take Root", "Bask").
 
 
@@ -390,7 +390,7 @@ mover" (antes "deixa de seguir se mover"). **Reteste no passo 3** (combate); no 
 
 - [x] **Autoexplorar** (tecla de explorar): mensagens "**Você passa por** ..." (o objeto ainda em inglês é esperado).
 - [x] Quando aparecer uma criatura: "**Você vê** ... **a leste/ao norte** ... e para de explorar" — direção em português.
-- [ ] Ouvir/perceber algo à distância: "**do norte**", "**de cima**" etc. (nada de "to the north"/"from above").
+- [x] Ouvir/perceber algo à distância: "**do norte**", "**de cima**" etc. (nada de "to the north"/"from above"). (2026-12-12: "do sudoeste" em projéteis; ❌→🔧 "flinches out of the way of ..." e "whiz past" → "se esquiva de ..., que vem do sudoeste", "passa zunindo, vindo do sudoeste"; ✅ "Você entra em disparada!", "nos seus espinhos", "Os espinhos sofrem uma rachadura.")
 - [x] **Contrações:** em nenhuma mensagem deve aparecer "**de o**", "**em a**", "**a o**" — devem sair "do", "na", "ao", "à".
 - [x] Barra de status (topo): data "**23º de Kisu Ux**" (o "º" pode parecer "°" pela fonte — está certo).
 
@@ -436,11 +436,15 @@ Lute com um **grupo** (snapjaws perto de Joppa são ideais) e depois com uma cri
 Com a personagem **feminina** do passo 1:
 
 - [x] Ficar com fome/sede (esperar/descansar bastante): "**Você está faminta**" (não "faminto"). (2026-12-12, personagem masculino: "Você está faminto! Você agirá mais devagar até comer de novo.", barra "Faminto"/"Esfomeado"; feminino já visto em "Satisfeita", "estonteada", "presa".)
-- [ ] Usar **Disparada** (sprint) até cansar: "**exausta**".
-- [ ] Ser congelada/presa (se acontecer): "**congelada**", "**presa**".
+- [x] ~~Usar **Disparada** (sprint) até cansar: "**exausta**".~~ **Item errado:** a Disparada não causa exaustão; no
+  código, o efeito Exausto só vem da mutação **Desintegração** (verificado em 2026-12-12). A mensagem já concordava
+  ("Você está exaust=player.gen=!"); o texto flutuante "*exausto*" e ~30 rótulos de efeito vindos da tabela do jogo
+  ("faminto", "estonteado", "cego", "congelado"...) eram fixos no masculino → 🔧 entradas com `{g:o:a:e}` nas tabelas
+  `Efeito`/`Texto Flutuante` (`Strings.Efeitos.xml`). Conferir com personagem feminina: barra "faminta, estonteada".
+- [x] Ser congelada/presa (se acontecer): "**congelada**", "**presa**". (2026-12-11: texto flutuante "*presa*", "Você fica estonteada.")
 - [ ] Habilidade que mire em si mesma, se tiver (ex.: Proselitizar/Dominação em si): "**si mesma**".
 - [x] **Morrer** de propósito (fogo é bom: "cozida viva"): tela de morte e mensagem final no feminino. (2026-12-12: "Você foi abatido por bloody Stephekunah Jehokenah, Chrome-Tauted." — masculino; motor concorda pelo gênero.)
-- [ ] **Nenhum** texto deve mostrar algo cru como `=player.gen:o:a:e=` ou `=subject.gen...=`. **Se aparecer, print imediato** (indica um campo que o jogo não processa).
+- [x] **Nenhum** texto deve mostrar algo cru como `=player.gen:o:a:e=` ou `=subject.gen...=`. **Se aparecer, print imediato** (nenhum visto em 2026-12-11/12; indica um campo que o jogo não processa).
 
 Opcional: repetir alguns itens com personagem de **pronome neutro** (se disponível) → esperar "faminte", "exauste", "si mesme".
 

@@ -185,4 +185,48 @@
   <string Context="Rótulo de Tela" ID="Secondary Attributes">Atributos Secundários</string>
   <string Context="Rótulo de Tela" ID="RESISTANCES">RESISTÊNCIAS</string>
   <string Context="Rótulo de Tela" ID="Resistances">Resistências</string>
+
+  <!-- Rótulos de efeito que já vêm traduzidos da tabela do jogo (_S) fixos no masculino: o motor os reencontra aqui
+       e ajusta ao gênero de quem sofre o efeito (faminta, estonteade...). -->
+  <string Context="Efeito" ID="estonteado">estontead{g:o:a:e}</string>
+  <string Context="Efeito" ID="exausto">exaust{g:o:a:e}</string>
+  <string Context="Efeito" ID="imobilizado">imobilizad{g:o:a:e}</string>
+  <string Context="Efeito" ID="jarretado">jarretad{g:o:a:e}</string>
+  <string Context="Efeito" ID="dominado">dominad{g:o:a:e}</string>
+  <string Context="Efeito" ID="encorajado">encorajad{g:o:a:e}</string>
+  <string Context="Efeito" ID="fisgado">fisgad{g:o:a:e}</string>
+  <string Context="Efeito" ID="lubrificado">lubrificad{g:o:a:e}</string>
+  <string Context="Efeito" ID="metamorfoseado">metamorfosead{g:o:a:e}</string>
+  <string Context="Efeito" ID="pulsado">pulsad{g:o:a:e}</string>
+  <string Context="Efeito" ID="interditado">interditad{g:o:a:e}</string>
+  <string Context="Efeito" ID="repreendido">repreendid{g:o:a:e}</string>
+  <string Context="Efeito" ID="extasiado">extasiad{g:o:a:e}</string>
+  <string Context="Efeito" ID="cego">ceg{g:o:a:e}</string>
+  <string Context="Efeito" ID="disfarçado">disfarçad{g:o:a:e}</string>
+  <string Context="Efeito" ID="petrificado">petrificad{g:o:a:e}</string>
+  <string Context="Efeito" ID="inebriado">inebriad{g:o:a:e}</string>
+  <string Context="Efeito" ID="inspirado">inspirad{g:o:a:e}</string>
+  <string Context="Efeito" ID="faminto">famint{g:o:a:e}</string>
+  <string Context="Efeito" ID="enjoado">enjoad{g:o:a:e}</string>
+  <string Context="Efeito" ID="encolhido">encolhid{g:o:a:e}</string>
+  <string Context="Efeito" ID="congelado">congelad{g:o:a:e}</string>
+  <string Context="Efeito" ID="ajustado">ajustad{g:o:a:e}</string>
+  <string Context="Efeito" ID="quebrado">quebrad{g:o:a:e}</string>
+  <string Context="Efeito" ID="hiper-responsivo">hiper-responsiv{g:o:a:e}</string>
+  <string Context="Efeito" ID="bem alimentado">bem alimentad{g:o:a:e}</string>
+  <string Context="Efeito" ID="sufocado por cinzas">sufocad{g:o:a:e} por cinzas</string>
+  <string Context="Efeito" ID="distraído por um chamariz">distraíd{g:o:a:e} por um chamariz</string>
+  <string Context="Efeito" ID="dominado (por mais *)">dominad{g:o:a:e} (por mais {1})</string>
+  <string Context="Efeito" ID="sujeito a atrito astral">sujeit{g:o:a:e} a atrito astral</string>
+  <string Context="Efeito" ID="impelido a se teletransportar">impelid{g:o:a:e} a se teletransportar</string>
+
+  <!-- Textos flutuantes da tabela do jogo, fixos no masculino -->
+  <string Context="Texto Flutuante" ID="estonteado">estontead{g:o:a:e}</string>
+  <string Context="Texto Flutuante" ID="exausto">exaust{g:o:a:e}</string>
+  <string Context="Texto Flutuante" ID="imobilizado">imobilizad{g:o:a:e}</string>
+  <string Context="Texto Flutuante" ID="jarretado">jarretad{g:o:a:e}</string>
+  <string Context="Texto Flutuante" ID="decapitado!">decapitad{g:o:a:e}!</string>
+  <string Context="Texto Flutuante" ID="desmembrado!">desmembrad{g:o:a:e}!</string>
+  <!-- "{{R|*empalado*}}": os asteriscos ficam dentro da cor; casam com os curingas e voltam em {1} e {2} -->
+  <string Context="Texto Flutuante" ID="{{R|*empalado*}}">{{R|{1}empalad{g:o:a:e}{2}}}</string>
 </strings>
