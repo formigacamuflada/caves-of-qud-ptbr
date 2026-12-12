@@ -1,0 +1,79 @@
+using System;
+using XRL.World;
+
+namespace TraducaoPTBR.Language
+{
+    /// <summary>
+    /// Montagem do nome de objetos em pt-BR (Etapa 3). O jogo monta "[marcas] [adjetivos] NOME [cláusulas] [etiquetas]"
+    /// com pesos numéricos (DescriptionBuilder: adjetivo -500, nome 10, cláusula 600, etiqueta 1100). Em português o
+    /// adjetivo vem DEPOIS do nome: "uma tocha acesa", "um babuíno ensanguentado", "uma poça profunda".
+    /// - AddAdjective: o adjetivo vai para o peso 300 + ajuste (entre o nome e as cláusulas), mantendo a ordem relativa
+    ///   entre adjetivos.
+    /// - AddHonorific (títulos como "Warden" Yrame) continua ANTES do nome.
+    /// - Concordância: um adjetivo pode trazer {g:o:a:e} (ou {g:o:a:e:os:as}); é resolvido pelo gênero do objeto
+    ///   (PortugueseGender.Classify: pronomes para criaturas, gênero da palavra para coisas). Ex.: "aces{g:o:a:e}".
+    /// Ganchado por TranslatorPortuguese.CreateDescriptionBuilder (mecanismo oficial do jogo para outros idiomas).
+    /// </summary>
+#pragma warning disable CS0618 // construtor marcado obsoleto: é o que o próprio TranslatorBase usa
+    public class PortugueseDescriptionBuilder : DescriptionBuilder
+    {
+        public const int PesoAdjetivo = 300;
+
+        public PortugueseDescriptionBuilder(int Cutoff, bool BaseOnly) : base(Cutoff, BaseOnly) { }
+
+        public override void AddAdjective(string Adjective, int OrderAdjust = 0)
+        {
+            if (BaseOnly || string.IsNullOrEmpty(Adjective)) return;
+            int ajuste = Math.Max(-280, Math.Min(280, OrderAdjust));
+            Add(Adjective.Trim(), PesoAdjetivo + ajuste);
+        }
+
+        public override void AddHonorific(string Honorific, int OrderAdjust = 0)
+        {
+            if (BaseOnly || string.IsNullOrEmpty(Honorific)) return;
+            Add(Honorific, -500 + 60);
+        }
+
+        /// Criatura (tem cérebro): pelos pronomes. Coisa: pela palavra principal do nome que está sendo montado
+        /// ("poça", "tocha"), que já vem traduzida — mais confiável que o nome do modelo.
+        private GeneroPT GeneroDoNome()
+        {
+            if (Object != null && Object.Brain != null) return PortugueseGender.Classify(Object);
+            string palavra = string.IsNullOrEmpty(PrimaryBase) ? null : TranslatorPortuguese.StripFormatting(PrimaryBase);
+            TranslatorPortuguese.ResolveGenderAndNumber(Object, palavra, out bool fem, out bool plural);
+            if (plural) return fem ? GeneroPT.PluralFeminino : GeneroPT.PluralMasculino;
+            return fem ? GeneroPT.Feminino : GeneroPT.Masculino;
+        }
+
+        public override string ToString()
+        {
+            string s = base.ToString();
+            if (s != null && s.IndexOf("{g:", StringComparison.Ordinal) >= 0)
+            {
+                try { s = TabelaDePadroes.GeneroPorTipo(s, GeneroDoNome()); } catch (Exception) { }
+            }
+            return s;
+        }
+    }
+#pragma warning restore CS0618
+}
+
+namespace TraducaoPTBR.Language
+{
+    /// GetDisplayNameEvent é reaproveitado (pool) e cria o DescriptionBuilder uma vez só: um evento criado antes de o
+    /// português ser ativado ficaria com o construtor inglês. Ao voltar ao pool (Reset), troca-se pelo português.
+    [HarmonyLib.HarmonyPatch]
+    public static class PortugueseDisplayNameEventResetPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static System.Reflection.MethodBase TargetMethod() =>
+            HarmonyLib.AccessTools.Method(typeof(XRL.World.GetDisplayNameEvent), "Reset");
+
+        public static void Postfix(XRL.World.GetDisplayNameEvent __instance)
+        {
+            if (PortugueseGrammarHelper.IsPortugueseActive && !(__instance.DB is PortugueseDescriptionBuilder))
+                __instance.DB = new PortugueseDescriptionBuilder(int.MaxValue, false);
+        }
+    }
+}

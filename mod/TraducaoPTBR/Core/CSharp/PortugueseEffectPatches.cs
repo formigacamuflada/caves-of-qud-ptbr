@@ -42,6 +42,9 @@ namespace TraducaoPTBR.Language
         {
             if (string.IsNullOrEmpty(__result) || !PortugueseGrammarHelper.IsPortugueseActive) return;
             __result = Tabela.Traduzir(__result, __instance?.Object);
+            // Textos vindos de dados com concordância (ex.: líquido "molhad{g:o:a:e}") mesmo sem entrada na tabela.
+            if (__result.IndexOf("{g:", StringComparison.Ordinal) >= 0)
+                __result = TabelaDePadroes.Genero(__result, __instance?.Object).Trim();
         }
     }
 

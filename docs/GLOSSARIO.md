@@ -205,3 +205,21 @@ Base: **sistema elu** (o mais difundido em PT-BR; usado na tradução oficial de
   friend → amigo/amiga/amigue; son/daughter/child → filho/filha/filhe; brother/sister/sibling → irmão/irmã/irmane;
   father/mother/parent → pai/mãe/progenitore; "sib" (gíria do jogo) → irmane; hindren: faun → filhote, buck → gamo,
   "my doe" → minha corça; *hartind* mantido como nome do gênero.
+
+---
+
+## 7. Mundo material (Etapa 3)
+
+### Regra de montagem dos nomes (motor, 2026-12-12)
+Adjetivo **depois** do nome, concordando com ele: "uma tocha acesa", "uma poça profunda", "um babuíno ensanguentado".
+Nos textos traduzidos, adjetivos variáveis levam `{g:o:a:e}` (ex.: `aces{g:o:a:e}`). Títulos (Warden) continuam antes.
+
+### Líquidos (aprovado pelo usuário, 2026-12-12; pesquisa de lore em `docs/ETAPA3_LIQUIDOS_PROPOSTA.md`)
+* `water` **água** (mistura: diluído; coberto: **molhado**) | `salt` **sal** (salgado; incrustado de sal) | `blood` **sangue** (ensanguentado)
+* `sap` **seiva** (açucarado; coberto: **melado de seiva**) | `asphalt / tar` **asfalto / piche** (coberto: **coberto de piche**)
+* `slime` **gosma** | `green goo` **meleca verde** | `wine` **vinho** (adj. **inebriante**) | `honey` **mel** (grudento)
+* `brain brine` **salmoura cerebral** | `cloning draught` **poção de clonagem** | `convalessence` **convalessência**
+  (trocadilho convalescença + essência) | `neutron flux` **fluxo de nêutrons** (coberto: "neutral" → **neutro**, piada do original)
+  | `sunslag` **escória solar** | `warm static` **estática morna**
+* Perda: bleeding/bleed **sangrando/sangramento**; leaking/leak **vazando/vazamento**; oozing/ooze **escorrendo/escorrimento**;
+  fluxing/fluxation **fluindo/fluxo**.

@@ -9,6 +9,16 @@
 
 ## ✅ Bateria das Etapas 1, 2 e 4 concluída (2026-12-12). Próximo: Etapa 3.
 
+## Etapa 3 — líquidos e nomes (2026-12-12, primeiro teste)
+- ✅ "O salthopper **ensanguentado** acerta você", "uma **poça de sangue**", "dogthorn tree **manchado de sangue**",
+  "clone de Wepoldorletarch... **melada de seiva**" (feminino), "Lyy **ensanguentado salgado**", "uma poça de **seiva
+  salgada**", "Você coleta 1 dracma de **sal açucarado**", "**Você se encharca** com 1 dracma de seiva salgada!", barra
+  "**murcha**, **melada de seiva salgada**", "**perdida**", "Você está **agarrada**!".
+- Dois "cobertos" juntos ("incrustada de sal melada de seiva", "gosmenta ensanguentada melada de seiva salgada"): **aprovado como está** pelo usuário (sem "e").
+- ❌→🔧 Comprar atributo: "Você elevou o atributo **Strength**...", "**Your Toughness is 25.**" → tabela "Termo" no motor
+  (nome do atributo capturado vira Força/Vigor...) + padrões ("Vigor atual: 25.").
+- ⏳ "dogthorn tree" sai no masculino ("manchado") até o nome virar "árvore" na Etapa 3 (aí fica "manchada").
+
 ## Último reteste (atualizado 2026-12-11, fim da sessão noturna)
 
 **Feche o jogo por completo e abra de novo** — o mod só é carregado ao ABRIR o jogo. Não precisa de jogo novo: carregue

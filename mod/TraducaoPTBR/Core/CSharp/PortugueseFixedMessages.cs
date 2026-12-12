@@ -162,10 +162,16 @@ namespace TraducaoPTBR.Language
 
         private static readonly Regex GeneroRe = new Regex(@"\{g:([^:{}]*):([^:{}]*):([^:{}]*)(?::([^:{}]*):([^:{}]*))?\}", RegexOptions.Compiled);
 
-        private static string Genero(string r, GameObject dono)
+        internal static string Genero(string r, GameObject dono)
         {
             if (r.IndexOf("{g:", StringComparison.Ordinal) < 0) return r;
-            GeneroPT g = dono != null ? PortugueseGender.Classify(dono) : GeneroPT.Masculino;
+            return GeneroPorTipo(r, dono != null ? PortugueseGender.Classify(dono) : GeneroPT.Masculino);
+        }
+
+        /// Resolve {g:o:a:e} com um gênero já conhecido (ex.: líquido principal de uma mistura).
+        internal static string GeneroPorTipo(string r, GeneroPT g)
+        {
+            if (string.IsNullOrEmpty(r) || r.IndexOf("{g:", StringComparison.Ordinal) < 0) return r;
             return GeneroRe.Replace(r, m =>
             {
                 string o = m.Groups[1].Value, a = m.Groups[2].Value, e = m.Groups[3].Value;
@@ -173,6 +179,22 @@ namespace TraducaoPTBR.Language
                 string @as = m.Groups[5].Success ? m.Groups[5].Value : a + "s";
                 return PortugueseGender.Pick(g, o, a, e, e, os, @as);
             });
+        }
+
+        // Termos soltos que o código encaixa nas frases (nome de atributo "Strength"...): tabela "Termo".
+        private static object FonteTermos;
+        private static IDictionary<string, string> Termos;
+        internal static string Termo(string c)
+        {
+            if (string.IsNullOrEmpty(c)) return c;
+            try
+            {
+                var t = ContextStrings?.Invoke(null, new object[] { "Termo" }) as IDictionary<string, string>;
+                if (t != null && !ReferenceEquals(t, FonteTermos)) { FonteTermos = t; Termos = t; }
+                if (Termos != null && Termos.TryGetValue(c.Trim(), out string pt) && !string.IsNullOrEmpty(pt)) return pt;
+            }
+            catch (Exception) { }
+            return c;
         }
 
         private static readonly Regex VerboPT = new Regex(@"\{v:([^}]+)\}", RegexOptions.Compiled);
@@ -199,6 +221,7 @@ namespace TraducaoPTBR.Language
             {
                 string c = capturas[k - 1];
                 if (EhVoce(c)) c = c.Trim() == "You" || c.Trim() == "Você" ? "Você" : "você";
+                else c = Termo(c);
                 r = r.Replace("{" + k + "}", c);
             }
             r = VerboPT.Replace(r, mv => voce ? mv.Groups[1].Value : PortugueseVerbs.Conjugate(mv.Groups[1].Value, plural));

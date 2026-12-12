@@ -78,7 +78,7 @@
   <string Context="GrabberArm Holds You" ID="=subject.Does:grab= =object.the.name= and holds you in place.">=subject.Does:agarra= =object.the.name= e segura você no lugar.</string>
   <string Context="Graffiti Text" ID="=markovShort:18|obfuscate=">=markovShort:18|obfuscate=</string>
   <string Context="Graffitied AddGraffiti Infix" ID="Graffiti is scrawled across the surface. It reads: &#10;&#10;&quot;=text|color#foreground=&quot;&#10;" Value="Há grafites rabiscados na superfície. Eles dizem: &#10;&#10;&quot;=text|color#foreground=&quot;&#10;" />
-  <string Context="Graffitied DisplayName AddAdjective" ID="{{graffitied|graffitied}}" OrderAdjust="0">{{graffitied|grafitado}}</string>
+  <string Context="Graffitied DisplayName AddAdjective" ID="{{graffitied|graffitied}}" OrderAdjust="0">{{graffitied|grafitad{g:o:a:e}}}</string>
 
   <!-- Arpão, musgo e granadas -->
   <string Context="GrapplingGun MissilePenetrateEvent MessageFragmentOrExtraSentence TODO" ID=", but =subject.verb:manage= to latch on anyway">, mas =subject.verb:consegue= se agarrar mesmo assim</string>
@@ -200,7 +200,7 @@
 
   <!-- Efeitos: gélido, doente, imobilizado -->
   <string Context="IceBreather =breathName=" ID="ice">gelo</string>
-  <string Context="Icy DisplayName Adjective" ID="{{icy|icy}}" OrderAdjust="0">{{icy|gélido}}</string>
+  <string Context="Icy DisplayName Adjective" ID="{{icy|icy}}" OrderAdjust="0">{{icy|gélid{g:o:a:e}}}</string>
   <string Context="Ill Effect Apply Default Player Message" ID="The poison begins to abate, but you still feel nauseous.">O veneno começa a ceder, mas você ainda sente náuseas.</string>
   <string Context="Ill Effect Description" ID="{{g|ill}}">{{g|doente}}</string>
   <string Context="Ill Effect DisplayName" ID="{{g|illness}}">{{g|doença}}</string>
@@ -487,10 +487,10 @@
   <string Context="Liquid Volume - Empty error message" ID="It's empty, there's nothing left to drink!">Está vazio, não sobrou nada para beber!</string>
   <string Context="Liquid Volume - Fail to fill from container" ID="You have no containers to pour from.">Você não tem recipientes dos quais despejar.</string>
   <string Context="Liquid Volume - Fill from container menu title" ID="[Select a container to fill from]">[Selecione um recipiente de onde tirar o líquido]</string>
-  <string Context="Liquid Volume - Get compound name" ID="=adjectives.join: |spaceAfter==primaryNoun=">=adjectives.join: |spaceAfter==primaryNoun=</string>
+  <string Context="Liquid Volume - Get compound name" ID="=adjectives.join: |spaceAfter==primaryNoun=">=primaryNoun= =adjectives.join: =</string>
   <string Context="Liquid Volume - has no drain error" ID="=object.Does:have= no drain.">=object.Does:não tem= dreno.</string>
   <string Context="Liquid Volume - no containers to fill" ID="You have no containers to fill.">Você não tem recipientes para encher.</string>
-  <string Context="Liquid Volume - Pool swimming depth adjective" ID="deep" OrderAdjust="0">profundo</string>
+  <string Context="Liquid Volume - Pool swimming depth adjective" ID="deep" OrderAdjust="0">profund{g:o:a:e}</string>
   <string Context="Liquid Volume - pour but empty error" ID="There's nothing in =object.the.name= to pour.">Não há nada em =object.the.name= para despejar.</string>
   <string Context="Liquid Volume - pour error" ID="You can't pour from a container into =object.itself=.">Você não pode despejar de um recipiente nele mesmo.</string>
   <string Context="Liquid Volume - pour error (temporary)" ID="It's fizzy.">É efervescente.</string>
@@ -509,11 +509,11 @@
   <string Context="Liquid Volume - Short Description replacement for Pools" ID="Liquid dots the ground in shallow pools.">Líquido salpica o chão em poças rasas.</string>
   <string Context="Liquid Volume - Short Description replacement for Pools (swimming depth)" ID="Light scatters off the surface of the wide and yawning pool and gets lost in its depths.">A luz se dispersa na superfície da lagoa larga e escancarada e se perde em suas profundezas.</string>
   <string Context="Liquid Volume - Short Description replacement for Pools (wading depth)" ID="Liquid pools into a cistern of air and ground.">O líquido se acumula numa cisterna de ar e chão.</string>
-  <string Context="Liquid Volume - Smear of unknown liquid" ID="liquid-covered">coberto de líquido</string>
-  <string Context="Liquid Volume - Smeared liquid" ID="=volume.liquid.smear.adjectives#secondaries|spaceAfter==volume.liquid.smear.name#primary=">=volume.liquid.smear.adjectives#secondaries|spaceAfter==volume.liquid.smear.name#primary=</string>
-  <string Context="Liquid Volume - Stain of unknown liquid" ID="stained">manchado</string>
-  <string Context="Liquid Volume - Stain with liquid" ID="=volume.liquid.stain.name#primary=-stained">manchado de =volume.liquid.stain.name#primary=</string>
-  <string Context="Liquid Volume - Stain with two liquids" ID="=volume.liquid.stain.name#primary=-and-=volume.liquid.stain.name#secondary=-stained">manchado de =volume.liquid.stain.name#primary= e =volume.liquid.stain.name#secondary=</string>
+  <string Context="Liquid Volume - Smear of unknown liquid" ID="liquid-covered">cobert{g:o:a:e} de líquido</string>
+  <string Context="Liquid Volume - Smeared liquid" ID="=volume.liquid.smear.adjectives#secondaries|spaceAfter==volume.liquid.smear.name#primary=">=volume.liquid.smear.name#primary= =volume.liquid.smear.adjectives#secondaries=</string>
+  <string Context="Liquid Volume - Stain of unknown liquid" ID="stained">manchad{g:o:a:e}</string>
+  <string Context="Liquid Volume - Stain with liquid" ID="=volume.liquid.stain.name#primary=-stained">manchad{g:o:a:e} de =volume.liquid.stain.name#primary=</string>
+  <string Context="Liquid Volume - Stain with two liquids" ID="=volume.liquid.stain.name#primary=-and-=volume.liquid.stain.name#secondary=-stained">manchad{g:o:a:e} de =volume.liquid.stain.name#primary= e =volume.liquid.stain.name#secondary=</string>
   <string Context="Liquid Volume - statis error" ID="You cannot seem to interact with =object.the.name= in any way.">Você parece não conseguir interagir com =object.the.name= de forma alguma.</string>
   <string Context="Liquid Volume - unseal message" ID="=subject.Does:unseal= =object.the.name=.">=subject.Does:rompe= o lacre de =object.the.name=.</string>
   <string Context="Liquid Volume - Warn clean unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to use =subject.liquid.name= from =subject.them=?">=subject.IndicativeDistal= =subject.verb:não pertence= a você. Tem certeza de que quer usar =subject.liquid.name= dali?</string>
@@ -711,5 +711,5 @@
   <string Context="MissilePerformance RulesPostfix RemoveVorpal Powered" ID="When powered, =subject.the.name= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.">Com energia, =subject.the.name= =subject.verb:não iguala= sua penetração à armadura dos seus alvos.</string>
 
   <!-- Modificações -->
-  <string Context="ModAirfoil Adjective" ID="{{Y|airfoil}}" OrderAdjust="0">{{Y|aerodinâmico}}</string>
+  <string Context="ModAirfoil Adjective" ID="{{Y|airfoil}}" OrderAdjust="0">{{Y|aerodinâmic{g:o:a:e}}}</string>
 </strings>

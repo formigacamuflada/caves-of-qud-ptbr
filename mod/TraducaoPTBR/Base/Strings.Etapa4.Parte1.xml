@@ -137,7 +137,7 @@
   <string Context="AmputateLimb Popup Title" ID="Amputate which limb?">Amputar qual membro?</string>
   <string Context="AnchorRoomTile Particle Text" ID="Tomb-tethered!">Preso à Tumba!</string>
   <string Context="AnemoneEffect Effect DisplayName" ID="{{r|anticoagulated}}">{{r|anticoagulado}}</string>
-  <string Context="AnimatedObject DisplayName Adjective" ID="animated" OrderAdjust="5">animado</string>
+  <string Context="AnimatedObject DisplayName Adjective" ID="animated" OrderAdjust="5">animad{g:o:a:e}</string>
   <string Context="AnimateObject Accomplishment" ID="You imbued =object.a.name= with life. Why?">Você deu vida a =object.a.name=. Por quê?</string>
   <string Context="AnimateObject Already With Brain Fail" ID="You can't animate an object that already has a brain.">Você não pode animar um objeto que já tem cérebro.</string>
   <string Context="AnimateObject Mural" ID="While traveling in =zone.prosaic=, =name= performed a sacred ritual with =object.a.name=, imbuing =object.them= with life and arranging =object.them= =spice:elements.$domain.babeTrait.!random=. Many of the local denizens declared it a miracle. Some weren't so sure.">Durante uma viagem por =zone.prosaic=, =name= realizou um ritual sagrado com =object.a.name=, dando-lhe vida e arranjando-=object.gen:o:a:o= =spice:elements.$domain.babeTrait.!random=. Muitos dos habitantes locais declararam um milagre. Alguns não tinham tanta certeza.</string>
@@ -246,8 +246,8 @@
   <string Context="BandageMedication PerformBandaging StaunchInStasis" ID="=subject.Does:try= to staunch =object.the.name's= wounds with =item.a.name=, but cannot affect =object.them=.">=subject.Does:tenta= estancar os ferimentos de =object.the.name= com =item.a.name=, mas não surte efeito.</string>
   <string Context="BandageMedication PerformBandaging Untreatable" ID="=object.The.name's= wounds are too deep to bandage.">Os ferimentos de =object.the.name= são profundos demais para enfaixar.</string>
   <string Context="Banner Description" ID="Bestows the {{|=effect.name=}} effect to =factionId.factionName= who can see this item.">Concede o efeito {{|=effect.name=}} aos membros de =factionId.factionName= que puderem ver este item.</string>
-  <string Context="Banner Display Adjective" ID="{{y|[{{K|furled}}]}}" OrderAdjust="-20">{{y|[{{K|enrolado}}]}}</string>
-  <string Context="Banner Display Adjective Raised" ID="{{y|[{{g|raised}}]}}" OrderAdjust="-20">{{y|[{{g|hasteado}}]}}</string>
+  <string Context="Banner Display Adjective" ID="{{y|[{{K|furled}}]}}" OrderAdjust="-20">{{y|[{{K|enrolad{g:o:a:e}}}]}}</string>
+  <string Context="Banner Display Adjective Raised" ID="{{y|[{{g|raised}}]}}" OrderAdjust="-20">{{y|[{{g|hastead{g:o:a:e}}}]}}</string>
   <string Context="Banner Raise Message" ID="=subject.Does:raise= =object.the.name=.">=subject.Does:hasteia= =object.the.name=.</string>
   <string Context="Base Liquid - cardinal drams of liquid template no color" ID="=amount.cardinal= =amount.pluralize:dram= of =liquid.name=">=amount.cardinal= =amount.pluralize:dracma= de =liquid.name=</string>
   <string Context="Base Liquid - cardinal drams of liquid template with color" ID="=amount.cardinal|color#amountColor= =amount.pluralize:dram= of =liquid.name=">=amount.cardinal|color#amountColor= =amount.pluralize:dracma= de =liquid.name=</string>

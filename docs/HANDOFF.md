@@ -172,7 +172,17 @@ nos prints são a principal fonte de correções.
 
 ## 4. Pendências conhecidas
 
-- **Etapa 3:**
+- **Etapa 3 (iniciada em 2026-12-12):**
+  - **Motor de nomes feito:** `Core/CSharp/PortugueseDescriptionBuilder.cs` (via `TranslatorPortuguese.CreateDescriptionBuilder`,
+    o mecanismo oficial do jogo): adjetivo DEPOIS do nome (peso 300, entre o nome e as cláusulas), honoríficos antes,
+    `{g:o:a:e}` resolvido pelo gênero do objeto. ~47 adjetivos já traduzidos (Mod*, aceso, profundo...) receberam `{g:o:a:e}`.
+    Pool do `GetDisplayNameEvent` trocado no Reset. **Ainda não testado no jogo.**
+  - **Líquidos feitos (2026-12-12):** `Base/Liquids.xml` (27 líquidos, termos aprovados — GLOSSARIO seção 7) +
+    `PortugueseLiquidPatches.cs` (misturas: nome + adjetivos, concordando com o líquido principal; mapa de gênero por
+    slug) + modelos da tabela reordenados ("Get compound name", "Smeared liquid") + `{g:o:a:e}` em coberto/manchado.
+    O construtor de nomes usa a palavra principal (PrimaryBase) para o gênero de coisas e os pronomes para criaturas.
+    **Ainda não testado no jogo.** Próximo: testar ("água salgada", "babuíno molhado", "poça profunda") e planejar os
+    lotes de itens/criaturas.
   - Ao traduzir `Items.example.xml`, exclua os objetos já feitos em `Base/Items.Cybernetics.xml` e `Base/Items.MutationEquipment.xml`.
   - Defina o gênero (`<xtagGrammar>`) dos itens.
   - Resolva a ordem "implante de X" (hoje o motor pode montar "X implante" por causa de `adjunctNounPost`).

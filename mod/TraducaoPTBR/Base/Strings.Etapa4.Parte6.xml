@@ -304,7 +304,7 @@
   <!-- Tochas -->
   <string Context="Toolbox NameForStatus" ID="ToolSystems">Sistemas de Ferramentas</string>
   <string Context="Torch Burnout MessageLog" ID="Your torch burns out!">Sua tocha se apaga!</string>
-  <string Context="Torch Display Name - Adjective" ID="lit" OrderAdjust="-40">acesa</string>
+  <string Context="Torch Display Name - Adjective" ID="lit" OrderAdjust="-40">aces{g:o:a:e}</string>
   <string Context="Torch Display Name - Tag (lit)" ID="({{Y|blazing}})" OrderAdjust="-40">({{Y|flamejante}})</string>
   <string Context="Torch Display Name - Tag (lit)" ID="({{W|bright}})" OrderAdjust="-40">({{W|brilhante}})</string>
   <string Context="Torch Display Name - Tag (lit)" ID="({{w|dim}})" OrderAdjust="-40">({{w|fraca}})</string>
@@ -447,8 +447,8 @@
   <string Context="VillageStoryReveal AddStory Holographic" ID="Holographic: This hologram depicts a scene from the history of the village {{M|=villageName=}}:&#10;&#10;=event=" Value="Holográfico: Este holograma retrata uma cena da história da vila {{M|=villageName=}}:&#xA;&#xA;=event=" />
   <string Context="VillageStoryReveal AddStory Monument" ID="This object is a monument to a scene from the history of the village {{M|=villageName=}}:&#10;&#10;=event=" Value="Este objeto é um monumento a uma cena da história da vila {{M|=villageName=}}:&#xA;&#xA;=event=" />
   <string Context="VillageStoryReveal AddStory Painting" ID="Painted: This object is painted with a scene from the history of the village {{M|=villageName=}}:&#10;&#10;=event=" Value="Pintado: Este objeto tem pintada uma cena da história da vila {{M|=villageName=}}:&#xA;&#xA;=event=" />
-  <string Context="VillageStoryReveal Engraving Adjective" ID="{{engraved|engraved}}" OrderAdjust="0">{{engraved|gravado}}</string>
-  <string Context="VillageStoryReveal Painting Adjective" ID="{{painted|painted}}" OrderAdjust="0">{{painted|pintado}}</string>
+  <string Context="VillageStoryReveal Engraving Adjective" ID="{{engraved|engraved}}" OrderAdjust="0">{{engraved|gravad{g:o:a:e}}}</string>
+  <string Context="VillageStoryReveal Painting Adjective" ID="{{painted|painted}}" OrderAdjust="0">{{painted|pintad{g:o:a:e}}}</string>
   <string Context="VillageStoryReveal Unreadable" ID="&lt;marred and unreadable&gt;">&lt;danificado e ilegível&gt;</string>
   <string Context="VillageTerrain Description" ID="=spice:villages.description.!random|capitalize=.">=spice:villages.description.!random|capitalize=.</string>
   <string Context="VillageTerrain ProperName" ID="=name|title=">=name|title=</string>

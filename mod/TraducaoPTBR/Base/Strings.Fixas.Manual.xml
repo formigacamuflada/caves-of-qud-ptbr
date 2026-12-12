@@ -183,4 +183,21 @@
   <string Context="Mensagem Fixa" ID="* [slip] on the slime!">{1} {v:escorrega} na gosma!</string>
   <string Context="Mensagem Fixa" ID="You regain your bearings.">Você se reorienta.</string>
   <string Context="Mensagem Fixa" ID="Spacetime gurgles in the local region.">O espaço-tempo borbulha na região.</string>
+
+  <!-- Dano com mensagem já traduzida nos dados (Liquids.xml: "por beber ácido!", "pelo ácido!") -->
+  <string Context="Mensagem Fixa" ID="* [take] * damage por *!">{1} {v:sofre} {2} de dano por {3}!</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage pelo *!">{1} {v:sofre} {2} de dano pelo {3}!</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage pela *!">{1} {v:sofre} {2} de dano pela {3}!</string>
+
+  <!-- Comprar atributo (StatusScreen.BuyStat): o nome do atributo vem cru ("Strength") e é traduzido pela tabela "Termo" -->
+  <string Context="Mensagem Fixa" ID="Your * is {{C|*}}.">{1} atual: {{C|{2}}}.</string>
+  <string Context="Mensagem Fixa" ID="Your base * is {{C|*}}, modified to {{*|*}}.">{1} base: {{C|{2}}} (com modificadores: {{{3}|{4}}}).</string>
+  <string Context="Mensagem Fixa" ID="You may not raise an attribute above 100.">Você não pode elevar um atributo acima de 100.</string>
+  <string Context="Termo" ID="Strength">Força</string>
+  <string Context="Termo" ID="Agility">Agilidade</string>
+  <string Context="Termo" ID="Toughness">Vigor</string>
+  <string Context="Termo" ID="Intelligence">Inteligência</string>
+  <string Context="Termo" ID="Willpower">Vontade</string>
+  <string Context="Termo" ID="Ego">Ego</string>
+  <string Context="Termo" ID="Quickness">Rapidez</string>
 </strings>

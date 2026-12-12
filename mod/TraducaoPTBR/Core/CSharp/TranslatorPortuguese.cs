@@ -15,6 +15,12 @@ namespace TraducaoPTBR.Language
     [LanguageProvider("pt-BR")]
     public class TranslatorPortuguese : TranslatorBase
     {
+        /// Nomes de objetos com adjetivo depois do nome e concordância (PortugueseDescriptionBuilder.cs).
+        public override XRL.World.DescriptionBuilder CreateDescriptionBuilder(int Cutoff = int.MaxValue, bool BaseOnly = false)
+        {
+            return new PortugueseDescriptionBuilder(int.MaxValue, BaseOnly);
+        }
+
         private static readonly CultureInfo PtBrCulture = CultureInfo.GetCultureInfo("pt-BR");
         private static readonly StringComparer PtBrComparer = StringComparer.Create(PtBrCulture, ignoreCase: false);
         private static readonly StringComparer PtBrComparerIgnoreCase = StringComparer.Create(PtBrCulture, ignoreCase: true);

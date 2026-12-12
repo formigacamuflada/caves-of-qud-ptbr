@@ -63,7 +63,7 @@
 
   <!-- Esporos, piromancia, Fuga Quântica e Tremores Quânticos -->
   <string Context="PuffInfection FireEvent BeforeApplyDamage" ID="=subject.The.name's:withTitles|colorSafe= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.">Em =subject.the.name:withTitles|colorSafe=, =limb.ordinalName= =limb.ifplural:expelem:expele= uma nuvem de esporos.</string>
-  <string Context="Putrid Template, DisplayName Adjective" ID="putrid" OrderAdjust="0">pútrido</string>
+  <string Context="Putrid Template, DisplayName Adjective" ID="putrid" OrderAdjust="0">pútrid{g:o:a:e}</string>
   <string Context="PyroZone Start Message" ID="The air =subject.generalDirectionIfAny= starts to shimmer with heat!">O ar =subject.generalDirectionIfAny= começa a tremeluzir de calor!</string>
   <string Context="PyroZone Stop Message" ID="The air =subject.generalDirectionIfAny= ceases shimmering with heat.">O ar =subject.generalDirectionIfAny= deixa de tremeluzir de calor.</string>
   <string Context="Qas Qon Lair Maker - CradleDisplayName" ID="The chuppah of Qas and Qon">A chupá de Qas e Qon</string>
