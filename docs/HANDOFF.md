@@ -211,6 +211,13 @@ nos prints são a principal fonte de correções.
   - **Títulos fixos do layout das telas** (texto gravado no componente, ex.: "SECONDARY ATTRIBUTES", "RESISTANCES"):
     `PortugueseScreenLabelPatch` (prefixo em `UITextSkin.Apply`) + tabela `Rótulo de Tela` em `Strings.Efeitos.xml`.
     Para outro título fixo, basta acrescentar uma linha com o texto exato.
+  - **⚠️ Decisão pendente — jogador com conjunto de pronomes PLURAL** (visto em 2026-12-12): sai misturado, "Vocês
+    vadeia" (token `=subject.Subjective=` → "vocês", de `PronounSets.xml` plural/player) e "Você passa" (milhares de
+    textos com "Você" escrito + motor de mensagens fixas). Não quebra o jogo, só fica incoerente. Opção recomendada:
+    tratar o jogador SEMPRE como "você" singular (plural/player → você/seu/si mesmo; desfazer o plural do jogador em
+    `GameObjectGetVerbPatch`, que hoje conjuga "Vocês acariciam"). Alternativa ("vocês" em tudo) inviável. Aguardando
+    o usuário.
+  - Habilidade "Expose Berries" (Diaspora) sem tradução — conferir com as habilidades do Diaspora.
   - Rótulos de fome/sede: **resolvido** ("Satisfeite Saciade" conferido no jogo em 2026-12-11).
   - **Nomes de efeito e textos flutuantes (2026-12-11):** ~120 efeitos têm o nome fixo no código ("{{G|defensive
     stance}}") e ParticleText("*stunned*") idem. `Core/CSharp/PortugueseEffectPatches.cs` faz postfix em

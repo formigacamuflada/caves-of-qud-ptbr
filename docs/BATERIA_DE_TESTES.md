@@ -7,7 +7,9 @@
 
 ---
 
-## ▶ Próximo reteste (atualizado 2026-12-11, fim da sessão noturna)
+## ✅ Bateria das Etapas 1, 2 e 4 concluída (2026-12-12). Próximo: Etapa 3.
+
+## Último reteste (atualizado 2026-12-11, fim da sessão noturna)
 
 **Feche o jogo por completo e abra de novo** — o mod só é carregado ao ABRIR o jogo. Não precisa de jogo novo: carregue
 o save (o que é gravado na criação, como o nome de um clone já existente, não muda).
@@ -455,11 +457,11 @@ Opcional: repetir alguns itens com personagem de **pronome neutro** (se disponí
 Levantamento feito nos arquivos do jogo (`Creatures.xml`, pets do DLC) + wiki. Pronome esperado em português entre parênteses.
 
 **Acessíveis logo no início**
-- [ ] **Joppa — lavradores de vinha-d'água** (*watervine farmers*): o gênero deles é sorteado e pode incluir "they"
+- [x] **Joppa — lavradores de vinha-d'água** (*watervine farmers*): o gênero deles é sorteado e pode incluir "they"
   ou **neopronomes gerados pelo jogo**. Olhe (**L**) vários e leia a descrição/mensagens. Esperado: ele/ela/**elu**.
   Pronomes inventados pelo jogo agora viram **elu/delu**; se aparecer algum pronome estranho em inglês (ex.: "fae", "vae"), **print**.
-- [ ] **Grit Gate** (enclave dos Barathrumitas, a nordeste de Joppa; missão principal logo depois de Joppa):
-  - [ ] **Neek** — *they* (**elu/delu**)
+- [x] **Grit Gate** (enclave dos Barathrumitas, a nordeste de Joppa; missão principal logo depois de Joppa):
+  - [x] **Neek** — *they* (**elu/delu**) (2026-12-12, chamada por desejo Ctrl+W: "Neutre, Impossível"; descrição "Occasionally elu beam a grin...")
   - [ ] **Shem -1** — robô chromeling, *they* (**elu/delu**)
   - [ ] **Euclid** — planta na sala de estudos de Barathrum, *it* (**ele**)
   - [ ] Demais Barathrumitas: gênero sorteado (podem ter "they"/neopronome)
@@ -478,6 +480,25 @@ Levantamento feito nos arquivos do jogo (`Creatures.xml`, pets do DLC) + wiki. P
   Melhores para testar: **Frondzie**, **Ercolano** ou **Moldfella**, e **Man Opener**. Olhe o mascote (**L**) e veja as
   mensagens de ações dele ("ilu ataca", "elu segue você"...).
 
+**Resultado (2026-12-12, três personagens: feminina "Golisprig", plural "Moshwuroshur", e anteriores)**
+- ✅ **Moldfella** (they → elu): "Amistose, Mediane", "Perfeite"; Man Opener (ela). Lavradores de Joppa: em dois saves
+  nenhum com neopronome — normal (o jogo vem com `EnableGeneration="false"`; eles saem com os gêneros comuns). O caso
+  neutro está coberto pelo Moldfella e pelo jogador com pronomes neutros/plurais.
+- ✅ Personagem feminina: "Murcha Saciada", "Você murchou!", "Satisfeita Saciada"; metabolizar refeição ("+1 Força ...
+  +3 Resistência a Ácido"); "Você toma um gole de água fresca de seu recycling suit".
+- ❌→🔧 Barra "EFEITOS ATIVOS: **murcho**" (feminina) → "murcha" (concordância).
+- ❌→🔧 Personagem com pronome **plural**: "**Vocês acaricia** Moldfella." → verbo no plural para o jogador com o
+  conjunto plural ("Vocês acariciam").
+- ❌→🔧 Lápide e resumo do jogo: "You were killed by um waydroid." (lidos direto de `Game.DeathReason`) → mesmo tradutor
+  da tela de morte. ⏳ Cronologia ("You journeyed to Grit Gate.", "On the 28º of ..., you were killed by ...") e
+  "Mensagens Finais": diário/conquistas — Etapa 5.
+- ❌→🔧 Dano com origem: "You take 2 damage pela descarga elétrica de o waydroid's!", "takes 5 damage from your
+  explosion!", "Um seed hits you (x2) do nordeste for 4 damage!", "slips on the slime!", "You regain your bearings.",
+  "Spacetime gurgles in the local region." → padrões novos.
+- ❌→🔧 "**Talk** | [Selecione uma direção]" e os outros 14 rótulos de escolha de direção (Abrir, Usar, Empurrar...).
+- ⏳ Etapa 3: "Moldfella pets you." (resposta do mascote), descrição do Moldfella ("Seu cap droops..."), "moldy knob",
+  "Expose Berries" (habilidade do Diaspora, conferir). Etapa 5: diálogo do Moldfella.
+
 **Um pouco mais adiante (opcional, nível ~8–20)**
 - [ ] **Bey Lah** (vila dos hindren, missão opcional *Kith and Kin*): hindren têm gênero sorteado entre fêmea, macho e
   **hartind** (**elu**); **Lulihart**, pária hindren, é *hartind*. Termos: "gamo", "minha corça", "filhote".
@@ -494,11 +515,11 @@ concordância ("ferid**e**") e termos de tratamento ("amigu**e**", "irman**e**")
 
 ## 6. Interface (5 min)
 
-- [ ] **Inventário:** categorias em português (Armas Corpo a Corpo, Munição, Comida, Tônicos...).
-- [ ] Ações de item: "**seu/sua** + item" concordando (ex.: "sua adaga", "seus espinhos").
-- [ ] Ficha do personagem: abas e textos de habilidades/mutações em português.
+- [x] **Inventário:** categorias em português (Armas Corpo a Corpo, Munição, Comida, Tônicos...). (Visto: "Recipientes de Água", "Armas à Distância".)
+- [x] Ações de item: "**seu/sua** + item" concordando (ex.: "sua adaga", "seus espinhos"). (Visto: "nos seus espinhos", "O seu bronze battle axe".)
+- [x] Ficha do personagem: abas e textos de habilidades/mutações em português. (2026-12-12: Atributos e Poderes, painel de mutação.)
 - [ ] Gerenciador de habilidades: nomes e estados (Ligada/Desligada, recarga em "rodadas").
-- [ ] Campo de busca: "**<buscar>**".
+- [x] Campo de busca: "**<buscar>**".
 - [ ] Carregar zona nova: barra inferior "**Construindo zona...**".
 
 ---

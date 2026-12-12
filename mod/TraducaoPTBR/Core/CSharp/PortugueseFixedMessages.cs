@@ -274,7 +274,7 @@ namespace TraducaoPTBR.Language
                     {
                         if (linhas[i].Length < 4) continue;
                         if (TentarSemCache(linhas[i], dono, out t)) { linhas[i] = t; algum = true; }
-                        else RegistrarAusente(linhas[i]);
+                        else if (RegistraLinhas) RegistrarAusente(linhas[i]);
                     }
                     if (algum) { r = string.Join("\n", linhas); return true; }
                 }
@@ -302,6 +302,8 @@ namespace TraducaoPTBR.Language
         /// Pista de inglês para o registro de ausentes. Nomes de efeito e textos flutuantes são curtos ("stunned"):
         /// além das palavras comuns, conta qualquer palavra terminada em -ed/-ing (raras em português).
         public Regex Pista = EnglishHint;
+        /// Registrar no log as linhas que sobraram em inglês numa mensagem de várias linhas (desligado para rótulos de tela).
+        public bool RegistraLinhas = true;
         public static readonly Regex PistaCurta = new Regex(@"\b(\w+(ed|ing)|of|by|in|on|stance|tonic|the)\b", RegexOptions.Compiled);
 
         // Texto já em português (ex.: a mesma mensagem passando de novo pelo registro depois da janela) não é ausência.

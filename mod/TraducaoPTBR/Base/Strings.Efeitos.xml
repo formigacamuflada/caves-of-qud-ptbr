@@ -207,6 +207,7 @@
   <string Context="Efeito" ID="inebriado">inebriad{g:o:a:e}</string>
   <string Context="Efeito" ID="inspirado">inspirad{g:o:a:e}</string>
   <string Context="Efeito" ID="faminto">famint{g:o:a:e}</string>
+  <string Context="Efeito" ID="murcho">murch{g:o:a:e}</string>
   <string Context="Efeito" ID="enjoado">enjoad{g:o:a:e}</string>
   <string Context="Efeito" ID="encolhido">encolhid{g:o:a:e}</string>
   <string Context="Efeito" ID="congelado">congelad{g:o:a:e}</string>
@@ -229,4 +230,21 @@
   <string Context="Texto Flutuante" ID="desmembrado!">desmembrad{g:o:a:e}!</string>
   <!-- "{{R|*empalado*}}": os asteriscos ficam dentro da cor; casam com os curingas e voltam em {1} e {2} -->
   <string Context="Texto Flutuante" ID="{{R|*empalado*}}">{{R|{1}empalad{g:o:a:e}{2}}}</string>
+
+  <!-- Rótulos da escolha de direção (PickDirection.ShowPicker) -->
+  <string Context="Rótulo de Tela" ID="Talk">Conversar</string>
+  <string Context="Rótulo de Tela" ID="Open">Abrir</string>
+  <string Context="Rótulo de Tela" ID="Use">Usar</string>
+  <string Context="Rótulo de Tela" ID="Walk">Andar</string>
+  <string Context="Rótulo de Tela" ID="Shove">Empurrar</string>
+  <string Context="Rótulo de Tela" ID="Swap">Trocar de lugar</string>
+  <string Context="Rótulo de Tela" ID="Copy">Copiar</string>
+  <string Context="Rótulo de Tela" ID="Dismiss">Dispensar</string>
+  <string Context="Rótulo de Tela" ID="Beguile">Encantar</string>
+  <string Context="Rótulo de Tela" ID="Blueprint">Esquema</string>
+  <string Context="Rótulo de Tela" ID="Lay Mine">Armar Mina</string>
+  <string Context="Rótulo de Tela" ID="Exploding Palm">Palma Explosiva</string>
+  <string Context="Rótulo de Tela" ID="Make Stranger">Tornar Estranho</string>
+  <string Context="Rótulo de Tela" ID="Attack in what direction?">Atacar em que direção?</string>
+  <string Context="Rótulo de Tela" ID="Move in what direction?">Mover em que direção?</string>
 </strings>

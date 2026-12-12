@@ -84,3 +84,32 @@ namespace TraducaoPTBR.Language
         }
     }
 }
+
+namespace TraducaoPTBR.Language
+{
+    /// Lápide e resumo do jogo: XRLCore.ConstructScore lê Game.DeathReason direto (sem passar pela janela de morte).
+    [HarmonyLib.HarmonyPatch]
+    public static class PortugueseDeathReasonScorePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
+        public static System.Collections.Generic.IEnumerable<System.Reflection.MethodBase> TargetMethods()
+        {
+            var t = HarmonyLib.AccessTools.TypeByName("XRL.Core.XRLCore");
+            if (t == null) yield break;
+            foreach (var m in t.GetMethods(System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.DeclaredOnly))
+                if (m.Name == "ConstructScore") yield return m;
+        }
+
+        public static void Prefix()
+        {
+            try
+            {
+                var g = XRL.The.Game;
+                if (g == null || string.IsNullOrEmpty(g.DeathReason) || g.DeathReason == "<nodeath>") return;
+                g.DeathReason = PortugueseDeathReason.Traduzir(g.DeathReason);
+            }
+            catch (System.Exception) { }
+        }
+    }
+}

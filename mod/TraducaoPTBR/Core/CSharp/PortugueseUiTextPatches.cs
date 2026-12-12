@@ -121,7 +121,7 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class PortugueseScreenLabelPatch
     {
-        internal static readonly TabelaDePadroes Tabela = new TabelaDePadroes("Rótulo de Tela");
+        internal static readonly TabelaDePadroes Tabela = new TabelaDePadroes("Rótulo de Tela") { RegistraLinhas = false };
 
         public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
 
@@ -138,7 +138,7 @@ namespace TraducaoPTBR.Language
             try
             {
                 string t = __instance.text;
-                if (string.IsNullOrEmpty(t) || t.Length > 60) return;
+                if (string.IsNullOrEmpty(t) || t.Length > 60 || t.IndexOf('\n') >= 0) return;
                 if (Tabela.TentarTraduzir(t, null, out string pt) && pt != t)
                 {
                     __instance.text = pt;
@@ -146,6 +146,26 @@ namespace TraducaoPTBR.Language
                 }
             }
             catch (Exception) { }
+        }
+    }
+}
+
+namespace TraducaoPTBR.Language
+{
+    /// Rótulo da escolha de direção (PickDirection.ShowPicker("Talk"), "Open", "Shove"...): fixo no código; usa a
+    /// tabela "Rótulo de Tela".
+    [HarmonyPatch]
+    public static class PortuguesePickDirectionLabelPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(AccessTools.TypeByName("XRL.UI.PickDirection"), "ShowPicker", new[] { typeof(string) });
+
+        public static void Prefix(ref string Label)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Label)) return;
+            if (PortugueseScreenLabelPatch.Tabela.TentarTraduzir(Label, null, out string pt)) Label = pt;
         }
     }
 }

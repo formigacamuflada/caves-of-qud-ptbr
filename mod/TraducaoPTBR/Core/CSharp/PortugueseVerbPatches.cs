@@ -561,6 +561,13 @@ namespace TraducaoPTBR.Language
                 bool youSubject = SecondPerson && __instance != null && __instance.IsPlayer() && Grammar.AllowSecondPerson;
                 if (!AdjunctAntecedent && !youSubject && __instance != null)
                     plural = __instance.GetPlurality(AsIfKnown);
+                // Jogador com o conjunto de pronomes plural ("vocês", PronounSets.xml plural/player): "Vocês acariciam".
+                if (youSubject && !AdjunctAntecedent)
+                {
+                    var prov = __instance.GetPronounProvider();
+                    plural = prov != null && HarmonyLib.Traverse.Create(prov).Property("Plural").GetValue<bool>()
+                        && !HarmonyLib.Traverse.Create(prov).Property("PseudoPlural").GetValue<bool>();
+                }
             }
             catch (Exception) { plural = false; }
             string conj = PortugueseVerbs.Conjugate(Verb.Trim(), plural);
