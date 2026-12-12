@@ -342,7 +342,7 @@
   <string Context="Body Recover Use Of Part" ID="You have recovered the use of your =part.ordinalName=.">Você recuperou o uso de uma parte do corpo: =part.ordinalName=.</string>
   <string Context="Body Regenerate Limb" ID="=subject.Does:regenerate= =subject.their= =limb.ordinalName=!">=subject.Does:regenera= um membro (=limb.ordinalName=)!</string>
   <string Context="Body Severed Limb Description" ID="Dried =subject.bleedLiquid= crusts on the severed =limb.name= of =subject.a.name:single:withTitles|strip=.">Crostas de =subject.bleedLiquid= seco cobrem o membro decepado (=limb.name=) de =subject.a.name:single:withTitles|strip=.</string>
-  <string Context="BodyPart Drop Held Item" ID="=subject.The.name's= =object.name= =object.verb:fall= to the ground.">=object.verb:Cai= no chão: =object.name= de =subject.the.name=.</string>
+  <string Context="BodyPart Drop Held Item" ID="=subject.The.name's= =object.name= =object.verb:fall= to the ground.">=object.The.name= de =subject.the.name= =object.verb:cai= no chão.</string>
   <string Context="BodyPart Equip Fail Too Large" ID="This item is too large for you to equip.">Este item é grande demais para você equipar.</string>
   <string Context="BodyPart Equip Fail Too Small" ID="This item is too small for you to equip.">Este item é pequeno demais para você equipar.</string>
   <string Context="BodyPart Equip Need Another Slot" ID="You need =hasAny.if:another:a= free =slotType= slot to equip that!">Você precisa de =hasAny.if:mais um:um= espaço livre de =slotType= para equipar isso!</string>

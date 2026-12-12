@@ -118,8 +118,16 @@ namespace TraducaoPTBR.Language
         // "nos espinhos de você" → "nos seus espinhos"; "do feixe de laser de você" → "do seu feixe de laser".
         // Nasce de textos "... de =object.the.name=" quando o dono é o jogador. O artigo (simples ou contraído) diz
         // gênero e número; a coisa possuída tem 1 palavra ou "palavra de palavra".
+        // Palavras que não fazem parte do nome da coisa possuída (artigos, preposições): "a armadura do escudo de você"
+        // vira "a armadura do seu escudo", não "a sua armadura do escudo".
+        private const string Parada = "(?:de|do|da|dos|das|em|no|na|nos|nas|com|por|pelo|pela|para|e|ou|o|a|os|as|um|uma|que|se)";
+
+        // Palavra simples ou colorida ("{{w|bronze}}", "{{W|{{W|sappy}} snapjaw}}" não: só um nível de cor).
+        private const string Palavra = @"(?:\{\{[^|{}]+\|[^{}]+\}\}|[\p{L}\-]+)";
+
         private static readonly Regex DeVoce = new Regex(
-            @"\b(o|a|os|as|do|da|dos|das|no|na|nos|nas|ao|à|aos|às|pelo|pela|pelos|pelas|O|A|Os|As) ([\p{L}\-]+(?: de [\p{L}\-]+)?) de você\b",
+            @"\b(o|a|os|as|do|da|dos|das|no|na|nos|nas|ao|à|aos|às|pelo|pela|pelos|pelas|O|A|Os|As|Do|Da|No|Na) " +
+            @"((?!" + Parada + @"\b)" + Palavra + @"(?: (?!" + Parada + @"\b)" + Palavra + @"){0,3}(?: de " + Palavra + @")?) de você\b",
             RegexOptions.Compiled);
 
         public static string PossessivoDeVoce(string text)

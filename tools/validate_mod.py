@@ -39,7 +39,8 @@ def normalize_token(key: str) -> str:
     m = VERB_TOKEN_RE.match(key)
     if m:
         return (m.group(1) or "").lower() + "<verbo>"
-    return key.lower()
+    # =x.name=, =x.the.name=, =x.a.name= são o mesmo nome com artigo diferente: trocar o artigo é tradução legítima.
+    return re.sub(r"\.(the|a|an)\.name\b", ".name", key.lower())
 
 
 def check_shader_balance(text: str) -> str | None:

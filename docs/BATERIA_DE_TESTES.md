@@ -402,9 +402,15 @@ Lute com um **grupo** (snapjaws perto de Joppa são ideais) e depois com uma cri
 
 - [ ] Singular: "**O snapjaw sofre** X de dano..." (não "sofres").
 - [ ] Plural/grupo ou "conjoined": "**Os ... sofrem** X de dano" (não "sofre").
-- [ ] Você: "**Você sofre** X de dano..." (não "Você take").
+- [ ] Você: "**Você sofre** X de dano..." (não "Você take"). (2026-12-12: ❌→🔧 "You take 2 damage from bleeding." → padrão "sofre X de dano do sangramento"; também
+  "Cai no chão: bronze battle axe **de você**" → "O seu bronze battle axe cai no chão." — conversor "de você" agora aceita
+  nomes de até 4 palavras. ✅ "Você desliga/liga Carnear Cadáveres", "Você começa a sangrar!", "Você decepa um dos
+  próprios membros". ⏳ partes do corpo: "(right hand)", "Shwuyuroomir's right hand".) Reteste: ✅ "Você sofre 1 de dano do sangramento."; ❌→🔧 "O bronze battle axe de você
+  cai no chão" (a cor de "{{w|bronze}}" impedia a troca) → palavras coloridas contam no conversor "de você". Reteste:
+  ✅ "O seu bronze battle axe cai no chão."; ✅ plural: "Os furs sofrem uma rachadura."; ❌→🔧 "The zealot yells 'Cast
+  down your artifacts!...'" (falas fixas do zelote, `SixDayZealot.cs`) → "O zelote grita '...'".
 - [x] Morte de inimigo: "**... morre!**" / plural "**... morrem!**".
-- [ ] Erros/esquivas: nenhuma frase com "misses", "dodges", "you" em inglês.
+- [x] Erros/esquivas: nenhuma frase com "misses", "dodges", "you" em inglês. (2026-12-12, grupo de amebas: "O giant amoeba erra o golpe em você com o ...! [4 vs. 9]", "acerta você em cheio (x2)", "Você não penetra a armadura do giant amoeba com o staff.", "Você fica estonteada.", flutuante "*acerto crítico*")
 - [x] **Subir de nível:** "**Você subiu de nível!** Agora você está no nível 2!" (ou equivalente) e "**Você ganha** 1 Ponto de Vida" (antes: "Você gain").
 - [ ] "**níveis**" escrito corretamente onde houver plural (antes saía "nívéis").
 - [ ] Chance em porcentagem: "**há 25% de chance**" (sem "um 25%").

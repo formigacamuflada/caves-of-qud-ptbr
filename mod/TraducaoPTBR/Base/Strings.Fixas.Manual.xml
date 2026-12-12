@@ -139,4 +139,16 @@
   <string Context="Mensagem Fixa" ID="*'s rank remains at {{C|*}}.">O nível de {1} continua em {{C|{2}}}.</string>
   <string Context="Mensagem Fixa" ID="*' rank remains at {{C|*}}.">O nível de {1} continua em {{C|{2}}}.</string>
   <string Context="Mensagem Fixa" ID="Choose a species trait to advance by an additional rank:">Escolha um traço da espécie para avançar um nível extra:</string>
+
+  <!-- Dano de sangramento/vazamento (TakeDamage com Message "from bleeding.") -->
+  <string Context="Mensagem Fixa" ID="* [take] * damage from bleeding.">{1} {v:sofre} {2} de dano do sangramento.</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage from leaking.">{1} {v:sofre} {2} de dano do vazamento.</string>
+  <string Context="Mensagem Fixa" ID="* [take] no damage from leaking.">{1} {v:não sofre} dano do vazamento.</string>
+
+  <!-- Zelote dos Mecanimistas (SixDayZealot.cs): falas fixas. Nomes de lugar (Argent Well) ficam para a Etapa 6. -->
+  <string Context="Mensagem Fixa" ID="The zealot mumbles inaudibly, encased in ice.">O zelote murmura algo inaudível, preso no gelo.</string>
+  <string Context="Mensagem Fixa" ID="The zealot yells {{W|'Make an offering at the Argent Well! Pay homage to your Fathers!'}}">O zelote grita {{W|'Faça uma oferenda no Argent Well! Preste homenagem aos seus Pais!'}}</string>
+  <string Context="Mensagem Fixa" ID="The zealot yells {{W|'Cast down your artifacts! You are not worthy of their make!'}}">O zelote grita {{W|'Abandone seus artefatos! Você não merece obra tão sagrada!'}}</string>
+  <string Context="Mensagem Fixa" ID="The zealot yells {{W|'Piety compels you to deliver your sacred relics to the priests in the cathedral! Cleanse them of your filth!'}}">O zelote grita {{W|'A piedade exige que você entregue suas relíquias sagradas aos sacerdotes da catedral! Purifique-as da sua imundície!'}}</string>
+  <string Context="Mensagem Fixa" ID="The zealot yells {{W|'The Machine commands that you exorcise robots and bring their sacred husks here!'}}">O zelote grita {{W|'A Máquina ordena que você exorcize os robôs e traga para cá suas carcaças sagradas!'}}</string>
 </strings>
