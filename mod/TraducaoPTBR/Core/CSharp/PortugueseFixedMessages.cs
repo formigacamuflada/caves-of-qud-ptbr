@@ -304,9 +304,12 @@ namespace TraducaoPTBR.Language
         public Regex Pista = EnglishHint;
         public static readonly Regex PistaCurta = new Regex(@"\b(\w+(ed|ing)|of|by|in|on|stance|tonic|the)\b", RegexOptions.Compiled);
 
+        // Texto já em português (ex.: a mesma mensagem passando de novo pelo registro depois da janela) não é ausência.
+        private static readonly Regex JaEmPortugues = new Regex(@"\b(Você|você|sua|seu|não|está|aumentou|caiu|reputação|ção|ões)\b|ção\b|ões\b", RegexOptions.Compiled);
+
         public void RegistrarAusente(string msg)
         {
-            if (!Strings.DebugMisses || Registradas.Count > 2000 || !Pista.IsMatch(msg) || !Registradas.Add(msg)) return;
+            if (!Strings.DebugMisses || Registradas.Count > 2000 || !Pista.IsMatch(msg) || JaEmPortugues.IsMatch(msg) || !Registradas.Add(msg)) return;
             MetricsManager.LogError("String table miss - Lang pt-BR - Context=\"" + Contexto + "\" ID=\"" + msg.Replace("\"", "&quot;").Replace("\n", "\\n") + "\"");
         }
     }

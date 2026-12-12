@@ -145,6 +145,9 @@
   <string Context="DidX" ID="overheat">=verb:superaquece=</string>
   <string Context="DidX" ID="get entangled in [obj]">=verb:fica= enredad=subject.gen:o:a:e= em [obj]</string>
   <string Context="DidX" ID="break free">=verb:se liberta=</string>
+  <!-- Hooked/LatchedOnto: "break free from " + quem/arma (nome inglês com possessivo até a Etapa 3) -->
+  <string Context="DidX" ID="break free from the hook maneuver">=verb:se liberta= da manobra de gancho</string>
+  <string Context="DidX" ID="break free from *">=verb:se liberta= de {1}</string>
   <string Context="DidX" ID="lock in place">=verb:se trava= no lugar</string>
   <string Context="DidX" ID="realize one of your wounds is an illusion">=verb:percebe= que um de seus ferimentos é uma ilusão</string>
   <string Context="DidX" ID="realize your wound is an illusion">=verb:percebe= que seu ferimento é uma ilusão</string>

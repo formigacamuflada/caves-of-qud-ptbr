@@ -129,4 +129,14 @@
   <string Context="Mensagem Fixa" ID="Would you like to walk to the nearest stairway down?">Deseja ir até a escada para baixo mais próxima?</string>
   <string Context="Mensagem Fixa" ID="Would you like to walk to the nearest stairway up?">Deseja ir até a escada para cima mais próxima?</string>
   <string Context="Mensagem Fixa" ID="Você anota esta informação na seção {{W|Gossip and Lore}} do seu diário.">Você anota esta informação na seção {{W|Boatos e Saber}} do seu diário.</string>
+
+  <!-- Coletar líquido (LiquidVolume.cs): o verbo "collect" já sai em português pelo motor de verbos; sobra o " from ". -->
+  <string Context="Mensagem Fixa" ID="* coleta * from *">{1} coleta {2} de {3}</string>
+
+  <!-- Avanço de traço da espécie (Diaspora, Mutations.cs): introdução da janela de escolha, linha a linha -->
+  <string Context="Mensagem Fixa" ID="*'s rank increases from {{C|*}} to {{C|*}}.">O nível de {1} passa de {{C|{2}}} para {{C|{3}}}.</string>
+  <string Context="Mensagem Fixa" ID="*' rank increases from {{C|*}} to {{C|*}}.">O nível de {1} passa de {{C|{2}}} para {{C|{3}}}.</string>
+  <string Context="Mensagem Fixa" ID="*'s rank remains at {{C|*}}.">O nível de {1} continua em {{C|{2}}}.</string>
+  <string Context="Mensagem Fixa" ID="*' rank remains at {{C|*}}.">O nível de {1} continua em {{C|{2}}}.</string>
+  <string Context="Mensagem Fixa" ID="Choose a species trait to advance by an additional rank:">Escolha um traço da espécie para avançar um nível extra:</string>
 </strings>

@@ -53,6 +53,7 @@ namespace TraducaoPTBR.Language
             new System.Collections.Generic.Dictionary<string, string>
             {
                 { "Choose variant", "Escolher variante" },
+                { "Species trait rank advancement", "Avanço de nível de traço da espécie" },
             };
 
         public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
@@ -64,15 +65,23 @@ namespace TraducaoPTBR.Language
             foreach (var m in type.GetMethods(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.DeclaredOnly))
             {
                 if (!m.Name.StartsWith("PickOption") || m.IsGenericMethodDefinition) continue;
+                bool titulo = false, intro = false;
                 foreach (var p in m.GetParameters())
-                    if (p.Name == "Title" && p.ParameterType == typeof(string)) { yield return m; break; }
+                {
+                    if (p.Name == "Title" && p.ParameterType == typeof(string)) titulo = true;
+                    if (p.Name == "Intro" && p.ParameterType == typeof(string)) intro = true;
+                }
+                if (titulo && intro) yield return m;
             }
         }
 
-        public static void Prefix(ref string Title)
+        // A introdução (texto acima das opções) também é montada no código às vezes ("X's rank remains at 2.\n...");
+        // passa pelo motor de mensagens fixas, que a traduz inteira ou linha a linha.
+        public static void Prefix(ref string Title, ref string Intro)
         {
-            if (PortugueseGrammarHelper.IsPortugueseActive && Title != null && Titulos.TryGetValue(Title, out string pt))
-                Title = pt;
+            if (!PortugueseGrammarHelper.IsPortugueseActive) return;
+            if (Title != null && Titulos.TryGetValue(Title, out string pt)) Title = pt;
+            if (!string.IsNullOrEmpty(Intro)) Intro = PortugueseGrammarHelper.ApplyContractions(PortugueseFixedMessages.Traduzir(Intro));
         }
     }
 }

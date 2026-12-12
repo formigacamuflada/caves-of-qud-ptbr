@@ -26,6 +26,23 @@ o save (o que é gravado na criação, como o nome de um clone já existente, n�
 - Depois: passos 3 a 6 abaixo. Ao terminar, mande o `Player.log` (ou procure `Context="Mensagem Fixa"`, `"DidX"`,
   `"Efeito"`, `"Texto Flutuante"`, `"Motivo da Morte"`).
 
+**Resultado do reteste (2026-12-12 ~00:00, jogo reaberto, personagem nova "Opertapertalock")** — ✅ aprovado
+- ✅ "clone **de** Opertapertalock"; "Você acaricia Man Opener."; fogueira ("O fogo sopra seu calor sobre seus ossos.",
+  "Improvisar uma refeição", "Conservar seus alimentos frescos"); "Você monta acampamento."; "Você não pode comer alimentos.".
+- ✅ Ritual da água: "Você compartilha um pouco de water com Warden Yrame e inicia o Ritual da Água."; reputação:
+  "Sua reputação com ... aumentou em 100, para -50.", "Como admiram / Como não gostam de Warden Yrame, sua reputação
+  com ... caiu 50, para -350."; Olhar: "Amada por / Admirada por / Malvista por ...", "Vocês estão vinculados pela água.".
+- ✅ Combate: "O giant dragonfly mergulha para atacar.", "Você erra com o staff! [4 vs. 8]", "Machucado, Hostil, Mediano";
+  subir de nível e ganhos; "Os traços da sua espécie se tornam mais pronunciados!".
+- ❌→🔧 Janela "Species trait rank advancement" ("X's rank remains at 2.", "Choose a species trait...") → título e
+  introdução da `Popup.PickOption` passam pelo motor de mensagens fixas (linha a linha).
+- ❌→🔧 "You break free from o snapjaw warrior's whip" (DidX) → "se liberta de ..."; "Você coleta ... from o
+  waterskin" → "de"; log não registra mais como ausente texto que já está em português.
+- ⏳ Etapa 3: "wet" (efeito de líquido), "[wading]" na lista de objetos próximos, "chitters happily" (mascote),
+  descrição da Yrame; Etapa 5: diálogos ("Live and drink, water-irmã", "Your reputation with ... is -50"); Etapa 6:
+  "por defending their village", segredos das facções. Partes do corpo ("stem (body)", "body") — pendência.
+- Não visto ainda: diário, janela de nível de mutação, tela de morte, bônus de armadura (conferir de passagem).
+
 ## Rodadas anteriores (registro)
 
 **Antes de tudo: feche e abra o jogo** (os patches C# só entram ao iniciar). Mini-mod de pronomes ligado.
