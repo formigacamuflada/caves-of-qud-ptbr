@@ -177,6 +177,12 @@ nos prints são a principal fonte de correções.
   - Defina o gênero (`<xtagGrammar>`) dos itens.
   - Resolva a ordem "implante de X" (hoje o motor pode montar "X implante" por causa de `adjunctNounPost`).
   - Traduza os nomes de zona ("Hills, surface"), criaturas ("goat") e terreno ("marl").
+  - **Adjetivo antes do nome e sem concordância** (visto no jogo em 2026-12-11): "um **profundo poça** de brackish water"
+    (deveria ser "uma poça profunda"), "acesa torch", "emplumado gravado electric snail shell". Os adjetivos entram por
+    `AddAdjective` (ex.: `Strings.Etapa4.Parte3.xml`, contexto `Liquid Volume - Pool swimming depth adjective` "deep" →
+    "profundo", fixo no masculino) e o jogo os põe ANTES do nome (ordem inglesa). Resolver na Etapa 3 com patch na
+    montagem do nome (adjetivo depois do substantivo) + concordância pelo gênero da palavra final (`=subject.gen=` ou
+    `{g:o:a:e}`). Ligado à pendência "ordem adjetivo+nome" (`=adjectives.join=`) da Etapa 4.
 - **Etapa 4 (testar no jogo e ajustar):**
   - Conferir no registro de mensagens: conjugação no plural ("Os girshlings sofrem"), contrações ("do snapjaw"), "Você ..." no início.
   - Partes do corpo (`=part.ordinalName=`) não têm token com artigo: as frases usam parênteses/dois-pontos. Um patch C#
@@ -250,8 +256,15 @@ nos prints são a principal fonte de correções.
   Decisões do usuário: artigo segue os pronomes; **"they" padrão de criaturas sem gênero (plantas) segue o gênero da
   palavra** (`PortugueseGender.NaoEspecificoPadrao`) — ambas no GLOSSARIO seção 6. Motor de nomes de efeito e textos
   flutuantes; "clone de"; agarrade/presa (DidX); motivos de interrupção ("algo está atirando em você"); 464 strings
-  esquecidas pelo filtro da Etapa 4 (fogueira, refeições, armas, reputação). **Próximo:** retestar (efeitos na barra e
-  no Olhar, "*atordoade*", fogueira/culinária, plantas com artigo comum), depois passos 3 a 6 do roteiro.
+  esquecidas pelo filtro da Etapa 4 (fogueira, refeições, armas, reputação). Commits 66e6ead e c0fabcc.
+  Depois: tela de morte (`PortugueseDeathReasonPatches.cs`, tabela `Motivo da Morte`), "de você" → possessivo
+  (`PossessivoDeVoce`), `=x.a.number=` sem artigo, motor de padrões traduz mensagens de várias linhas linha a linha
+  (janela de nível de mutação), diário (`JournalMapNote`, categorias), reputação e ritual da água, bônus de armadura
+  (`PortugueseArmorBonusPatch`), marca do artesão. Conferido no jogo: efeitos ("postura defensiva"), textos flutuantes
+  ("*presa*"), tela de Reputação. **Lembrete:** o jogo só carrega o mod ao ABRIR (fechar e abrir; não precisa de jogo
+  novo). **Próximo:** reabrir e conferir diário, nível de mutação, reputação, ritual da água, bônus de armadura e marca
+  do artesão; depois passos 3 a 6 do roteiro. Pendentes decididos: coluna de segredos da Reputação → Etapa 6; partes do
+  corpo → depois; adjetivo antes do nome ("um profundo poça") → Etapa 3.
 - **2026-12-10/11 — Claude Code (Etapa 4):** motor de verbos (`PortugueseVerbPatches.cs`), contrações nas mensagens
   (`PortugueseMessagePatches.cs`), correção do plural de -l (nível → níveis), sem artigo antes de número;
   3.689 mensagens traduzidas em 6 partes + `Strings.Etapa4.SemContexto.xml`; validador com regras de tokens de verbo/pronome.

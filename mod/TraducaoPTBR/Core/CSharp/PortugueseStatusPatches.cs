@@ -194,3 +194,55 @@ namespace TraducaoPTBR.Language
         }
     }
 }
+
+namespace TraducaoPTBR.Language
+{
+    /// <summary>
+    /// Bônus de armadura na descrição do item ("-1 to hit in melee", "+2 Heat Resistance"): Armor.DescribeBonus usa o
+    /// rótulo inglês fixo, que também é a chave do ShouldDescribeStatBonusEvent. O prefixo refaz o método em pt-BR,
+    /// mandando a chave inglesa para o evento e escrevendo o rótulo traduzido.
+    /// </summary>
+    [HarmonyLib.HarmonyPatch]
+    public static class PortugueseArmorBonusPatch
+    {
+        private static readonly System.Collections.Generic.Dictionary<string, string> Rotulos =
+            new System.Collections.Generic.Dictionary<string, string>
+        {
+            { "Heat Resistance", "de Resistência a Calor" },
+            { "Cold Resistance", "de Resistência a Frio" },
+            { "Electrical Resistance", "de Resistência Elétrica" },
+            { "Acid Resistance", "de Resistência a Ácido" },
+            { "MA", "MA" },
+            { "Strength", "de Força" },
+            { "Agility", "de Agilidade" },
+            { "Toughness", "de Vigor" },
+            { "Intelligence", "de Inteligência" },
+            { "Willpower", "de Vontade" },
+            { "Ego", "de Ego" },
+            { "Quickness", "de Rapidez" },
+            { "carry capacity", "na capacidade de carga" },
+            { "to hit in melee", "para acertar corpo a corpo" },
+        };
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static System.Reflection.MethodBase TargetMethod() =>
+            HarmonyLib.AccessTools.Method(typeof(XRL.World.Parts.Armor), "DescribeBonus");
+
+        public static bool Prefix(XRL.World.Parts.Armor __instance, XRL.World.Text.TextBuilder SB, int amount, string what,
+            char posColor, char negColor, bool isPerc)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || !Rotulos.TryGetValue(what, out string pt)) return true;
+            if (amount != 0 && XRL.World.ShouldDescribeStatBonusEvent.Check(__instance.ParentObject, __instance, what, amount))
+            {
+                SB.Append("\n{{");
+                if (amount > 0) SB.Append(posColor).Append('|').Append('+');
+                else SB.Append(negColor).Append('|');
+                SB.Append(amount);
+                if (isPerc) SB.Append('%');
+                SB.Append(' ').Append(pt).Append("}}");
+            }
+            return false;
+        }
+    }
+}

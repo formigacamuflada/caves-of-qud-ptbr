@@ -134,4 +134,10 @@
   <string Context="JournalLine StandardNote" ID="{{=tradeablecolor=|$}} =journaltext=">{{=tradeablecolor=|$}} =journaltext=</string>
   <string Context="JournalLine MapNote" ID="=tracked.checkbox.basic= {{=tradeablecolor=|$}} =journaltext=">=tracked.checkbox.basic= {{=tradeablecolor=|$}} =journaltext=</string>
   <string Context="Quest UI QuestsLine no active quests" ID="You have no active quests.">Você não tem missões ativas.</string>
+
+  <!-- Marca do artesão (MakersMark). "Este/Esta" + categoria não concorda (o gênero vem do item, não da categoria):
+       reescrito sem demonstrativo ("Traz a marca de X"; com vários nomes sairia "a marcas", raro). -->
+  <string Context="MakersMark - Description message" ID="=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.">=subject.verb:Traz= a =names.pluralize:marca= de =names.andList=.</string>
+  <string Context="MakersMark: Unknown CrafterName" ID="a crafter">um artesão</string>
+  <string Context="MakersMark - Get Crafter Name" ID="=subject.refname:MakersMark:long:withTitles|strip=">=subject.refname:MakersMark:long:withTitles|strip=</string>
 </strings>

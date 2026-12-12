@@ -1,13 +1,32 @@
 # Bateria de testes no jogo — Etapas 1, 2 e 4 + motor (pronomes, concordância, tokens)
 
-> Versão do mod: commit `5409c56` (instalado em 2026-12-11). **Teste em andamento: 2026-12-11** — jogo build **2.0.213.20** (Diaspora Beta).
+> Versão do mod: último commit de 2026-12-11 (ver `git log`; instalado com `tools/deploy_mod.ps1`). **Teste em andamento: 2026-12-11** — jogo build **2.0.213.20** (Diaspora Beta).
 > Tempo estimado: 40–60 min. Marque `[x]` no que passar e anote o que falhar (print + passo).
 > Ainda **é esperado** ver em inglês: nomes de itens, criaturas, líquidos, terrenos e zonas (Etapa 3), diálogos e missões
 > (Etapa 5), nomes de facções e lugares lendários (Etapa 6). Não precisa anotar esses.
 
 ---
 
-## ▶ Próxima rodada — o que testar agora (atualizado 2026-12-11, depois do motor de mensagens fixas)
+## ▶ Próximo reteste (atualizado 2026-12-11, fim da sessão noturna)
+
+**Feche o jogo por completo e abra de novo** — o mod só é carregado ao ABRIR o jogo. Não precisa de jogo novo: carregue
+o save (o que é gravado na criação, como o nome de um clone já existente, não muda).
+- [ ] Diário: "Você anota a localização de ... na seção Locations > Mercadores do seu diário"; categorias (Mercadores,
+  Povoados, Sítios Históricos...); "Última visita: ..."; seção "Boatos e Saber".
+- [ ] Janela de subir nível de mutação: "Aumentar o nível de X em 1 custa 1 ponto de mutação.", "* O nível base é 2.",
+  "Você aumentou o nível base de X para 2!".
+- [ ] Reputação: "Sua reputação com X caiu 16, para 84.", "Como desprezam X, sua reputação com ...", "Agora você é
+  malvista por ...".
+- [ ] Ritual da água: "X presenteia você com ...!", "X compartilha um boato com você.".
+- [ ] Descrição de armadura: "-1 para acertar corpo a corpo", "+2 de Resistência a Calor"; "+: Traz a marca de ...".
+- [ ] Tela de morte: "Você foi mordida até a morte por ..." (concorda com o seu gênero).
+- [ ] Um clone NOVO (próximo nível de Clonagem / broto): "clone de ...".
+- [ ] Plantas sem gênero (jilted lover, seed-spitting vine): artigo comum ("um/o"), não "le/ume".
+- [ ] Fogueira: cozinhar, receitas, conservar; descrição de refeição na barra de efeitos.
+- Depois: passos 3 a 6 abaixo. Ao terminar, mande o `Player.log` (ou procure `Context="Mensagem Fixa"`, `"DidX"`,
+  `"Efeito"`, `"Texto Flutuante"`, `"Motivo da Morte"`).
+
+## Rodadas anteriores (registro)
 
 **Antes de tudo: feche e abra o jogo** (os patches C# só entram ao iniciar). Mini-mod de pronomes ligado.
 
@@ -152,6 +171,23 @@ carregadas). Pelo `Player.log`, corrigido agora:
   contextos `Faction Secret Description` + `FactionInterest`, ~100 strings) e nomes de facção — **Etapa 6** (decisão do usuário).
 - ⏳ Diário: "Locations" (fixo no `JournalScreen`), "1 parasang north of Joppa" (montado no código) — Etapa 5;
   "o workshop de Kauun, legendary hatter", boatos ("Somebody gave the villagers of...") — Etapa 6.
+
+**Tela de Equipamento / descrição de item (20:5x)**
+- ✅ "Emplumado: Este item concede a quem o usa +250 de reputação com as aves.", "+200 de reputação com mollusks",
+  "Gravado: este item traz gravada uma cena da vida do antigo...", "Peso:", "Perfeito", "Recipientes de Água", "[vazio]",
+  "[32 dracmas de ...]", rodapé ("Navegar", "Definir Membro Principal", "Opções de Exibição").
+- ❌→🔧 "-1 to hit in melee" e os demais bônus de armadura ("Heat Resistance", "Strength", "carry capacity"...): rótulos
+  fixos em `Armor.DescribeBonus` → `PortugueseArmorBonusPatch` (em `PortugueseStatusPatches.cs`): "-1 para acertar
+  corpo a corpo", "+2 de Resistência a Calor".
+- ❌→🔧 "+: Este armadura bears the mark of Kauun..." (contexto `MakersMark`, excluído antes por engano) → "Traz a marca
+  de Kauun, ...". Sem "Este/Esta": o gênero vinha do item e a categoria era outra palavra ("Este armadura").
+- ⏳ Etapa 3: nome e descrição do item ("electric snail shell", "A spiral cavemouth..."), ordem e concordância dos
+  adjetivos ("emplumado gravado electric snail shell"), "fresh water", "waterskin". Etapa 6: "the Order of the Terror
+  of Alamor", "sultan Artadokht", história gravada, "Kauun, legendary hatter".
+- ⏳ **Partes do corpo** na tela de equipamento ("Peduncle", "Sensory Nodule", "Left Pinnule", "Left Frond", "Body",
+  "Worn on Back", "Worn on Pinnules"): vêm do `Bodies.xml`, fora do `ExampleLanguage` → precisa de patch C# próprio
+  (pendência já listada no HANDOFF; resolve também "bine (body)" e as frases de desmembramento).
+- ⏳ Interface: botão de filtro "ALL", unidade "lbs." (decidir se fica).
 
 **E. Depois da sessão:** mande o `Player.log`, ou procure nele `Context="Mensagem Fixa"` e `Context="DidX"`: são as frases
 inglesas que o motor encontrou e ainda não tem na tabela.
