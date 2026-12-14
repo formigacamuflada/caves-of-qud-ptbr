@@ -1,0 +1,2297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="GritGateCommPanel" Load="Merge">
+    <part Name="Render" DisplayName="painel de comunicação" />
+    <part Name="Description" Short="Ripas de metal difundem o som de um alto-falante bidirecional. Um pequeno botão sobressai no canto inferior." />
+    <part Name="ChargeSink" NameForStatus="Interfone" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="GritGateMainframeRoomCommPanel" Load="Merge">
+    <part Name="Render" DisplayName="painel de comunicação" />
+    <part Name="Description" Short="Ripas de metal difundem o som de um alto-falante bidirecional. Um pequeno botão sobressai no canto inferior." />
+    <part Name="ChargeSink" NameForStatus="Interfone" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bell of Rest" Load="Merge">
+    <part Name="Render" DisplayName="Sino do Repouso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Switch" Load="Merge">
+    <part Name="Render" DisplayName="interruptor" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="DoorSwitch" Load="Merge">
+    <part Name="Render" DisplayName="interruptor de controle" />
+    <part Name="Description" Short="Botões dispõem-se em par vertical sobre um retângulo de metal rabiscado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ElevatorSwitch" Load="Merge">
+    <part Name="Render" DisplayName="interruptor de controle" />
+    <part Name="Description" Short="Botões dispõem-se em par vertical sobre um retângulo de metal rabiscado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="TempleSwitch" Load="Merge">
+    <part Name="Render" DisplayName="interruptor de controle" />
+    <part Name="Description" Short="Um botão solitário está cravado no centro de um retângulo de metal rabiscado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Platform" Load="Merge">
+    <part Name="Render" DisplayName="plataforma de cromo" />
+    <part Name="Description" Short="Uma plataforma de metal negro e gradeado recobre-se do prado de poeira do tempo, entrecruzada pelos rastros de minúsculas criaturas vivas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="StiltWell" Load="Merge">
+    <part Name="Description" Short="Cenas esfíngicas de esplendor pós-Edificação alinham-se em ouro e baixo-relevo ao redor da borda da pia de mármore negro. O rendilhado de seus veios luminosos fere os olhos mas, poço abaixo, dissolve-se numa profundeza sem estrelas." />
+    <part Name="Render" DisplayName="poço sagrado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <part Name="Description" Short="Mármore cerúleo e liso lembra luz holográfica recozida em rocha sólida, debruado e guarnecido de ouro nos cantos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="NW Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="N Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="NE Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="W Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="W1 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="W2 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="W3 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="E1 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="E2 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="E3 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="S1 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="S2 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="E Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SW Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SE Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="estrado de mármore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Archway" Load="Merge">
+    <part Name="Render" DisplayName="arco" />
+    <part Name="Description" Short="É uma passagem aberta de pedra empilhada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="A placa está marcada por anos de impressões de mãos, e um anel de ferrugem descama no topo das dobradiças. Ainda assim, a porta sustenta sua afirmação teimosa de 'dentro' e 'fora'." />
+    <tag Name="HeroNameTitleDescriptor" Value="Entreabert{g:o:a:e},Fechad{g:o:a:e},Trancad{g:o:a:e},Batid{g:o:a:e} Uma Vez,Abert{g:o:a:e},Batid{g:o:a:e} Três Vezes,Batid{g:o:a:e} Duas Vezes,Imbatível,Intocad{g:o:a:e},Destrancad{g:o:a:e}" />
+    <xtagTextFragments Skin="painel" PoeticFeatures="moldura encantadora,dobradiças lubrificadas,maçaneta convidativa" />
+    <tag Name="QuestableVerb" Value="abrir,fechar" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Windowed Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Em algum momento do passado desta porta, um morador desenrolou sua vontade rumo à curiosidade e abriu uma fresta para o olhar através da fronteira." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Striped Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Painéis de travessa a travessa são amparados por uma barra transversal para reforçar a margem entre o dentro e o fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Wavy Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Metais cortados pela serra de cosseno foram soldados com precisão e encaixados num batente de aço. A montante da fechadura é guarnecida de cromo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metal Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Uma chapa de metal sulcada ajusta-se ao arco do vão, com um painel corrediço recortado em seu centro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Double Door" Load="Merge">
+    <part Name="Description" Short="As duas folhas estão marcadas por anos de impressões de mãos, e um anel de ferrugem descama no topo de todas as suas dobradiças. Ainda assim, as portas sustentam sua afirmação teimosa de 'dentro' e 'fora'." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Double Windowed Door" Load="Merge">
+    <part Name="Description" Short="Em algum momento do passado desta porta dupla, um morador desenrolou sua vontade rumo à curiosidade e abriu uma fresta para o olhar através da fronteira." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Double Striped Door N" Load="Merge">
+    <part Name="Description" Short="Painéis de travessa a travessa são amparados por uma barra transversal para reforçar a margem entre o dentro e o fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Double Striped Door S" Load="Merge">
+    <part Name="Description" Short="Painéis de travessa a travessa são amparados por uma barra transversal para reforçar a margem entre o dentro e o fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Double Striped Door E" Load="Merge">
+    <part Name="Description" Short="Painéis de travessa a travessa são amparados por uma barra transversal para reforçar a margem entre o dentro e o fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Double Striped Door W" Load="Merge">
+    <part Name="Description" Short="Painéis de travessa a travessa são amparados por uma barra transversal para reforçar a margem entre o dentro e o fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseDoubleWavyDoor" Load="Merge">
+    <part Name="Description" Short="Metais cortados pela serra de cosseno foram soldados com precisão e encaixados num batente de aço de largura dupla. As montantes das fechaduras são guarnecidas de cromo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseDoubleMetalDoor" Load="Merge">
+    <part Name="Description" Short="Um par de chapas de metal sulcadas ajusta-se ao arco do vão duplo, com um painel corrediço recortado em seus centros." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Glass Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de vidro" />
+    <part Name="Description" Short="Vidraças transparentes e polidas encaixam-se sobre um trilho corrediço." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Tinted Glass Door W" Load="Merge">
+    <part Name="Render" DisplayName="porta de vidro fumê" />
+    <part Name="Description" Short="Uma vidraça de vidro transparente." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Tinted Glass Door E" Load="Merge">
+    <part Name="Render" DisplayName="porta de vidro fumê" />
+    <part Name="Description" Short="Vidraças de vidro polido foram escurecidas a jato e encaixadas sobre um trilho corrediço." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Security Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de segurança" />
+    <part Name="Description" Short="Uma chapa de metal sulcada ajusta-se ao arco do vão, com um painel corrediço embutido no centro. No painel há o rebaixo moldado para um cartão de acesso." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Fused Security Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de segurança fundida" />
+    <part Name="Description" Short="Uma chapa de metal sulcada ajusta-se ao arco do vão. Suas dobradiças e trilhos foram derretidos e fundidos à moldura da parede." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Troll Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de metal vergada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Troll Door 1" Load="Merge">
+    <part Name="Description" Short="Uma laje elefantina de metal pintado de cobre verga para fora de seu antigo batente. A maçaneta é mantida imóvel por uma fechadura mecânica ornamentada." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Troll Door 2" Load="Merge">
+    <part Name="Description" Short="Uma laje elefantina de metal pintado de prata verga para fora de seu antigo batente. A maçaneta é mantida imóvel por uma fechadura mecânica ornamentada." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Troll Door 3" Load="Merge">
+    <part Name="Description" Short="Uma laje elefantina de metal pintado de ouro verga para fora de seu antigo batente. A maçaneta é mantida imóvel por uma fechadura mecânica ornamentada." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Door_GritGateRank1" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Door_GritGateRank2" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Death Gate W" Load="Merge">
+    <part Name="Render" DisplayName="Portão da Morte" />
+    <part Name="Description" Short="A pátina transfigurou os ciclópicos portões de bronze em grandes prateleiras de espuma marinha e coral. A morte lírica exibe-se nos painéis em alto-relevo: cabos acorrentados erguem pirâmides invertidas através de uma aldeia calcificada, fogo gasoso e abóbadas de salmoura. Harpistas esqueletos perambulam pelo friso, e cabras mastigam ossos de cobre nas cornijas." />
+    <xtagGrammar iArticle="o" Gender="M" />
+  </object>
+  <object Name="Death Gate E" Load="Merge">
+    <part Name="Render" DisplayName="Portão da Morte" />
+    <part Name="Description" Short="A pátina transfigurou os ciclópicos portões de bronze em grandes prateleiras de espuma marinha e coral. A morte lírica exibe-se nos painéis em alto-relevo: cabos acorrentados erguem pirâmides invertidas através de uma aldeia calcificada, fogo gasoso e abóbadas de salmoura. Harpistas esqueletos perambulam pelo friso, e cabras mastigam ossos de cobre nas cornijas." />
+    <xtagGrammar iArticle="o" Gender="M" />
+  </object>
+  <object Name="Life Gate W" Load="Merge">
+    <part Name="Render" DisplayName="Portão da Vida" />
+    <part Name="Description" Short="A pátina transfigurou os ciclópicos portões de bronze em grandes prateleiras de espuma marinha e coral. O teatro da vida exibe-se nos painéis em alto-relevo: folhas de palmeira erguem pirâmides rumo ao céu entrelaçado de estrelas, e água verte pela borda de uma enócoa. Amantes entrelaçam-se pelo friso, e cabras ruminam folhagem de cobre nas cornijas." />
+    <xtagGrammar iArticle="o" Gender="M" />
+  </object>
+  <object Name="Life Gate E" Load="Merge">
+    <part Name="Render" DisplayName="Portão da Vida" />
+    <part Name="Description" Short="A pátina transfigurou os ciclópicos portões de bronze em grandes prateleiras de espuma marinha e coral. O teatro da vida exibe-se nos painéis em alto-relevo: folhas de palmeira erguem pirâmides rumo ao céu entrelaçado de estrelas, e água verte pela borda de uma enócoa. Amantes entrelaçam-se pelo friso, e cabras ruminam folhagem de cobre nas cornijas." />
+    <xtagGrammar iArticle="o" Gender="M" />
+  </object>
+  <object Name="Crypt Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de mármore ricamente gravada, com placa" />
+    <part Name="Description" Short="Um rendilhado luminoso traça toda uma vida de sentido através do vazio de mármore negro da superfície da porta. O nome de uma família está gravado numa placa memorial." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Crypt Double Door N" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Um rendilhado luminoso traça toda uma vida de sentido através do vazio de mármore negro da superfície da porta. O nome de uma família está gravado numa placa memorial." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Crypt Double Door S" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Um rendilhado luminoso traça toda uma vida de sentido através do vazio de mármore negro da superfície da porta. O nome de uma família está gravado numa placa memorial." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Brightsheol Gate W" Load="Merge">
+    <part Name="Render" DisplayName="Portão de Brightsheol" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Brightsheol Gate E" Load="Merge">
+    <part Name="Render" DisplayName="Portão de Brightsheol" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Recoming Nook Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de mármore ricamente gravada, com placa" />
+    <part Name="Description" Short="Um rendilhado luminoso traça toda uma vida de sentido através do vazio de mármore negro da superfície da porta. O nome de uma família está gravado numa placa memorial." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Brinestalk Gate" Load="Merge">
+    <part Name="Render" DisplayName="portão de talo-salino" />
+    <part Name="Description" Short="Talo-salino foi desbastado em estacas e fixado sobre uma travessa com trinco de ferro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Iron Gate" Load="Merge">
+    <part Name="Render" DisplayName="portão de ferro" />
+    <part Name="Description" Short="Estacas de ferro estão fixadas sobre uma travessa com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="PowerLine" Load="Merge">
+    <part Name="Render" DisplayName="linha de energia" />
+    <part Name="Description" Short="Cobre, alumínio e fibra de vidro foram arredondados num conduíte elétrico." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HeavyPowerLine" Load="Merge">
+    <part Name="Render" DisplayName="linha de alta tensão" />
+    <part Name="Description" Short="Cobre, carbono e fibra de vidro foram arredondados num robusto conduíte elétrico." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GlassHydraulicPipe" Load="Merge">
+    <part Name="Render" DisplayName="cano hidráulico de vidro" />
+    <part Name="Description" Short="Vidro foi soprado em forma de artéria maquínica." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="YdFreeholdGlassHydraulicPipe1" Load="Merge">
+    <part Name="Description" Short="Vidro foi soprado em forma de artéria maquínica e tingido por íons de urânio num verde-amarelo fluorescente." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="WoodenMechanicalTransmission" Load="Merge">
+    <part Name="Render" DisplayName="maquinário de madeira" />
+    <part Name="Description" Short="Madeira foi torneada, cortada em eixos de volume polido e alojada em caixas de engrenagens para transmitir movimento em continuidade." />
+    <xtagGrammar massNoun="true" Gender="M" />
+  </object>
+  <object Name="HighTechInstallation" Load="Merge">
+    <xtagTextFragments Skin="maquinário" PoeticFeatures="estatura imponente,postura maquínica,tubulação rítmica" />
+  </object>
+  <object Name="Wooden Wind Turbine" Load="Merge">
+    <part Name="Render" DisplayName="turbina eólica de {{w|madeira}}" />
+    <part Name="Description" Short="Lona de vela está presa a braços de madeira salmourada que giram ao canto do vento e acionam o eixo central." />
+    <part Name="Circuitry" NameForStatus="Caixa de Engrenagens" />
+    <tag Name="HeroNameTitleDescriptor" Value="Cíclic{g:o:a:e},Generos{g:o:a:e},Girad{g:o:a:e},Empenad{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de moleiros" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Millstone" Load="Merge">
+    <part Name="Render" DisplayName="pedra de moinho" />
+    <part Name="Description" Short="Círculos de calcário, porosos e cinza-ostra com conchas de seres antigos, dispõem-se em lajes verticais e giram uns contra os outros para moer grãos fibrosos em farinha." />
+    <tag Name="HeroNameTitleDescriptor" Value="Moleir{g:o:a:e},Moedor{g::a:e},Provedor{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Chefs,de Cozinheiros,de Grãos,dos Famintos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Wooden Water Wheel" Load="Merge">
+    <part Name="Render" DisplayName="roda-d'água de {{w|madeira}}" />
+    <part Name="Description" Short="Pás de madeira enegrecidas pela podridão úmida colhem a força do riacho murmurante e colocam a roda no movimento lento dos séculos." />
+    <part Name="Circuitry" NameForStatus="Caixa de Engrenagens" />
+    <tag Name="HeroNameTitleDescriptor" Value="Cíclic{g:o:a:e},Generos{g:o:a:e},Hidrológic{g:o:a:e},Pródig{g:o:a:e},Esbanjador{g::a:e},Reabastecedor{g::a:e},Girador{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="da Relojoaria,de Engenheiros,de Moleiros" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Powered Orrery" Load="Merge">
+    <part Name="Render" DisplayName="esfera armilar motorizada" />
+    <part Name="ChargeSink" NameForStatus="Servomotores" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Kiln" Load="Merge">
+    <part Name="Render" DisplayName="forno de olaria" />
+    <part Name="Description" Short="Uma carcaça de aço brunido abraça um braseiro fumegante. Marcas de chama de inúmeros materiais incrustam suas paredes." />
+    <part Name="ChargeSink" NameForStatus="Aquecimento" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Electric Generator" Load="Merge">
+    <part Name="Render" DisplayName="gerador elétrico" />
+    <part Name="Description" Short="Um rotor blindado recebe carga por uma manivela, suplementada pelo calor solar. Suas superfícies metálicas arranhadas vibram na frequência da terra." />
+    <tag Name="HeroNameTitleDescriptor" Value="Generos{g:o:a:e},Pródig{g:o:a:e},Microestrela,Abundante,Potente,Esbanjador{g::a:e},Reabastecedor{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Aparelhos,de Células de Energia,de Redes Elétricas,dos Esgotados,dos Conectados,dos Sedentos de Energia,de Artífices" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Induction Charging Station" Load="Merge">
+    <part Name="Render" DisplayName="estação de recarga por indução" />
+    <part Name="Description" Short="Bobinas de indução enraízam-se sob uma almofada de cortiça, onde o sumo elétrico é transferido às células de energia." />
+    <part Name="Container" Preposition="em cima" />
+    <tag Name="HeroNameTitleDescriptor" Value="Gaussian{g:o:a:e},Indutiv{g:o:a:e},Potente,Reabastecedor{g::a:e},Restaurador{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Células de Energia,dos Esgotados,dos Mente-Laser,dos Sedentos de Energia,de Artífices" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Hydraulic Irrigator" Load="Merge">
+    <part Name="Render" DisplayName="irrigador {{B|hidráulico}}" />
+    <part Name="Description" Short="Aço magnetizado impulsiona um diafragma para cima, e a água da vida é impelida através de canos de cromo até as plantas sedentas." />
+    <part Name="RadiusEventSender" NameForStatus="Sistema de Irrigação" />
+    <part Name="ChargeSink" NameForStatus="Servomotores" />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquos{g:o:a:e},Generos{g:o:a:e},Pródig{g:o:a:e},Nutridor{g::a:e},Abundante,Portador{g::a:e} de Água" />
+    <tag Name="HeroNameTitleClientele" Value="de lavouras,de lavradores,de plantas,da fazenda" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clockthing_QGirl" Load="Merge">
+    <part Name="Render" DisplayName="relógio de Barathrum com {{Y|pêndulo}} de {{M|Q Girl}}" />
+    <part Name="Description" Short="Q Girl substituiu o antigo oscilador deste relógio de Barathrum por um pêndulo oscilante. Agora as várias horas por dia que o Tempo surrupiava de seus observadores reduziram-se a meros minutos." />
+    <part Name="ChargeSink" NameForStatus="Servomotores" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Hydraulic Bubblething" Load="Merge">
+    <part Name="Render" DisplayName="espumador hidráulico de latão" />
+    <part Name="Description" Short="Durante a empreitada da invenção, às vezes é preciso dispor de uma espuma cinzenta e informe. Ou, no mínimo, pode ser que um dia você precise dela, e assim algum artífice precavido antecipou-se ao problema e inventou o espumador de latão. Gravado na base: 'Toda a espuma, nenhuma da tristeza de talvez um dia precisar de espuma e não a ter'." />
+    <part Name="ChargeSink" NameForStatus="Sistemas de Espuma" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Gas Burner" Load="Merge">
+    <part Name="Render" DisplayName="queimador a gás" />
+    <part Name="Description" Short="Gás é impelido por uma mangueira e inflamado em labareda. O orvalho dá textura às farpas do bocal." />
+    <part Name="ChargeSink" NameForStatus="Chama-Piloto" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Powered Telescope" Load="Merge">
+    <part Name="Render" DisplayName="telescópio motorizado" />
+    <part Name="ChargeSink" NameForStatus="Servomotores" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Rock Tumbler" Load="Merge">
+    <part Name="Render" DisplayName="tambor de polir pedras" />
+    <part Name="Description" Short="Borracha reveste a topologia interna de um barril motorizado. Uma caldeira de pó de carboneto ébano repousa na subcâmara, pronta para a abrasão." />
+    <part Name="ItemConvertor" NameForStatus="Tamboreamento" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Lathe" Load="Merge">
+    <part Name="Render" DisplayName="torno" />
+    <part Name="Description" Short="Volante e fuso giram para desbastar a matéria e presentear o mundo com hélices e coisas redondas. Pó de metal acumula-se no chão abaixo." />
+    <part Name="ChargeSink" NameForStatus="Rotação" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Solar Power Station" Load="Merge">
+    <part Name="Render" DisplayName="usina {{W|solar}}" />
+    <part Name="Description" Short="Células fotovoltaicas dispõem-se sobre duas lúnulas encaixadas. Elas giram em busca do alcance ótimo e conferem energia solar a um volante de inércia selado a vácuo." />
+    <part Name="ChargeSink" NameForStatus="Gestor de Perda Cinética" />
+    <tag Name="HeroNameTitleDescriptor" Value="Banhad{g:o:a:e} de Sol,Fototrópic{g:o:a:e},Fotovoltaic{g:o:a:e},Abundante,Reabastecedor{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de aparelhos,de baterias,de redes elétricas,dos esgotados,dos conectados,de artífices" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Solar Pumping Station" Load="Merge">
+    <part Name="Render" DisplayName="{{c|estação de bombeamento}} {{W|solar}}" />
+    <part Name="Description" Short="Raios solares são captados por células fotovoltaicas espalhadas pela base em torno de um cilindro de cromo, e o calor é usado para bombear água pelos canos de distribuição." />
+    <part Name="ChargeSink" NameForStatus="Gestor de Perda Hidráulica" />
+    <tag Name="HeroNameTitleDescriptor" Value="Linfátic{g:o:a:e},Fluente,Reabastecedor{g::a:e},Banhad{g:o:a:e} de Sol,Fototrópic{g:o:a:e},Fotovoltaic{g:o:a:e},Abundante" />
+    <tag Name="HeroNameTitleClientele" Value="da hidráulica,do fluxo,de fluidos,de artífices" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Food Processor" Load="Merge">
+    <part Name="Render" DisplayName="processador de alimentos" />
+    <part Name="Description" Short="Metal cabeado enquadra um gabinete de gavetas e queimadores para tostar, conservar em salmoura e liofilizar." />
+    <tag Name="HeroNameTitleDescriptor" Value="Açougueir{g:o:a:e},Conserveir{g:o:a:e},Preservador{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de chefs,dos famintos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Universal Charging Station" Load="Merge">
+    <part Name="Render" DisplayName="estação de recarga universal" />
+    <part Name="Description" Short="Prateleiras, almofadas, chapas e berços foram trabalhados em metal como um favo de cromo. A energia elétrica concentra-se em sumo de bateria e é servida às células acopladas." />
+    <part Name="Container" Preposition="em cima" />
+    <tag Name="HeroNameTitleDescriptor" Value="Universal,Potente,Reabastecedor{g::a:e},Restaurador{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Células de Energia,dos Esgotados,dos Mente-Laser,dos Sedentos de Energia,de Artífices" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Hydraulic Turbine" Load="Merge">
+    <part Name="Render" DisplayName="turbina {{B|hidráulica}}" />
+    <part Name="Description" Short="Rotores de cromo de corte perfeito empilham-se ao longo de um eixo gerador, e lâminas largas em aleta colhem o empuxo do fluido para fiar eletricidade." />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquos{g:o:a:e},Pródig{g:o:a:e},Nutridor{g::a:e},Abundante,Reabastecedor{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de redes elétricas,de bombas" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Hydraulic Press" Load="Merge">
+    <part Name="Render" DisplayName="prensa hidráulica" />
+    <part Name="Description" Short="Ao longo de uma viga transversal de chapa metálica cisalhada investe um pistão hidráulico. Sua face inferior plana está riscada de sulcos por fragmentos de lixo." />
+    <tag Name="HeroNameTitleDescriptor" Value="Compressor{g::a:e},Esmagador{g::a:e},Achatador{g::a:e},Triturador{g::a:e},Espremedor{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de artífices,de sucateiros,de demolidores" />
+    <tag Name="QuestableVerb" Value="entrar em" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Force Projector" Load="Merge">
+    <part Name="Render" DisplayName="projetor de força" />
+    <part Name="Description" Short="Dentro do chassi de vidro e aço, um mar de fluido de força agita-se em turbulência; então é pulverizado em matéria sólida pelo dínamo e projetado no espaço como um campo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fluxthing" Load="Merge">
+    <part Name="Render" DisplayName="medidor de fluxo" />
+    <part Name="Description" Short="Quatro acoplamentos flangeados formam uma cruz com um visor de ondas no centro. Conforme líquidos e gases passam pelos tubos, leituras de fluxo surgem em fios de néon." />
+    <part Name="ChargeSink" NameForStatus="Capacitor de Fluxo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Electrothing" Load="Merge">
+    <part Name="Render" DisplayName="eletrodicus" />
+    <part Name="Description" Short="Dois bulbos de cobre formam um centelhador que conduz corrente por um caminho de gás ionizado. A coisa estala e faisca na sua direção." />
+    <part Name="ChargeSink" NameForStatus="Gerador de Arco" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Unicomputer" Load="Merge">
+    <part Name="Render" DisplayName="unicomputador" />
+    <part Name="Description" Short="Dentro de um chassi metálico, glifos âmbar cavalgam as linhas de varredura pintadas por um raio catódico. Teclas em frusto alinham-se em fileiras silenciosas." />
+    <part Name="ChargeSink" NameForStatus="Processador" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Liquid-Cooled Unicomputer" Load="Merge">
+    <part Name="Render" DisplayName="unicomputador refrigerado a líquido" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Loudspeaker" Load="Merge">
+    <part Name="Render" DisplayName="alto-falante" />
+    <part Name="Description" Short="Entranhas magnetizadas digerem sinais elétricos e arrotam a forma de onda, enquanto um diafragma exala poeira contra uma grade de latão." />
+    <part Name="ChargeSink" NameForStatus="Alto-Falante" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Glass Furnace" Load="Merge">
+    <part Name="Render" DisplayName="fornalha de vidreiro" />
+    <part Name="Description" Short="Barrilha e calcário escorrem por uma sequência de cadinhos e canais incandescentes até o manto de fusão, de onde o vidro é então colhido e refinado." />
+    <part Name="ChargeSink" NameForStatus="Fundição" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Wire Extruder" Load="Merge">
+    <part Name="Render" DisplayName="extrusora de fios" />
+    <part Name="Description" Short="Um fuso cintilante de aço está sulcado em espiral para arrancar fios de pepitas e lingotes brutos." />
+    <part Name="ItemConvertor" NameForStatus="Extrusão" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Broadcast Power Station" Load="Merge">
+    <part Name="Render" DisplayName="usina de transmissão de energia" />
+    <part Name="Description" Short="Metal foi trançado num andaime eletromagnético e, através dele, o modulador molda o barro da banda base e divulga a forma do novo sinal." />
+    <tag Name="HeroNameTitleDescriptor" Value="Onissustentador{g::a:e},Generos{g:o:a:e},Pródig{g:o:a:e},Abundante,Potente,Esbanjador{g::a:e},de Radiofrequência,Reabastecedor{g::a:e},Transmissiv{g:o:a:e},Sem Fio" />
+    <tag Name="HeroNameTitleClientele" Value="de Aparelhos,dos Enrolados,dos Esgotados,dos Sedentos de Energia,dos Receptivos,de Artífices" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Fusion Power Station" Load="Merge">
+    <part Name="Render" DisplayName="usina de {{C|fusão}}" />
+    <part Name="Description" Short="Grãos ínfimos de matéria colidem entre si por trás da lúnula de um cilindro de cromo, e o calor é usado para bombear eletricidade rede abaixo." />
+    <tag Name="HeroNameTitleDescriptor" Value="Onissustentador{g::a:e},Coração de Fogo,Generos{g:o:a:e},Pródig{g:o:a:e},Microestrela,Abundante,Potente,Esbanjador{g::a:e},Reabastecedor{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Aparelhos,de Células de Energia,de Redes Elétricas,dos Esgotados,dos Conectados,dos Sedentos de Energia,de Artífices" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Fusion Pumping Station" Load="Merge">
+    <part Name="Render" DisplayName="estação de bombeamento a {{C|fusão}}" />
+    <part Name="Description" Short="Grãos ínfimos de matéria colidem entre si por trás da lúnula de um cilindro de vidro, e o calor é usado para bombear água pelos canos de distribuição." />
+    <tag Name="HeroNameTitleDescriptor" Value="Linfátic{g:o:a:e},Fluente,Reabastecedor{g::a:e},Microestrela,Fundidor{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="da hidráulica,do fluxo,de fluidos,de artífices" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Industrial Fan" Load="Merge">
+    <part Name="Render" DisplayName="ventilador industrial" />
+    <part Name="Description" Short="Lâminas ciclópicas moldadas em aerofólio abrigam-se dentro de um anel metálico marcado pelas cicatrizes do tempo. No passado remoto, alguém dirigia o curso do ar em escala grandiosa." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Glass Printer" Load="Merge">
+    <part Name="Render" DisplayName="impressora de vidro" />
+    <part Name="Description" Short="Por trás da vidraça de uma armação bronzeada acham-se os instrumentos programáveis da vidraria: estufa e cana de sopro para o trabalho a quente, almotolia e rebolo para o trabalho a frio." />
+    <part Name="ChargeSink" NameForStatus="Fabricação de Vidro" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Regen Tank" Load="Merge">
+    <part Name="Render" DisplayName="tanque de regeneração" />
+    <part Name="Description" Short="Paredes de tetraxenonovidro e gel convalessente recriam as condições do âmnio onde embriões de répteis, aves e mamíferos são nutridos até a vida inteira." />
+    <part Name="Enclosing" NameForStatus="Circulação de Fluidos" />
+    <part Name="RegenTank" NameForStatus="Sistemas de Regeneração" />
+    <part Name="TemperatureAdjuster" NameForStatus="Controle de Temperatura" />
+    <tag Name="HeroNameTitleDescriptor" Value="Terapêutic{g:o:a:e},Curador{g::a:e},Restaurador{g::a:e},Milagros{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="dos Cansados,dos Exaustos,dos Feridos" />
+    <tag Name="QuestableVerb" Value="entrar em" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Psiamp Sarcophagus" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago psiônico" />
+    <part Name="Description" Short="É lavrado em calcário de outro mundo. A pedra foi extraída de um mundo errante que girava em torno de uma estrela sombria cuja fraca luminescência não alvejou a matéria do vazio no coral da rocha. Agora isola quem nele adormece dos raios da materialidade e o conduz ao éter psíquico." />
+    <part Name="Enclosing" NameForStatus="Amplificador Psi" />
+    <tag Name="QuestableVerb" Value="entrar em" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Base Ring Gate" Load="Merge">
+    <part Name="Render" DisplayName="portal" />
+    <part Name="Description" Short="Fitas d'água galgam em alto-relevo colunas de mármore alvejado como osso. Elas sobem pela arquivolta e serpeiam entre anéis helicoidais antes de dobrarem bruscamente para o alto no fecho do arco. Aqui torna-se lá." />
+    <xtagGrammar iArticle="o" Gender="M" />
+  </object>
+  <object Name="Ruined Ring Gate" Load="Merge">
+    <part Name="Render" DisplayName="portal em ruínas" />
+    <part Name="Description" Short="Fitas d'água em alto-relevo esboroam-se do mármore partido. Pedaços do arco que outrora envolvia o avanço dos viajantes jazem agora de costas lisas em algum outro lugar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="CyberneticsTerminal2" Load="Merge">
+    <part Name="Render" DisplayName="nicho da ascensão" />
+    <part Name="Description" Short="Um retângulo de neutroespuma marcado pela forma humana pende sob um arco de vidro. Na altura dos olhos, através da espuma, glifos se repetem numa tela elíptica. Maquinário cirúrgico, obscurecido por luz ofuscante, desponta da face inferior de uma cúpula envolvente." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ConveyorDrive" Load="Merge">
+    <part Name="Render" DisplayName="motor da esteira" />
+    <part Name="Description" Short="Graxa pinga de um motor de cromo brilhante e mancha os roletes. Polias dispõem-se em ângulos estranhos para impelir correias chatas de borracha pelo espaço." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ConveyorPad" Load="Merge">
+    <part Name="Render" DisplayName="esteira transportadora" />
+    <part Name="Description" Short="Escória pútrida gruda nos sulcos de diborracha negra e plana." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="CrematoryConveyorPad" Load="Merge">
+    <part Name="Description" Short="Cinza cor de osso gruda nos sulcos de diborracha negra e plana." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BeltCurtains" Load="Merge">
+    <part Name="Render" DisplayName="cortinas de borracha" />
+    <part Name="Description" Short="Sob uma armação de metal azinhavrado pende uma lâmina de borracha negra recortada em tiras maleáveis de cortina." />
+    <xtagGrammar massNoun="true" Gender="FP" />
+  </object>
+  <object Name="Catchbasin" Load="Merge">
+    <part Name="Render" DisplayName="bacia de captação" />
+    <part Name="Description" Short="A cerâmica de grés recolhe o ínfimo sopro de umidade cedido pelo ar seco como osso." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Air Well" Load="Merge">
+    <part Name="Render" DisplayName="poço de ar" />
+    <part Name="Description" Short="Pedra foi talhada e moldada numa cúpula rústica com janelas quadradas e equidistantes para deixar o ar fluir. A pequena diferença de temperatura no interior da cúpula faz o orvalho condensar-se do ar e acumular-se numa bacia de captação abaixo." />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquos{g:o:a:e},Condensador{g::a:e},Orvalhad{g:o:a:e},Hidratador{g::a:e},Irrigador{g::a:e},Úmid{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="dos Ressecados,dos Secos,dos Salgados,dos Sedentos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Solar Still" Load="Merge">
+    <part Name="Render" DisplayName="destilador solar" />
+    <part Name="Description" Short="O calor do sol de sal evapora a água salobra. Quando a água torna a condensar-se, separa-se em seus elementos puros e impuros: o sal se aglutina no destilador, enquanto a água fresca se acumula na bacia." />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquos{g:o:a:e},Condensador{g::a:e},Orvalhad{g:o:a:e},Hidratador{g::a:e},Irrigador{g::a:e},Úmid{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="dos Ressecados,dos Secos,dos Salgados,dos Sedentos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Solar Condenser" Load="Merge">
+    <part Name="Render" DisplayName="condensador solar" />
+    <part Name="Description" Short="Flanges de cromo maximizam a superfície para que o ar evaporado volte a assentar-se como orvalho destilado." />
+    <part Name="TemperatureAdjuster" NameForStatus="Sistema de Resfriamento" />
+    <part Name="LiquidProducer" NameForStatus="Sistema de Coleta" />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquos{g:o:a:e},Condensador{g::a:e},Orvalhad{g:o:a:e},Hidratador{g::a:e},Irrigador{g::a:e},Úmid{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="dos Ressecados,dos Secos,dos Salgados,dos Sedentos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="GritGateChromeBeacon" Load="Merge">
+    <part Name="Render" DisplayName="retransmissor de sinal dos cromelinhos" />
+    <part Name="Description" Short="Ondas senoidais que se quebram na lúnula de vidro codificam os primitivos de comportamento dos filhos mecânicos do enclave. O campo de elétrons os suga através da antena para o éter." />
+    <part Name="ZoneAdjust" NoAdjustSpecFailureDescription="Precisa de Modelo de Sinal" NameForStatus="Gerador de Sinal" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Reclamation Cist" Load="Merge">
+    <part Name="Render" DisplayName="{{r|cista de reaproveitamento}}" />
+    <part Name="Description" Short="Um ataúde de aço, latão e tubo catódico oculta um conjunto de instrumentos de precisão usados para sugar a matéria orgânica dos mortos e devolvê-la aos seus próximos e parentes." />
+    <tag Name="HeroNameTitleDescriptor" Value="Biocíclic{g:o:a:e},Carmesim,Cubista,Ecológic{g:o:a:e},Sanguíne{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Arcologias,da Proteína,de Recicladores,da Sustentabilidade,dos Famintos,dos Sangues-Puros" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FactoryArm" Load="Merge">
+    <part Name="Render" DisplayName="braço mecânico giratório" />
+    <part Name="Description" Short="Espuma metálica foi compactada e chapeada num simulacro colossal de um braço biológico, onde reluzem as cabeças do bíceps e do tríceps braquiais. Articulações colossais rangem sob o esforço da rotação." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="GrabberArm" Load="Merge">
+    <part Name="Render" DisplayName="braço mecânico de trava" />
+    <part Name="Description" Short="Espuma metálica foi compactada e chapeada num simulacro colossal de um braço biológico, onde reluzem as cabeças do bíceps e do tríceps braquiais. Pinças de latão arrancam com um estalo toda a cinese de seu alvo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Exit Teleporter" Load="Merge">
+    <part Name="Render" DisplayName="teletransportador da escadaria" />
+    <part Name="Description" Short="Uma orla de latão circunda uma plataforma de desvio de espuma, e o rendilhado suspenso acima da cabeça entrança-se nos glifos outrora familiares da simbologia de saída." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Quantum Rippler" Load="Merge">
+    <part Name="Render" DisplayName="ondulador quântico" />
+    <part Name="Description" Short="De dentro de uma caixa folheada a ouro, ladrilhos e tons caleidoscópicos harmonizam-se por várias dimensões." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="NormCore" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de normalidade" />
+    <part Name="Description" Short="Coletores de diamante pressurizam quartzo em sua forma Ω, cristalizando o espaço-tempo ao longo das linhas ley da região. Gotas de condensado de normalidade sobre o conduto refratam a luz para uma dimensão interior." />
+    <part Name="DeploymentMaintainer" NameForStatus="Projetor de Campo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="NormCore1" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de normalidade mk I" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="NormCore2" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de normalidade mk II" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="NormCore3" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de normalidade mk III" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Full-Scale Recompositer" Load="Merge">
+    <part Name="Render" DisplayName="recompositor em escala real" />
+    <part Name="Description" Short="Uma orla de fulerita circunda uma plataforma de pouso de espuma, e o rendilhado suspenso acima da cabeça entrança-se nos glifos outrora familiares da simbologia de recomposição e retorno." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Melted Pad" Load="Merge">
+    <part Name="Render" DisplayName="plataforma de espuma tomada pelo mato" />
+    <part Name="Description" Short="O rendilhado na orla de fulerita derreteu-se num branco brilhante e goteja sobre a plataforma de espuma rachada. Brotos de lírio despertam nas fendas e irrompem; a vida se alastra para fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Reshaping Nook" Load="Merge">
+    <part Name="Render" DisplayName="nicho de remodelagem" />
+    <part Name="Description" Short="O arco de vidro característico identifica o recinto como um nicho da ascensão esvaziado e desfiado para um novo propósito. Uma garra estende-se para soldar e modelar, e no tambor inferior uma roda gira barro úmido, fresco e pronto para a fermentação em escória solar." />
+    <property Name="VehicleTerm" Value="golem" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Reshaping Pad" Load="Merge">
+    <part Name="Render" DisplayName="plataforma de remodelagem" />
+    <part Name="Description" Short="Uma orla de pedra tosca circunda uma plataforma de pouso de espuma, e o rendilhado suspenso acima da cabeça entrança-se nos glifos recém-inventados da simbologia de remodelagem e retorno." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <part Name="Description" Short="Tábuas de madeira estão pregadas em ângulos ortogonais, e a poeira dorme sobre as sobrecapas de papel." />
+    <part Name="Container" Preposition="em cima" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Joppa Bookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="NuntuBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="NuntuBookshelf2" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Village Bookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UndergroundBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UndergroundMerchantBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HydroponBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Redrock Bookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseBed" Load="Merge">
+    <tag Name="HeroNameTitleDescriptor" Value="Repousante,Maci{g:o:a:e},Encaroçad{g:o:a:e},Firme,Luxuos{g:o:a:e},Confortável,de Lençol Curto,Sem Molas" />
+    <tag Name="HeroNameTitleClientele" Value="dos Exaustos,dos Cansados" />
+    <xtagTextFragments Skin="lençóis" PoeticFeatures="estatura reclinada,superfícies macias,planura convidativa" />
+    <tag Name="QuestableVerb" Value="dormir em" />
+  </object>
+  <object Name="Bed" Load="Merge">
+    <part Name="Render" DisplayName="cama" />
+    <part Name="Description" Short="Tecidos foram recheados com palha de vinha-d'água e estendidos sobre ripas de madeira ao estilo do povo das colinas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Bedroll" Load="Merge">
+    <part Name="Render" DisplayName="colchonete" />
+    <part Name="Description" Short="Uma cama de lã de cabra presa com cordões de lona." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Crib" Load="Merge">
+    <part Name="Render" DisplayName="berço" />
+    <part Name="Description" Short="Ripas de madeira são megálitos para uma criança. Travesseiros de penas são prados frios. Eis aqui as fronteiras de seu mundo crepuscular." />
+    <tag Name="HeroNameTitleDescriptor" Value="Nutridor{g::a:e},Repousante,Confortável,Protetor{g::a:e},Aconchegante" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Folding Cot" Load="Merge">
+    <part Name="Render" DisplayName="catre dobrável" />
+    <part Name="Description" Short="Lona de vinha-d'água está esticada e dobrada sobre pés de madeira." />
+    <tag Name="QuestableVerb" Value="dormir em" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Hammock" Load="Merge">
+    <part Name="Render" DisplayName="rede" />
+    <part Name="Description" Short="Palha-salina foi trançada numa sela de malha de corda para ser atada entre dois velhos carvalhos e embalar sonecas. As fibras no côncavo central estão ainda mais puídas pelo peso de um traseiro reclinado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Four-Poster Bed" Load="Merge">
+    <part Name="Render" DisplayName="cama de dossel" />
+    <part Name="Description" Short="Madeira foi meticulosamente torneada em colunas e entalhada com ornamentos. Acolchoados de plumas foram permutados com as costureiras às margens do Rio Svy, empilhados como um bolo e glacêados com travesseiros. Aqui o dormente abastado encontra uma entrada privilegiada para o vale dos sonhos." />
+    <tag Name="HeroNameTitleDescriptor" Value="Repousante,Maci{g:o:a:e},Encaroçad{g:o:a:e},Firme,Luxuos{g:o:a:e},Esplêndid{g:o:a:e},Sonhador{g::a:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Medical Bed" Load="Merge">
+    <part Name="Render" DisplayName="cama péptica" />
+    <part Name="Description" Short="Plástico branco como alvejante de sal foi moldado para o sono tranquilo, a convalescença e o realinhamento dos humores." />
+    <tag Name="HeroNameTitleDescriptor" Value="Firme,Cuidador{g::a:e},Ajustável,Samaritan{g:o:a:e},Péptic{g:o:a:e},Terapêutic{g:o:a:e},Restaurador{g::a:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Waterbed" Load="Merge">
+    <part Name="Render" DisplayName="cama d'água" />
+    <part Name="Description" Short="Ripas de madeira dispõem-se em ângulos retos ao estilo do povo das colinas. No lugar de um colchão de palha, porém, jaz um colchão plástico inflado de água untuosa, alternativa prezada por jangadeiros saudosos das ondas do lago." />
+    <tag Name="HeroNameTitleDescriptor" Value="Hidráulic{g:o:a:e},Úmid{g:o:a:e},Ondulad{g:o:a:e},de Fluxo e Refluxo" />
+    <tag Name="HeroNameTitleClientele" Value="dos Exaustos,dos Cansados,do Fluxo e Refluxo,de Marinheiros" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Bedger" Load="Merge">
+    <part Name="Render" DisplayName="camaxugo" />
+    <part Name="Description" Short="Os historiadores do ócio dividem todas as épocas nas três eras seguintes: o intervalo antes que criaturas ursinas evoluam ou civilizações se ergam para admirá-las, o intervalo entre a proeminência ursina e a capacidade de uma civilização fabricar divãs à sua semelhança, e, daí, o intervalo até a queda dessa civilização." />
+    <part Name="Bed" NameForStatus="Adaptações Ortopédicas" />
+    <tag Name="HeroNameTitleDescriptor" Value="Maci{g:o:a:e},Aconchegante,Felpud{g:o:a:e},Quentinh{g:o:a:e},Adorável" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Hyperbiotic Bed" Load="Merge">
+    <part Name="Render" DisplayName="cama hiperbiótica" />
+    <part Name="Description" Short="Microrreatores ocultos fazem partículas colidirem, geram calor e alimentam o aparato biótico maquínico que rejuvenesce quem nela repousa exausto." />
+    <part Name="Bed" NameForStatus="Sistemas Hiperbióticos" />
+    <tag Name="HeroNameTitleDescriptor" Value="Terapêutic{g:o:a:e},Curador{g::a:e},Restaurador{g::a:e},Milagros{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="dos Exaustos,dos Cansados,dos Feridos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseChair" Load="Merge">
+    <tag Name="HeroNameTitleDescriptor" Value="Confortável,de Pernas Curtas,de Espaldar Reto,Robust{g:o:a:e},de Três Pernas" />
+    <tag Name="HeroNameTitleClientele" Value="de Costas,da Lombar,dos Cansados" />
+    <tag Name="QuestableVerb" Value="sentar em" />
+  </object>
+  <object Name="Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira" />
+    <part Name="Description" Short="Tábuas de madeira estão pregadas em ângulos retos ao estilo dos moradores do pântano." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Floor Cushion" Load="Merge">
+    <part Name="Render" DisplayName="almofada de chão" />
+    <part Name="Description" Short="Recheada com palha de vinha-d'água e penas de corvo-luzente, esta almofada abotoada permite repousar de pernas cruzadas." />
+    <tag Name="HeroNameTitleDescriptor" Value="Confortável,Reclinad{g:o:a:e},Sibarític{g:o:a:e},Maci{g:o:a:e},Voluptuos{g:o:a:e},Epicure{g:o:ia:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Kline" Load="Merge">
+    <part Name="Render" DisplayName="kline" />
+    <part Name="Description" Short="Os banquetes no limen, a fronteira entre a Moghra'yi calcinada pelo sol e a sombra do Fuso, envolvem o aquecimento de sidra temperada, a holografia e a disposição de klinai em ângulos retos." />
+    <tag Name="QuestableVerb" Value="sentar em,dormir em" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Bench" Load="Merge">
+    <part Name="Render" DisplayName="banco" />
+    <part Name="Description" Short="Tábuas de madeira estão simplesmente pregadas juntas para formar um assento austero." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Stool" Load="Merge">
+    <part Name="Render" DisplayName="banqueta" />
+    <part Name="Description" Short="Nada permanece in situ, tudo está em movimento, e quem se senta precisa preparar-se para o instante seguinte em que a memória do ócio é queimada em efígie neurótica. A banqueta acata essas verdades." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Canvas Folding Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira dobrável de lona" />
+    <part Name="Description" Short="Madeira articulada e trama de vinha-d'água compõem um cais portátil para o traseiro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Throne" Load="Merge">
+    <part Name="Render" DisplayName="trono" />
+    <part Name="Description" Short="A ornamentação de metal gravado e pedras preciosas designa o axis mundi." />
+    <tag Name="HeroNameTitleDescriptor" Value="Real,Imperial,Magnífic{g:o:a:e},Magnânim{g:o:a:e},Pompos{g:o:a:e},Cerimonios{g:o:a:e},Imponente,Majestos{g:o:a:e},Solene,Grandios{g:o:a:e},Suntuos{g:o:a:e},Esplêndid{g:o:a:e},Altiv{g:o:a:e}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Armchair" Load="Merge">
+    <part Name="Render" DisplayName="poltrona" />
+    <part Name="Description" Short="Sovada sob o sol de sal por um coureiro e estofada com penas de corvo-luzente para o repouso de seu dono." />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuos{g:o:a:e},Decadente,Confortável,Reclinad{g:o:a:e},Preguiços{g:o:a:e},Sibarític{g:o:a:e},Maci{g:o:a:e},Voluptuos{g:o:a:e},Epicure{g:o:ia:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Medical Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira péptica" />
+    <part Name="Description" Short="Plástico branco como alvejante de sal foi moldado para a digestão ideal e a harmonia dos humores." />
+    <tag Name="HeroNameTitleDescriptor" Value="Cuidador{g::a:e},Ajustável,Salva-Vidas,Samaritan{g:o:a:e},Ortótic{g:o:a:e},Higiênic{g:o:a:e},Antisséptic{g:o:a:e},Terapêutic{g:o:a:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Massage Chair" Load="Merge">
+    <part Name="Render" DisplayName="sova-carcaças" />
+    <part Name="Description" Short="É equipado com um virabrequim que gira uma manta de borracha texturizada e desfaz, sovando, os nós no traseiro de quem se senta." />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuos{g:o:a:e},Decadente,Sibarític{g:o:a:e},Maci{g:o:a:e},Voluptuos{g:o:a:e},Epicure{g:o:ia:e},Sovador{g::a:e}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Work Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira de rodinhas" />
+    <part Name="Description" Short="Malha negra esticada endireita a coluna. Rodinhas descem de rodízios e se locomovem." />
+    <tag Name="HeroNameTitleDescriptor" Value="Diligente,Ergonômic{g:o:a:e},Produtiv{g:o:a:e},de Rolamento Suave,de Espaldar Reto,Confortável" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ergomax Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira ergo" />
+    <part Name="Description" Short="Plástico branco como alvejante de sal foi contornado para a postura ideal da ruminação." />
+    <part Name="Chair" NameForStatus="Sistemas Ergonômicos" />
+    <tag Name="HeroNameTitleDescriptor" Value="Diligente,Ergonômic{g:o:a:e},Produtiv{g:o:a:e},de Rolamento Suave,de Espaldar Reto,Confortável,Flexível,Responsiv{g:o:a:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Chairbear" Load="Merge">
+    <part Name="Render" DisplayName="cadeirurso" />
+    <part Name="Description" Short="Os historiadores do ócio dividem todas as épocas nas três eras seguintes: o intervalo antes que criaturas ursinas evoluam ou civilizações se ergam para admirá-las, o intervalo entre a proeminência ursina e a capacidade de uma civilização fabricar divãs à sua semelhança, e, daí, o intervalo até a queda dessa civilização." />
+    <part Name="Chair" NameForStatus="Adaptações Ergonômicas" />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuos{g:o:a:e},Decadente,Confortável,Reclinad{g:o:a:e},Preguiços{g:o:a:e},Sibarític{g:o:a:e},Maci{g:o:a:e},Voluptuos{g:o:a:e},Epicure{g:o:ia:e}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Torture Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira de tortura" />
+    <part Name="Description" Short="Em seu novo contexto, a cadeira péptica ameaça. Sangue seco pinta o assento plástico, e seus cateteres se desfiam como um nó de vermes." />
+    <part Name="Chair" NameForStatus="Sistemas de Interrogatório Aprimorado" />
+    <tag Name="HeroNameTitleDescriptor" Value="Agonizador{g::a:e},Atroz,Sangrador{g::a:e},Açougueir{g:o:a:e},Cruel,Destruidor{g::a:e},Exsanguinador{g::a:e},Empalador{g::a:e},Perfurador{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Inquisidores,de Interrogadores,de Sádicos,dos Cruéis,dos Penitentes,de Torturadores" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Hyperbiotic Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira hiperbiótica" />
+    <part Name="Description" Short="Microrreatores ocultos fazem partículas colidirem, geram calor e alimentam o aparato biótico maquínico que restitui a vida a quem nela se reclina ferido." />
+    <part Name="Chair" NameForStatus="Sistemas Hiperbióticos" />
+    <tag Name="HeroNameTitleDescriptor" Value="Cuidador{g::a:e},Ajustável,Ortótic{g:o:a:e},Terapêutic{g:o:a:e},Curador{g::a:e},Restaurador{g::a:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Gravchair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira {{K|grav}}" />
+    <part Name="Description" Short="Plástico alisado num torno térmico foi moldado num desenho que evoca a intuição de um Devorador sobre como uma esfera perfeita distorce o espaço-tempo ao seu redor." />
+    <part Name="Chair" NameForStatus="Sistemas Contragrav" />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuos{g:o:a:e},Decadente,Confortável,Preguiços{g:o:a:e},Sibarític{g:o:a:e},Maci{g:o:a:e},Voluptuos{g:o:a:e},Epicure{g:o:ia:e},Cinétic{g:o:a:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ornate Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira ornamentada" />
+    <part Name="Description" Short="A maciez do estofado é calibrada para o pensador sentado, arcos ogivais comprimem-se no espaldar gracioso e pés de garra-e-bola sugerem uma vida oculta dentro da própria peça. Esta é uma cadeira carregada de sentido." />
+    <tag Name="HeroNameTitleDescriptor" Value="Confortável,Decadente,Epicure{g:o:ia:e},Preguiços{g:o:a:e},Luxuos{g:o:a:e},Reclinad{g:o:a:e},Maci{g:o:a:e},Sibarític{g:o:a:e},Voluptuos{g:o:a:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ornate Bench" Load="Merge">
+    <part Name="Render" DisplayName="banco ornamentado" />
+    <part Name="Description" Short="Marceneiros de guilda, conspirando numa oficina luminosa sob o sol dos Devoradores, esticaram um estofado na medida exata de dois amantes ardentes e encaixaram um losango vistoso de malha em seu ângulo reto. Os pés de garra-e-bola sugerem movimento." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scrapasan" Load="Merge">
+    <part Name="Render" DisplayName="cadeira sucatasan" />
+    <part Name="Description" Short="Este cesto em forma de tigela feito de retalhos garimpados e enchimento boceja com a promessa de um abraço humilde e confortável, seguido de uma fuga trabalhosa." />
+    <tag Name="HeroNameTitleDescriptor" Value="Confortável,Despreocupad{g:o:a:e},Humilde,Idiossincrátic{g:o:a:e},Desengonçad{g:o:a:e},Encaroçad{g:o:a:e},de Retalhos,Felpud{g:o:a:e},Esquisit{g:o:a:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Starmchair" Load="Merge">
+    <part Name="Render" DisplayName="poltrona-do-mar" />
+    <part Name="Description" Short="Braços de estrela-do-mar foram estofados com matéria vegetal, enrijecidos e fixados em torno de um disco côncavo no formato perfeito de uma almofada de chão para bípedes. O braço axial mantém o pescoço ereto, e um prado de espinhos inferiores administra uma sutil acupuntura terapêutica." />
+    <part Name="Chair" NameForStatus="Adaptações Ergonômicas" />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuos{g:o:a:e},Decadente,Confortável,Reclinad{g:o:a:e},Preguiços{g:o:a:e},Sibarític{g:o:a:e},Maci{g:o:a:e},Voluptuos{g:o:a:e},Epicure{g:o:ia:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sofa" Load="Merge">
+    <part Name="Render" DisplayName="sofá" />
+    <part Name="Description" Short="Tufos verde-intensos foram tecidos numa trama densa e macia, recheados com palha de vinha-d'água e penas de corvo-luzente, e então montados sobre uma armação angulada de madeira." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Sofa L" Load="Merge">
+    <part Name="Render" DisplayName="sofá" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Sofa C" Load="Merge">
+    <part Name="Render" DisplayName="sofá" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Sofa R" Load="Merge">
+    <part Name="Render" DisplayName="sofá" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Chest" Load="Merge">
+    <part Name="Render" DisplayName="baú" />
+    <part Name="Description" Short="Uma arca de madeira com tampa articulada e fecho. Entalhes arranhados na superfície insinuam todo o espectro de possibilidades da linguagem — e também a sua ausência." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ChestIsner" Load="Merge">
+    <part Name="Description" Short="Uma arca de madeira com tampa articulada e fecho. Entalhes arranhados na superfície insinuam todo o espectro de possibilidades da linguagem — e também a sua ausência. Uma gota d'água derramada está gravada sobre uma fechadura aberta." />
+    <part Name="Render" DisplayName="baú" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metal Chest1" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e manchas do toque dos anos. A tampa está fechada com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metal Chest2" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e manchas do toque dos anos. A tampa está fechada com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metal Chest3" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e manchas do toque dos anos. A tampa está fechada com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metal Chest4" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e manchas do toque dos anos. A tampa está fechada com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metal Chest5" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e manchas do toque dos anos. A tampa está fechada com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metal Chest6" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e manchas do toque dos anos. A tampa está fechada com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metal Chest7" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e manchas do toque dos anos. A tampa está fechada com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metal Chest8" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e manchas do toque dos anos. A tampa está fechada com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="FossilizedRemains" Load="Merge">
+    <part Name="Render" DisplayName="restos fossilizados" />
+    <part Name="Description" Short="Dentes, conchas e ossos foram enegrecidos em estase pela gosma terrosa." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="RustLocker" Load="Merge">
+    <part Name="Render" DisplayName="armário roído pela {{r|ferrugem}}" />
+    <part Name="Description" Short="Cintas de latão emolduram uma velha caixa de ferro devorada de vermelho pelo ar e pela chuva." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MedLocker" Load="Merge">
+    <part Name="Render" DisplayName="armário médico" />
+    <part Name="Description" Short="Superfícies de aço fosco trazem manchas do toque dos anos. A tampa está pintada com uma cruz vermelha e fechada com trinco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Locker" Load="Merge">
+    <part Name="Render" DisplayName="armário" />
+    <part Name="Description" Short="Um armário de metal com aspecto gasto pelo tempo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scrapable Deposit Box 6" Load="Merge">
+    <part Name="Render" DisplayName="caixa de depósito sucateável" />
+    <part Name="Description" Short="Divisórias de metal repartem a caixa de cromo em retângulos dourados. Lá dentro, artefatos aguardam sua abrasão programada e o retorno à forma mineral." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Weapon Rack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de armas" />
+    <part Name="Description" Short="Hastes de madeira e cromo permitem que as armas repousem em paz." />
+    <part Name="Container" Preposition="em cima" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Gun Rack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de armas de fogo" />
+    <part Name="Description" Short="Hastes de madeira e cromo permitem que as armas de fogo repousem em paz." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Armor Rack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de armaduras" />
+    <part Name="Description" Short="Hastes de madeira e cromo permitem que as armaduras repousem em paz." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="CyberneticsRack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de cibernéticos" />
+    <part Name="Description" Short="Pinos de cromo formam uma grade onde módulos biônicos aguardam acoplamento." />
+    <part Name="Container" Preposition="em cima" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="CyberneticsStationRack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de cibernéticos" />
+    <part Name="Description" Short="Pinos de cromo formam uma grade onde módulos aguardam acoplamento." />
+    <part Name="Container" Preposition="em cima" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BaseWedgeChest" Load="Merge">
+    <part Name="Render" DisplayName="cofre de crédito" />
+    <part Name="Description" Short="Uma caixa com trinco de metal polido e imune ao tempo apresenta rebaixos em retângulos numerados." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Reliquary" Load="Merge">
+    <part Name="Render" DisplayName="relicário" />
+    <part Name="Description" Short="Num canto empoeirado do passado, artífices sem nome vitrificaram mármore estriado e o incrustaram de ouro para guardar as heranças e oferendas funerárias de um Devorador de ombros caídos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanReliquaryW" Load="Merge">
+    <part Name="Render" DisplayName="relicário" />
+    <part Name="Description" Short="Lajes ciclópicas de mármore encerram um prisma de interdição para tesouros imperiais, incluindo a Face criatural e soberana. Por suas vastas superfícies, a ourivesaria traça as sequências geométricas da vida e de seus limites; água escorre pelos corpos de cariátides-do-mundo e enrola-se de volta ao firmamento." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanReliquaryE" Load="Merge">
+    <part Name="Render" DisplayName="relicário" />
+    <part Name="Description" Short="Lajes ciclópicas de mármore encerram um prisma de interdição para tesouros imperiais, incluindo a Face criatural e soberana. Por suas vastas superfícies, a ourivesaria traça as sequências geométricas da vida e de seus limites; água escorre pelos corpos de cariátides-do-mundo e enrola-se de volta ao firmamento." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Recoming Reliquary" Load="Merge">
+    <part Name="Render" DisplayName="relicário da reascensão" />
+    <part Name="Description" Short="Num canto empoeirado do passado, artífices sem nome vitrificaram mármore estriado e o incrustaram de ametista para guardar os apetrechos terrenos de um Alto Devorador retornado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Melted Reliquary" Load="Merge">
+    <part Name="Render" DisplayName="relicário derretido" />
+    <part Name="Description" Short="As estrias do mármore se borram em escória de rocha rosada e fundida; a caixa intemporal jaz aberta." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Woven Basket" Load="Merge">
+    <part Name="Render" DisplayName="cesto trançado" />
+    <part Name="Description" Short="Juncos do pântano foram trançados à mão em urdidura e trama, formando um receptáculo para feixes e outros mantimentos secos." />
+    <tag Name="QuestableVerb" Value="colocar algo em" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Multicabinet" Load="Merge">
+    <part Name="Render" DisplayName="gaveteiro" />
+    <part Name="Description" Short="Gavetas corrediças de metal galvanizado dispõem-se num gabinete como retângulos de dimensões variadas. O armazenamento é fractal." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Brazier" Load="Merge">
+    <part Name="Render" DisplayName="braseiro de bronze" />
+    <part Name="Description" Short="Bronze brunido é aceso em luz cerimonial por brasas vivas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tall Brazier" Load="Merge">
+    <part Name="Render" DisplayName="braseiro de bronze" />
+    <part Name="Description" Short="Bronze brunido é aceso em luz cerimonial por brasas vivas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Sconce" Load="Merge">
+    <part Name="Render" DisplayName="arandela de tocha" />
+    <part Name="Description" Short="Um fogo manual de chama viva pende entre madeira e ferro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Torchpost" Load="Merge">
+    <part Name="Render" DisplayName="arandela de tocha" />
+    <part Name="Description" Short="Um fogo manual de chama viva pende entre madeira e ferro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Unlit Torchpost" Load="Merge">
+    <part Name="Render" DisplayName="arandela de tocha" />
+    <part Name="Description" Short="Uma arandela de madeira e ferro pende sem luz." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Techlight1" Load="Merge">
+    <part Name="Render" DisplayName="arandela de arco" />
+    <part Name="Description" Short="Pontas afiadas de cromo formam os vértices desta luminária utilitária. A claridade irrompe de suas arestas e ilumina o mundo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Techlight2" Load="Merge">
+    <part Name="Render" DisplayName="arandela de arco" />
+    <part Name="Description" Short="Pontas afiadas de cromo formam os vértices desta luminária utilitária. A claridade irrompe de suas arestas e ilumina o mundo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Techlight3" Load="Merge">
+    <part Name="Render" DisplayName="arandela de arco" />
+    <part Name="Description" Short="Pontas afiadas de cromo formam os vértices desta luminária utilitária. A claridade irrompe de suas arestas e ilumina o mundo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Full-Spectrum Techlight" Load="Merge">
+    <part Name="Render" DisplayName="arandela de espectro total" />
+    <part Name="Description" Short="Pontas afiadas de cromo formam os vértices desta luminária utilitária. Uma claridade de espectro total irrompe de suas arestas e ilumina o mundo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Half Candelabra" Load="Merge">
+    <part Name="Render" DisplayName="candelabro" />
+    <part Name="Description" Short="A cera chora das velas teimosas, pinga nos castiçais e forma uma cascata de cera pelos andares de bronze." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Candelabra" Load="Merge">
+    <part Name="Render" DisplayName="candelabro" />
+    <part Name="Description" Short="A cera chora das velas teimosas, pinga nos castiçais e forma uma cascata de cera pelos andares de bronze." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tomb Techlight1" Load="Merge">
+    <part Name="Render" DisplayName="arandela de arco" />
+    <part Name="Description" Short="Pontas afiadas de cromo formam os vértices desta luminária ornamental. A claridade irrompe de suas arestas e incendeia o mundo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Vessel" Load="Merge">
+    <tag Name="QuestableVerb" Value="beber de" />
+  </object>
+  <object Name="Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <part Name="Description" Short="Um grande vaso de armazenamento com engobe decorativo. O estilo sugere que foi cozido no forno doméstico de um morador dos cânions." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Vase Unhandled" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cider Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Honey Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Wine Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Oil Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bottle" Load="Merge">
+    <part Name="Render" DisplayName="garrafa de vidro" />
+    <part Name="Description" Short="Uma vasilha de vidro soprado a mão livre curva-se em arco lunar. O estilo indica origem na costa do Mar do Deus Fumegante, do outro lado de Moghra'yi, provavelmente trazida pelos dromads." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Wide Bottle" Load="Merge">
+    <part Name="Render" DisplayName="garrafa larga de vidro" />
+    <part Name="Description" Short="Vidro foi soprado num bojo largo e gargalo fino segundo a tradição do lagynos serrano dos bosques. Teriam os primeiros artesãos desse estilo trabalhado no ar espesso e maduro da mata de musas? Teria o brilho do Fuso polvilhado suas mesas e canas de sopro?" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarro de barro" />
+    <part Name="Description" Short="Uma vasilha decorada em filete foi modelada no torno do oleiro sob o calor brando da manhã. Um morador dos cânions moldou o bico com zelo redobrado para preservar os preciosos líquidos da vida." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Ewer" Load="Merge">
+    <part Name="Render" DisplayName="jarra" />
+    <part Name="Description" Short="Bronze foi derretido e resfriado, moldado e gravado, para levar a água da vida." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Jug" Load="Merge">
+    <part Name="Render" DisplayName="cântaro de barro" />
+    <part Name="Description" Short="Barro foi arredondado e cozido em forno para guardar óleos e vinho." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Jug Eastern Style" Load="Merge">
+    <part Name="Render" DisplayName="cântaro de barro" />
+    <part Name="Description" Short="Barro foi arredondado e cozido em forno para guardar óleos e vinho." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Jug Wide Eastern Style" Load="Merge">
+    <part Name="Render" DisplayName="cântaro de barro" />
+    <part Name="Description" Short="Barro foi arredondado e cozido em forno para guardar óleos e vinho." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Long Jug" Load="Merge">
+    <part Name="Render" DisplayName="vasilha" />
+    <part Name="Description" Short="Barro foi girado no torno do oleiro e moldado em ondas, cozido e esmaltado numa vasilha tradicional." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Recoming Water Jug" Load="Merge">
+    <part Name="Render" DisplayName="cântaro do Primeiro Gole" />
+    <part Name="Description" Short="Barro foi girado no torno do oleiro e moldado em ondas, cozido e esmaltado numa vasilha cerimonial. Dois pictogramas figuram lado a lado em painéis: 'vida' e 'beba'." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Melted Jug" Load="Merge">
+    <part Name="Render" DisplayName="vasilha decorativa rachada" />
+    <part Name="Description" Short="Barro esmaltado e superaquecido jaz rachado ao meio. Dois pictogramas tornaram-se ilegíveis." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cider Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarro de barro" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Honey Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarro de barro" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Wine Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarro de barro" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Oil Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarro de barro" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Grit Gate Honey Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <part Name="Description" Short="Ameias pintadas contornam o equador deste vaso de metal." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Campfire" Load="Merge">
+    <part Name="Render" DisplayName="fogueira" />
+    <part Name="Description" Short="O fósforo aquecedor da terra primordial entrelaça-se ordenadamente em lenha empilhada e arde agora como uma estrela microscópica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Campfire Remains" Load="Merge">
+    <part Name="Render" DisplayName="restos de fogueira" />
+    <part Name="Description" Short="Um cerne de madeira calcinada jaz envolto em cinzas marcadas de pegadas." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Oven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do espesso forno de barro e traz consigo o aroma de comida apetitosa." />
+    <tag Name="QuestableVerb" Value="cozinhar em" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ChefOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do espesso forno de barro e traz consigo o aroma de comida apetitosa." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="JoppaOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <tag Name="PresetMealMessage" Value="Comer matz fresco de maçã." />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do espesso forno de barro e traz consigo o aroma de geleia quente de maçã-estrela e matz tostado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="KyakukyaOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de lama" />
+    <tag Name="PresetMealMessage" Value="Beber sidra quente de cogumelo." />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do forno redondo de lama e traz consigo o aroma de sidra quente temperada e cogumelos em salmoura." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="EzraOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <tag Name="PresetMealMessage" Value="Comer cabra em folha doce." />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do forno redondo de barro e traz consigo o aroma de cabra no vapor e bananas doces." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="YdFreeholdOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <tag Name="PresetMealMessage" Value="Comer um pouco de Língua e Bochecha." />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do forno redondo de barro e traz consigo o aroma de língua fermentada e amor coagulado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MopangoOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de osso" />
+    <tag Name="PresetMealMessage" Value="Comer babka de osso." />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do forno redondo de osso e traz consigo o aroma de massa fermentada, bananas doces e espreita morna." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="StiltOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de pedra" />
+    <tag Name="PresetMealMessage" Value="Comer um pouco de Picante e Espinhento." />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do luminoso forno de pedra e traz consigo o aroma de geleia picante de fruta-espinho e cauda assada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BeyLahOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <tag Name="PresetMealMessage" Value="Comer sopa mah lah." />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do espesso forno de barro e traz consigo o aroma de caldo de lah e matz no vapor." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="GritGateOven" Load="Merge">
+    <part Name="Render" DisplayName="forno elétrico" />
+    <tag Name="PresetMealMessage" Value="Comer o Mingau." />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do escuro forno elétrico e traz consigo o aroma de trigo-eca amargo e plasma fervido." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ChavvahOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de cristal" />
+    <part Name="Description" Short="Calor irradia do fogo crepitante do forno cristalino redondo e traz consigo o aroma de estática a esfriar. Curiosamente, não há ingredientes preparados para refeição aqui." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa" />
+    <part Name="Description" Short="Galhos da árvore viva foram reabsorvidos e reformados em nós do tronco. Então, centenas de anos depois, a serra untada de óleo de um marceneiro das gargantas desfez a geometria arbórea e a aplainou para uso civil. Essa história permanece estampada em duas dimensões, empoeirada e riscada a lápis." />
+    <part Name="Container" Preposition="em cima" />
+    <tag Name="HeroNameTitleDescriptor" Value="Plan{g:o:a:e},Nodos{g:o:a:e},Nivelad{g:o:a:e},em L,Robust{g:o:a:e},de Três Pernas,Bamb{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Decoradores,dos Relaxados" />
+    <xtagTextFragments Skin="verniz" PoeticFeatures="superfícies planas,engenhosidade artística,quietude serena" />
+    <tag Name="QuestableVerb" Value="colocar algo em" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metal Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa de metal" />
+    <tag Name="HeroNameTitleDescriptor" Value="Plan{g:o:a:e},Nivelad{g:o:a:e},em L,Robust{g:o:a:e},de Três Pernas,Bamb{g:o:a:e}" />
+    <part Name="Description" Short="Aço foi ungido com cromo líquido, resfriado e batido numa superfície plana e útil para o ofício." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Workbench" Load="Merge">
+    <part Name="Render" DisplayName="bancada" />
+    <part Name="Description" Short="Madeira nodosa de boa umidade sustenta o peso da terra em ângulos retos. Marcas de queimadura e sal ornamentam os sulcos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metal Workbench" Load="Merge">
+    <part Name="Render" DisplayName="bancada de metal" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Desk" Load="Merge">
+    <part Name="Render" DisplayName="escrivaninha" />
+    <part Name="Description" Short="Madeira foi resgatada de bosques úmidos, aplainada em tábuas e carregada até as terras francas na Ponte de Xisto. Ali foi recebida por carpinteiros que, afeitos ao ar sem umidade, tomaram com avidez a madeira rica para seus próprios projetos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sleek Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa" />
+    <part Name="Description" Short="Um retângulo de bordas vivas parece equilibrar-se numa haste metálica sobre um retângulo menor, formando uma superfície firme de trabalho. Nenhuma cicatriz de solda é visível." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Low Table" Load="Merge">
+    <part Name="Render" DisplayName="mensa baixa" />
+    <part Name="Description" Short="Está arranhada no tampo, onde um pilão lascou a madeira." />
+    <part Name="Container" Preposition="em cima" />
+    <tag Name="HeroNameTitleDescriptor" Value="Plan{g:o:a:e},Nodos{g:o:a:e},Nivelad{g:o:a:e},em L,Robust{g:o:a:e},de Três Pernas,Bamb{g:o:a:e}" />
+    <tag Name="QuestableVerb" Value="colocar algo em" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Octagonal Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa octogonal" />
+    <part Name="Description" Short="Decorada com mandalas pintadas e moldada por mão geométrica, a mesa reverencia a simetria e a numerologia." />
+    <part Name="Container" Preposition="em cima" />
+    <tag Name="HeroNameTitleDescriptor" Value="Óctupl{g:o:a:e},Plan{g:o:a:e},Nodos{g:o:a:e},Nivelad{g:o:a:e},em L,Robust{g:o:a:e},de Três Pernas,Bamb{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Decoradores,dos Relaxados" />
+    <tag Name="QuestableVerb" Value="colocar algo em" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Dresser" Load="Merge">
+    <part Name="Render" DisplayName="cômoda" />
+    <part Name="Description" Short="Madeira foi cortada com precisão em gavetas e assentada sobre trilhos de latão para guardar vestimentas." />
+    <tag Name="HeroNameTitleDescriptor" Value="Plan{g:o:a:e},Nodos{g:o:a:e},Nivelad{g:o:a:e},em L,Robust{g:o:a:e},de Três Pernas,Bamb{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Roupas,de Dândis,dos Elegantes" />
+    <tag Name="QuestableVerb" Value="colocar algo em" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Book Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa de livros" />
+    <part Name="Description" Short="Moradores das fendas da terra fabricam mesas ao estilo de caixas-enigma. Suas gavetas abrigam a imaginação estenográfica." />
+    <part Name="Container" Preposition="em cima" />
+    <tag Name="HeroNameTitleDescriptor" Value="Plan{g:o:a:e},Nodos{g:o:a:e},Nivelad{g:o:a:e},em L,Robust{g:o:a:e},de Três Pernas,Bamb{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Decoradores,de Leitores,dos Relaxados" />
+    <tag Name="QuestableVerb" Value="colocar algo em" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ornate Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa ornamentada" />
+    <part Name="Description" Short="Cromo gravado nas pernas faustosas afunila-se até pés de garra-e-bola, e na superfície de mármore imperfeições geométricas foram limadas e lançadas num balde de ferro que talvez ainda exista em algum lugar. Devoradores conversaram aqui, e arquitetaram planos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Alchemist Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa de alquimista" />
+    <part Name="Description" Short="Uma mesa chamuscada pelos padrões radiais da química ardente sustenta um suporte de frascos e um alambique." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Grit Gate Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Grit Gate Sleek Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Grit Gate Metal Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada de metal" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Barathrum Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Klanq Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Globe" Load="Merge">
+    <part Name="Render" DisplayName="globo" />
+    <part Name="Description" Short="Em alto-relevo, dobras e nós de formas cor de areia coroam a superfície safira do modelo esférico. A justaposição de escalas, a proporção entre mar e terra e a sabedoria coletiva empregada para conceber tal obra fazem sua cabeça girar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Orrery" Load="Merge">
+    <part Name="Render" DisplayName="esfera armilar" />
+    <part Name="Description" Short="Engrenagens, esferas e anéis de latão giram numa imitação exata de mundos e estrelas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Clockthing" Load="Merge">
+    <part Name="Render" DisplayName="relógio de Barathrum" />
+    <part Name="Description" Short="A invenção de Barathrum registra o tempo a cada tique momentâneo, regulando seu avanço com uma roda de coroa. Ao descobrirem sua utilidade, os barões da água encomendaram a montagem de dezenas de outros exemplares para tomar medições precisas de seus reservatórios em instantes fixos do dia." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bubblething" Load="Merge">
+    <part Name="Render" DisplayName="espumador de latão" />
+    <part Name="Description" Short="Durante a empreitada da invenção, às vezes é preciso dispor de uma espuma cinzenta e informe. Ou, no mínimo, pode ser que um dia você precise dela, e assim algum artífice precavido antecipou-se ao problema e inventou o espumador de latão. Gravado na base: 'Toda a espuma, nenhuma da tristeza de talvez um dia precisar de espuma e não a ter'." />
+    <part Name="ChargeSink" NameForStatus="Sistemas de Espuma" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Telescope" Load="Merge">
+    <part Name="Render" DisplayName="telescópio" />
+    <part Name="Description" Short="Lúnulas de vidro refratam a luz e pintam imagens em tamanho angular fictício." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bust of K4K5" Load="Merge">
+    <part Name="Render" DisplayName="busto de cromo de K4K5" />
+    <part Name="Description" Short="O semblante délfico do Rei de Tungstênio está congelado em cromo, fundido sob especificação perfeita." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bust of Mehmet I" Load="Merge">
+    <part Name="Render" DisplayName="busto de cromo de Mehmet I" />
+    <part Name="Description" Short="Cromo rígido foi vazado no molde de faces suaves e fronte arredondada; canoniza-se assim o rei patrono da erudição." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Ornate Potted Plant 1" Load="Merge">
+    <part Name="Render" DisplayName="planta em vaso ornamentado" />
+    <part Name="Description" Short="Lobos vegetais verde-lustrosos espraiam-se do antigo caldeirão com incisão cromada. Vivem e respiram como seus primos presos ao húmus, mas seus biodados foram emendados à semente amarantina. Não morrem nem mesmo quando os Devoradores ao seu redor se decompõem." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ornate Potted Plant 2" Load="Merge">
+    <part Name="Render" DisplayName="planta em vaso ornamentado" />
+    <part Name="Description" Short="Lobos vegetais verde-lustrosos espraiam-se do antigo caldeirão com incisão cromada. Vivem e respiram como seus primos presos ao húmus, mas seus biodados foram emendados à semente amarantina. Não morrem nem mesmo quando os Devoradores ao seu redor se decompõem." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ornate Potted Plant 3" Load="Merge">
+    <part Name="Render" DisplayName="planta em vaso ornamentado" />
+    <part Name="Description" Short="Lobos vegetais verde-lustrosos espraiam-se do antigo caldeirão com incisão cromada. Vivem e respiram como seus primos presos ao húmus, mas seus biodados foram emendados à semente amarantina. Não morrem nem mesmo quando os Devoradores ao seu redor se decompõem." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ornate Potted Plant 4" Load="Merge">
+    <part Name="Render" DisplayName="planta em vaso ornamentado" />
+    <part Name="Description" Short="Lobos vegetais verde-lustrosos espraiam-se do antigo caldeirão com incisão cromada. Vivem e respiram como seus primos presos ao húmus, mas seus biodados foram emendados à semente amarantina. Não morrem nem mesmo quando os Devoradores ao seu redor se decompõem." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Chalkboard" Load="Merge">
+    <part Name="Render" DisplayName="lousa" />
+    <part Name="Description" Short="Ardósia cisalhada está polvilhada pelos vestígios nebulosos do pensamento exteriorizado e erguida pelo monstro." />
+    <tag Name="HeroNameTitleDescriptor" Value="Sábi{g:o:a:e},Sofista,Apagável,Empoeirad{g:o:a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Sofistas,de Artífices,de Eruditos,de Pupilos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Display Breadboard" Load="Merge">
+    <part Name="Render" DisplayName="protoboard de demonstração" />
+    <part Name="Description" Short="Plástico embutido em madeira granulada está perfurado numa grade de pontos de contato. Capacitores e indutores prendem-se a grampos de mola e interligam-se por um buquê de fios." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sewing Machine" Load="Merge">
+    <part Name="Render" DisplayName="máquina de costura" />
+    <part Name="Description" Short="Dentro do C de metal arranhado, uma agulha e uma bobina preparam-se para cravar um par de linhas em ponto preso. Iniciais estão entalhadas por todo o seu pedestal." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mannequin" Load="Merge">
+    <part Name="Render" DisplayName="manequim" />
+    <part Name="Description" Short="A forma bípede emerge de um casulo de madeira e fibra de vidro." />
+    <tag Name="HeroNameTitleDescriptor" Value="Bem-Feit{g:o:a:e},Bel{g:o:a:e},Formos{g:o:a:e},Imóvel,Inquietante,Realista" />
+    <tag Name="HeroNameTitleClientele" Value="de Escultores,de Alfaiates,de Tecelões,de Armadureiros" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="HamilcrabMannequin" Load="Merge">
+    <part Name="Render" DisplayName="manequim gigantesco" />
+    <part Name="Description" Short="A forma bípede emerge de um casulo gigantesco de madeira e fibra de vidro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Light Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="escultura de luz" />
+    <part Name="Description" Short="Luz laser azul irrompe do feixe de referência e reimagina uma frente de onda esculpida num torno de luz. O ar acrescenta uma camada de granulação." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Brain Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="escultura de cérebro" />
+    <part Name="Description" Short="Espuma macia dispõe-se em giros e sulcos para imitar o labirinto cerebral." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Unfinished Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="escultura inacabada" />
+    <part Name="Description" Short="As tintas úmidas da terra — barro, escória, cromo e corante — vergam uma meia-ideia com peso material. A transformação estancou-se por indecisão ou descuido." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Painted Column L" Load="Merge">
+    <part Name="Render" DisplayName="coluna pintada" />
+    <part Name="Description" Short="O mármore desabrocha no topo como uma voluta espiralada. A coluna está respingada de tinta." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Painting" Load="Merge">
+    <part Name="Render" DisplayName="pintura" />
+    <part Name="Description" Short="Óleo nacarado umedece o linho cru e escorreu sobre o cavalete. Do plano da tela, uma imagem salta para fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mushroom Case" Load="Merge">
+    <part Name="Render" DisplayName="terrário de cogumelos" />
+    <part Name="Description" Short="Vidro em meia-lua cobre o subterrário e protege os devoradores de cadáveres que prosperaram lá dentro. Eles formam uma arcologia de lamelas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Harp" Load="Merge">
+    <part Name="Render" DisplayName="harpa" />
+    <part Name="Description" Short="Cordas de tripa de gnu percorrem em estratos a caixa de ressonância, e ouro rosado coroa o joelho e a cabeça da madeira nobre.&#xA;A armação forma metade de um coração; a favorita dos Devoradores resiste." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Rectangular Bells" Load="Merge">
+    <part Name="Render" DisplayName="sinos retangulares" />
+    <part Name="Description" Short="Teclas retangulares alinham-se escada inclinada acima para subir gradualmente de tom. Pendurado na armação há um martelo de notas." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Hammered Dulcimer" Load="Merge">
+    <part Name="Render" DisplayName="saltério" />
+    <part Name="Description" Short="Cordas de tripa de gnu esticam-se através do trapézio. A baqueta em colher pende numa bainha de madeira." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Iron Maiden" Load="Merge">
+    <part Name="Render" DisplayName="donzela de ferro" />
+    <part Name="Description" Short="Espinhos incrustados de ferrugem revestem o interior de um sarcófago de ferro. Insatisfeito com o calibre dos suplícios terrenos, seu criador procurou corromper até mesmo o sono tranquilo da eternidade." />
+    <tag Name="HeroNameTitleDescriptor" Value="Agonizador{g::a:e},Sangrador{g::a:e},Açougueir{g:o:a:e},Cruel,Exsanguinador{g::a:e},Empalador{g::a:e},Perfurador{g::a:e},Torturador{g::a:e}" />
+    <tag Name="HeroNameTitleClientele" Value="de Inquisidores,de Sádicos,dos Cruéis,dos Penitentes,de Torturadores" />
+    <xtagTextFragments Skin="espinhos" PoeticFeatures="estatura imponente,espinhos ameaçadores,clausura sufocante" />
+    <tag Name="QuestableVerb" Value="entrar em" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Hookah" Load="Merge">
+    <part Name="Render" DisplayName="narguilé" />
+    <part Name="Description" Short="Hastes fumegantes desabrocham de um cachimbo d'água de cristal." />
+    <tag Name="QuestableVerb" Value="fumar de" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cage" Load="Merge">
+    <part Name="Render" DisplayName="gaiola" />
+    <part Name="Description" Short="A caixa é forjada de arame mordido e ferro amassado." />
+    <tag Name="QuestableVerb" Value="entrar em" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Forge" Load="Merge">
+    <part Name="Render" DisplayName="forja" />
+    <part Name="Description" Short="Talo-salino lasca e fumega dentro de uma lareira encanada de pedra antiga." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Anvil" Load="Merge">
+    <part Name="Render" DisplayName="bigorna de pedra" />
+    <part Name="Description" Short="Um bloco bruto de granito foi alisado no topo para a forja de metais e arredondado na lateral num chifre de moldagem." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Statue" Load="Merge">
+    <part Name="Description" Short="Esta estátua lavrada em *material* retrata minuciosamente *creature.a**creature*:&#xA;" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Stone Statue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de pedra" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Marble Statue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de mármore" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ImplantedEaterStatue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Devorador implantado" />
+    <part Name="Description" Short="A erosão alisou suas feições até a abstração, mas outrora ergueu-se como monumento à união entre máquina e gente." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="EaterStatue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Devorador" />
+    <part Name="Description" Short="Feições irrompem de uma tela de pedra e estilhaçam-se numa figura do passado profundo. Cabelo, pele, fronte, coxa: os detalhes chocam em você uma nova emoção, a sensação do estranho-familiar. Ao caminhar ao redor da efígie petrificada, você se pergunta como esse Devorador conseguiu talhar a si mesmo na trança do seu espaço-tempo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Oboroqoru Statue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Oboroqoru" />
+    <part Name="Description" Short="Este ídolo de pedra de Oboroqoru ergue-se a vinte palmos de altura. Seu escultor anônimo escolheu retratar o deus símio sentado de pernas cruzadas, com cada um de seus três pares de braços gargantuescos entrelaçados entre si. O ídolo está envolvido em trepadeiras, tendo seus zeladores cedido à natureza salvo onde a folhagem ameaçou obscurecer o semblante sereno de Oboroqoru. Guirlandas de flores de todos os matizes que a floresta engendra — azul-celeste, chartreuse, índigo, cornalina — juncam a base do santuário, oferendas ínfimas ao que parece ser um deus insensível." />
+    <tag Name="WorshippedAs" Value="Oboroqoru" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Keresh Statue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de um cervo" />
+    <part Name="Description" Short="Abandonada numa cabana escondida nos arredores de Bey Lah, esta enorme estátua de corneana definha sob um manto de vegetação seca. Retrata um cervo majestoso com um casco erguido do chão, cujos olhos quase humanos julgam o entorno e o acham indigno. A placa metálica na base da estátua não resistiu bem aos séculos, e os únicos glifos ainda legíveis são 'K', 'R', 'S' e 'H'." />
+    <tag Name="WorshippedAs" Value="Keresh" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="statue of mason" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Nisroch" />
+    <part Name="Description" Short="Nisroch, o pedreiro das estrelas, é retratado aqui cavalgando a terra com suas pernas possantes. Veste sua faixa predileta, cujas dobras são primorosamente lavradas em ouro." />
+    <tag Name="WorshippedAs" Value="Nisroch" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="statue of knight" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Bel" />
+    <part Name="Description" Short="A estátua de Bel sustenta seu peso tremendo em mármore polido. Ele empunha sua égide épica, celebrada por deter uma nuvem gasosa em turbilhão na alvorada estelar." />
+    <tag Name="WorshippedAs" Value="Bel" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="statue of Shekhinah" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Shekhinah" />
+    <part Name="Description" Short="Aqui Shekhinah foi esculpido para a permanência em magnífico mármore cerúleo. Seu corpo é cinzelado em bendita perfeição. Seu diadema dourado O coroa Pai entre os Pais." />
+    <tag Name="WorshippedAs" Value="Shekhinah" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="statue of wizard" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Dagon" />
+    <part Name="Description" Short="Dagon, o orador, domina a abside oeste com sua postura altiva. Seu diadema dourado resplandece esplendidamente ao clarão do fogo." />
+    <tag Name="WorshippedAs" Value="Dagon" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="statue of athlete" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Carthax" />
+    <part Name="Description" Short="Carthax, o atleta, é retratado aqui em pleno passo. Seus reluzentes cabelos prateados estão atados atrás da cabeça, na tradição astral, enquanto ele salta pelo firmamento." />
+    <tag Name="WorshippedAs" Value="Carthax" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="statue of scholar" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Resheph" />
+    <part Name="Description" Short="Resheph, chamado 'o do Alto', ergue um dedo enigmático para curar as feridas dos enfermos." />
+    <tag Name="WorshippedAs" Value="Resheph" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+    <part Name="Description" Short="" />
+    <tag Name="QuestableVerb" Value="rezar em,profanar" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="JoppaSultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Period1SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Period2SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Period3SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Period4SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Period5SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Period6SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="NephilimShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário nefilim" />
+    <tag Name="QuestableVerb" Value="rezar em,profanar" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="AgolgotShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Agolgot" />
+    <part Name="Description" Short="Uma cabeça monstruosa curva-se em pedra antiga, com cistos gravados brotando da espinha central para evocar a propagação da moléstia desde sua fonte semidivina. Gerações de musgo orlam as patas verrugosas da besta." />
+    <tag Name="WorshippedAs" Value="Agolgot" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BethsaidaShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Bethsaida" />
+    <part Name="Description" Short="Ombros arcados margeiam o vale de um dorso de pedra rachada, e dois pares de braços emparelhados unem-se em suas cem juntas, no retrato feito pelo canteiro do despertar da semideusa. Gerações de musgo orlam as pernas varicosas da besta." />
+    <tag Name="WorshippedAs" Value="Bethsaida" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="RermadonShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Rermadon" />
+    <part Name="Description" Short="Um peixe monstruoso e espinhoso repousa numa poça de água esculpida em pedra. Abaixo jaz a cauda com nadadeiras que, segundo os poetas, açoitou uma salmoura espumante para fora dos canos em Maqqom até formar o Lago Hinnom. Gerações de musgo orlam sua nadadeira inferior." />
+    <tag Name="WorshippedAs" Value="Rermadon" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ShugruithShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Shug'ruith, o Escavador" />
+    <part Name="Description" Short="Espinhos cinzelados coroam o sinuoso devorador de mundos que escavou as cavernas terrenas povoadas pelos trogloditas tardios. Os cento e nove olhos da lenda espreitam através do tempo, e gerações de musgo orlam o ventre anelado da besta." />
+    <tag Name="WorshippedAs" Value="Shug'ruith" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="QasShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Qas" />
+    <part Name="Description" Short="O semideus ajoelha-se sobre quartos traseiros largamente talhados em pedra antiga. Polígonos ladrilhados derramam-se da base da estátua para evocar o endireitamento do espaço, do tempo, da montanha e da aldeia por Qas. Gerações de musgo orlam os cascos derruba-árvores da besta." />
+    <tag Name="WorshippedAs" Value="Qas" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="QonShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Qon" />
+    <part Name="Description" Short="Um cisne divino pousa com graça pétrea, sua cauda gigantesca em pipa enrolada num giro vertiginoso. Ela traz uma expressão vazia e indecifrável, evocando a percepção do escultor de que ela é o íncubo da incerteza. Gerações de musgo orlam a penugem da besta." />
+    <tag Name="WorshippedAs" Value="Qon" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="RuinedNephilimShrime" Load="Merge">
+    <part Name="Render" DisplayName="santuário em ruínas" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="JoppaReshephShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Resheph" />
+    <part Name="Epithets" Primary=", o Último Sultão" />
+    <part Name="ZoneLandmarkObject" Preposition="junto a" />
+    <tag Name="WorshippedAs" Value="Resheph" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Eater Hologram" Load="Merge">
+    <part Name="Render" DisplayName="holograma de Devorador" />
+    <part Name="Description" Short="Luz ardente irrompe na placa de cromo e estilhaça-se numa figura do passado profundo. Cabelo, pele, fronte, coxa: as feições chocam em você uma nova emoção, a sensação do estranho-familiar. Ao caminhar ao redor, a figura desloca-se em paralaxe; você se pergunta como esse Devorador conseguiu talhar a si mesmo na trança do seu espaço-tempo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="hologram of Shekhinah" Load="Merge">
+    <part Name="Render" DisplayName="holograma de Shekhinah" />
+    <part Name="Description" Short="O glorioso Shekhinah, Adônis Argênteo e Primeiro Pai, posa em pantomima luminosa. Com a estatura das estrelas sem idade, fixo e permanente, Ele avalia o templo erguido em Sua honra e inclina a cabeça em aprovação. Condizente com a memória de Sua união com a Kasafescência, Ele veste Sua manifestação em tons cerúleos, renegando os viridianos e pardos das humildes plantas e da terra de barro." />
+    <part Name="Chat" Says="[Shekhinah se volta para você, com Seus braços abertos.]" />
+    <tag Name="WorshippedAs" Value="Shekhinah" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Village Monument" Load="Merge">
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Village Monument Obelisk" Load="Merge">
+    <part Name="Render" DisplayName="obelisco de pedra" />
+    <part Name="Description" Short="A pedra afirma sua importância orientando-se para o firmamento, de onde desperta a sabedoria mais antiga." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Village Monument Amphora" Load="Merge">
+    <part Name="Render" DisplayName="ânfora de cerâmica" />
+    <part Name="Description" Short="Os ventres das vasilhas são sagrados, pois carregam as águas da vida e projetam o passado fluido sobre o presente convexo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Village Monument Birdhouse" Load="Merge">
+    <part Name="Render" DisplayName="columbário de pedra" />
+    <part Name="Description" Short="Gravadas neste salão de hidromel para pequenos amigos alados estão histórias que eles não podem compreender." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Village Monument Diptych" Load="Merge">
+    <part Name="Render" DisplayName="díptico entalhado" />
+    <part Name="Description" Short="Uma narrativa confina-se às fronteiras gravadas desta pedra, à dualidade redutora de sua forma." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Village Monument Stele" Load="Merge">
+    <part Name="Render" DisplayName="estela de pedra" />
+    <part Name="Description" Short="Glifos inscritos na pedra antiga refratam-se no presente." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Village Monument Monolith" Load="Merge">
+    <part Name="Render" DisplayName="monólito de pedra" />
+    <part Name="Description" Short="Matéria de musgo insinua-se no mundo-narrativa evocado à existência pela rocha talhada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Village Monument Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="escultura de cromo" />
+    <part Name="Description" Short="Das mãos de um metalúrgico irromperam hastes e tiras que esfriaram até tomar forma." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Village Monument Orb" Load="Merge">
+    <part Name="Render" DisplayName="orbe colossal" />
+    <part Name="Description" Short="Reverência foi prestada ao orbe, polido rumo à idealidade e erguido sobre pernas de latão." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Village Hologram 1" Load="Merge">
+    <part Name="Render" DisplayName="holograma histórico" />
+    <part Name="Description" Short="Padrões tremeluzentes de interferência luminosa formam um quadro em cascata de moiré." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Village Hologram 2" Load="Merge">
+    <part Name="Render" DisplayName="holograma histórico" />
+    <part Name="Description" Short="Padrões tremeluzentes de interferência luminosa formam um quadro em cascata de moiré." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Kyakukya Monument 1" Load="Merge">
+    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história de {{M|Kyakukya}}.&#xA;&#xA;Sob a Lua do Besouro, pessoas se estabeleceram aqui para reunir provisões de passagem destinadas ao Símio Saad Oboroqoru, e assim Kyakukya foi fundada.&#xA;" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Kyakukya Monument 2" Load="Merge">
+    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história de {{M|Kyakukya}}.&#xA;&#xA;Em 979, Nuntu, o lendário símio albino, cansou-se de espancar coisas até a morte e viajou até um lugar estrangulado por raízes às margens do Rio Svy. Ali encontrou Kyakukya e seus habitantes. Os aldeões de Kyakukya pediram a Nuntu que empregasse sua perícia magistral para liderar a aldeia.&#xA;" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Yd Village Monument 1" Load="Merge">
+    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história da {{M|Terra Franca de Yd}}.&#xA;&#xA;Séculos após o auge do Giro, os svardym Goek, Mak e Geeub encontraram o galgal Muitos Olhos enquanto definhavam dentro de uma esponja de recife. Juntos fundaram a Terra Franca de Yd para ali viverem o resto de seus dias.&#xA;" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Yd Village Monument 2" Load="Merge">
+    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história da {{M|Terra Franca de Yd}}.&#xA;&#xA;Em 901, os aldeões da Terra Franca de Yd e seus fundadores aboliram toda forma de hierarquia de seu assentamento. Os dois pilares da vida cívica na Terra Franca tornaram-se, assim, a anarquia e a autenticidade.&#xA;" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Sign" Load="Merge">
+    <part Name="Description" Short="Uma tábua de terracota foi pintada com ocre e ferro moído." />
+    <part Name="Chat" Says="[rabiscos ilegíveis.]" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="AppleSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Maçãs-estrela e Sidra" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="AppleSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Sidra Temperada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="AppleSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Maçãs. Hum!" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BookSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Livros" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BookSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Sabedoria e Conhecimento" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BookSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Borrões de Tinta" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BottleSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mel Doce" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BottleSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Suco de Abelha" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BottleSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mel Grudento" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BootSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Botas Aqui!" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BootSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Botas e Sapatos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BootSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Sapateiro" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HatSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Chapéus e Bonés" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HatSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Proteja Sua Frágil Cabeça" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HatSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Chapéus Elegantes" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GloveSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Luvas e Mitenes" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GloveSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Casacos para Dedos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GloveSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Use Luvas Já" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="CloakSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mantos e Capas" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="CloakSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Xales, Mantéus e Mais" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="CloakSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mantos Elegantes" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ArmorSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Coletes e Cotas de Malha" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ArmorSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Armaduras de Todo Tipo" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ArmorSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Peitorais" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GunSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Armas e Munição" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GunSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Pistolas, Fuzis e Mais" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GunSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Armas!" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="DiscSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Discos de Dados" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="DiscSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Esquemas" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="DiscSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Monte Seus Próprios Artefatos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="LiquidSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Líquidos Exóticos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="LiquidSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Líquidos Exóticos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="LiquidSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Líquidos Exóticos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="JewelSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Gemas e Joias" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="JewelSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Artigos Cravejados" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="JewelSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Pedras Preciosas e Joias" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HookahSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Fumo de Menta e Vinho" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HookahSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Narguilé e Descanso" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HookahSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Fumódromo" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GrenadeSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Explosivos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GrenadeSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Bum-esferas" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GrenadeSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Granadas e Mais" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PepperSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Botica" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PepperSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Ervas e Tônicos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PepperSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Símplices" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FoodSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mantimentos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FoodSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Doces e Salgados" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FoodSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Comidas Apimentadas" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PreserveSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Conservas" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PreserveSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Comidas e Temperos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PreserveSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Preparos Culinários" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PigSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="[rabiscos ilegíveis.]" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="WineSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Vinho" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="WineSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Beberagem da Bruxa-da-Uva" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="WineSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Vinhateiro" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ImplantSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Cibernéticos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ImplantSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Tripas de Cromo" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ImplantSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Órgãos para Máquinas e Gente" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ArgyveSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Vá Embora" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="JoppaNorthSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Ao cemitério e ao santuário" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="EzraSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="← Para Ezra" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="TamSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Miudezas de Sal" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YurlSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Finos Artigos do Consórcio de Phyta" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YlaSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Conserto de Engenhocas de Omonporch" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SixshrewSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Entreposto do Consórcio" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="JoppaMillSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Moinho Comunitário" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YdColumbariumSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Columbário" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YdLivingQuartersSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Alojamentos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YdMedicalSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Convalescença" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YdKitchenSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Cozinha" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YdLibrarySign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Biblioteca" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YdMarketSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mercado" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YdWorkshopSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Oficina" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YdManyEyesSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Muitos Olhos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="YdSalonSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Salão" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="CryptPlaqueTutor" Load="Merge">
+    <part Name="Render" DisplayName="porta de mármore ricamente gravada, com placa" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Tombstone" Load="Merge">
+    <part Name="Render" DisplayName="lápide" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ReshephsCrypt" Load="Merge">
+    <part Name="Render" DisplayName="cripta" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Empty Urn" Load="Merge">
+    <part Name="Render" DisplayName="urna funerária" />
+    <part Name="Description" Short="Formas geométricas carregadas de sentido tesselam as faixas aneladas ao redor da vasilha crematória: estrelas, triquetras, eneágonos e lúnulas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Urn" Load="Merge">
+    <part Name="Render" DisplayName="urna funerária" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sarcophagus" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago" />
+    <part Name="Description" Short="Mármore negro foi extraído das vastas profundezas da subterra e cinzelado num cobertor de pedra para os mortos." />
+    <tag Name="QuestableVerb" Value="entrar em" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusW" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial" />
+    <part Name="Description" Short="Cirros de néon agitam-se dentro de uma lúnula de vidro e projetam luz através da efígie prefigurada do sultão. Uma forma turva paira, assim, supina sobre o gigantesco divã de rocha negra sem estrelas. O artista talvez tenha pretendido evocar uma tempestade de raios sobre uma planície escura ou um lírio sobre o breu de um rio: algo que representasse a mente luminosa e gasosa errando sobre o corpo inerte." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusE" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial" />
+    <part Name="Description" Short="Cirros de néon agitam-se dentro de uma lúnula de vidro e projetam luz através da efígie prefigurada do sultão. Uma forma turva paira, assim, supina sobre o gigantesco divã de rocha negra sem estrelas. O artista talvez tenha pretendido evocar uma tempestade de raios sobre uma planície escura ou um lírio sobre o breu de um rio: algo que representasse a mente luminosa e gasosa errando sobre o corpo inerte." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod1" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:1=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod2" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:2=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod3" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:3=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod4" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:4=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod5" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:5=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod1" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:1=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod2" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:2=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod3" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:3=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod4" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:4=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod5" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:5=" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Golem Mound" Load="Merge">
+    <part Name="Render" DisplayName="monte de sucata e barro" />
+    <part Name="Description" Short="Barro úmido adere a uma roda e a uma placa de solda, florido de diodos, circuitos, bombas de palhetas e ímãs." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="VehicleGolemSupportColumn" Load="Merge">
+    <part Name="Render" DisplayName="viga de sustentação" />
+    <part Name="Description" Short="Barro foi cozido em volta de aço e erguido na caixa torácica para sustentação estrutural." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="VehicleGolemExit" Load="Merge">
+    <part Name="Render" DisplayName="escotilha de saída" />
+    <part Name="Description" Short="Um par de painéis retráteis de cromo encaixa-se em trilhos lubrificados." />
+    <xtagGrammar iArticle="" Gender="F" />
+  </object>
+  <object Name="VehicleGolemSeat" Load="Merge">
+    <part Name="Render" DisplayName="assento do piloto" />
+    <part Name="Description" Short="Espuma verde-azulada estofa o interior do espaldar e o fundo côncavo do assento, e mostradores guarnecem os apoios curvos de braço. Toda a cadeira gira sobre um motor de ejeção." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="VehicleGolemPassengerSeat" Load="Merge">
+    <part Name="Render" DisplayName="assento do passageiro" />
+    <part Name="Description" Short="Espuma verde-azulada estofa o interior do espaldar e o fundo côncavo do assento, e um único mostrador adorna o apoio de braço direito. Toda a cadeira gira sobre um motor de ejeção." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="VehicleConsole N" Load="Merge">
+    <part Name="Render" DisplayName="console do piloto" />
+    <part Name="Description" Short="Dentro de uma moldura metálica úmida de orvalho de caldo, uma lúnula de vidro está pintada com glifos de dados de navegação e alinhamento de dois corpos. Modelos 3D de uma criatura grande e de outra menor giram sobre seus eixos verticais, e uma varredura psicoelétrica exibe o estado da fusão." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="VehicleConsole S" Load="Merge">
+    <part Name="Render" DisplayName="console do piloto" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MechExitHatch" Load="Merge">
+    <part Name="Render" DisplayName="escotilha de saída" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="MechPilotSeat" Load="Merge">
+    <part Name="Description" Short="Espuma verde-azulada estofa o interior do espaldar e o fundo côncavo do assento, e mostradores guarnecem os apoios curvos de braço. Toda a cadeira gira sobre um motor de ejeção." />
+    <xtagGrammar Gender="M" />
+  </object>
+</objects>

@@ -25,19 +25,17 @@ por lote) com `<xtagGrammar Gender="M|F|MP|FP">` em cada objeto; **(4)** validar
 armadura → B; espécies de animais/monstros → D; espécies de plantas e fungos → F; papéis/títulos de NPC e nomes de
 grupos (Mecanimista, Templário...) → E; **nomes de lugares** → H. Um lote que use termo de outro escreve "ver lote X".
 
-## Situação das propostas (2026-12-12)
+## Situação das propostas (atualizado 2026-12-14)
 
-Todas escritas, **aguardando aprovação do usuário**: `docs/ETAPA3_LOTE_A_PROPOSTA.md` … `ETAPA3_LOTE_J_PROPOSTA.md`
-(cada uma com termos + gênero, pesquisa de lore, notas de gramática e até 10 "Decisões para o usuário").
-Ordem sugerida de aprovação: **A** (materiais), **H** (lugares) e **D** (espécies) primeiro — os outros lotes dependem deles.
+**TODAS AS 10 PROPOSTAS (A–J) APROVADAS PELO USUÁRIO em 2026-12-14** e termos consolidados em `docs/GLOSSARIO.md` seção 7! Todos os conflitos abaixo foram resolvidos. Pronto para a fase de tradução dos lotes.
 
 **Conflitos entre lotes a resolver na aprovação:**
-- `psychal` (palavra inventada): "psical" (A, H) × "psíquica" (F, "psychal gland").
-- `rondure`: o glossário já fixou **Redomas** (Iber) e o J segue ("resbordo de redoma"); o B propõe "orbe" para
-  silver/dream rondure (esfera usada no rosto). Decidir se o objeto esférico vira "orbe" ou "redoma".
-- ~120 espécies comuns caíram no lote E (seções "POINTER"/"Naphtaali" do blueprint): o E pôs sugestões em anexo; o D
-  é o dono — conferir que os nomes batem antes de traduzir.
-- Holy Rhombus / Great Machine (B, E, I) e Wraith-Knight, cresh (E, I, D): já alinhados entre si, conferir.
+- ~~`psychal` (palavra inventada): "psical" (A, H) × "psíquica" (F, "psychal gland").~~ **Resolvido (2026-12-14, Lote A): `psical` em todo o projeto.**
+- ~~`rondure`: o glossário já fixou **Redomas** (Iber) e o J segue ("resbordo de redoma"); o B propõe "orbe" para
+  silver/dream rondure (esfera usada no rosto). Decidir se o objeto esférico vira "orbe" ou "redoma".~~ **Resolvido (2026-12-14, Lote B): `orbe` para objetos esféricos; `Redomas` exclusivo para Iber (e J).**
+- ~~120 espécies comuns caíram no lote E (seções "POINTER"/"Naphtaali" do blueprint): o E pôs sugestões em anexo; o D
+  é o dono — conferir que os nomes batem antes de traduzir.~~ **Resolvido (2026-12-14, Lote E): Anexo aprovado e alinhado com D/F/A (`rinox`, `voider`, `crocodilo-sultão`, `minadora Mk III`, `focinho-de-bala de duas cabeças`).**
+- ~~Holy Rhombus / Great Machine (B, E, I) e Wraith-Knight, cresh (E, I, D): já alinhados entre si, conferir.~~ **Resolvido (2026-12-14): `Holy Rhombus` → Losango Sagrado; `Great Machine` → Grande Máquina; `Wraith-Knight` → Cavaleiro-Fantasma; `cresh` → creche.**
 
 **Achados técnicos (para a fase de tradução):**
 - **Bug da Etapa 4 (confirmado no código, não testado):** `Strings.Etapa4.Parte1.xml` traduz a preposição padrão do

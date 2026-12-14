@@ -1,0 +1,1435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="TemporaryProjectile" Load="Merge">
+    <part Name="Render" DisplayName="projétil" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MineShell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|mina}}" />
+    <part Name="Description" Short="A anarquia foi enrolada em estase pelo antípoda virtual do tempo e embalada num disco de metal. Somente a instrução do movimento a ordenará a se desagregar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Grenade" Load="Merge">
+    <part Name="Render" DisplayName="{{c|[Granada]}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseBerry" Load="Merge">
+    <part Name="Render" DisplayName="baga" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BerryStalk" Load="Merge">
+    <part Name="Render" DisplayName="pedicelos" />
+    <part Name="Description" Short="Um pavio verde e tenro liga a baga rechonchuda à planta-mãe." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="PlumpBerry" Load="Merge">
+    <part Name="Render" DisplayName="baga {{r|rechonchuda}}" />
+    <part Name="Description" Short="A casca esticada da baga forma uma esfera quase perfeita, estufada para fora por sucos inflamáveis que umedecem a sépala." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Club" Load="Merge">
+    <part Name="Render" DisplayName="porrete" />
+    <part Name="Description" Short="Madeira foi desbastada num bulbo de espancar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Wrench" Load="Merge">
+    <part Name="Render" DisplayName="chave inglesa" />
+    <part Name="Description" Short="Um comprimento de braço de metal torturado pelo tempo é atravessado por um parafuso de ferro para maior torque." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Pestle" Load="Merge">
+    <part Name="Render" DisplayName="mão de pilão" />
+    <part Name="Description" Short="Um bulbo de pedra está empoeirado por pós humorais." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Staff" Load="Merge">
+    <part Name="Render" DisplayName="cajado" />
+    <part Name="Description" Short="Um pau-de-bruxa serrado em quartos traz mil entalhes ao longo de sua haste retorcida." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Walking Stick" Load="Merge">
+    <part Name="Render" DisplayName="bengala" />
+    <part Name="Description" Short="O talo-salino foi ceifado de seu lar pantanoso e seco sob o alto sol de sal. Sua ponta enrola-se em cajado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mace2" Load="Merge">
+    <part Name="Render" DisplayName="maça de {{w|bronze}}" />
+    <part Name="Description" Short="Um bulbo de bronze de sino está roscado a um cabo de madeira marcado de cicatrizes." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Warhammer2" Load="Merge">
+    <part Name="Render" DisplayName="maça de ferro" />
+    <part Name="Description" Short="Linhas de ferro se desdobram numa cabeça de seis abas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Steel War Hammer" Load="Merge">
+    <part Name="Render" DisplayName="martelo de guerra de {{Y|aço}}" />
+    <part Name="Description" Short="A gordura das mãos reluz na haste, e um volume de aço polido pesa em uma das pontas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Steel War Hammerth" Load="Merge">
+    <part Name="Render" DisplayName="martelo de guerra de duas mãos de {{Y|aço}}" />
+    <part Name="Description" Short="A gordura das mãos reluz na haste comprida, e um volume parrudo de aço polido pesa em uma das pontas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Steel Hammer" Load="Merge">
+    <part Name="Render" DisplayName="maça de {{Y|aço}}" />
+    <part Name="Description" Short="Um bulbo de aço polido se projeta de uma haste picotada pelo combate." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Shillelagh" Load="Merge">
+    <part Name="Render" DisplayName="shillelagh" />
+    <part Name="Description" Short="Para além de Moghra'yi, madeira foi talhada do tronco de um titã boreal e desbastada num bastão por praticantes da arte estrangeira. Moldaram uma das pontas da casca num nó de carvalho." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Billowing Conch of the Aji" Load="Merge">
+    <part Name="Render" DisplayName="concha fumegante dos {{r|Aji}}" />
+    <part Name="Description" Short="Uma concha de caracol do tamanho de um punho enrola-se em espirais suaves, enegrecida de fuligem, e fede a enxofre." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Grandfather Horn" Load="Merge">
+    <part Name="Render" DisplayName="berrante-avô" />
+    <part Name="Description" Short="É o chifre grisalho e arqueado de um encarquilhado homem-bode, sulcado pelo vento e dourado com borlas escarlates." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Amber-Tipped Staff" Load="Merge">
+    <part Name="Render" DisplayName="cajado com ponta de âmbar" />
+    <part Name="Description" Short="É um cajado nodoso de acácia encastoado com uma pequena esfera de âmbar primordial." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cudgel3" Load="Merge">
+    <part Name="Render" DisplayName="martelo de {{b|carboneto}}" />
+    <part Name="Description" Short="O cabo se alarga num polígono rígido de metal azulado. Entalhes e riscos se acumulam em sua superfície." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cudgel3th" Load="Merge">
+    <part Name="Render" DisplayName="martelo de duas mãos de {{b|carboneto}}" />
+    <part Name="Description" Short="O cabo comprido se alarga num polígono rígido e simétrico de metal azulado. Entalhes e riscos se acumulam em suas duas cabeças." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cudgel4" Load="Merge">
+    <part Name="Render" DisplayName="martelo de dobrar {{B|carboneto}}" />
+    <part Name="Description" Short="O cabo do martelo é coroado por uma cabeça de metal azulado e brilhante. Listras mais escuras em sua face e garganta registram onde ele golpeou e abateu o carboneto mais macio." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cudgel4th" Load="Merge">
+    <part Name="Render" DisplayName="martelo de dobrar {{B|carboneto}} de duas mãos" />
+    <part Name="Description" Short="A haste do martelo é coroada por uma cabeça dupla de metal azulado e brilhante. Listras mais escuras em suas faces e gargantas registram onde ele golpeou e abateu o carboneto mais macio." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cudgel5" Load="Merge">
+    <part Name="Render" DisplayName="marreta de {{K|fulerita}}" />
+    <part Name="Description" Short="Uma massa sombria de metal gravídico, como um meteorito, está soldada a um cabo de aço." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cudgel5th" Load="Merge">
+    <part Name="Render" DisplayName="marreta de duas mãos de {{K|fulerita}}" />
+    <part Name="Description" Short="Uma massa sombria de dupla face de metal gravídico, como um meteorito, está soldada a uma haste de aço." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cudgel6" Load="Merge">
+    <part Name="Render" DisplayName="{{K|maça de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cudgel6th" Load="Merge">
+    <part Name="Render" DisplayName="{{K|martelo de guerra de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cudgel7" Load="Merge">
+    <part Name="Render" DisplayName="{{K|maça de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica. As peças manchadas por partículas de poeira foram descartadas e dadas aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cudgel7th" Load="Merge">
+    <part Name="Render" DisplayName="{{K|martelo de guerra de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica. As peças manchadas por partículas de poeira foram descartadas e dadas aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cudgel8" Load="Merge">
+    <part Name="Render" DisplayName="martelo de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou rapidamente e se extinguiu nos picos de vácuo do universo primordial, exceto onde os glóbulos ficaram aprisionados em dobras 6D do espaço-tempo. Ali deslizaram na esteira cósmica por bilhões de anos até que seres os descobriram, construíram máquinas para extraí-los e resfriá-los, e reaquecê-los em suas fornalhas estelares." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cudgel8th" Load="Merge">
+    <part Name="Render" DisplayName="martelo de guerra de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou rapidamente e se extinguiu nos picos de vácuo do universo primordial, exceto onde os glóbulos ficaram aprisionados em dobras 6D do espaço-tempo. Ali deslizaram na esteira cósmica por bilhões de anos até que seres os descobriram, construíram máquinas para extraí-los e resfriá-los, e reaquecê-los em suas fornalhas estelares." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Maghammer" Load="Merge">
+    <part Name="Render" DisplayName="{{c-C-Y-W alternation|magmartelo}}" />
+    <part Name="Description" Short="Faixas de toros de magnetita água-marinha envolvem a parte de impacto de um porrete parrudo de duas mãos. Na base do cabo há um encaixe para uma bateria que energiza os ímãs." />
+    <part Name="LatchesOn" BehaviorDescription="Gruda em objetos metálicos por 8-12 rodadas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Rhinox-Skull Maul" Load="Merge">
+    <part Name="Render" DisplayName="marreta de {{g|crânio de rinox}}" />
+    <part Name="Description" Short="Um osso craniano espesso e duro como diamante, com três cavidades de chifre, serve de cabeça descomunal para uma clava. Uma longa haste de aço reluzente foi cravada pela bocarra e soldada por dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Stun Rod" Load="Merge">
+    <part Name="Render" DisplayName="bastão {{c|atordoante}}" />
+    <part Name="Description" Short="Um longo bastão de ardósia se abre no colar para abrigar capacitores e um bulbo concussivo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Prayer Rod" Load="Merge">
+    <part Name="Render" DisplayName="bastão {{c|de prece}}" />
+    <part Name="Description" Short="Um longo bastão de ardósia se abre no colar para abrigar capacitores e um bulbo eletrificado para gravar a liturgia a fogo na memória." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Syphon Baton" Load="Merge">
+    <part Name="Render" DisplayName="cassetete {{syphon|sifonador}}" />
+    <part Name="Description" Short="Ímãs anelares formam uma cabeça cilíndrica de maça para golpear objetos e sifonar seu suco de elétrons para uma bateria encaixada no cabo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dagger" Load="Merge">
+    <part Name="Render" DisplayName="adaga de {{w|bronze}}" />
+    <part Name="Description" Short="Bronze de sino foi moldado em ponta e seu cabo envolvido em couro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Desert Kris" Load="Merge">
+    <part Name="Render" DisplayName="kris do deserto" />
+    <part Name="Description" Short="O ferro serpenteia sinuoso para fora de seu coto de halita que serve de punho." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dagger2" Load="Merge">
+    <part Name="Render" DisplayName="adaga de ferro" />
+    <part Name="Description" Short="Covas marcam a lâmina como crateras num mundo-gume de ferro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Steel Kukri" Load="Merge">
+    <part Name="Render" DisplayName="kukri de {{Y|aço}}" />
+    <part Name="Description" Short="Metal brilhante derrama-se do punho de couro felpudo ao longo da curva assassina." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Steel Dagger" Load="Merge">
+    <part Name="Render" DisplayName="adaga de {{Y|aço}}" />
+    <part Name="Description" Short="O gume é brilhante e polido." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Steel Utility Knife" Load="Merge">
+    <part Name="Render" DisplayName="canivete de {{Y|aço}}" />
+    <part Name="Description" Short="Uma faca cega pelo uso e manchada de dedos dobra-se sobre si mesma." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Steel Potter's Knife" Load="Merge">
+    <part Name="Render" DisplayName="faca de oleiro de {{Y|aço}}" />
+    <part Name="Description" Short="Barro úmido reveste o gume e terra encrusta o punho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Steel Butcher Knife" Load="Merge">
+    <part Name="Render" DisplayName="faca de açougueiro de {{Y|aço}}" />
+    <part Name="Description" Short="Uma lâmina larga e brilhante foi pintada de vísceras." />
+    <part Name="IntPropertyChanger" NameForStatus="Gume" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Dagger3" Load="Merge">
+    <part Name="Render" DisplayName="adaga de {{b|carboneto}}" />
+    <part Name="Description" Short="Sal e cicatrizes formam a cauda de um cometa ao longo do gume azulado da lâmina." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Obsidian Kris" Load="Merge">
+    <part Name="Render" DisplayName="kris de {{K|obsidiana}}" />
+    <part Name="Description" Short="Vidro vulcânico foi pescado do Mar do Deus Fumegante e lascado à forma ao longo das Piras de Gelo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dagger4" Load="Merge">
+    <part Name="Render" DisplayName="adaga de {{B|carboneto dobrado}}" />
+    <part Name="Description" Short="Metal azul e reluzente se estreita até uma ponta perfurante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ArmDagger4" Load="Merge">
+    <part Name="Render" DisplayName="lâmina de pulso de {{B|carboneto dobrado}}" />
+    <part Name="Description" Short="Uma fita de couro passa em laçada pelo punho de uma lâmina brilhante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Dagger5" Load="Merge">
+    <part Name="Render" DisplayName="adaga de {{K|fulerita}}" />
+    <part Name="Description" Short="Um gume de navalha de metal denso e sombrio ziguezagueia em sua forma. Sua face é fosca e sem estrelas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Dagger6" Load="Merge">
+    <part Name="Render" DisplayName="{{K|adaga de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Dagger7" Load="Merge">
+    <part Name="Render" DisplayName="{{K|adaga de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica. As peças manchadas por partículas de poeira foram descartadas e dadas aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Dagger8" Load="Merge">
+    <part Name="Render" DisplayName="adaga de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou rapidamente e se extinguiu nos picos de vácuo do universo primordial, exceto onde os glóbulos ficaram aprisionados em dobras 6D do espaço-tempo. Ali deslizaram na esteira cósmica por bilhões de anos até que seres os descobriram, construíram máquinas para extraí-los e resfriá-los, e reaquecê-los em suas fornalhas estelares." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Vibro Dagger" Load="Merge">
+    <part Name="Render" DisplayName="{{c|vibroadaga}}" />
+    <part Name="Description" Short="Uma lâmina fosca de plastifer iônico assenta num punho com apoio para os dedos. Quando energizada, borra-se em movimento de alta amplitude e empurra seus obstáculos materiais para fora do caminho." />
+    <part Name="RulesDescription" Text="Quando energizada, o valor de penetração desta arma é igual ao valor de armadura do defensor." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Gaslight Dagger" Load="Merge">
+    <part Name="Render" DisplayName="kris de {{gaslight|luz de gás}}" />
+    <part Name="Description" Short="Por um orifício no cabo de madeira projeta-se um feixe sinuoso de luz pálida. Em movimento, aquece até temperaturas capazes de derreter aço e desbasta a matéria num zumbido." />
+    <part Name="Gaslight" ChargedName="kris de {{gaslight|luz de gás}}" UnchargedName="kris de luz de gás" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Gaslight Sword" Load="Merge">
+    <part Name="Render" DisplayName="flyssa de {{gaslight|luz de gás}}" />
+    <part Name="Description" Short="Por um orifício no cabo de madeira projeta-se um feixe longo e afilado de luz pálida. Em movimento, aquece até temperaturas capazes de derreter aço e desbasta a matéria num zumbido." />
+    <part Name="Gaslight" ChargedName="flyssa de {{gaslight|luz de gás}}" UnchargedName="flyssa de luz de gás" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Gaslight Chisel" Load="Merge">
+    <part Name="Render" DisplayName="cinzel de {{gaslight|luz de gás}}" />
+    <part Name="Description" Short="Por um orifício no cabo de madeira projeta-se um feixe robusto de luz pálida. Em movimento, aquece até temperaturas capazes de derreter aço e desbasta a matéria num zumbido." />
+    <part Name="Gaslight" ChargedName="cinzel de {{gaslight|luz de gás}}" UnchargedName="cinzel de luz de gás" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de {{w|bronze}}" />
+    <part Name="Description" Short="Couro úmido envolve o cabo de madeira até uma lâmina afiada de bronze de sino." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Hand Axe" Load="Merge">
+    <part Name="Render" DisplayName="machadinha" />
+    <part Name="Description" Short="O gume do machado está revestido de farpas fibrosas de talo-salino." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Iron Vinereaper" Load="Merge">
+    <part Name="Render" DisplayName="ceifa-vinha de ferro" />
+    <part Name="Description" Short="Ferro forjado foi moldado em crescente para ceifar o couro áspero da vinha-d'água." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe2" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de ferro" />
+    <part Name="Description" Short="Fios finos de ferrugem correm de ponta a ponta da lâmina no machado gasto pelos anos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Steel Battle Axe" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de {{Y|aço}}" />
+    <part Name="Description" Short="Seu aço polido reluz num plano liso, e o óleo da pele mancha as tiras de seu cabo encapado em couro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Steel Battle Axeth" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de duas mãos de {{Y|aço}}" />
+    <part Name="Description" Short="Seu aço polido reluz num plano duplo e liso, e o óleo da pele mancha as tiras de seu longo cabo encapado em couro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Steel Hand Axe" Load="Merge">
+    <part Name="Render" DisplayName="machadinha de {{Y|aço}}" />
+    <part Name="Description" Short="Um bloco de aço brilhante foi afiado até ganhar gume." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Opal-Pommeled Steel Axe" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de {{Y|aço}} com pomo de opala" />
+    <part Name="Description" Short="Seu aço polido reluz num plano liso, e o óleo da pele mancha as tiras de seu cabo encapado em couro. O pomo é coroado por uma opala cintilante." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Steel Vinereaper" Load="Merge">
+    <part Name="Render" DisplayName="ceifa-vinha de {{Y|aço}}" />
+    <part Name="Description" Short="Aço brilhante foi moldado em crescente para ceifar o couro áspero da vinha-d'água." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe3" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de {{b|carboneto}}" />
+    <part Name="Description" Short="O lustre do gume azulado desbota em sombra na barba da lâmina, e um espigão traseiro equilibra todo o volume laminado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe3th" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de duas mãos de {{b|carboneto}}" />
+    <part Name="Description" Short="O lustre do largo gume azulado desbota em sombra na barba das lâminas gêmeas. Fissuras finas percorrem o cabo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe4" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de {{B|carboneto dobrado}}" />
+    <part Name="Description" Short="Metal azulado brilhante se abre num elegante semicírculo preso a um cabo de aço." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe4th" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de duas mãos de {{B|carboneto dobrado}}" />
+    <part Name="Description" Short="Metal azulado brilhante se abre em dois elegantes semicírculos presos a um longo cabo de aço." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe5" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de {{K|fulerita}}" />
+    <part Name="Description" Short="Uma cunha afiada de metal sombrio foi soldada a um cabo de aço." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe5th" Load="Merge">
+    <part Name="Render" DisplayName="machado de duas mãos de {{K|fulerita}}" />
+    <part Name="Description" Short="Uma larga cunha afiada de metal sombrio foi soldada a um grande cabo de aço." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe6" Load="Merge">
+    <part Name="Render" DisplayName="{{K|machado de batalha de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe6th" Load="Merge">
+    <part Name="Render" DisplayName="{{K|alabarda de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Battle Axe7" Load="Merge">
+    <part Name="Render" DisplayName="{{K|machado de batalha de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica. As peças manchadas por partículas de poeira foram descartadas e dadas aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe7th" Load="Merge">
+    <part Name="Render" DisplayName="{{K|alabarda de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica. As peças manchadas por partículas de poeira foram descartadas e dadas aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Battle Axe8" Load="Merge">
+    <part Name="Render" DisplayName="machado de batalha de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou rapidamente e se extinguiu nos picos de vácuo do universo primordial, exceto onde os glóbulos ficaram aprisionados em dobras 6D do espaço-tempo. Ali deslizaram na esteira cósmica por bilhões de anos até que seres os descobriram, construíram máquinas para extraí-los e resfriá-los, e reaquecê-los em suas fornalhas estelares." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Battle Axe8th" Load="Merge">
+    <part Name="Render" DisplayName="alabarda de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou rapidamente e se extinguiu nos picos de vácuo do universo primordial, exceto onde os glóbulos ficaram aprisionados em dobras 6D do espaço-tempo. Ali deslizaram na esteira cósmica por bilhões de anos até que seres os descobriram, construíram máquinas para extraí-los e resfriá-los, e reaquecê-los em suas fornalhas estelares." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Stun Whip" Load="Merge">
+    <part Name="Render" DisplayName="{{c|chicote atordoante}}" />
+    <part Name="Description" Short="Uma correia de metal em faixas treme com potencial concussivo. O cabo de plastifer traz um compartimento de bateria encaixado no nó da base." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Leather Whip" Load="Merge">
+    <part Name="Render" DisplayName="chicote de {{w|couro}}" />
+    <part Name="Description" Short="Couro foi trançado por um nó anelar até formar uma correia enrodilhada. Há manchas de sangue na ponta estalante." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Long Sword" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de {{w|bronze}}" />
+    <part Name="Description" Short="Arranhões quadriculam o comprimento do bronze de sino afiado, e o óleo da pele umedece a empunhadura de couro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Two-Handed Sword" Load="Merge">
+    <part Name="Render" DisplayName="espada de duas mãos de {{w|bronze}}" />
+    <part Name="Description" Short="Arranhões quadriculam o largo comprimento do bronze de sino afiado, e o óleo da pele umedece a empunhadura de couro para duas mãos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword2" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de ferro" />
+    <part Name="Description" Short="Covas marcam o comprimento da lâmina como crateras num mundo-gume de ferro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword2th" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de duas mãos de ferro" />
+    <part Name="Description" Short="Covas marcam o largo comprimento da lâmina como crateras num mundo-gume de ferro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Steel Long Sword" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de {{Y|aço}}" />
+    <part Name="Description" Short="O longo gume é brilhante e polido." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Steel Long Swordth" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de duas mãos de {{Y|aço}}" />
+    <part Name="Description" Short="O longo gume é brilhante e polido. Uma empunhadura larga está manchada por dezenas de impressões digitais oleosas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword3" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de {{b|carboneto}}" />
+    <part Name="Description" Short="Sal e cicatrizes formam a cauda de um cometa ao longo do comprimento do gume azulado da lâmina." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword3th" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de duas mãos de {{b|carboneto}}" />
+    <part Name="Description" Short="Sal e cicatrizes formam a cauda de um cometa ao longo do largo comprimento do gume azulado da lâmina." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword4" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de {{B|carboneto dobrado}}" />
+    <part Name="Description" Short="Metal brilhante está polido até um brilho espectral. Listras de azul sombreado mostram onde a lâmina foi dobrada a carbono na forja." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword4th" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de duas mãos de {{B|carboneto dobrado}}" />
+    <part Name="Description" Short="Metal brilhante e largo está polido até um brilho espectral. Listras de azul sombreado mostram onde a grande lâmina foi dobrada a carbono na forja." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword5" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de {{K|fulerita}}" />
+    <part Name="Description" Short="Um gume de navalha de liga fosca e sem estrelas se alonga da ponta até o punho de aço soldado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword5th" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de duas mãos de {{K|fulerita}}" />
+    <part Name="Description" Short="Um gume largo de navalha de liga fosca e sem estrelas se alonga da ponta até o punho de aço soldado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword6" Load="Merge">
+    <part Name="Render" DisplayName="{{K|espada longa de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword6th" Load="Merge">
+    <part Name="Render" DisplayName="{{K|montante de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Long Sword7" Load="Merge">
+    <part Name="Render" DisplayName="{{K|espada longa de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica. As peças manchadas por partículas de poeira foram descartadas e dadas aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword7th" Load="Merge">
+    <part Name="Render" DisplayName="{{K|montante de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas se atomizaram e sopraram vanádio — o lampejo verde — para dentro do coletor, imperfeiçoando o metal e conferindo-lhe sua tonalidade característica. As peças manchadas por partículas de poeira foram descartadas e dadas aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Sharpened Polyp" Load="Merge">
+    <part Name="Render" DisplayName="{{r|pólipo}} afiado" />
+    <part Name="Description" Short="Coral esquelético foi arrancado de seu lar no recife e mastigado até ganhar um gume cortante." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Ceremonial Khopesh" Load="Merge">
+    <part Name="Render" DisplayName="vibrokhopesh cerimonial" />
+    <part Name="Description" Short="Uma fita de azzurum percorre o punho e conduz o arco externo de aço fantasma. O gume da lâmina se borra na caligrafia de uma estrofe morta." />
+    <part Name="BootSequence" VerbOnBootInitialized="zune" VerbOnBootDone="zumbe" VerbOnBootAborted="estala" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Long Sword8" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou rapidamente e se extinguiu nos picos de vácuo do universo primordial, exceto onde os glóbulos ficaram aprisionados em dobras 6D do espaço-tempo. Ali deslizaram na esteira cósmica por bilhões de anos até que seres os descobriram, construíram máquinas para extraí-los e resfriá-los, e reaquecê-los em suas fornalhas estelares." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Long Sword8th" Load="Merge">
+    <part Name="Render" DisplayName="espada longa de duas mãos de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou rapidamente e se extinguiu nos picos de vácuo do universo primordial, exceto onde os glóbulos ficaram aprisionados em dobras 6D do espaço-tempo. Ali deslizaram na esteira cósmica por bilhões de anos até que seres os descobriram, construíram máquinas para extraí-los e resfriá-los, e reaquecê-los em suas fornalhas estelares." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Vibro Blade" Load="Merge">
+    <part Name="Render" DisplayName="{{c|vibrolâmina}}" />
+    <part Name="Description" Short="Uma longa lâmina fosca de plastifer iônico assenta num punho com apoio para os dedos. Quando energizada, borra-se em movimento de alta amplitude e empurra seus obstáculos materiais para fora do caminho." />
+    <part Name="RulesDescription" Text="Quando energizada, o valor de penetração desta arma é igual ao valor de armadura do defensor." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Shayna" Load="Merge">
+    <part Name="Render" DisplayName="{{w-w-Y-w-w-w sequence|Shayna}}" />
+    <part Name="Description" Short="O que antes era apenas um machado de carboneto agora é uma obra de arte florida. Fios enrolados enroscam-se ao redor do cabo da arma como o ramo trepador de uma roseira; módulos e compartimento de bateria estão montados na face plana da lâmina, onde repousaria a flor." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Ari" Load="Merge">
+    <part Name="Render" DisplayName="{{R-W-Y sequence|Ari}}" />
+    <part Name="Description" Short="O ar tremula em volta da cabeça triangular do machado como o calor que sobe do alto sol de sal. Tal arma de guerra parece um estranho arranjo para um povo agrário como os hindren, mas serve para ilustrar como uma presa encurralada pode reagir ao longo de vastas escalas de tempo." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Yal" Load="Merge">
+    <part Name="Render" DisplayName="{{B-C-Y sequence|Yal}}" />
+    <part Name="Description" Short="Meio machado de batalha e meio ceifa-vinha, a ferramenta ancestral chamada Yal evoca a luta entre os cultivadores hindren e a crueldade de um inverno rigoroso. Um frio cortante irradia da lâmina curva." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Caslainard" Load="Merge">
+    <part Name="Render" DisplayName="{{B-B-b-w-W-Y-W-w-b-B sequence|Caslainard}}" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Polluxus" Load="Merge">
+    <part Name="Render" DisplayName="{{w-W-Y-W-w-b-B-B sequence|Polluxus}}" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Difucila" Load="Merge">
+    <part Name="Render" DisplayName="cutelo gravado" />
+    <part Name="Description" Short="Belas fitas folheadas estão gravadas ao longo das bordas da lâmina larga e oleada. O cabo de pinho traz entalhado o seu nome: Difucila." />
+    <part Name="MakersMark" CrafterName="Sparafucile" />
+    <xtagGrammar Proper="false" Gender="M" />
+  </object>
+  <object Name="Fist of the Ape God" Load="Merge">
+    <part Name="Render" DisplayName="{{r|Punho}} do {{Y|Deus Símio}}" />
+    <part Name="Description" Short="Sangue vital da cor do amaranto e seco ao luar pinta o punho cerrado e gigante do morto Saad da floresta. A visão dele desenrola uma das fitas sopradas à direita pelo Tempo: eis uma relíquia em todos ou quase todos os futuros, e quem a empunha talvez seja =pronouns.possessive= par fóssil e confidente secreto." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="La Jeunesse" Load="Merge">
+    <part Name="Render" DisplayName="{{r|La}} {{r-R-R-W-W-w-w sequence|Jeunesse}}" />
+    <part Name="Description" Short="O punho foi quebrado e refeito, composto de ferro, joia e couro através do prisma estilhaçado do passado, sempre se tornando algo novo. A lâmina ostenta as cicatrizes de técnicas que a forçaram repetidas vezes à forma de matar." />
+    <xtagGrammar Proper="true" Gender="F" />
+  </object>
+  <object Name="BaseLeadSlugProjectile" Load="Merge">
+    <part Name="Render" DisplayName="bala de chumbo" />
+    <part Name="Projectile" PassByVerb="passa zunindo" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Lead Slug" Load="Merge">
+    <part Name="Render" DisplayName="bala de chumbo" />
+    <part Name="Description" Short="Chumbo fundido num caroço cilíndrico desbastado em ponta." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Desert Rifle" Load="Merge">
+    <part Name="Render" DisplayName="fuzil de Issachar" />
+    <part Name="Description" Short="Picadas salpicam o aço do cano vindas de cem tempestades de sal. A coronha é esculpida a goiva em talo-salino fibroso, no estilo da tribo Issachari das dunas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Carbine" Load="Merge">
+    <part Name="Render" DisplayName="carabina" />
+    <part Name="Description" Short="Aço-carbono reluz em sua boca serrada. Uma coronha amassada corta em ângulo reto junto ao ombro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="MasterworkCarbine" Load="Merge">
+    <part Name="MakersMark" CrafterName="Sparafucile" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="MasterworkChainPistol" Load="Merge">
+    <part Name="MakersMark" CrafterName="Sparafucile" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sniper Rifle" Load="Merge">
+    <part Name="Render" DisplayName="fuzil de precisão" />
+    <part Name="Description" Short="Estriamento magistral sulcou seu cano de aço-carbono com precisão helicoidal. Manchas de dedos marcam o vidro da luneta." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Musket" Load="Merge">
+    <part Name="Render" DisplayName="mosquete" />
+    <part Name="Description" Short="Um cano de alma lisa feito de aço reaproveitado está enegrecido por marcas de sujeira de pólvora." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Laser Rifle" Load="Merge">
+    <part Name="Render" DisplayName="fuzil {{C|laser}}" />
+    <part Name="Description" Short="Cilindros telescópicos comprimem o ponto de espelho, e sob eles cresce uma coronha esguia de madeira de nogueira trazida pelo mar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileLaserRifle" Load="Merge">
+    <part Name="Render" DisplayName="{{C|feixe de laser}}" />
+    <part Name="Projectile" PassByVerb="passa riscando" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Chain Laser" Load="Merge">
+    <part Name="Render" DisplayName="{{C|laser}} de rajada" />
+    <part Name="Description" Short="Três canos de aço-carbono se encaixam num triângulo de bordas arqueadas de ritualismo luminoso. Eles comprimem o ponto de espelho em seu interior." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Eigenrifle" Load="Merge">
+    <part Name="Render" DisplayName="eigenfuzil" />
+    <part Name="Description" Short="Perpendicular ao cano azul-néon há uma luneta de placas quadradas com uma grande lente ocular embutida. A imagem pela lente se distorce quando a arma se inclina, mas o vetor traçado permanece inalterado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileEigenrifle" Load="Merge">
+    <part Name="Render" DisplayName="{{B|vetor pontual}}" />
+    <part Name="Projectile" PassByVerb="passa zumbindo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Freeze Ray" Load="Merge">
+    <part Name="Render" DisplayName="raio {{freezing|congelante}}" />
+    <part Name="Description" Short="Refrigerante gasoso ondula por um tubo diáfano, depositando orvalho sobre o cano cromado, largo e plano. Ele se derrama no ar por uma boca lascada de gelo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileFreezeRay" Load="Merge">
+    <part Name="Render" DisplayName="{{C|feixe de energia}}" />
+    <part Name="Projectile" PassByVerb="passa crepitando" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Hypertractor" Load="Merge">
+    <part Name="Render" DisplayName="{{hypertractor|hipertrator}}" />
+    <part Name="Description" Short="Um prisma estriado refrata e refocaliza a luz para arrastar coisas em túnel rumo a quem o empunha. Os sofistas o chamam de 'raio-aqui'." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileHookRay" Load="Merge">
+    <part Name="Render" DisplayName="{{R|feixe de energia}}" />
+    <part Name="Projectile" PassByVerb="passa zumbindo" />
+    <part Name="TreatAsSolid" Message="=subject.T= =verb:colapsa= sob a pressão da normalidade." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Light Rail" Load="Merge">
+    <part Name="Render" DisplayName="trilho de {{W|luz}}" />
+    <part Name="Description" Short="Madeira entalhada artesanalmente guarnece um sexteto de condutores paralelos e uma armadura deslizante de fótons. Os veios estão chamuscados de negro na coronha do fuzil." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileLightrail" Load="Merge">
+    <part Name="Render" DisplayName="{{W|fóton longo}}" />
+    <part Name="Projectile" PassByVerb="passa zumbindo" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Spaser Rifle" Load="Merge">
+    <part Name="Render" DisplayName="fuzil {{spaser|spaser}}" />
+    <part Name="Description" Short="Cristaço vaporizado de matiz envolve em casulo o mecanismo de ouro e água que comprime a luz de comprimento de onda a encurtamento de onda. Escória de plásmons borbulha na crista do cano como uma vida-lama superaquecida." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileSpaserRifle" Load="Merge">
+    <part Name="Render" DisplayName="{{G|plásmon}}" />
+    <part Name="Projectile" PassByVerb="passa zumbindo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Phase Cannon" Load="Merge">
+    <part Name="Render" DisplayName="canhão de fase" />
+    <part Name="Description" Short="Astrágalos demarcam as fendas fásicas ao longo do comprimento do frusto. O ruído é sugado para fora do tempo na expectativa de uma fusão transplanar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectilePhaseCannon" Load="Merge">
+    <part Name="Render" DisplayName="{{M|descarga de energia}}" />
+    <part Name="Projectile" PassByVerb="passa riscando" />
+    <part Name="TreatAsSolid" Message="=subject.T= =verb:colapsa= sob a pressão da normalidade." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Short Bow" Load="Merge">
+    <part Name="Render" DisplayName="arco curto" />
+    <part Name="Description" Short="O osso traseiro de um gafanhoto-do-sal foi chamuscado até ficar limpo e curvado num arco recurvo. Tendões estão esticados nos entalhes." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Compound Bow" Load="Merge">
+    <part Name="Render" DisplayName="arco composto" />
+    <part Name="Description" Short="Roldanas livres foram adaptadas às hastes, e cabos enrolados se retesam para amplificar a força do arqueiro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dart Gun" Load="Merge">
+    <part Name="Render" DisplayName="lança-dardos" />
+    <part Name="Description" Short="Uma corda de arco feita de tendão de porco é engatilhada atrás de um trilho de talo-salino estreitado para encaixar um dardo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Electrobow" Load="Merge">
+    <part Name="Render" DisplayName="{{W|eletro}}{{c|arco}}" />
+    <part Name="Description" Short="Ímãs nos entalhes da corda zumbem e uma curva esguia de metal responde zumbindo. O ar crepita quando os dedos se aproximam do apoio da flecha." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileElectrobow" Load="Merge">
+    <part Name="Render" DisplayName="{{W|descarga de energia}}" />
+    <part Name="Projectile" PassByVerb="passa riscando" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Turbow" Load="Merge">
+    <part Name="Render" DisplayName="{{turbow|turboarco}}" />
+    <part Name="EnergyAmmoLoader" NameForStatus="Servoassistência" />
+    <part Name="MagazineAmmoLoader" NameForStatus="Encaixe de Projétil" />
+    <part Name="Description" Short="Servos estalam nos sulcos giratórios e uma turbina de ar em miniatura exagera a tração da corda do arco." />
+    <part Name="RulesDescription" Text="Esta arma aumenta a penetração base de sua munição em 4.&#xA;Esta arma aumenta o dado de dano de sua munição em 4.&#xA;Esta arma aumenta o bônus de dano de sua munição em 1." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BaseArrowProjectile" Load="Merge">
+    <part Name="Projectile" PassByVerb="passa assobiando" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Wooden Arrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de madeira" />
+    <part Name="Description" Short="Uma haste fina emplumada com pena de ave é coroada por uma ponta de madeira." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileWoodenArrow" Load="Merge">
+    <part Name="Render" DisplayName="{{w|flecha de madeira}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Steel Arrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{Y|aço}}" />
+    <part Name="Description" Short="Uma haste fina emplumada com pena de ave é coroada por uma ponta de aço." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileSteelArrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{Y|aço}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Boomrose Arrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{R|rosa-explosiva}}" />
+    <part Name="Description" Short="Vermelhos e laranjas rodopiam na ponta bulbosa da flecha. A ignição está a um entalhe de distância." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileExplosiveArrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{R|rosa-explosiva}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Carbide Arrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{b|carboneto}}" />
+    <part Name="Description" Short="Uma haste fina emplumada com pena de ave é coroada por uma ponta de carboneto." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileCarbideArrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{b|carboneto}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Folded Carbide Arrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{B|carboneto dobrado}}" />
+    <part Name="Description" Short="Uma haste fina emplumada com pena de ave é coroada por uma ponta de carboneto dobrado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileFoldedCarbideArrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{B|carboneto dobrado}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Fullerite Arrow" Load="Merge">
+    <part Name="Render" DisplayName="{{K|flecha de fulerita}}" />
+    <part Name="Description" Short="Uma haste fina emplumada com pena de ave é coroada por uma ponta de fulerita." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileFulleriteArrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{K|fulerita}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Crysteel Arrow" Load="Merge">
+    <part Name="Render" DisplayName="{{K|flecha de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Uma haste fina emplumada com pena de ave é coroada por uma ponta de cristaço." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileCrysteelArrow" Load="Merge">
+    <part Name="Render" DisplayName="{{K|flecha de {{crysteel|cristaço}}}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Flawless Crysteel Arrow" Load="Merge">
+    <part Name="Render" DisplayName="{{K|flecha de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Uma haste fina emplumada com pena de ave é coroada por uma ponta de cristaço impecável." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileFlawlessCrysteelArrow" Load="Merge">
+    <part Name="Render" DisplayName="{{K|flecha de {{crysteel|cristaço}} impecável}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Zetachrome Arrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="Uma haste fina emplumada com pena de ave é coroada por uma ponta de zetacromo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileZetachromeArrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{zetachrome|zetacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseRocketProjectile" Load="Merge">
+    <part Name="Projectile" PassByVerb="passa sibilando" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Chaingun" Load="Merge">
+    <part Name="Render" DisplayName="metralhadora" />
+    <part Name="Description" Short="Uma corrente cromada envolve um volante de autoacionamento e está salpicada de orvalho de graxa. Um longo cano ostenta riscos no aço." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Grenade Launcher" Load="Merge">
+    <part Name="Render" DisplayName="lança-granadas" />
+    <part Name="Description" Short="O estalo de um percussor contra o aço faz a fauna se sobressaltar. Uma mira cromada suaviza o arco da parábola." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Missile Launcher" Load="Merge">
+    <part Name="Render" DisplayName="lança-mísseis" />
+    <part Name="Description" Short="Graxa umedece a alça de armar e escorre pelo largo duto de mísseis até um apoio de ombro soldado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="HE Missile" Load="Merge">
+    <part Name="Render" DisplayName="míssil AE" />
+    <part Name="Description" Short="Uma ogiva gasosa reluzente coroa a ponta do tubo de aço mortífero." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileHEMissile" Load="Merge">
+    <part Name="Render" DisplayName="míssil" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Flamethrower" Load="Merge">
+    <part Name="Render" DisplayName="lança-chamas" />
+    <part Name="Description" Short="Uma bomba de combustível límpida expõe filetes de óleo viscoso e, atrás dela, um voltímetro tiquetaqueia. O escudo térmico inclinado está chamuscado de negro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileFlamethrower" Load="Merge">
+    <part Name="Render" DisplayName="{{R|jato de chamas}}" />
+    <part Name="Projectile" PassByVerb="passa sibilando" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Defoliant Gas Pump" Load="Merge">
+    <part Name="Render" DisplayName="pulverizador {{defoliant|desfolhante}}" />
+    <part Name="Description" Short="Uma bomba manual desliza para dentro de um cilindro cromado com ilustrações de plantas murchas gravadas em relevo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileDefoliantGasStream" Load="Merge">
+    <part Name="Render" DisplayName="{{defoliant|jato de gás}}" />
+    <part Name="Projectile" PassByVerb="passa tremeluzindo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fungicide Gas Pump" Load="Merge">
+    <part Name="Render" DisplayName="pulverizador {{fungicide|fungicida}}" />
+    <part Name="Description" Short="Uma bomba manual desliza para dentro de um cilindro cromado com ilustrações de fungos apodrecendo gravadas em relevo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileFungicideGasStream" Load="Merge">
+    <part Name="Render" DisplayName="{{fungicide|jato de gás}}" />
+    <part Name="Projectile" PassByVerb="passa em jorro" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mortar Tube" Load="Merge">
+    <part Name="Render" DisplayName="{{c|tubo de morteiro}}" />
+    <part Name="Description" Short="Pó de pólvora empedrado pinta a lúnula interna do morteiro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileMortar" Load="Merge">
+    <part Name="Render" DisplayName="granada de morteiro" />
+    <part Name="Projectile" PassByVerb="passa voando" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Normality Gas Pump" Load="Merge">
+    <part Name="Render" DisplayName="pulverizador de {{normal|gás de normalidade}}" />
+    <part Name="Description" Short="É um barril hermético, mangueira e bico. Nele estão inscritas as palavras: 'em caso de emergência dimensional, pulverize'." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileNormalityGasStream" Load="Merge">
+    <part Name="Render" DisplayName="jato de gás" />
+    <part Name="Projectile" PassByVerb="passa em jorro" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Arc Cannon" Load="Merge">
+    <part Name="Render" DisplayName="{{c|canhão de arco}}" />
+    <part Name="Description" Short="Cabos entrelaçados formam o cano de uma arma de descarga que dispara ao longo das linhas arqueadas do campo eletromagnético." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileArcCannon" Load="Merge">
+    <part Name="Render" DisplayName="{{W|arco elétrico}}" />
+    <part Name="Projectile" PassByVerb="passa saltando" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Linear Cannon" Load="Merge">
+    <part Name="Render" DisplayName="canhão linear" />
+    <part Name="Description" Short="Volumes barrocos de metal em forma de pipa se alinham num eixo como um torno para desbastar a dimensionalidade de seus espaços internos. Uma coronha e empunhadura gigantescas de fulerita pintada sustentam seu peso tremendo." />
+    <part Name="MagazineAmmoLoader" NameForStatus="Mecanismo de Carga" />
+    <part Name="EnergyAmmoLoader" NameForStatus="Acelerador Linear" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileLinearCannon" Load="Merge">
+    <part Name="Render" DisplayName="{{y|bala 1D}}" />
+    <part Name="Projectile" PassByVerb="passa como um dardo" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Blast Cannon" Load="Merge">
+    <part Name="Render" DisplayName="canhão de {{R|impacto}}" />
+    <part Name="EquipCharge" NameForStatus="Conexão de Energia" />
+    <part Name="Description" Short="Canos espirais esguios de metal matriciado embalam um enorme cilindro de gás iônico. Ao disparar, a mistura é hiperpressurizada num tiro e lançada para explodir no limite da visão." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileBlastCannon" Load="Merge">
+    <part Name="Render" DisplayName="{{R|energia pressurizada}}" />
+    <part Name="Projectile" PassByVerb="passa vibrando" />
+    <xtagGrammar massNoun="true" Gender="F" />
+  </object>
+  <object Name="Swarm Rack" Load="Merge">
+    <part Name="Render" DisplayName="{{m|lançador de enxame}}" />
+    <part Name="Description" Short="Um favo de cromo salpicado de quartzo ocupa o plano de visão e ameaça tudo com a obliteração. Soldas de barras cedem sob seu peso gigantesco, e ogivas de foguetes espiam da colmeia hexagonal." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileSwarmRocket" Load="Merge">
+    <part Name="Render" DisplayName="{{m|foguete}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Borderlands Revolver" Load="Merge">
+    <part Name="Render" DisplayName="revólver cromado" />
+    <part Name="Description" Short="Um tambor cromado, manchado e salgado, estala no compasso da lua. Logo acima de uma placa de empunhadura de talo-salino, o medalhão do cabo reluz em linhagem délfica." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Semi-Automatic Pistol" Load="Merge">
+    <part Name="Render" DisplayName="pistola semiautomática" />
+    <part Name="Description" Short="Empunhaduras de acrílico preto são percorridas por fissuras finas de onde mãos nervosas e úmidas de suor espremeram a precisão de seus tiros." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Grappling Gun" Load="Merge">
+    <part Name="Render" DisplayName="lança-arpéu" />
+    <part Name="Description" Short="Uma mola de tensão empurra um percussor para golpear um cilindro de gás e ejetar um arpéu preso a um cabo; depois um guincho o recolhe de volta." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileGrapplingGun" Load="Merge">
+    <part Name="Render" DisplayName="arpéu" />
+    <part Name="Projectile" PassByVerb="passa voando" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Chain Pistol" Load="Merge">
+    <part Name="Render" DisplayName="pistola de rajada" />
+    <part Name="Description" Short="Um carregador fino como lata pende do alojamento cromado e arranhado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Laser Pistol" Load="Merge">
+    <part Name="Render" DisplayName="pistola {{C|laser}}" />
+    <part Name="Description" Short="A pistola é gravada com cânhamo de vinha-d'água e cingida em pedra-de-sal. Na empunhadura há a imagem de um nômade e um cavaleiro em pedra-de-sal. O cavaleiro está abatendo o nômade." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileLaserPistol" Load="Merge">
+    <part Name="Render" DisplayName="{{C|feixe de laser}}" />
+    <part Name="Projectile" PassByVerb="passa riscando" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Eigenpistol" Load="Merge">
+    <part Name="Render" DisplayName="eigenpistola" />
+    <part Name="Description" Short="Perpendicular ao cano azul-néon há uma luneta de placas quadradas com uma grande lente ocular embutida. A imagem pela lente se distorce quando a arma se inclina, mas o vetor traçado permanece inalterado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileEigenpistol" Load="Merge">
+    <part Name="Render" DisplayName="{{B|vetor pontual}}" />
+    <part Name="Projectile" PassByVerb="passa zumbindo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Arc Winder" Load="Merge">
+    <part Name="Render" DisplayName="manivela de arco" />
+    <part Name="Description" Short="Uma manivela em espiral fecha um circuito revestido de cromo e ejeta carga por duas pontas de contato. Fumaça rodopia em seu brilho amarelo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileElectroPistol" Load="Merge">
+    <part Name="Render" DisplayName="{{W|pacote de íons}}" />
+    <part Name="Projectile" PassByVerb="passa voando" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Nullray Pistol" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pistola de raio nulo}}" />
+    <part Name="Description" Short="Metal sem estrelas no cano absorve a luz e a encaminha ao lugar nulo. O acrílico da empunhadura segue o padrão das linhas ley." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileNullray" Load="Merge">
+    <part Name="Render" DisplayName="{{K|nada}}" />
+    <part Name="Projectile" PassByVerb="passa" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Hand Rail" Load="Merge">
+    <part Name="Render" DisplayName="trilho de {{W|mão}}" />
+    <part Name="Description" Short="Madeira entalhada artesanalmente guarnece um sexteto de condutores paralelos e uma armadura deslizante de fótons. Os veios estão chamuscados de negro na coronha da pistola." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileHandrail" Load="Merge">
+    <part Name="Render" DisplayName="{{W|fóton longo}}" />
+    <part Name="Projectile" PassByVerb="passa riscando" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Di-Thermo Beam" Load="Merge">
+    <part Name="Render" DisplayName="feixe {{R|ditérmico}}" />
+    <part Name="Description" Short="Um tubo refrigerante e um tubo anticongelante são travados no cano em geometria simétrica. Cliques do polegar giram o mecanismo e invertem sua orientação." />
+    <part Name="DiThermoBeam" HeatName="feixe {{R|ditérmico}}" ColdName="feixe {{C|ditérmico}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileDiThermoBeamHeat" Load="Merge">
+    <part Name="Render" DisplayName="{{R|feixe de calor}}" />
+    <part Name="Projectile" PassByVerb="passa riscando" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileDiThermoBeamCold" Load="Merge">
+    <part Name="Render" DisplayName="{{C|feixe de frio}}" />
+    <part Name="Projectile" PassByVerb="passa riscando" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Blood-Gradient Hand Vacuum" Load="Merge">
+    <part Name="Render" DisplayName="aspirador de mão de gradiente sanguíneo" />
+    <part Name="BioAmmoLoader" NameForStatus="Sistema de Transferência de Vitalidade" />
+    <part Name="LiquidProducer" NameForStatus="Microtúbulos de Exsanguinação" />
+    <part Name="LiquidFueledPowerPlant" NameForStatus="Extrator Biodinâmico" />
+    <part Name="Description" Short="Sangue peneirado de grumos chapinha dentro de um cilindro de tetraxenonovidro. A pressão de vácuo suga o ar pelo cano, e fendas na trava do ferrolho soltam um arroto metronômico." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileBloodGradientHandVacuumPulse" Load="Merge">
+    <part Name="Render" DisplayName="{{r|vácuo de plasma sanguíneo}}" />
+    <part Name="Projectile" PassByVerb="passa guinchando" />
+    <part Name="TreatAsSolid" Message="=subject.T= =verb:colapsa= sob a pressão da normalidade." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Spaser Pistol" Load="Merge">
+    <part Name="Render" DisplayName="pistola {{spaser|spaser}}" />
+    <part Name="Description" Short="Cristaço vaporizado de matiz envolve em casulo o mecanismo de ouro e água que comprime a luz de comprimento de onda a encurtamento de onda. Escória de plásmons borbulha na crista do cano como uma vida-lama superaquecida." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileSpaserPistol" Load="Merge">
+    <part Name="Render" DisplayName="{{G|plásmon}}" />
+    <part Name="Projectile" PassByVerb="passa riscando" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Space Inverter" Load="Merge">
+    <part Name="Render" DisplayName="inversor espacial" />
+    <part Name="Description" Short="Atrás da boca do cano, um nimbo envolto em vidro de espaço-tempo instável se enrola num cordão astral. O mecanismo do gatilho corta o cordão e expulsa a anomalia a vácuo para o mundo livre." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="High-Voltage Arc Winder" Load="Merge">
+    <part Name="Render" DisplayName="manivela de arco {{W|de alta tensão}}" />
+    <part Name="Description" Short="Uma manivela em espiral fecha um circuito revestido de cromo e ejeta quantidades imensas de carga por duas pontas de contato. Fumaça rodopia em seu brilho incandescente." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Psychal Fleshgun" Load="Merge">
+    <part Name="Render" DisplayName="{{psychalflesh|pistola de carne psical}}" />
+    <part Name="Description" Short="Carne crua estica-se sobre um nódulo que lembra o formato de uma arma de mão. A pressão esmaga uma veia pulsante contra a subpele e polpa sanguínea é tossida por dois tubos metálicos estriados no ritmo de um metrônomo. Em instantes fora de compasso, uma energia invisível é canalizada pelas linhas ley psíquicas para dentro da massa visceral, produzindo um incômodo viscoso." />
+    <part Name="LiquidAmmoLoader" NameForStatus="Projetor Psical Biodinâmico" />
+    <part Name="LiquidProducer" NameForStatus="Enxerto Circulatório" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectilePsychalFleshgun" Load="Merge">
+    <part Name="Render" DisplayName="{{m|pulsação psíquica}}" />
+    <part Name="Projectile" PassByVerb="passa rodopiando" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Longreach Grappling Gun" Load="Merge">
+    <part Name="Render" DisplayName="lança-arpéu de longo alcance" />
+    <part Name="Description" Short="Uma mola de tensão empurra um percussor para golpear um cilindro de gás e ejetar um arpéu de cabo comprido a alcance preciso; e então um guincho o recolhe de volta." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BaseShotgunProjectile" Load="Merge">
+    <part Name="Render" DisplayName="rajada de chumbo" />
+    <part Name="Projectile" PassByVerb="passa silvando" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Shotgun Shell" Load="Merge">
+    <part Name="Render" DisplayName="cartucho de espingarda" />
+    <part Name="Description" Short="Um punhado de bagos de chumbo está encerrado num invólucro grosso de papel encerado e plástico." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Pump Shotgun" Load="Merge">
+    <part Name="Render" DisplayName="espingarda pump" />
+    <part Name="Description" Short="Uma telha de madeira de nogueira pende sob a nervura cromada e, ao ser bombeada, irrompe em cliques extáticos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Combat Shotgun" Load="Merge">
+    <part Name="Render" DisplayName="espingarda de combate" />
+    <part Name="Description" Short="As peças de coronha de nogueira foram desparafusadas em favor de metal sem estrelas. Um mecanismo bombeável lubrificado desliza a carga até a câmara com atrito mínimo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ruin of House Isner" Load="Merge">
+    <part Name="Render" DisplayName="Ruína da Casa Isner" />
+    <part Name="Description" Short="A manufatura desta pistola trabalhada em latão e cromo é de tirar o fôlego: empunhaduras de pau-rei convidam a palma a um abraço sem ar, o cão é contornado ao polegar pela micropolegada, e a mira conduz o olhar pelo cano como o deslizar de seda. É gravada por inteiro com hera murcha, e a boca do cano traz um beijo de sangue." />
+    <part Name="RulesDescription" Text="+1 de Ego&#xA;Golpes críticos desferidos com esta arma recebem um bônus extra de +4 nas rolagens de penetração.&#xA;Quando esta arma dispara seu último projétil do carregador, o tiro tem mira perfeita e acerto crítico garantido." />
+    <part Name="TakenAccomplishment" Text="Você recuperou a pistola primorosa e lendária ode à vingança, a =this.refname=." Hagiograph="O sultão-pistoleiro =name= abateu cada um dos sete senhores da Casa Isner com um revólver primoroso e ceou sobre seus cadáveres empilhados." Gospel="Nas profundezas dos ermos perto de =landmark.nearest=, =name= deparou-se com um clã de barões da água realizando um ritual secreto. Por causa de seus olhos traiçoeiros, =name= abateu cada um dos sete senhores com um revólver primoroso e ceou sobre seus cadáveres empilhados." />
+    <xtagGrammar Proper="true" Gender="F" />
+    <tag Name="IndefiniteArticle" Value="a" />
+    <tag Name="DefiniteArticle" Value="a" />
+  </object>
+  <object Name="Geomagnetic Disc" Load="Merge">
+    <part Name="Render" DisplayName="disco geomagnético" />
+    <part Name="Description" Short="Íons foram torneados num disco euédrico sobre uma roda giratória, e água-marinha foi fundida ao anel interno pelo vapor abissal." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ThrowingAxe" Load="Merge">
+    <part Name="Render" DisplayName="machado de arremesso" />
+    <part Name="Description" Short="Uma cabeça de lâmina arranhada pelo sal está ajustada a um cabo lascado com uma cunha de madeira." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="CastNet" Load="Merge">
+    <part Name="Render" DisplayName="tarrafa" />
+    <part Name="Description" Short="Linho foi ceifado da Bacia de Íris, desfiado em fibras e tecido numa rede macia pelos pescadores do Mar Pálido." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseStone" Load="Merge">
+    <part Name="Render" DisplayName="pedra" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Small Stone" Load="Merge">
+    <part Name="Render" DisplayName="pedra" />
+    <part Name="SizeAdjective" Adjective="pequen{g:o:a:e}" />
+    <part Name="Description" Short="Um pedaço de rocha foi fendido pela água de seu leito natal e rolado pelo tempo até virar uma esfera." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Large Stone" Load="Merge">
+    <part Name="Render" DisplayName="pedra" />
+    <part Name="SizeAdjective" Adjective="grande" />
+    <part Name="Description" Short="Um pedaço de rocha foi fendido pela água de seu leito natal e rolado pelo tempo até virar uma grande esfera." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseBoulder" Load="Merge">
+    <part Name="Render" DisplayName="rocha" />
+    <part Name="SizeAdjective" Adjective="pequen{g:o:a:e}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SmallBoulder" Load="Merge">
+    <part Name="Render" DisplayName="rocha" />
+    <part Name="SizeAdjective" Adjective="pequen{g:o:a:e}" />
+    <part Name="Description" Short="É um pedaço de rocha, mais antigo que qualquer livro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="MediumBoulder" Load="Merge">
+    <part Name="Render" DisplayName="rocha" />
+    <part Name="SizeAdjective" Adjective="médi{g:o:a:e}" />
+    <part Name="Description" Short="É um pedaço considerável de rocha, mais antigo que qualquer símbolo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="LargeBoulder" Load="Merge">
+    <part Name="Render" DisplayName="rocha" />
+    <part Name="SizeAdjective" Adjective="grande" />
+    <part Name="Description" Short="É um grande pedaço de rocha, mais antigo que qualquer ideia." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SleepGasGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás {{w|sonífero}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Seu bocal está úmido de orvalho de sonho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SleepGasGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás {{w|sonífero}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Seu bocal está úmido de orvalho de sonho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SleepGasGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás {{w|sonífero}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Seu bocal está úmido de orvalho de sonho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PoisonGasGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás {{g|venenoso}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Traz gravados os ossos cruzados de perigo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PoisonGasGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás {{g|venenoso}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Traz gravados os ossos cruzados de perigo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PoisonGasGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás {{g|venenoso}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Traz gravados os ossos cruzados de perigo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="StunGasGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás atordoante mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Sua tampa é margeada de bordas afiadas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="StunGasGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás atordoante mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Sua tampa é margeada de bordas afiadas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="StunGasGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás atordoante mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Sua tampa é margeada de bordas afiadas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="AcidGasGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás {{G|ácido}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Ela chia por dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="AcidGasGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás {{G|ácido}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Ela chia por dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="AcidGasGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de gás {{G|ácido}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Ela chia por dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FlashbangGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de luz e som mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Traz gravado o desenho de um olho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FlashbangGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de luz e som mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Traz gravado o desenho de um olho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FlashbangGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de luz e som mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Traz gravado o desenho de um olho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HeatGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada {{R|térmica}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. É quente ao toque." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HeatGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada {{R|térmica}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. É quente ao toque." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HeatGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada {{R|térmica}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. É quente ao toque." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ColdGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada {{C|congelante}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. É fria ao toque." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ColdGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada {{C|congelante}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. É fria ao toque." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ColdGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada {{C|congelante}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. É fria ao toque." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HEGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada {{W|de alto explosivo}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Traz gravado um ramalhete de setas apontadas para fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HEGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada {{W|de alto explosivo}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Traz gravado um ramalhete de setas apontadas para fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HEGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada {{W|de alto explosivo}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Traz gravado um ramalhete de setas apontadas para fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="EMPGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada {{B|PEM}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Traz gravado um ziguezague." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="EMPGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada {{B|PEM}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Traz gravado um ziguezague." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="EMPGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada {{B|PEM}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Traz gravado um ziguezague." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="NormalityGasGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{normal|gás de normalidade}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. O invólucro é gravado com treliças." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="NormalityGasGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{normal|gás de normalidade}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. O invólucro é gravado com treliças." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="NormalityGasGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{normal|gás de normalidade}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. O invólucro é gravado com treliças." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="StasisGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{m|estase}} mk I" />
+    <part Name="DeploymentGrenade" ActivationVerb="detona" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Traz gravada simbologia de parada." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="StasisGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{m|estase}} mk II" />
+    <part Name="DeploymentGrenade" ActivationVerb="detona" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Traz gravada simbologia de parada." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="StasisGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{m|estase}} mk III" />
+    <part Name="DeploymentGrenade" ActivationVerb="detona" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Traz gravada simbologia de parada." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SunderGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{resonance|ressonância}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Ela ronrona com um crepitar distinto.&#xA;&#xA;{{C|2d100+20 de dano a objetos estruturais.}}&#xA;{{C|2d10+4 de dano a objetos não estruturais.}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SunderGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{resonance|ressonância}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Ela ronrona com um crepitar distinto.&#xA;&#xA;{{C|4d100+20 de dano a objetos estruturais.}}&#xA;{{C|4d10+8 de dano a objetos não estruturais.}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SunderGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{resonance|ressonância}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Ela ronrona com um crepitar distinto.&#xA;&#xA;{{C|6d100+20 de dano a objetos estruturais.}}&#xA;{{C|6d10+12 de dano a objetos não estruturais.}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PlasmaGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{plasma|plasma}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Ela chia e estufa por dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PlasmaGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{plasma|plasma}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Ela chia e estufa por dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PlasmaGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{plasma|plasma}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Ela chia e estufa por dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="DefoliantGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada {{defoliant|desfolhante}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Traz gravados pictogramas de plantas murchando." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="DefoliantGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada {{defoliant|desfolhante}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Traz gravados pictogramas de plantas murchando." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="DefoliantGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada {{defoliant|desfolhante}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Traz gravados pictogramas de plantas murchando." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FungicideGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada {{fungicide|fungicida}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Traz gravados pictogramas de fungos murchando." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FungicideGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada {{fungicide|fungicida}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Traz gravados pictogramas de fungos murchando." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FungicideGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada {{fungicide|fungicida}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Traz gravados pictogramas de fungos murchando." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FireSupportGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{spring-turret|torreta-mola}} mk I" />
+    <part Name="DeploymentGrenade" ActivationVerb="se desdobra" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. A alavanca é sustentada por um mecanismo multidirecional com molas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FireSupportGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{spring-turret|torreta-mola}} mk II" />
+    <part Name="DeploymentGrenade" ActivationVerb="se desdobra" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. A alavanca é sustentada por um mecanismo multidirecional com molas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FireSupportGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{spring-turret|torreta-mola}} mk III" />
+    <part Name="DeploymentGrenade" ActivationVerb="se desdobra" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. A alavanca é sustentada por um mecanismo multidirecional com molas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GravityGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{K|gravidade}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Traz gravado um ramalhete de setas apontadas para dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GravityGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{K|gravidade}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Traz gravado um ramalhete de setas apontadas para dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GravityGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{K|gravidade}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Traz gravado um ramalhete de setas apontadas para dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="TimeDilationGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{b|dilatação temporal}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Seu bocal é cercado de marcações de mostrador." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="TimeDilationGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{b|dilatação temporal}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Seu bocal é cercado de marcações de mostrador." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="TimeDilationGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada de {{b|dilatação temporal}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Seu bocal é cercado de marcações de mostrador." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GlitterGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada {{glittering|cintilante}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Ela cintila sob luz suave." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GlitterGrenade2" Load="Merge">
+    <part Name="Render" DisplayName="granada {{glittering|cintilante}} mk II" />
+    <part Name="Description" Short="Um cardume metálico de hexágonos quadriculados é preso por uma alavanca cromada. Ela cintila sob luz suave." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GlitterGrenade3" Load="Merge">
+    <part Name="Render" DisplayName="granada {{glittering|cintilante}} mk III" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Ela cintila sob luz suave." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PhaseGrenade1" Load="Merge">
+    <part Name="Render" DisplayName="granada {{M-M-M-m-m-m-K-K-K-m-m sequence|de mudança de fase}} mk I" />
+    <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com pino de argola. Ela muda de perspectiva sob pouca luz." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HandENuke" Load="Merge">
+    <part Name="Render" DisplayName="{{m|Atômica-de-Bolso}}" />
+    <part Name="Description" Short="Uma espessa camisa de metal envolve o explosivo e é presa a uma alavanca de liberação rápida. Traz gravado um ramalhete de setas explosivas e chacoalha sob o próprio peso." />
+    <xtagGrammar Gender="F" />
+  </object>
+</objects>

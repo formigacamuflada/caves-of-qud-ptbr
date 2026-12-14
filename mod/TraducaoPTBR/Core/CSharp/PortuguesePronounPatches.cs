@@ -33,9 +33,11 @@ namespace TraducaoPTBR.Language
             switch (name)
             {
                 case "male":
+                    return AnimalEpiceno(obj) ? FromWord(obj) : GeneroPT.Masculino;
                 case "hindren male":
                     return GeneroPT.Masculino;
                 case "female":
+                    return AnimalEpiceno(obj) ? FromWord(obj) : GeneroPT.Feminino;
                 case "hindren female":
                     return GeneroPT.Feminino;
                 case "nonspecific":
@@ -172,6 +174,31 @@ namespace TraducaoPTBR.Language
                 if (obj == null || obj.IsPlayer() || obj.IsOriginalPlayerBody() || obj.HasProperName) return false;
                 if (!string.IsNullOrEmpty(obj.GetPropertyOrTag("Gender")) || !string.IsNullOrEmpty(obj.GetPropertyOrTag("RandomGender"))) return false;
                 if (obj.HasProperty("IsClone") || obj.HasProperty("CloneOf") || obj.HasProperty("NamedVillager")) return false;
+                return true;
+            }
+            catch (Exception) { return false; }
+        }
+
+        /// <summary>
+        /// Animais não humanoides com sexo sorteado funcionam como epicenos em PT-BR (decisão 3a do Lote D,
+        /// GLOSSARIO.md seção 7): artigo, adjetivos e pronomes seguem o gênero da palavra ("a salamandra... ela",
+        /// "o urso... ele"). Exclui o jogador, criaturas nomeadas, clones, humanoides, goatfolk e NPCs com diálogo.
+        /// </summary>
+        public static bool AnimalEpiceno(GameObject obj)
+        {
+            try
+            {
+                if (obj == null || obj.IsPlayer() || obj.IsOriginalPlayerBody() || obj.HasProperName) return false;
+                if (obj.HasProperty("IsClone") || obj.HasProperty("CloneOf") || obj.HasProperty("NamedVillager")) return false;
+                if (obj.HasPart("ConversationScript")) return false;
+                var bp = obj.GetBlueprint();
+                if (bp == null) return false;
+                if (!bp.DescendsFrom("BaseAnimal") && !bp.DescendsFrom("Animal")) return false;
+                if (bp.DescendsFrom("BaseHumanoid") || bp.DescendsFrom("Humanoid") || bp.DescendsFrom("Goatfolk")) return false;
+                // Se o blueprint fixa um sexo explícito (ex.: javali M, rainha F), respeita o blueprint;
+                // só torna epiceno o sexo sorteado (RandomGender).
+                if (!string.IsNullOrEmpty(obj.GetPropertyOrTag("Gender")) && string.IsNullOrEmpty(obj.GetPropertyOrTag("RandomGender")))
+                    return false;
                 return true;
             }
             catch (Exception) { return false; }

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="BasePlant" Load="Merge">
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sábi{g:o:a:e},Sapiente,Erudit{g:o:a:e},Sensat{g:o:a:e},Sófic{g:o:a:e},Frondos{g:o:a:e},Verdejante,Florid{g:o:a:e},Velh{g:o:a:e},Madur{g:o:a:e}" />
+    <tag Name="HeroNameTitleMayorSyn" Value="sultão,monarca,planta-prefeita,planta-anciã" />
+    <tag Name="HeroNameTitleMayorSynCap" Value="Sultão,Monarca,Planta-Prefeita,Planta-Anciã" />
+    <xtagTextFragments Skin="cutícula" PoeticFeatures="pés trançados,quietude serena,porte verdejante" YounglingNoise="*balança*" Activity="banhando-se ao sol,balançando ao vento,lançando raízes no solo,sendo percorrid{g:o:a:e} por insetos" VillageActivity="banhando-se ao sol,lançando raízes no solo,balançando ao vento" NeedsItemFor="para minha própria coleção,para saciar minha ganância,por seu valor de troca,para enterrar no solo,para impressionar as outras plantas" SacredThing="o dióxido de carbono,o sol,a água,lançar raízes,beber água do solo,todos os tons de verde" ArableLand="luz do sol abundante" ValuedOre="água,dióxido de carbono,luz do sol" />
+    <stag Name="Plank" Value="tábua" />
+    <stag Name="HardMaterial" Value="madeira" />
+    <tag Name="SimpleConversation" Value="{{emote|*A planta não dá sinal de entender*.}}" />
+    <tag Name="PetResponse" Value="=subject.T= =verb:balança= suavemente." />
+  </object>
+  <object Name="MutatedPlant" Load="Merge">
+    <tag Name="HeroNameTitleMayorSyn" Value="planta-prefeita,planta-anciã" />
+    <tag Name="HeroNameTitleMayorSynCap" Value="Planta-Prefeita,Planta-Anciã" />
+    <xtagTextFragments Skin="cutícula" PoeticFeatures="pés trançados,quietude serena,porte verdejante" YounglingNoise="*balança*" Activity="banhando-se ao sol,balançando ao vento,lançando raízes no solo,sendo percorrid{g:o:a:e} por insetos" VillageActivity="banhando-se ao sol,lançando raízes no solo,balançando ao vento" NeedsItemFor="para minha própria coleção,para saciar minha ganância,por seu valor de troca,para enterrar no solo,para impressionar as outras plantas" SacredThing="o dióxido de carbono,o sol,a água,lançar raízes,beber água do solo,todos os tons de verde" ArableLand="luz do sol abundante" ValuedOre="água,dióxido de carbono,luz do sol" />
+    <tag Name="PetResponse" Value="=subject.T= =verb:balança= suavemente." />
+    <stag Name="Plank" Value="tira" />
+    <stag Name="HardMaterial" Value="caule" />
+  </object>
+  <object Name="MutatedBush" Load="Merge">
+    <xtagTextFragments Skin="cutícula" PoeticFeatures="pés trançados,quietude serena,sede de água" />
+  </object>
+  <object Name="MutatedSucculent" Load="Merge">
+    <xtagTextFragments Skin="cutícula" PoeticFeatures="espinhos em quincunce,caules canelados,pelos macios" />
+  </object>
+  <object Name="MutatedFlower" Load="Merge">
+    <xtagTextFragments Skin="cutícula" PoeticFeatures="pétalas etéreas,geometria simples,beleza sem idade" />
+  </object>
+  <object Name="MutatedVine" Load="Merge">
+    <xtagTextFragments Skin="cutícula" PoeticFeatures="porte verdejante,labirinto de dedos,sensualidade" />
+  </object>
+  <object Name="MutatedTree" Load="Merge">
+    <xtagTextFragments Skin="cutícula" PoeticFeatures="enormidade,porte verdejante,quietude serena" />
+  </object>
+  <object Name="MutatedGrass" Load="Merge">
+    <xtagTextFragments Skin="cutícula" PoeticFeatures="espírito comunitário,labirinto de lâminas,espírito afiado" />
+  </object>
+  <object Name="BaseFungus" Load="Merge">
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sábi{g:o:a:e},Sapiente,Erudit{g:o:a:e},Sensat{g:o:a:e},Sófic{g:o:a:e},Franjad{g:o:a:e},Pálid{g:o:a:e},Fecund{g:o:a:e},Velh{g:o:a:e},Esporulent{g:o:a:e}" />
+    <tag Name="HeroNameTitleMayorSyn" Value="sultão,monarca,fungo-prefeito,fungo-ancião" />
+    <tag Name="HeroNameTitleMayorSynCap" Value="Sultão,Monarca,Fungo-Prefeito,Fungo-Ancião" />
+    <xtagTextFragments Skin="estipe" PoeticFeatures="lamelas ofegantes,turgidez,fome de coisas mortas" YounglingNoise="*chof*" Activity="banhando-se na sombra" VillageActivity="banhando-se na sombra" NeedsItemFor="para minha própria coleção,para saciar minha ganância,por seu valor de troca" SacredThing="a biomassa necrótica" ArableLand="cadáveres maduros" ValuedOre="matéria orgânica" />
+    <stag Name="HardMaterial" Value="carne" />
+    <tag Name="PetResponse" Value="=subject.T= =verb:faz= chof." />
+  </object>
+  <object Name="MutatedFungus" Load="Merge">
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Sábi{g:o:a:e},Sapiente,Erudit{g:o:a:e},Sensat{g:o:a:e},Sófic{g:o:a:e},Franjad{g:o:a:e},Pálid{g:o:a:e},Fecund{g:o:a:e},Velh{g:o:a:e},Esporulent{g:o:a:e}" />
+    <tag Name="HeroNameTitleMayorSyn" Value="sultão,monarca,fungo-prefeito,fungo-ancião" />
+    <tag Name="HeroNameTitleMayorSynCap" Value="Sultão,Monarca,Fungo-Prefeito,Fungo-Ancião" />
+    <xtagTextFragments PoeticFeatures="lamelas ofegantes,turgidez,fome de coisas mortas" YounglingNoise="*chof*" Activity="banhando-se na sombra" VillageActivity="banhando-se na sombra" NeedsItemFor="para minha própria coleção,para saciar minha ganância,por seu valor de troca" SacredThing="a biomassa necrótica" ArableLand="cadáveres maduros" ValuedOre="matéria orgânica" />
+    <stag Name="HardMaterial" Value="carne" />
+    <tag Name="PetResponse" Value="=subject.T= =verb:faz= chof." />
+  </object>
+</objects>

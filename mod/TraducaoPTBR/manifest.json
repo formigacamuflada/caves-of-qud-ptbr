@@ -21,6 +21,11 @@
       "Path": "DLC_Diaspora",
       "Lang": "pt-BR",
       "Dependency": "Diaspora"
+    },
+    {
+      "Path": "DLC_PetsPack1",
+      "Lang": "pt-BR",
+      "Dependency": "FreeholdGames_DLC_PetsPack1"
     }
   ]
 }

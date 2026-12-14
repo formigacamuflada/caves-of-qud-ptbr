@@ -510,7 +510,7 @@
   <string Context="ShevaStarshipControl Less Than 10 Popup" ID="Exodus launch in =timer=...">Lançamento do Êxodo em =timer=...</string>
   <string Context="ShevaStarshipControl No Ship Message" ID="There is no starship to enter. The docking bay is empty.">Não há nave estelar para embarcar. O hangar de atracação está vazio.</string>
   <string Context="ShevaStarshipControl Prompt" ID="LAUNCH">DECOLAR</string>
-  <string Context="ShevaStarshipControl Take Off Message" ID="The moors rattle and a marble brick crumbles as a starship takes off.">As charnecas estremecem e um tijolo de mármore se desfaz quando uma nave estelar decola.</string>
+  <string Context="ShevaStarshipControl Take Off Message" ID="The moors rattle and a marble brick crumbles as a starship takes off.">Os ancoradouros estremecem e um tijolo de mármore se desfaz quando uma nave estelar decola.</string>
   <string Context="ShevaStarshipControl Wrong Place" ID="The spaceship can't launch from here.">A nave espacial não pode ser lançada daqui.</string>
 
   <!-- Escudos e Golpe de Escudo -->

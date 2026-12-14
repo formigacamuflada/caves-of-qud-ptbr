@@ -150,7 +150,7 @@
   <string Context="ArkCore Are You Sure Text" ID="Opening the ark will expose its nondeterministic core to the chamber's ambient normality and irrevocably damage Resheph. Continue?&#10;&#10;Type =prompt= to confirm." Value="Abrir a arca exporá seu núcleo não determinístico à normalidade ambiente da câmara e danificará Resheph irrevogavelmente. Continuar?&#xA;&#xA;Digite =prompt= para confirmar." />
   <string Context="ArkCore Broken Popup" ID="The ark was broken.">A arca foi quebrada.</string>
   <string Context="ArkCore Cherubim Lock Failure" ID="The protective force of the cherubim prevents you from opening the ark.">A força protetora dos querubins impede você de abrir a arca.</string>
-  <string Context="ArkCore Not Marooned Message" ID="The North Sheva superstrate evanesces, and the latches that prevent descent unlock.">O superestrato de North Sheva se esvai, e as travas que impedem a descida se soltam.</string>
+  <string Context="ArkCore Not Marooned Message" ID="The North Sheva superstrate evanesces, and the latches that prevent descent unlock.">O superestrato do Sheva do Norte se esvai, e as travas que impedem a descida se soltam.</string>
   <string Context="ArkCore Prompt" ID="OPEN ARK">ABRIR ARCA</string>
   <string Context="Arms On Equip Description" ID="Grants =count= =arm.name|pluralize=">Concede =count= =arm.name|pluralize=</string>
   <string Context="Arms On Equip Description With Hands" ID="Grants =count= =arm.name|pluralize= with =hand.pluralize=">Concede =count= =arm.name|pluralize= com =hand.pluralize=</string>
@@ -318,7 +318,7 @@
   <string Context="BlastOnHit Message Log" ID="=subject.Does:explode=!">=subject.Does:detona=!</string>
   <string Context="Blaze_Tonic Effect Apply Player Popup" ID="Your stomach swells with a burning sensation.">Seu estômago incha com uma sensação de queimação.</string>
   <string Context="Blaze_Tonic Effect Expire Player Popup" ID="You start to cool off.">Você começa a esfriar.</string>
-  <string Context="Blaze_Tonic Effect GetDescription" ID="{{blaze|blaze}} tonic">tônico {{blaze|blaze}}</string>
+  <string Context="Blaze_Tonic Effect GetDescription" ID="{{blaze|blaze}} tonic">tônico de {{blaze|labareda}}</string>
   <string Context="Blaze_Tonic Effect Overdose Mutant Player Popup" ID="Your mutant physiology reacts adversely to the tonic. You erupt into flames!">Sua fisiologia mutante reage mal ao tônico. Você irrompe em chamas!</string>
   <string Context="Blaze_Tonic Effect Overdose True Kin Player Popup" ID="The tonics you ingested react adversely to each other. You erupt into flames!">Os tônicos que você ingeriu reagem mal entre si. Você irrompe em chamas!</string>
   <string Context="Blaze_Tonic Effect Remove Player Message Log" ID="The =tonic.description= burns out of your system.">O efeito de =tonic.description= se extingue em seu organismo.</string>
@@ -583,7 +583,7 @@
   <string Context="ContainedAcidEating Effect DisplayName Adjective" ID="{{Y|sizzling}}" OrderAdjust="0">{{Y|chiando}}</string>
   <string Context="ContainedStaticGlitching Effect DisplayName" ID="{{entropic|glitching}}">{{entropic|com falhas}}</string>
   <string Context="Container Fail Cannot Trade" ID="You cannot trade with =object.the.name=.">Você não pode negociar com =object.the.name=.</string>
-  <string Context="Container Has Nothing, Confirm Store" ID="There's nothing =preposition= that. Would you like to store an item?">Não há nada =preposition=. Deseja guardar um item?</string>
+  <string Context="Container Has Nothing, Confirm Store" ID="There's nothing =preposition= that. Would you like to store an item?">Não há nada =preposition= disso. Deseja guardar um item?</string>
   <string Context="Container Not Yours, Confirm Open" ID="That is not owned by you. Are you sure you want to open it?">Isso não pertence a você. Tem certeza de que deseja abrir?</string>
   <string Context="Container Opening Picker Title" ID="=isIn.if:Opening:Examining= =object.a.name|strip=">=isIn.if:Abrindo:Examinando= =object.a.name|strip=</string>
   <string Context="Container part - default =preposition=" ID="in">dentro</string>

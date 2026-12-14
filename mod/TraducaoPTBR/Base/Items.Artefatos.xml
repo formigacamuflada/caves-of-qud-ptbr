@@ -1,0 +1,1394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Projectile" Load="Merge">
+    <part Name="Render" DisplayName="{{c|projétil}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="RelicTonic" Load="Merge">
+    <part Name="Description" Short="Um tubo de vidro tetraxenônico cintila por dentro com um xarope opalino." />
+    <part Name="RulesDescription" Text="Você ganha permanentemente +2 em um atributo aleatório ou dois pontos de mutação." GenotypeAlt="Você ganha dois pontos de atributo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="RelicBook" Load="Merge">
+    <part Name="Description" Short="A luz cintila em quatro cantoneiras opalinas e em um medalhão em relevo cravado no centro do uuflax tesselado. Maravilhas estão tecidas por todo o tomo ciclópico." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BaseRelicAxe1" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial foi moldado em um gume de machado." />
+  </object>
+  <object Name="BaseRelicAxe2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado em um gume de machado." />
+  </object>
+  <object Name="BaseRelicAxe2th" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado em um amplo gume de machado." />
+  </object>
+  <object Name="BaseRelicDagger1" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial foi moldado em uma ponta curta." />
+  </object>
+  <object Name="BaseRelicDagger2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado em uma ponta curta." />
+  </object>
+  <object Name="BaseRelicLongsword1" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial foi moldado no fio de uma lâmina." />
+  </object>
+  <object Name="BaseRelicLongsword1th" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial foi moldado no fio de uma lâmina larga." />
+  </object>
+  <object Name="BaseRelicLongsword2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado no fio de uma lâmina." />
+  </object>
+  <object Name="BaseRelicLongsword2th" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado no fio de uma lâmina larga." />
+  </object>
+  <object Name="BaseRelicCudgel1" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial foi moldado em um prisma hexagonal." />
+  </object>
+  <object Name="BaseRelicCudgel1th" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial foi moldado em um largo prisma hexagonal." />
+  </object>
+  <object Name="BaseRelicCudgel2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado em um prisma hexagonal." />
+  </object>
+  <object Name="BaseRelicCudgel2th" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado em um largo prisma hexagonal." />
+  </object>
+  <object Name="BaseRelicRifle1" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado em um cano de alma lisa." />
+  </object>
+  <object Name="BaseRelicRifle2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado em um cano espiralado." />
+  </object>
+  <object Name="BaseRelicRifle3A" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado em um cano serrado." />
+  </object>
+  <object Name="BaseRelicRifle3B" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial foi moldado em um cano e raiado com precisão helicoidal." />
+  </object>
+  <object Name="BaseRelicPistol1" Load="Merge">
+    <part Name="Description" Short="Um tambor cerimonial de cromo estala no compasso do tempo lunar, e o medalhão da coronha brilha em linhagem délfica." />
+  </object>
+  <object Name="BaseRelicPistol2" Load="Merge">
+    <part Name="Description" Short="Talas de acrílico negro flanqueiam o receptáculo do carregador de cromo cerimonial." />
+  </object>
+  <object Name="BaseRelicPistol3" Load="Merge">
+    <part Name="Description" Short="Um pente fino como folha-de-flandres pende do receptáculo do carregador de cromo cerimonial." />
+  </object>
+  <object Name="BaseTierArtifact" Load="Merge">
+    <part Name="Description" Short="Minúsculos glifos estão inscritos em cada face externa da caixa portátil." />
+  </object>
+  <object Name="BaseTierBody1_AV" Load="Merge">
+    <part Name="Description" Short="Percas criadas nos silos-aquários de um setor abandonado foram pescadas com rede e esfoladas em tiras. Essas tiras foram curtidas com cromo e costuradas neste colete." />
+  </object>
+  <object Name="BaseTierBody1_DV" Load="Merge">
+    <part Name="Description" Short="Este hábito foi tecido com uuflax imperecível furtado de um jardim em arcada durante uma disputa sindical entre a guilda dos tecelões e os vidraceiros dos estratos superiores." />
+  </object>
+  <object Name="BaseTierHead1_AV" Load="Merge">
+    <part Name="Description" Short="Arrancado dos níveis liminares de uma torre tombada pelo xisto, este crânio animal foi entregue a um gravador para ornamentação." />
+  </object>
+  <object Name="BaseTierHead1_DV" Load="Merge">
+    <part Name="Description" Short="Uma peça de uuflax imperecível foi arrancada dos carretéis elefantinos do mercado e costurada num toucado." />
+  </object>
+  <object Name="BaseTierFace1" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu caráter sagrado na vida dos Devoradores mesmo depois que eles perderam a capacidade de suturá-las ao próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack1" Load="Merge">
+    <part Name="Description" Short="Uma peça de uuflax imperecível foi arrancada dos carretéis elefantinos do mercado e costurada numa talma." />
+  </object>
+  <object Name="BaseTierHands1_AV" Load="Merge">
+    <part Name="Description" Short="O couro de perca era usado pelos trabalhadores da pesca no sultanato inicial, mas na época de =spice.entity:name= passou a ser cobiçado pela nobreza. Este par é de manufatura primorosa." />
+  </object>
+  <object Name="BaseTierArm1" Load="Merge">
+    <part Name="Description" Short="Enquanto os incêndios das torres rugiam lá embaixo, arconautas audazes desciam às profundezas incandescentes para resgatar objetos valiosos. Quando seus cadáveres foram encontrados, a areia em seus bolsos havia sido fundida em contas de vidro. Algum tempo depois, essas contas foram enfiadas num bracelete." />
+  </object>
+  <object Name="BaseTierFeet1" Load="Merge">
+    <part Name="Description" Short="Botas de couro de perca, do mais fino feitio. Ou foram furtadas da cripta de um Devorador antigo, ou moldadas por um sapateiro para que assim parecessem." />
+  </object>
+  <object Name="BaseTierFloating1" Load="Merge">
+    <part Name="Description" Short="Uma lasca desprendida do Fuso, magnetizada pela queda até a terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield1" Load="Merge">
+    <part Name="Render" DisplayName="broquel de ferro" />
+    <part Name="Description" Short="Longe das altivas égides de eras passadas, esta guarda côncava foi apenas dobrada e polida num torno municipal." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BaseTierBody2_AV" Load="Merge">
+    <part Name="Description" Short="Lascas de cromo caíam como caspa dos campanários partidos sobre o mar de lixo. Foram recolhidas por pescadores de minério e negociadas ao longo da rota da seda. Esta túnica foi feita das lascas torcidas em anéis." />
+  </object>
+  <object Name="BaseTierBody2_DV" Load="Merge">
+    <part Name="Description" Short="Os Devoradores das primeiras eras modificaram seus genes para cultivar cabelos de urfilamento. Mais tarde, perdida essa tecnologia, violadores de túmulos tosquiavam os fios de seus couros cabeludos cadavéricos. Na época de =spice.entity:name=, chamava-se a isso gala. Este colete foi tecido desse material." />
+  </object>
+  <object Name="BaseTierHead2_AV" Load="Merge">
+    <part Name="Description" Short="Os primeiros Devoradores aumentavam o próprio crânio por vaidade estética. Na época de =spice.entity:name=, os habitantes dos minaretes altos passaram a usá-los como elmos. Este é ricamente ornamentado." />
+  </object>
+  <object Name="BaseTierHead2_DV" Load="Merge">
+    <part Name="Description" Short="Os Devoradores das primeiras eras modificaram seus genes para cultivar cabelos de urfilamento. Mais tarde, perdida essa tecnologia, violadores de túmulos tosquiavam os fios de seus couros cabeludos cadavéricos. Na época de =spice.entity:name=, chamava-se a isso gala. Este chapéu foi tecido desse material." />
+  </object>
+  <object Name="BaseTierFace2" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu caráter sagrado na vida dos Devoradores mesmo depois que eles perderam a capacidade de suturá-las ao próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack2" Load="Merge">
+    <part Name="Description" Short="Esta capa foi tecida com mechas de cabelo de urfilamento saqueadas dos túmulos dos primeiros Devoradores." />
+  </object>
+  <object Name="BaseTierHands2_AV" Load="Merge">
+    <part Name="Description" Short="O couro de perca era usado pelos trabalhadores da pesca no sultanato inicial, mas na época de =spice.entity:name= passou a ser cobiçado pela nobreza. Este par é de manufatura primorosa." />
+  </object>
+  <object Name="BaseTierArm2" Load="Merge">
+    <part Name="Description" Short="Enquanto os incêndios das torres rugiam lá embaixo, arconautas audazes desciam às profundezas incandescentes para resgatar objetos valiosos. Quando seus cadáveres foram encontrados, a areia em seus bolsos havia sido fundida em contas de vidro. Algum tempo depois, essas contas foram enfiadas num bracelete." />
+  </object>
+  <object Name="BaseTierFeet2" Load="Merge">
+    <part Name="Description" Short="Botas de couro de perca, do mais fino feitio. Ou foram furtadas da cripta de um Devorador antigo, ou moldadas por um sapateiro para que assim parecessem." />
+  </object>
+  <object Name="BaseTierFloating2" Load="Merge">
+    <part Name="Description" Short="Uma lasca desprendida do Fuso, magnetizada pela queda até a terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield2" Load="Merge">
+    <part Name="Description" Short="Longe das altivas égides de eras passadas, esta guarda côncava foi apenas dobrada e polida num torno municipal." />
+  </object>
+  <object Name="BaseTierBody3_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica em vidro de uma cota de malha de cristaço." />
+  </object>
+  <object Name="BaseTierBody3_DV" Load="Merge">
+    <part Name="Description" Short="O isolamento de borracha que revestia em losangos os altos dutos pneumáticos foi cortado à meia-noite e levado a um conciliábulo de alfaiates, que dele costuraram um corpete." />
+  </object>
+  <object Name="BaseTierHead3_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica em vidro de uma mitra de cristaço." />
+  </object>
+  <object Name="BaseTierHead3_DV" Load="Merge">
+    <part Name="Description" Short="O isolamento de borracha que revestia em losangos os altos dutos pneumáticos foi cortado à meia-noite e levado a um conciliábulo de alfaiates, que dele costuraram uma boina." />
+  </object>
+  <object Name="BaseTierFace3" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu caráter sagrado na vida dos Devoradores mesmo depois que eles perderam a capacidade de suturá-las ao próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack3" Load="Merge">
+    <part Name="Description" Short="Uma peça de uuflax imperecível foi arrancada dos carretéis elefantinos do mercado e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierHands3_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica em vidro de um par de manoplas de cristaço." />
+  </object>
+  <object Name="BaseTierHands3_DV" Load="Merge">
+    <part Name="Description" Short="O isolamento de borracha que revestia em losangos os altos dutos pneumáticos foi cortado à meia-noite e levado a um conciliábulo de alfaiates, que dele costuraram um par de mitenes." />
+  </object>
+  <object Name="BaseTierArm3" Load="Merge">
+    <part Name="Description" Short="Um fecho metálico lustroso foi arrancado das entranhas de vidro da pólis e gravado como joia." />
+  </object>
+  <object Name="BaseTierFeet3_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica em vidro de um par de escarpes de cristaço." />
+  </object>
+  <object Name="BaseTierFeet3_DV" Load="Merge">
+    <part Name="Description" Short="O isolamento de borracha que revestia em losangos os altos dutos pneumáticos foi cortado à meia-noite e levado a um conciliábulo de alfaiates, que dele costuraram um par de pantufas." />
+  </object>
+  <object Name="BaseTierFloating3" Load="Merge">
+    <part Name="Description" Short="Uma lasca desprendida do Fuso luminoso, magnetizada pela queda até a terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield3" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica de aço das altivas égides." />
+  </object>
+  <object Name="BaseTierBody4_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica em vidro de uma cota de malha de cristaço, depois reforçada com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierBody4_DV" Load="Merge">
+    <part Name="Description" Short="Esponjas mortas eram empilhadas em prismas hexagonais em Maqqom e levadas por canais até kurna à sombra das abóbadas. Lá, eram lavadas até ficarem limpas e trabalhadas numa blusa esponjosa." />
+  </object>
+  <object Name="BaseTierHead4_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica em vidro de uma mitra de cristaço, depois reforçada com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierHead4_DV" Load="Merge">
+    <part Name="Description" Short="Esponjas mortas eram empilhadas em prismas hexagonais em Maqqom e levadas por canais até kurna à sombra das abóbadas. Lá, eram lavadas até ficarem limpas e trabalhadas num capuz esponjoso." />
+  </object>
+  <object Name="BaseTierFace4" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu caráter sagrado na vida dos Devoradores mesmo depois que eles perderam a capacidade de suturá-las ao próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack4" Load="Merge">
+    <part Name="Description" Short="Uma peça de uuflax imperecível foi arrancada dos carretéis elefantinos do mercado, dobrada duas vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierHands4_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica em vidro de um par de manoplas de cristaço, depois reforçada com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierHands4_DV" Load="Merge">
+    <part Name="Description" Short="Esponjas mortas eram empilhadas em prismas hexagonais em Maqqom e levadas por canais até kurna à sombra das abóbadas. Lá, eram lavadas até ficarem limpas e trabalhadas num par de luvas esponjosas." />
+  </object>
+  <object Name="BaseTierArm4" Load="Merge">
+    <part Name="Description" Short="Um fecho metálico lustroso foi arrancado das entranhas de vidro da pólis e gravado como joia." />
+  </object>
+  <object Name="BaseTierFeet4_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica em vidro de um par de escarpes de cristaço, depois reforçada com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierFeet4_DV" Load="Merge">
+    <part Name="Description" Short="Esponjas mortas eram empilhadas em prismas hexagonais em Maqqom e levadas por canais até kurna à sombra das abóbadas. Lá, eram lavadas até ficarem limpas e trabalhadas num par de sapatilhas esponjosas." />
+  </object>
+  <object Name="BaseTierFloating4" Load="Merge">
+    <part Name="Description" Short="Uma lasca desprendida do Fuso luminoso, magnetizada pela queda até a terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield4" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço vomitavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, essa escória foi minerada e moldada numa réplica de aço das altivas égides, depois reforçada com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierBody5_AV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas mecânicas da altura de torres esmagavam esferas negras em mata-diamante. Apagadas as luzes, bandos de catadores arrancaram blocos com ferramentas de luz de gás e os levaram às forjas dos estratos baixos. Esta peça foi forjada numa couraça." />
+  </object>
+  <object Name="BaseTierBody5_DV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas mecânicas da altura de torres esmagavam esferas negras em mata-diamante. Apagadas as luzes, bandos de catadores arrancaram blocos com ferramentas de luz de gás e os levaram às forjas dos estratos baixos. Esta peça foi cortada e ajustada a uma cota de malha plástica." />
+  </object>
+  <object Name="BaseTierHead5_AV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas mecânicas da altura de torres esmagavam esferas negras em mata-diamante. Apagadas as luzes, bandos de catadores arrancaram blocos com ferramentas de luz de gás e os levaram às forjas dos estratos baixos. Esta peça foi forjada num armete." />
+  </object>
+  <object Name="BaseTierFace5" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu caráter sagrado na vida dos Devoradores mesmo depois que eles perderam a capacidade de suturá-las ao próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack5" Load="Merge">
+    <part Name="Description" Short="Uma peça de uuflax imperecível foi arrancada dos carretéis elefantinos do mercado, dobrada duas vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierHands5_AV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas mecânicas da altura de torres esmagavam esferas negras em mata-diamante. Apagadas as luzes, bandos de catadores arrancaram blocos com ferramentas de luz de gás e os levaram às forjas dos estratos baixos. Esta peça foi forjada num par de manoplas." />
+  </object>
+  <object Name="BaseTierArm5" Load="Merge">
+    <part Name="Description" Short="Um fecho de cromo reluzente foi arrancado das entranhas de vidro da pólis e gravado como joia." />
+  </object>
+  <object Name="BaseTierFeet5_AV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas mecânicas da altura de torres esmagavam esferas negras em mata-diamante. Apagadas as luzes, bandos de catadores arrancaram blocos com ferramentas de luz de gás e os levaram às forjas dos estratos baixos. Esta peça foi forjada num par de sabatons." />
+  </object>
+  <object Name="BaseTierFloating5" Load="Merge">
+    <part Name="Description" Short="Uma lasca desprendida do Fuso luminoso, magnetizada pela queda até a terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield5" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas mecânicas da altura de torres esmagavam esferas negras em mata-diamante. Apagadas as luzes, bandos de catadores arrancaram blocos com ferramentas de luz de gás e os levaram às forjas dos estratos baixos. Esta peça foi forjada numa égide." />
+  </object>
+  <object Name="BaseTierBody6_DV" Load="Merge">
+    <part Name="Description" Short="As fibras múltiplas são coloridas e possuem uma textura tocante como nenhum outro tecido. Uma trama molecular foi puxada através de urdiduras em retração num tear fractal." />
+  </object>
+  <object Name="BaseTierFace6" Load="Merge">
+    <part Name="Description" Short="Pele melificada está suturada a uuflax colorido numa semelhança psicotomimética com os ídolos dos Devoradores na era de =spice.entity:name=." />
+  </object>
+  <object Name="BaseTierBack6" Load="Merge">
+    <part Name="Description" Short="Uma peça de uuflax imperecível foi arrancada dos carretéis elefantinos do mercado, dobrada três vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierArm6" Load="Merge">
+    <part Name="Description" Short="Um fecho de cromo reluzente foi arrancado das entranhas de vidro da pólis e gravado como joia." />
+  </object>
+  <object Name="BaseTierFloating6" Load="Merge">
+    <part Name="Description" Short="Uma lasca desprendida do Fuso luminoso, magnetizada pela queda até a terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierFace7" Load="Merge">
+    <part Name="Description" Short="Pele melificada está suturada a uuflax colorido numa semelhança psicotomimética com os ídolos dos Devoradores na era de =spice.entity:name=." />
+  </object>
+  <object Name="BaseTierBack7" Load="Merge">
+    <part Name="Description" Short="Uma peça de uuflax imperecível foi arrancada dos carretéis elefantinos do mercado, dobrada três vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierArm7" Load="Merge">
+    <part Name="Description" Short="Folha de ouro extramundano espirala pela trilha estelar." />
+  </object>
+  <object Name="BaseTierFloating7" Load="Merge">
+    <part Name="Description" Short="Uma lasca desprendida do Fuso luminoso, magnetizada pela queda até a terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierFace8" Load="Merge">
+    <part Name="Description" Short="Pele melificada está suturada a uuflax colorido numa semelhança psicotomimética com os ídolos dos Devoradores na era de =spice.entity:name=." />
+  </object>
+  <object Name="BaseTierBack8" Load="Merge">
+    <part Name="Description" Short="Uma peça de uuflax imperecível foi arrancada dos carretéis elefantinos do mercado, dobrada quatro vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierArm8" Load="Merge">
+    <part Name="Description" Short="Folha de ouro extramundano espirala pela trilha estelar." />
+  </object>
+  <object Name="BaseTierFloating8" Load="Merge">
+    <part Name="Description" Short="Uma lasca desprendida do Fuso luminoso, magnetizada pela queda até a terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="CarbideFist" Load="Merge">
+    <part Name="Render" DisplayName="{{K|punho de carboneto}}" />
+    <part Name="Description" Short="Uma mão esquelética de metal azul-cobalto permanece suspensa em inércia temporária." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="FulleriteFist" Load="Merge">
+    <part Name="Render" DisplayName="{{K|punho de fulerita}}" />
+    <part Name="Description" Short="Uma mão esquelética de metal negro-azeviche permanece suspensa em inércia temporária." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ForceKnife" Load="Merge">
+    <part Name="Render" DisplayName="faca de {{C|força}}" />
+    <part Name="Description" Short="Um trecho de espaço bruto foi cinetizado e afiado em ponta." />
+    <part Name="VibroWeapon" NameForStatus="Gume de Planck" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="CrysteelFist" Load="Merge">
+    <part Name="Render" DisplayName="{{G|punho de cristaço}}" />
+    <part Name="Description" Short="Uma mão esquelética de metal esmeralda mosqueado permanece suspensa em inércia temporária." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BaseCathedra" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra}}" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Book" Load="Merge">
+    <xtagGrammar Proper="true" adjunctNoun="exemplar" Gender="M" />
+    <part Name="Description" Short="Páginas rígidas de pergaminho de pele de cabra estão encadernadas em um códice." />
+  </object>
+  <object Name="FocalCookbook" Load="Merge">
+    <part Name="Render" DisplayName="livro de receitas" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="StandaloneMarkovBook" Load="Merge">
+    <part Name="Render" DisplayName="livro" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BloodstainedSheaf" Load="Merge">
+    <part Name="Render" DisplayName="{{W|maço de pergaminho de pele de cabra manchado de sangue}}" />
+    <part Name="Description" Short="Folhas de pele de cabra esfolada e esticada estão presas entre si com seiva e rabiscadas com sangue de cabrito." />
+    <xtagGrammar Proper="false" adjunctNoun="" Gender="M" />
+  </object>
+  <object Name="Corpus" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Corpus Choliys}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="TornGraphPaper" Load="Merge">
+    <part Name="Render" DisplayName="{{W|folha rasgada de papel quadriculado}}" />
+    <part Name="Description" Short="Uma folha solta é dividida por linhas de coordenadas em ciano. Parece ter sido arrancada de um fichário." />
+    <xtagGrammar Proper="false" adjunctNoun="" Gender="F" />
+  </object>
+  <object Name="Sonnet" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|folha de papel amassada}}" />
+    <part Name="Description" Short="Papel feito de polpa de talo-salino coberto por uma letra trêmula a tinta. Parece ter sido amassado e desamassado muitas vezes." />
+    <xtagGrammar Proper="false" adjunctNoun="" Gender="F" />
+  </object>
+  <object Name="HeirloomsCatalog" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Heranças de Qud}}" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Sheaf1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|maço de pergaminho esfarrapado}}" />
+    <part Name="Description" Short="Várias folhas de pergaminho esfarrapado e manchado pelo tempo estão coladas pelas margens com algum tipo de grude." />
+    <xtagGrammar Proper="false" adjunctNoun="" Gender="M" />
+  </object>
+  <object Name="Scroll Bound by Kelp" Load="Merge">
+    <part Name="Render" DisplayName="{{W|rolo atado com um fio de alga}}" />
+    <part Name="Description" Short="Várias folhas de pergaminho esfarrapado e manchado pelo tempo estão atadas por um fio de alga vindo de um recife distante." />
+    <xtagGrammar Proper="false" adjunctNoun="" Gender="M" />
+  </object>
+  <object Name="Lives1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Vidas Frívolas, Vol. I}}" />
+    <part Name="Description" Short="Um tomo volumoso cujas páginas estão encadernadas entre duas tábuas de madeira encerada." />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Across1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Através do Moghra'yi, Vol. I: Os Sunderlies}}" />
+    <part Name="Description" Short="Um tomo volumoso cujas páginas estão encadernadas entre duas tábuas de madeira encerada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Across2" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Através do Moghra'yi, Vol. II: Athenreach}}" />
+    <part Name="Description" Short="Um tomo volumoso cujas páginas estão encadernadas entre duas tábuas de madeira encerada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Across3" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Através do Moghra'yi, Vol. III: Oth, a Cidade Livre}}" />
+    <part Name="Description" Short="Um tomo volumoso cujas páginas estão encadernadas entre duas tábuas de madeira encerada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="DarkCalculus" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Sobre as Origens e a Natureza do Cálculo Sombrio}}" />
+    <part Name="Description" Short="Finas páginas de pergaminho pautado estão encadernadas num códice algébrico." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Canticles3" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Os Cânticos Cromaicos, Versos XVII-XXIV}}" />
+    <part Name="Description" Short="Uma máquina de trens de engrenagens espirais e canais de cobre foi meticulosamente gravada na capa da torá mecanimista." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="MimicandMadpole" Load="Merge">
+    <part Name="Render" DisplayName="{{W|O Imitador e o Girino-Louco}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="OnHumanMimicry" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Sobre a Imitação Humanoide de Animais e Plantas}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="FromEntropytoHierarchy" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Da Entropia à Hierarquia}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="FromEntropytoHierarchy2" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Da Entropia à Hierarquia, 2ª Edição}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="DisquisitionOnTheMaladyOfTheMimic" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Disquisição sobre o Mal do Imitador}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Crime and Punishment" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Crime e Castigo}}" />
+    <part Name="Description" Short="A capa deste tomo antigo e pesado desbotou até o matiz médio de dez mil linhagens de poeira e oleosidade da pele." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="AphorismsAboutBirds" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Aforismos sobre Pássaros}}" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="BloodandFear" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Sangue e Medo: Sobre o Ciclo de Vida do Lah}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ArtlessBeauty" Load="Merge">
+    <part Name="Render" DisplayName="{{W|A Beleza sem Artifício}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FaunsoftheMeadow" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Faunos do Prado}}" />
+    <part Name="Description" Short="Este volume de letras grandes é feito de papel de talo-salino triturado à mão e prensado. Sua capa é preservada com resina." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="MurmursPrayer" Load="Merge">
+    <part Name="Render" DisplayName="{{W|A Prece dos Murmúrios}}" />
+    <part Name="Description" Short="Este volume de letras grandes é feito de papel de talo-salino triturado à mão e prensado. Sua capa é preservada com resina." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="InMaqqomYd" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Em Maqqom Yd}}" />
+    <part Name="Description" Short="Este volume de letras grandes é feito de papel de talo-salino triturado à mão e prensado. Sua capa é preservada com resina." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="EtaandtheEarthling1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Eta e o Terráqueo, Canto I}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="CouncilAtGammaRock" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Conselho na Rocha Gama}}" />
+    <part Name="Description" Short="Um registro solto de pergaminho foi enrolado, atado a umbílicos e lacrado com o selo de cera dos Mecanimistas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ModuloMoonStair" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Módulo Escadaria da Lua e a Árvore da Vida}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="GolemOperatingManual" Load="Merge">
+    <part Name="Render" DisplayName="{{W|MANUAL DE OPERAÇÃO PARA CRIATURA DE GRANDE PORTE}}" />
+    <part Name="Description" Short="Finas páginas de pergaminho pautado estão encadernadas num códice algébrico." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MerchantAdvertisement" Load="Merge">
+    <part Name="Render" DisplayName="{{W|*anúncio*}}" />
+    <part Name="Description" Short="Um registro solto de pergaminho foi enrolado, atado a umbílicos e lacrado com o selo de cera do mestre artífice." />
+    <xtagGrammar Proper="false" Gender="M" />
+  </object>
+  <object Name="HistoryofJoppaVol1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|História de Joppa, Vol. 1}}" />
+    <part Name="Description" Short="Um registro solto de polpa de talo-salino foi atado a varetas de madeira encerada e enrolado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HistoryofJoppaVol2" Load="Merge">
+    <part Name="Render" DisplayName="{{W|História de Joppa, Vol. 2}}" />
+    <part Name="Description" Short="Um registro solto de polpa de talo-salino foi atado a varetas de madeira encerada e enrolado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="DataDisk" Load="Merge">
+    <part Name="Render" DisplayName="disco de dados" />
+    <part Name="Description" Short="Sob a comporta de metal, um disco cristalino traz sulcos microscópicos que codificam dados." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Chem Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula química}}" />
+    <part Name="Description" Short="Dentro do pequeno barrilete, sal líquido transfere íons ao cátodo e produz faísca." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Fidget Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{w|irrequieta}}" />
+    <part Name="Description" Short="Girar o cuboide de estanho em torno de qualquer um de seus eixos de rotação gera uma pitada de resistência. Uma alça de pulso e uma armação giroscópica permitem à célula absorver e armazenar a energia cinética de quem a usa." />
+    <part Name="EquipCharge" NameForStatus="Conversor Cinético" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Solar Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{W|solar}}" />
+    <part Name="Description" Short="O cubo fotovoltaico assa sob o calor do Sol de Sal a Pino e o armazena como carga viva." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Nuclear Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{m|nuclear}}" />
+    <part Name="Description" Short="Rocha terrestre de milhões de anos decai dentro da caixa da bateria, onde as partículas gama disparadas são canalizadas por um diodo de junção e armazenadas para uso de energia explosiva." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Antimatter Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} de {{K|antimatéria}}" />
+    <part Name="Description" Short="Um estojo de uraço encerra o campo magnético que mantém pósitrons em suspensão. Quando uma corrente se forma, as partículas pareadas se aniquilam e enviam toda a força da ruptura universal por um canal até um dispositivo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Lead-Acid Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} de {{G|chumbo-ácido}}" />
+    <part Name="Description" Short="Dentro do invólucro isolado da bateria, o aparato eletromotriz extrai a energia do ácido e a converte em carga elétrica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Combustion Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} de {{K|combustão}}" />
+    <part Name="Description" Short="Dentro do invólucro isolado da bateria, o aparato eletromotriz extrai a energia do óleo e a converte em carga elétrica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Thermoelectric Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{R|termelétrica}}" />
+    <part Name="Description" Short="Dentro do invólucro isolado da bateria, o aparato eletromotriz extrai a energia da lava e a converte em carga elétrica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Biodynamic Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{r|biodinâmica}}" />
+    <part Name="Description" Short="Dentro do invólucro isolado da bateria, o aparato eletromotriz extrai a energia do sangue e a converte em carga elétrica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Torch" Load="Merge">
+    <part Name="Render" DisplayName="tocha" />
+    <part Name="Description" Short="Um pedaço de talo-salino envolto em pano encharcado de óleo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Glowsphere" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|esfera luminosa}}" />
+    <part Name="Description" Short="Uma opala fosforescente cabe na palma da mão e brilha com a luz de auroras absorvidas há quilíades." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Bandage" Load="Merge">
+    <part Name="Render" DisplayName="atadura" />
+    <part Name="Description" Short="Gaze de seda de verme enrolada num bastão de madeira, própria para estancar sangramentos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Empty Booster" Load="Merge">
+    <part Name="Render" DisplayName="injetor {{K|vazio}}" />
+    <part Name="Description" Short="Um tubo de vidro e uma agulha hipodérmica aplicam um tônico diretamente na corrente sanguínea. Este está vazio." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Witchwood Bark" Load="Merge">
+    <part Name="Render" DisplayName="{{W|casca de pau-de-bruxa}}" />
+    <part Name="Food" Message="Um formigamento quente percorre seu corpo." />
+    <part Name="Description" Short="Líquens agarram-se aos sulcos sinuosos da casca, reluzindo e exalando cheiro de especiarias." />
+    <part Name="RulesDescription" Text="Cura e confunde quando ingerida." />
+    <xtagGrammar adjunctNoun="porção" massNoun="true" Gender="F" />
+  </object>
+  <object Name="Scrap" Load="Merge">
+    <part Name="Description" Short="Um pedaço de sucata desprendido ou descascado de um fóssil de máquina." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Scrap Metal" Load="Merge">
+    <part Name="Render" DisplayName="chapa de metal amassada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Scrap Crystal" Load="Merge">
+    <part Name="Render" DisplayName="lente rachada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Scrap Electronics" Load="Merge">
+    <part Name="Render" DisplayName="microchip fraturado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scrap Energy" Load="Merge">
+    <part Name="Render" DisplayName="capacitor queimado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scrap 00" Load="Merge">
+    <part Name="Render" DisplayName="placa de circuito corroída" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Scrap 1" Load="Merge">
+    <part Name="Render" DisplayName="relé de energia avariado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scrap 2" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de processamento torrado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scrap 3" Load="Merge">
+    <part Name="Render" DisplayName="carcaça robótica rachada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Scrap 4" Load="Merge">
+    <part Name="Render" DisplayName="matriz de microcontroladores quebrada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Scrap 5" Load="Merge">
+    <part Name="Render" DisplayName="conjunto de monomatéria parcial" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scrap 6" Load="Merge">
+    <part Name="Render" DisplayName="microrreator de antimatéria desregulado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scrap 7" Load="Merge">
+    <part Name="Render" DisplayName="unidade-mestra de IA disfuncional" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Scrap 8" Load="Merge">
+    <part Name="Render" DisplayName="núcleo metamórfico" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap Metal" Load="Merge">
+    <part Name="Render" DisplayName="bisturi cego" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap Crystal" Load="Merge">
+    <part Name="Render" DisplayName="lupa estilhaçada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Med Scrap Electronics" Load="Merge">
+    <part Name="Render" DisplayName="stent cirúrgico torto" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap Energy" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de implante torrado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap 00" Load="Merge">
+    <part Name="Render" DisplayName="metamúsculo retorcido" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap 1" Load="Merge">
+    <part Name="Render" DisplayName="válvula de reposição gasta" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Med Scrap 2" Load="Merge">
+    <part Name="Render" DisplayName="controlador cibernético destruído" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap 3" Load="Merge">
+    <part Name="Render" DisplayName="cristosso fraturado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap 4" Load="Merge">
+    <part Name="Render" DisplayName="nanocascos pulverizados" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Med Scrap 5" Load="Merge">
+    <part Name="Render" DisplayName="gerador-tronco exaurido" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap 6" Load="Merge">
+    <part Name="Render" DisplayName="regenerador cortical desregulado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap 7" Load="Merge">
+    <part Name="Render" DisplayName="destelomerizador celular defeituoso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Med Scrap 8" Load="Merge">
+    <part Name="Render" DisplayName="cabeça de reposição de baixa qualidade" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Tonic" Load="Merge">
+    <part Name="Description" Short="Um tubo de vidro e uma agulha hipodérmica aplicam um tônico diretamente na corrente sanguínea." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="LoveTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor do {{love|amor}}" />
+    <part Name="RulesDescription" Text="Você se sente incomumente apaixonado por cerca de meio dia, período durante o qual se apaixonará pela primeira coisa para a qual olhar.&#xA;Se você injetar em outra criatura, ela se apaixonará por você e o seguirá por 3000-3600 rodadas. Há 1% de chance de falha para cada nível que ela tiver acima do seu." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BlazeTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{blaze|labareda}}" />
+    <part Name="RulesDescription" Text="Duração: 41-50 rodadas&#xA;+100 de resistência ao calor&#xA;Você não pode ser congelado.&#xA;O dano de calor que você causa aumenta em 25%.&#xA;-50 de resistência ao frio&#xA;+10 de Rapidez&#xA;Sua temperatura não pode ser elevada por fontes externas de calor.&#xA;Você precisa continuar se movendo para evitar entrar em combustão e perder os efeitos deste tônico." GenotypeAlt="Duração: 41-50 rodadas&#xA;+100 de resistência ao calor&#xA;Você não pode ser congelado.&#xA;O dano de calor que você causa aumenta em 25%.&#xA;-50 de resistência ao frio&#xA;+20 de Rapidez&#xA;Sua temperatura não pode ser elevada por fontes externas de calor.&#xA;Você precisa continuar se movendo para evitar entrar em combustão e perder os efeitos deste tônico." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="HulkHoneyTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{w|mel}} de {{G|brutamontes}}" />
+    <part Name="RulesDescription" Text="Duração: 41-50 rodadas&#xA;+6 de Força&#xA;+2 pontos de vida temporários por nível&#xA;-25 de velocidade de movimento&#xA;Você não sente dor.&#xA;Você é imune ao medo.&#xA;Você sofre 1% dos seus pontos de vida máximos em dano a cada rodada (esse dano não pode reduzi-lo a menos de um ponto de vida)." GenotypeAlt="Duração: 41-50 rodadas&#xA;+9 de Força&#xA;+3 pontos de vida temporários por nível&#xA;-25 de velocidade de movimento&#xA;Você não sente dor.&#xA;Você é imune ao medo.&#xA;Você sofre 1% dos seus pontos de vida máximos em dano a cada rodada (esse dano não pode reduzi-lo a menos de um ponto de vida)." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SalveTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{Y|unguento}}" />
+    <part Name="RulesDescription" Text="Duração: 5 rodadas&#xA;Você recupera 0,6 pontos de vida por nível (mínimo 3) a cada rodada." GenotypeAlt="Duração: 5 rodadas&#xA;Você recupera 0,9 pontos de vida por nível (mínimo 5) a cada rodada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SkulkTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{skulk|espreita}}" />
+    <part Name="RulesDescription" Text="Duração: 1001-1200 rodadas&#xA;Sua velocidade de movimento aumenta em 25% à noite e no subsolo, mas é reduzida em 20% à luz do dia.&#xA;+3 de Agilidade à noite e no subsolo; -3 de Agilidade à luz do dia&#xA;Você enxerga no escuro (raio 8).&#xA;Crescem garras escavadoras em você.&#xA;Você sofre o dobro de dano de ataques baseados em luz." GenotypeAlt="Duração: 1001-1200 rodadas&#xA;Sua velocidade de movimento aumenta em 40% à noite e no subsolo, mas é reduzida em 20% à luz do dia.&#xA;+4 de Agilidade à noite e no subsolo; -3 de Agilidade à luz do dia&#xA;Você enxerga no escuro (raio 8).&#xA;Você sofre o dobro de dano de ataques baseados em luz." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SphynxSaltTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{Y|sal}} de {{sphynx|esfinge}}" />
+    <part Name="RulesDescription" Text="Duração: 18-22 rodadas&#xA;Você é imune a ataques de confusão.&#xA;Suas mutações mentais ativadas recarregam com o dobro da velocidade." GenotypeAlt="Duração: 18-22 rodadas&#xA;Você é imune a ataques de confusão.&#xA;Você vislumbra seu futuro próximo (pode retornar ao instante em que usou esta substância ao término da duração)." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ShadeOilTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{shade|óleo de sombra}}" />
+    <part Name="RulesDescription" Text="Duração: 41-50 rodadas&#xA;+8 DV&#xA;Há 25% de chance por rodada de você defasar para fora da dimensão espacial por 1-3 rodadas." GenotypeAlt="Duração: 41-50 rodadas&#xA;+8 DV&#xA;Você ganha a habilidade de defasar para fora da dimensão espacial por 7-9 rodadas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UbernostrumTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{ubernostrum|ubernostrum}}" />
+    <part Name="RulesDescription" Text="Duração: 10 rodadas&#xA;Você recupera 0,6 pontos de vida por nível (mínimo 3) a cada rodada.&#xA;Ao final da décima rodada, você é purgado de todas as penalidades biológicas de curto prazo e regenera até um membro decepado." GenotypeAlt="Duração: 10 rodadas&#xA;Você recupera 0,9 pontos de vida por nível (mínimo 5) a cada rodada.&#xA;Ao final da décima rodada, você é purgado de todas as penalidades biológicas de curto prazo e regenera até um membro decepado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="RubbergumTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{rubbergum|borrachiclete}}" />
+    <part Name="RulesDescription" Text="Duração: 41-50 rodadas&#xA;+100 de resistência à eletricidade&#xA;+25 de resistência ao frio&#xA;-1 AV&#xA;+5 nos testes contra imobilização.&#xA;-5 nos testes contra sangramento.&#xA;Você sofre apenas metade do dano de ataques contundentes.&#xA;Você sofre apenas metade do dano de queda.&#xA;Você não pode ser agarrado." GenotypeAlt="Duração: 41-50 rodadas&#xA;+100 de resistência à eletricidade&#xA;+50 de resistência ao frio&#xA;-1 AV&#xA;+5 nos testes contra imobilização.&#xA;-5 nos testes contra sangramento.&#xA;Você sofre apenas 25% do dano de ataques contundentes.&#xA;Você sofre apenas 25% do dano de queda.&#xA;Você não pode ser agarrado.&#xA;Esses efeitos se acumulam se múltiplos borrachicletes forem ingeridos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="NectarTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{nectar|néctar}} dos {{eater|Devoradores}}" />
+    <part Name="RulesDescription" Text="Você ganha permanentemente +1 em um atributo aleatório ou um ponto de mutação." GenotypeAlt="Você ganha um ponto de atributo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tool" Load="Merge">
+    <part Name="Render" DisplayName="{{c|[Ferramenta]}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Basic Toolkit" Load="Merge">
+    <part Name="Render" DisplayName="{{c|kit de ferramentas básico}}" />
+    <part Name="Description" Short="Um sortimento de utensílios de artefataria tilinta contra a lata: pinças, um martelinho, alicates, alicates invertidos, bolinhas de vidro e três chaves inglesas." />
+    <part Name="Toolbox" BehaviorDescription="Este item aumenta a chance de recuperar bits adicionais ao desmontar um artefato." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Advanced Toolkit" Load="Merge">
+    <part Name="Render" DisplayName="{{C|kit de ferramentas avançado}}" />
+    <part Name="Description" Short="Um sortimento de utensílios de artefataria tilinta contra o carboneto: voltímetro, policonector, faca de solda, escudo iônico, placa de circuito e três válvulas a vácuo sobressalentes." />
+    <part Name="Toolbox" BehaviorDescription="Quando energizado, este item aumenta muito a chance de identificar artefatos e de recuperar bits adicionais ao desmontá-los. Sem energia, funciona como um kit de ferramentas básico, aumentando levemente a chance de recuperar bits adicionais." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Pickaxe" Load="Merge">
+    <part Name="Render" DisplayName="{{c|picareta}}" />
+    <part Name="Description" Short="Sua cabeça é uma lasca de metal esmerilhado, pontiaguda de um lado e chata do outro. A poeira presa em seus entalhes finos brilha por todo o espectro opalescente das possibilidades da rocha." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Nanopneumatic Jackhammer" Load="Merge">
+    <part Name="Render" DisplayName="britadeira nanopneumática" />
+    <part Name="Description" Short="Um tubo pneumático é acionado sob uma catraca e atravessa uma broca gigantesca. Bolsões de ar crenulados permitem a absorção vibratória para criar uma cascata de pressão, enquanto alças dorsais estabilizadoras protegem os pontos de contato do operador contra trancos perigosos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Hoversled" Load="Merge">
+    <part Name="Render" DisplayName="aerotrenó" />
+    <part Name="Description" Short="Um trenó se repele do chão e balança suavemente sobre uma onda etérea. Está cercado por uma coroa de poeira flutuante." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Portable Wall" Load="Merge">
+    <part Name="Render" DisplayName="parede portátil" />
+    <part Name="Description" Short="Minúsculos glifos estão inscritos em cada face externa da caixa portátil. Embora os contrarianistas ainda quebrem a cabeça quanto ao seu significado, a maioria dos cultos linguísticos proeminentes de Qud convergiu para uma única interpretação: 'Para Quando Tanto a Natureza Quanto os Arquitetos Falharem com Você'. Uma única argola de latão o separa da promessa dessas palavras." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Spiral Borer" Load="Merge">
+    <part Name="Render" DisplayName="perfuratriz espiral" />
+    <part Name="Description" Short="Uma mochila dorsal fendida, pesada de metal nuclear, arria os ombros. Estampado na lateral está o pictograma de uma broca apontando para baixo, terra adentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Tattoo Gun" Load="Merge">
+    <part Name="Render" DisplayName="máquina de {{b-B-C-c-y-Y sequence|tatuagem}}" />
+    <part Name="Description" Short="Tinta é injetada sobre e sob a tela da pele por uma agulha e um motor rotativo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="TemplarPhylactery" Load="Merge">
+    <part Name="Render" DisplayName="filactério templário" />
+    <part Name="Description" Short="Uma caixa de joias entalhada em madeira se abre para uma chapa fotográfica e um emissor de luz. Entalhado no cristal ao redor da borda há um versículo extraído da torá rômbica." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Neuro Animator" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|animador}} {{nanoneuro|nanoneural}}" />
+    <part Name="Description" Short="Impelida pela aspiração de um bananal totalmente autônomo e climatizado, a equipe de Pesquisa e Desenvolvimento da Fruta Hegemônica concebeu o animador nanoneural, que tece um sistema nervoso no material inorgânico de objetos inanimados. Originalmente, a senciência plena era o diferencial do produto, mas em poucos meses alternativas mais baratas como o Cérebro-em-Spray passaram a dominar o mercado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Droid Scrambler" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|embaralhador de droides}}" />
+    <part Name="Description" Short="Um discoide transmissor emite bipes entrecortados para gerar interferência nas faixas de frequência de curto alcance." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BaseRecoiler" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|retornador}}" />
+    <part Name="Description" Short="Um cassete é talhado com sulcos hexagonais e imerso na medida exata de carga magnética para bobinar uma amarra espaço-temporal (e produzir seu cheiro característico de goma quente). No topo, um botão rebaixado rompe o potencial e dispara o retorno." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Joppa Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador de Joppa" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Grit Gate Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador do {{c|Portão do Pedrisco}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Golgotha Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador de {{g|Golgotha}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Kyakukya Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador de {{R|Kyakukya}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Six Day Stilt Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador da {{Y|Palafita dos Seis Dias}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bethesda Susa Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador de {{C|Bethesda Susa}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Ezra Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador de {{W|Ezra}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Yd Freehold Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador da {{W|Terra Franca de Yd}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Ruin Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador de ponto aleatório" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Programmable Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador programável" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Reprogrammable Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="retornador reprogramável" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Spraybottle" Load="Merge">
+    <part Name="Render" DisplayName="borrifador" />
+    <part Name="Description" Short="Algum artífice engendrou um tubo sifão e um bico pressurizado para borrifar líquidos que não queria despejar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fixit Spray" Load="Merge">
+    <part Name="Render" DisplayName="espuma Conserta-Tudo" />
+    <part Name="Description" Short="Uma lata de aerossol abarrotada de massa vedante espumante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Desalination Pellet" Load="Merge">
+    <part Name="Render" DisplayName="pastilha dessalinizadora" />
+    <part Name="Description" Short="Uma pastilha branca e gredosa de trama de arroz suga o sal de volumes líquidos. A letra 'H' está gravada em sua face." />
+    <part Name="DesalinationPellet" Message="=subject.T= =verb:efervesce= por vários segundos." DestroyMessage="=subject.T= =verb:efervesce= por vários segundos e depois =verb:evapora=." ConvertMessage="=object.T= =object.verb:reage= estranhamente com =subject.t= e =object.verb:transforma= tudo em =volume.drams.of.liquid|strip=." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metamorphic Polygel" Load="Merge">
+    <part Name="Render" DisplayName="{{metamorphic|poligel metamórfico}}" />
+    <part Name="Description" Short="Gosma rosada pressiona a parede interna de um frasco de vidro e começa a assumir a forma do que há do outro lado." />
+    <xtagGrammar adjunctNoun="tubo" massNoun="true" Gender="M" />
+  </object>
+  <object Name="Spray-a-Brain" Load="Merge">
+    <part Name="Render" DisplayName="Cérebro{{r|-}}em{{r|-}}Spray" />
+    <part Name="Description" Short="&quot;CÉREBRO-EM-SPRAY: Se estas paredes falassem...&quot;" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="High-Powered Magnet" Load="Merge">
+    <part Name="Render" DisplayName="ímã de alta potência" />
+    <part Name="Description" Short="Fragmentos de ferro mosqueiam suas superfícies corroídas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Jewel-Encrusted Item" Load="Merge">
+    <part Name="Render" DisplayName="item" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bronze Ingot" Load="Merge">
+    <part Name="Render" DisplayName="{{w|lingote de bronze}}" />
+    <part Name="Description" Short="Um bloco pesado e afunilado foi moldado da sopa bicolor de cobre e estanho líquidos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Grave Goods" Load="Merge">
+    <part Name="Render" DisplayName="oferendas funerárias" />
+    <part Name="Description" Short="Para ritualizar a passagem a Brightsheol ou a outro lugar tênue, diversos ornamentos foram enterrados: moeda, boneco, medalhão e cachimbo." />
+    <xtagGrammar massNoun="true" Gender="FP" />
+  </object>
+  <object Name="Copper Nugget" Load="Merge">
+    <part Name="Render" DisplayName="{{w|pepita de cobre}}" />
+    <part Name="Description" Short="Um torrão de metal acobreado se desprendeu de sua rocha matriz." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Silver Nugget" Load="Merge">
+    <part Name="Render" DisplayName="{{silvery|pepita de prata}}" />
+    <part Name="Description" Short="Um torrão de metal brilha no matiz luminoso das estrelas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Gold Nugget" Load="Merge">
+    <part Name="Render" DisplayName="{{W|pepita de ouro}}" />
+    <part Name="Description" Short="Um torrão de metal brilha no matiz de ourives da escória solar reluzente." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Gemstone" Load="Merge">
+    <part Name="Render" DisplayName="gema bruta" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Rough Agate" Load="Merge">
+    <part Name="Render" DisplayName="{{K|ágata}} bruta" />
+    <part Name="Description" Short="As sombras de diminutas nebulosas estão comprimidas nos contornos de uma pequena pedra." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Rough Topaz" Load="Merge">
+    <part Name="Render" DisplayName="{{W|topázio}} bruto" />
+    <part Name="Description" Short="Mil raios de sol refratam-se através do prisma de uma pequena pedra." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Rough Jasper" Load="Merge">
+    <part Name="Render" DisplayName="{{R|jaspe}} bruto" />
+    <part Name="Description" Short="Os foles negros da terra estão gravados num lustro vermelho." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Rough Amethyst" Load="Merge">
+    <part Name="Render" DisplayName="{{M|ametista}} bruta" />
+    <part Name="Description" Short="Passou milhões de anos recolhida nas dobras do sedimento terreno. Então rompeu seu casulo, borboleta resplandecente." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Rough Sapphire" Load="Merge">
+    <part Name="Render" DisplayName="{{B|safira}} bruta" />
+    <part Name="Description" Short="Oceanos que refletem os céus de mil mundos fractais estão encerrados num volume geométrico." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Rough Emerald" Load="Merge">
+    <part Name="Render" DisplayName="{{G|esmeralda}} bruta" />
+    <part Name="Description" Short="Impurezas na pedra geram coisas verdejantes, o padrão da vida repetido em escala menor." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Rough Peridot" Load="Merge">
+    <part Name="Render" DisplayName="{{peridot|peridoto}} bruto" />
+    <part Name="Description" Short="Arremessado pelo vazio, encravado numa rocha negra, desabou, reluzente e livre, sobre o nosso mundo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Polished Gemstone" Load="Merge">
+    <part Name="Render" DisplayName="gema polida" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Polished Agate" Load="Merge">
+    <part Name="Render" DisplayName="{{K|ágata}} polida" />
+    <part Name="Description" Short="As sombras de diminutas nebulosas estão comprimidas nos contornos de uma pequena pedra. Todas as suas arestas ásperas foram polidas até brilhar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Polished Topaz" Load="Merge">
+    <part Name="Render" DisplayName="{{W|topázio}} polido" />
+    <part Name="Description" Short="Mil raios de sol refratam-se através do prisma de uma pequena pedra. Todas as suas arestas ásperas foram polidas até brilhar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Polished Jasper" Load="Merge">
+    <part Name="Render" DisplayName="{{R|jaspe}} polido" />
+    <part Name="Description" Short="Os foles negros da terra estão gravados num ovo vermelho. Todas as suas arestas ásperas foram polidas até brilhar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Polished Amethyst" Load="Merge">
+    <part Name="Render" DisplayName="{{M|ametista}} polida" />
+    <part Name="Description" Short="Passou milhões de anos recolhida nas dobras do sedimento terreno. Então rompeu seu casulo, borboleta resplandecente. Todas as suas arestas ásperas foram polidas até brilhar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Polished Sapphire" Load="Merge">
+    <part Name="Render" DisplayName="{{B|safira}} polida" />
+    <part Name="Description" Short="Oceanos que refletem os céus de mil mundos fractais estão encerrados num volume geométrico. Todas as suas arestas ásperas foram polidas até brilhar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Polished Emerald" Load="Merge">
+    <part Name="Render" DisplayName="{{G|esmeralda}} polida" />
+    <part Name="Description" Short="Impurezas na pedra geram coisas verdejantes, o padrão da vida repetido em escala menor. Todas as suas arestas ásperas foram polidas até brilhar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Polished Peridot" Load="Merge">
+    <part Name="Render" DisplayName="{{peridot|peridoto}} polido" />
+    <part Name="Description" Short="Arremessado pelo vazio, encravado numa rocha negra, desabou, reluzente e livre, sobre o nosso mundo. Todas as suas arestas ásperas foram polidas até brilhar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Random Figurine" Load="Merge">
+    <part Name="Description" Short="Esta estatueta trabalhada em =material= retrata com riqueza de detalhes =creature.a.name:withTitles|strip=:&#xA;&#xA;=creature.description.very.short=" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Copper Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{w|cobre}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Rhinox figure" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{w|cobre}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Silver Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{silvery|prata}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Gold Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{W|ouro}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Agate Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{K|ágata}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Topaz Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{W|topázio}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Jasper Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{R|jaspe}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Amethyst Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{M|ametista}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Sapphire Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{B|safira}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Emerald Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{G|esmeralda}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Random Peridot Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{peridot|peridoto}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Trinket" Load="Merge">
+    <part Name="Render" DisplayName="{{c|bugiganga}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BoxOfCrayons" Load="Merge">
+    <part Name="Render" DisplayName="{{w|caixa de {{R-W-G-B-M-C-Y sequence|gizes de cera}}}}" />
+    <part Name="Description" Short="Cera das colmeias de Odrum misturada a corante e moldada em forma de estiletes. Juntos na caixa, exibem uma amostra da iridescência do mundo e oferecem as ferramentas para ampliá-la." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Salt Mill" Load="Merge">
+    <part Name="Render" DisplayName="moedor de sal" />
+    <part Name="Description" Short="Madeira de oliveira entalhada e tingida abriga os dentes de aço que trituram as irregularidades do sal de cozinha." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Spiral Iron" Load="Merge">
+    <part Name="Render" DisplayName="ferro do Giro" />
+    <part Name="Description" Short="Uma pinça de metal quente obriga cabelos chamuscados a seguir as curvas rodopiantes do Giro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bubble Level" Load="Merge">
+    <part Name="Render" DisplayName="nível de bolha" />
+    <part Name="Description" Short="Uma cápsula toral de cristal divide a régua ao meio e põe uma bolha oleosa bem no centro da vista." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="FoldingChair" Load="Merge">
+    <part Name="Render" DisplayName="{{c|cadeira dobrável de metal}}" />
+    <part Name="Description" Short="Tubos de finalidade conhecida se abrem em juntas soldadas e sustentam uma prancha para sentar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PlasticTree" Load="Merge">
+    <part Name="Description" Short="Frondes se abrem numa imitação cerosa da vida. Parece dura e gordurosa de perto, mas, conforme você se afasta, suas bordas se dissolvem em suavidade e ela cumpre a função de árvore." />
+    <part Name="Render" DisplayName="árvore de plástico" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Small Sphere of Negative Weight" Load="Merge">
+    <part Name="Render" DisplayName="pequena esfera de peso negativo" />
+    <part Name="Description" Short="Uma esfera de certo metal pirítico negro sucumbe às pressões negativas da gravidade e tenta cair para cima." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Timecube" Load="Merge">
+    <part Name="Render" DisplayName="{{K|cubo do tempo}}" />
+    <part Name="Description" Short="Um cubo com míseros quatro cantos. Pictogramas nas faces para nascer do sol, meio-dia, pôr do sol e meia-noite insistem numa nova divisão dos dias. É entalhado com representações fantasiosas de relógios quebrados." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Waterskin" Load="Merge">
+    <part Name="Render" DisplayName="odre" />
+    <part Name="Description" Short="Uma bexiga de cabra atada na base e suspensa por uma alça de intestino." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Oilskin" Load="Merge">
+    <part Name="Render" DisplayName="odre de óleo" />
+    <part Name="Description" Short="Uma bexiga de cabra atada na base e suspensa por uma alça de intestino." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Camel Bladder" Load="Merge">
+    <part Name="Render" DisplayName="bexiga de camelo" />
+    <part Name="Description" Short="Uma grande bexiga de camelo atada na base e suspensa por uma alça de intestino." />
+    <part Name="RulesDescription" Text="Quando equipada, o líquido contido neste item não conta para a sua sobrecarga." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Canteen" Load="Merge">
+    <part Name="Render" DisplayName="cantil" />
+    <part Name="Description" Short="Um frasco de alumínio revestido em pano verde-oliva para conservar água." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Phial" Load="Merge">
+    <part Name="Render" DisplayName="frasco" />
+    <part Name="Description" Short="Um pequeno cilindro de vidro para guardar líquidos preciosos reluz quando girado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SoupPhial" Load="Merge">
+    <part Name="Description" Short="Um frasco de vidro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BrainBrinePhial" Load="Merge">
+    <part Name="Description" Short="Um frasco de vidro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SunSlagPhial" Load="Merge">
+    <part Name="Description" Short="Um frasco de vidro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="StorageTank" Load="Merge">
+    <part Name="Render" DisplayName="tanque de armazenamento" />
+    <part Name="Description" Short="Cromo foi moldado num reservatório e fixado com um suporte de montagem de latão." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Gourd" Load="Merge">
+    <part Name="Render" DisplayName="cabaça" />
+    <part Name="Description" Short="Colágeno foi moldado num recipiente para líquidos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Entropy Cyst" Load="Merge">
+    <part Name="Render" DisplayName="cisto de entropia" />
+    <part Name="Description" Short="Uma bolha trêmula de estática alonga suas dimensões excitadamente como uma criatura ansiosa." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Magnetic Bottle" Load="Merge">
+    <part Name="Render" DisplayName="garrafa magnética" />
+    <part Name="Description" Short="Vidro magnético distorce em pontas os ferrofluidos plácidos contidos lá dentro." />
+    <part Name="RulesDescription" Text="Quando energizado, este recipiente pode receber fluxo de nêutrons com segurança a partir de qualquer fonte, e o fluxo de nêutrons pode ser despejado com segurança deste recipiente em outros recipientes adequados." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FactionDeed" Load="Merge">
+    <part Name="Render" DisplayName="página de Schrödinger dos {{K|Anais de Qud}}" />
+    <part Name="Description" Short="Erudito algum sabe quem compõe os Anais de Qud ou quando o registro começou. Mas os Quantivistas conceberam um meio de entrelaçar suas próprias páginas ao registro oficial, permitindo-lhes inserir-se nas histórias sob uma luz favorável. Restam poucas páginas como esta." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FungalInfection" Load="Merge">
+    <part Name="Render" DisplayName="infecção" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="LuminousInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{C|crosta-luzente}}" />
+    <part Name="Description" Short="Nódulos salpicados de geada recobrem a pele infectada, onde uma névoa álgida se agarra. A colônia fúngica terraformou a epiderme no que parece uma cordilheira em miniatura de picos cobertos de gelo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PuffInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{G|lamela volúvel}}" />
+    <part Name="Description" Short="Minúsculos grãos de esporos esvoaçam das lamelas carnosas que se contraem sobre a pele estriada. Aprisionados lá dentro há outros mil esporos à espera de um solavanco para se libertar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="MumblesInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{R|boc}}{{M|a b}}{{R|albuciante}}" />
+    <part Name="Description" Short="Dezenas de bocas diminutas tesselam a pele infectada, seus lábios úmidos franzindo-se fora de sincronia e arfando tagarelices. De tempos em tempos, a cacofonia se harmoniza em fala compreensível." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="WaxInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pelanca-de-cera}}" />
+    <part Name="Description" Short="Um fungo que chora cera envolveu o membro num molde translúcido. O calor do corpo derrete a camada mais interna, e um leite ceroso e espesso chapinha contra sua prisão endurecida." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PaxInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{O|Klanq}}" />
+    <part Name="Description" Short="Lobos afilados de carne fúngica interdimensional tamborilam num bulbo central no ritmo da sequência dos números primos. Lá dentro, a vida dos esporos se prepara para soprar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Security Card" Load="Merge">
+    <part Name="Description" Short="Um retângulo codificado de metal fino como papel pode ser deslizado por mecanismos de trava para abrir certos tipos de portas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Red Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{r|cartão de acesso de operário}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Yellow Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{W|cartão de acesso de manutenção}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Green Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{G|cartão de acesso de serviços de emergência}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Blue Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{B|cartão de acesso policial}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Purple Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{M|cartão de acesso militar}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Copper Trollking Key" Load="Merge">
+    <part Name="Render" DisplayName="chave de {{w|bronze}}" />
+    <part Name="Description" Short="Uma haste entalhada de bronze brunido aguarda para destrancar a fechadura certa." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Silver Trollking Key" Load="Merge">
+    <part Name="Render" DisplayName="chave de {{silvery|prata}}" />
+    <part Name="Description" Short="Uma haste entalhada de prata brilhante aguarda para destrancar a fechadura certa." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Gold Trollking Key" Load="Merge">
+    <part Name="Render" DisplayName="chave de {{W|ouro}}" />
+    <part Name="Description" Short="Uma haste entalhada de ouro ardente aguarda para destrancar a fechadura certa." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BarathrumKey" Load="Merge">
+    <part Name="Render" DisplayName="chave de {{c|cromo}}" />
+    <part Name="Description" Short="Uma haste entalhada de cromo polido aguarda para destrancar a fechadura certa." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GritGateGridKey" Load="Merge">
+    <part Name="Render" DisplayName="cartão de acesso de {{c|cromo}}" />
+    <part Name="Description" Short="Um retângulo codificado de metal fino como papel pode ser deslizado por mecanismos de trava para abrir certos tipos de portas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="CrystalKey" Load="Merge">
+    <part Name="Render" DisplayName="chave de {{m|cristal}}" />
+    <part Name="Description" Short="Imperfeições denteadas no cristal formam os cortes precisos de uma chave secreta." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HurdyGurdy" Load="Merge">
+    <part Name="Render" DisplayName="viela de roda" />
+    <part Name="Description" Short="A torção de uma manivela externa arrasta uma roda untada de breu contra um cabo metálico, cujos protestos emergem da caixa de madeira num gemido grave e melódico." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Farmers Token" Load="Merge">
+    <part Name="Render" DisplayName="{{G|ficha de lavrador}}" />
+    <part Name="Description" Short="A antiga moeda de bronze tem um quadrado vazado no centro. O tempo a revestiu com uma pátina verde-mar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Merchant's Token" Load="Merge">
+    <part Name="Render" DisplayName="{{W|ficha de mercador}}" />
+    <part Name="Description" Short="Um siclo de prata cunhado com a balança enredada em vinhas do bazar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Minstrel's Token" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|ficha de menestrel}}" />
+    <part Name="Description" Short="Um velho siclo de platina traz gravada a imagem do Pássaro Muito Velho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Barathrumite Token" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|ficha barathrumita}}" />
+    <part Name="Description" Short="Um disco fino de aço traz estampado o perfil de Barathrum, o Velho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Wire Strand" Load="Merge">
+    <part Name="Render" DisplayName="{{r|fio elétrico}}" />
+    <part Name="Description" Short="Um cordão extrudado de minério metálico conduz corrente quando estendido em continuidade." />
+    <part Name="DeployableInfrastructure" DeployNoun="fiação" MessageByCountSuffix="' de fio" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Garbage" Load="Merge">
+    <part Name="Render" DisplayName="lixo" />
+    <part Name="Description" Short="Fragmentos do mundo velho e dorido foram raspados de seu ponto no tempo e esmagados para a vizinhança do presente. Restam poucos vestígios reconhecíveis: lente de vidro, serifa de tinta, parafuso corroído por ácido e fita de fio." />
+    <xtagGrammar adjunctNoun="monte" massNoun="true" Gender="M" />
+  </object>
+  <object Name="Wax Nodule" Load="Merge">
+    <part Name="Render" DisplayName="nódulo de cera" />
+    <part Name="Description" Short="É um volume de matéria cerosa, secretada por plantas e resfriada em bloco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bouquet" Load="Merge">
+    <part Name="Render" DisplayName="buquê de flores" />
+    <part Name="Description" Short="Beleza colorida e úmida de vida foi reunida em barbante para causar efeito. Agora caules mortos e pétalas agarram-se uns aos outros com desespero." />
+    <part Name="Food" Message="Saboroso, mas não particularmente satisfatório." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Flowers" Load="Merge">
+    <part Name="Render" DisplayName="flores" />
+    <part Name="Description" Short="São arcas sombreadas de pétalas que guardam segredos de néctar." />
+    <part Name="Food" Message="Saboroso, mas não particularmente satisfatório." />
+    <xtagGrammar adjunctNoun="ramo" massNoun="true" Gender="FP" />
+  </object>
+  <object Name="Crystal Flowers" Load="Merge">
+    <part Name="Render" DisplayName="flores de cristal" />
+    <part Name="Description" Short="Uma flor de quartzo-vela espalha a luz por todo o espectro de cores e a concentra em baldes de pétalas." />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="BaseDataDisk" Load="Merge">
+    <part Name="Description" Short="Sob a comporta de metal, um disco cristalino traz sulcos microscópicos que codificam dados." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Argyve's Data Disk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados carimbado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scratched Data Disk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados arranhado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Stamped Data Disk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados carimbado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Argyve's Data Disk Encoded" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados carimbado}} [com as instruções de {{m|Q Girl}} codificadas]" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ClimberBlueprints" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|planta do escalador projetado por {{m|Q Girl}}}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Decrypted Signal Data Disk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados carimbado}} [com o {{C|sinal}} codificado]" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scrapped Waydroid" Load="Merge">
+    <part Name="Render" DisplayName="droide de patrulha sucateado" />
+    <part Name="Description" Short="Aqui jaz a carcaça metálica de um droide de patrulha inoperante. Foi depenado de suas peças valiosas: fio de cobre, luzes LED e rolamentos de cromo. Já não emite bipes nem zumbidos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dormant Waydroid" Load="Merge">
+    <part Name="Render" DisplayName="{{c|droide de patrulha inativo}}" />
+    <part Name="Description" Short="Aqui jaz um droide de patrulha em sono inconsciente. Poderia um artífice disposto devolver-lhe a vida?" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Grit Gate Dormant Waydroid" Load="Merge">
+    <part Name="Render" DisplayName="{{c|droide de patrulha inativo}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clue_BloodyPatchOfFur" Load="Merge">
+    <part Name="Render" DisplayName="tufo de pelo" />
+    <part Name="Description" Short="Este retalho de pele peluda está manchado de sangue seco." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clue_BloodyWatervine" Load="Merge">
+    <part Name="Render" DisplayName="tufo de vinha-d'água" />
+    <part Name="Description" Short="Há sangue seco nos sulcos salgados deste tufo de vinha-d'água." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clue_SplinteredWeaponHaft" Load="Merge">
+    <part Name="Render" DisplayName="cabo lascado" />
+    <part Name="Description" Short="Estes estilhaços de madeira lascada outrora formavam o cabo de uma arma, que deve ter sido quebrada em combate." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clue_BulgingWaterskin" Load="Merge">
+    <part Name="Render" DisplayName="odre estufado" />
+    <part Name="Description" Short="Este odre está cheio até a boca e lacrado com cera, como se viesse das provisões de um mercador." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clue_CopperNugget" Load="Merge">
+    <part Name="Render" DisplayName="pepita de cobre arranhada" />
+    <part Name="Description" Short="Cobre comprimido em pepita e recolhido de seu depósito natural. Está cortada ao meio por um arranhão." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Clue_GreatSaltbackPrint" Load="Merge">
+    <part Name="Render" DisplayName="pegada gigantesca" />
+    <part Name="Description" Short="Apenas um grande dorso-salino poderia deixar uma pegada do tamanho de uma fonte termal." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Clue_SeveredTongue" Load="Merge">
+    <part Name="Render" DisplayName="língua decepada" />
+    <part Name="Description" Short="Este naco enegrecido pela podridão, de carne fibrosa, pode ter sido a língua doente de alguém." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Clue_YuckwheatChaff" Load="Merge">
+    <part Name="Render" DisplayName="palha de trigo-eca" />
+    <part Name="Description" Short="A palha do caule de trigo-eca tem gosto ainda pior que o próprio caule e nenhum valor medicinal, então não admira que alguém a tenha jogado fora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Clue_Putrescence" Load="Merge">
+    <part Name="Render" DisplayName="putrescência" />
+    <part Name="Description" Short="Entranhas reviradas foram expostas pelo avesso para apodrecer no ar parado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Clue_LeatherScraps" Load="Merge">
+    <part Name="Render" DisplayName="retalhos de couro" />
+    <part Name="Description" Short="Retalhos de couro foram cortados de uma faixa maior para algum projeto desconhecido de couraria." />
+    <xtagGrammar massNoun="true" Gender="MP" />
+  </object>
+  <object Name="Clue_DiscardedBracer" Load="Merge">
+    <part Name="Render" DisplayName="braçal de couro rasgado" />
+    <part Name="Description" Short="O braçal de couro desfia-se no lugar onde foi rasgado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clue_LeatherworkingHammer" Load="Merge">
+    <part Name="Render" DisplayName="martelo de coureiro" />
+    <part Name="Description" Short="Este martelo rústico é do tipo usado para bater rebitadores e vazadores no trabalho em couro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clue_EmptyInjector" Load="Merge">
+    <part Name="Render" DisplayName="injetor usado" />
+    <part Name="Description" Short="Um resíduo analéptico pegajoso ainda reveste o tubo de vidro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clue_BloodyArrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha" />
+    <part Name="Description" Short="Sangue seco mancha a ponta e a haste da flecha de madeira, mas suas penas coloridas permanecem intactas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Clue_VillageStores" Load="Merge">
+    <part Name="Render" DisplayName="provisões da vila" />
+    <part Name="Description" Short="Marcas de contagem no fundo da tampa do baú registram seu conteúdo: pétalas secas de lah, bolachas-de-vinha e odres." />
+    <tag Name="IndefiniteArticle" Value="as" />
+    <tag Name="DefiniteArticle" Value="as" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Clue_WornBracer" Load="Merge">
+    <part Name="Render" DisplayName="braçal de couro gasto" />
+    <part Name="Description" Short="Este braçal de couro está estriado de marcas de sal corporal seco, sinais de uso intenso." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clue_ForeignLeatherworkingTools" Load="Merge">
+    <part Name="Render" DisplayName="ferramentas de coureiro" />
+    <part Name="Description" Short="Goiva, colher, vazador, cinzel, lâmina e tesoura. Estas ferramentas foram feitas por um mestre artesão para a arte da couraria." />
+    <xtagGrammar Gender="FP" />
+  </object>
+</objects>

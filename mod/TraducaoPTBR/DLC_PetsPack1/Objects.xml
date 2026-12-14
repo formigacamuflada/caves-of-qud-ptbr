@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <!-- E-Ros -->
+  <object Name="E-Ros" Load="Merge">
+    <part Name="Render" DisplayName="{{M|E-Ros}}" />
+    <part Name="Description" Short="Antenas abrem-se de seu amplo rosto estânico no ângulo exato para formar o 'frusto do amor' — uma forma fenomenologicamente comprovada para despertar o espírito a preencher o corpo —, e sua expressão é um atlas de sulcos que se lê como desejo mudo." />
+    <part Name="Fetches" SniffMessage="=subject.The==subject.name= =verb:vasculha= a área em busca de presentes." FetchMessage="=subject.The==subject.name= =verb:dispara= para pegar " />
+    <part Name="Preacher" Prefix="E-Ros diz: &amp;W'" Postfix="'&amp;y" Frozen="E-Ros murmura inaudivelmente, envolto em gelo." />
+    <tag Name="PetResponse" Value="irradia alegria" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="E-Ros_LoveCudgel" Load="Merge">
+    <part Name="Render" DisplayName="{{c|clava}} do {{R|amor}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+
+  <!-- Ebenshabat -->
+  <object Name="Ebenshabat" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Ebenshabat}}" />
+    <part Name="Description" Short="Seu chassi é iluminado pelos artefatos da vida: terra espalhada pelo chassi inferior, folhas mortas presas por parafusos aos suportes, líquens inclinando-se ao sol em suas armaduras. Um chapéu amarrotado como gaze sombreia a lúnula de vidro de seu conjunto de sensores, por onde, com uma íris tênue mas dourada, ele observa e medita." />
+    <tag Name="PetResponse" Value="reproduz uma gravação sonora de suco marulhando em uma jarra de vidro,reproduz uma gravação sonora de uma porta rangendo ao abrir,reproduz uma gravação sonora de capim farfalhando,reproduz uma gravação sonora de pessoas murmurando,reproduz de trás para a frente uma gravação sonora de vidro se quebrando" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+
+  <!-- Either / Or -->
+  <object Name="EitherOrPetSpawner" Load="Merge">
+    <part Name="Render" DisplayName="{{M|um / outro}}" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="BaseEitherOrPet" Load="Merge">
+    <part Name="CannotBeInfluenced" Messages="default::=subject.The==subject.name= =verb:é= insensível aos seus afagos." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="EitherPet" Load="Merge">
+    <part Name="Render" DisplayName="{{c|um}}" />
+    <part Name="Description" Short="É você, mas as sombras em seu rosto são projetadas por outro sol e outra agulha. Sua ventura, sua desventura, a totalidade de suas ações: agora você tem um novo contexto para elas. Onde você estende a mão ao galho de uma árvore frutífera por uma maçã-estrela, um também estende a mão — mas o que traz de volta? A resposta se oculta na umbra de mil linhas do tempo." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="OrPet" Load="Merge">
+    <part Name="Render" DisplayName="{{r|outro}}" />
+    <part Name="Description" Short="É você, mas o matiz de seus olhos brilha sob outra lua e outra lâmpada. Seus juízos, suas escolhas... terão mesmo sido seus? Onde outro estende a mão para um espaço em silhueta, você estende a mão para a maçã-estrela de uma árvore frutífera. Seu movimento deve ser a fonte, você deve ser o agente. Ainda assim, você jura que foi outro quem se mexeu primeiro." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+
+  <!-- Ercolano -->
+  <object Name="Ercolano" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Ercolano}}" />
+    <part Name="Description" Short="Madeira de veios espiralados foi arqueada no Ângulo Sublime por um entalhador secreto em três pontos: o encosto de cabeça e os dois pés de balanço. Uma pequena inscrição na tala oblonga afirma que a madeira foi roubada do bosque palaciano de um emir nas Colinas Suspensas e contrabandeada pelo Delta de Homs. Ali, esse estranho misterioso lavrou na madeira uma beleza singela. Mas que outra feitiçaria de bancada foi executada? A cadeira balança por conta própria, e os rangidos tensos de sua fricção são uma língua de noiva para quem escuta." />
+    <tag Name="PetResponse" Value="balança suavemente" />
+    <part Name="Preacher" Prefix="Ercolano diz: &amp;W'" Postfix="'&amp;y" Frozen="Ercolano murmura inaudivelmente sob uma crosta de gelo." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Crowfeather Pillow" Load="Merge">
+    <part Name="Render" DisplayName="travesseiro de {{m|penas de corvo}}" />
+    <part Name="Description" Short="Penas macias de penugem de corvo-luzente foram estofadas em um tecido de malha." />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Esbear -->
+  <object Name="Esbear" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Esbear}}" />
+    <part Name="Description" Short="Embora bípede e trajado de túnica e sandálias, não se trata de um urshiib. Sem espinhos nem perícia técnica de que se possa falar, os talentos deste companheiro ursino residem em sua inexplicável força de ego. O poder brilha por trás de seus olhos, ainda que na ausência de intelecto substancial." />
+    <tag Name="PetResponse" Value="acaricia você de volta,cantarola,espirra,boceja,adormece por um instante,fareja seu braço,repousa uma pata suavemente sobre seu rosto" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+
+  <!-- Frondzie -->
+  <object Name="Frondzie" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Frondzie}}" />
+    <part Name="Description" Short="Arrastando-se sobre incontáveis frondinhas como uma lagarta bajuladora, esta trepadeira esgueira-se pelo seu caminho, sempre à procura de uma plateia digna de sua sagacidade escorregadia." />
+    <tag Name="SpecialPetResponse" Value="{{M|Frondzie}} diz: 'Uau! Esse foi o carinho do mês!'" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Slap Stick" Load="Merge">
+    <part Name="Render" DisplayName="bastão-pastelão" />
+    <part Name="Description" Short="Esta fronde longa e afiada foi adaptada para assumir o serviço onde a diplomacia deixa de bastar." />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Gloaming -->
+  <object Name="Gloaming" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Lusco-Fusco}}" />
+    <part Name="Description" Short="Dois olhos arregalados abrem-se como lagos de margens claras de um outro reino. O simples ato de olhar prende seu próprio olhar em suas correntezas, e você é arrastado por uma procissão de formas espectrais e afogado em suas águas negras antes de emergir de volta à superfície de seu mundo familiar e flutuante. Agora a ave lisa e emplumada se faz visível a você, iluminada por trás por um fulgor distante. Enquanto =pronouns.subjective= sacode as sombras de suas asas, elas parecem assumir a forma de outra coisa." />
+    <tag Name="PetResponse" Value="ulula" />
+    <part Name="CannotBeInfluenced" Messages="default::=subject.The==subject.name= =verb:é= insensível aos seus afagos." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+
+  <!-- Herman -->
+  <object Name="Herman" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Herman}}" />
+    <part Name="Description" Short="Le arconauta mais estranhe que você já viu tem a pele abaulada que parece revolver-se por dentro. Seus movimentos são trêmulos, lentos, imperfeitos, mas coordenados ao menos em algum nível rudimentar. O andar é cambaleante, o semblante é antinatural, mas a intencionalidade por trás de seu sorriso hediondo é, ainda assim, pura." />
+    <tag Name="PetResponse" Value="faz um som pastoso,deforma-se no formato do seu membro,geme em apreço,emite um gorgolejo hediondo,balança no mesmo lugar,ondula por dentro" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+
+  <!-- Hylaeus -->
+  <object Name="Hylaeus" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Hylaeus}}" />
+    <part Name="Description" Short="Os ermos emaranharam suas camadas do mais macio pelo nevado em uma tundra varrida de urze. Um focinho largo =pronouns.subjective= =verb:ostenta:afterpronoun= para escavar o barro úmido de chuva, e uma cauda firme para abanar com vigor. =pronouns.Subjective= =verb:ofega:afterpronoun= e =verb:gane:afterpronoun= em desperto apreço por um companheiro que vale a pena." />
+    <tag Name="PetResponse" Value="late,lambe você,esfrega o focinho em você,põe o focinho no seu colo,choraminga,ofega,rosna" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+
+  <!-- Important Fish -->
+  <object Name="Important Fish" Load="Merge">
+    <part Name="Render" DisplayName="{{M|peixe importante}}" />
+    <part Name="Description" Short="A tecnologia pneumática e de oxigenação ergueu o rio de si mesmo e o tornou móvel. Aço e cromo formam o andaime da carapaça de vidro, e pernas movidas a pistão carregam seu morador aquático pelo mundo. Dentro do aconchegante lar aquático, um peixe importante mordisca um fio de flora fluvial colhido do Rio Svy. Os olhos do peixe encontram os seus." />
+    <tag Name="PetResponse" Value="emite um gorgolejo mecanizado" />
+    <xtagGrammar iArticle="o" Gender="M" />
+  </object>
+  <object Name="ImportantFish_MetalStruts" Load="Merge">
+    <part Name="Render" DisplayName="escoras de metal" />
+    <part Name="Description" Short="Escoras concêntricas de cromo são fixadas em arcos de sessenta graus." />
+    <xtagGrammar Gender="FP" />
+  </object>
+
+  <!-- Iopinax -->
+  <object Name="Iopinax" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Iopinax, o Jovem}}" />
+    <part Name="Description" Short="Sob um manto de pelo encaracolado, depressões malhadas na pele — dodecágonos — captam a claridade filtrada do vasto mundo, batem-na de volta contra si mesma doze vezes e então exalam um brilho suave. Ele ilumina as barbas dos três pescoços finos, cada um esticando uma cabeça para inspecionar as outras e servindo de alavanca para seu par de chifres recurvos. O deus-bode é mudo e severo." />
+    <tag Name="PetResponse" Value="bale uma cascata de tons suaves,bale como uma brisa macia de campina,bale um ruído jubiloso para o mundo,bale de modo apaziguador" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Rock-Scarred Hoof" Load="Merge">
+    <part Name="Render" DisplayName="casco marcado por pedras" />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Lorent Epsome -->
+  <object Name="LorentEpsomeSummoner" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Lorent Epsome, Cavaleiro-Fantasma Aberrante}}" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Lorent Epsome" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Lorent Epsome, Cavaleiro-Fantasma Errante}}" />
+    <part Name="Description" Short="Oscilando na escuridão, uma teia de luz dispersa luta para permanecer singular. Embora presa à forma de um monstro, sua silhueta é suavizada por milhões de voxels arrancados de lugar, derivando para baixo em ondas de neve estática recém-caída." />
+    <tag Name="PetResponse" Value="é incorpóreo e nada sente" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="BrokenPhylactery" Load="Merge">
+    <part Name="Render" DisplayName="filactério {{r|quebrado}}" />
+    <part Name="Description" Short="Crostas de madeira de lei agarram-se a um núcleo azinhavrado e amassado. Nesse cromo encovado, a luz refletida torce-se em uma estranha semelhança com o real." />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Lyy -->
+  <object Name="Lyy" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Lyy}}" />
+    <part Name="Description" Short="Pele úmida cor de pistache arfa ao redor de suas diminutas narinas como colinas em miniatura pegas em uma enchente. Ele pousa confortavelmente sobre suas perninhas graveto, e seus olhos luminosos como estrelas observam o vasto mundo. O chão ao seu redor está molhado com as pegadas de tinta de pés palmados; o bebê pontilhado irrompeu do reino do imaginário." />
+    <part Name="Preacher" Prefix="Lyy coaxa: &amp;W'" Postfix="'&amp;y" Frozen="Lyy coaxa inaudivelmente, preso no gelo." />
+    <part Name="LeaksFluid" MessageVerb="secreta" />
+    <tag Name="PetResponse" Value="coaxa" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+
+  <!-- Man Opener -->
+  <object Name="Man Opener" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Abre-Homens}}" />
+    <part Name="Description" Short="Embora quase extinto hoje em dia, durante algumas breves décadas o besouro-de-fosso foi um acessório indispensável em qualquer forte de bandidos ou caverna de assassinos. Ostentando um par de chifres articulados, um besouro-de-fosso determinado prima em sua atividade favorita: descascar armaduras e banquetear-se com o conteúdo. Tão violentamente leal quanto afetuosa, Abre-Homens é um primor de sua espécie. =pronouns.Subjective= =verb:vaga:afterpronoun= por Qud em busca de um novo guardião, ou ao menos de uma amizade." />
+    <tag Name="PetResponse" Value="empurra a cabeça contra sua mão,solta um coaxar afetuoso para você,esfrega o focinho contra seu flanco,saltita no lugar,gira em um círculo feliz,chilreia contente,dá um empurrãozinho brincalhão em você,coaxa pedindo mais" />
+    <xtagGrammar Proper="true" Gender="F" />
+  </object>
+  <object Name="ManOpenersManOpeners" Load="Merge">
+    <part Name="Render" DisplayName="abre-homens" />
+    <xtagGrammar Gender="MP" />
+  </object>
+
+  <!-- Moldfella -->
+  <object Name="Moldfella" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Moldfella}}" />
+    <part Name="Description" Short="Seu chapéu pende e as dobras em suas lamelas parecem cem sorrisos irônicos." />
+    <tag Name="PetResponse" Value="acaricia você de volta,acaricia você,dá uns tapinhas em você,faz um afago em você" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Moldfella_MoldyKnob" Load="Merge">
+    <part Name="Render" DisplayName="calombo {{g|mofado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- NaN-N/A -->
+  <object Name="Nanna" Load="Merge">
+    <part Name="Render" DisplayName="{{M|NaN-N/A}}" />
+    <part Name="Description" Short="Estivesse sem roupas, alguém poderia confundir este robô com um temível mão-de-serra corta-membros, mas apenas a boa distância. Vestindo um manto humilde e um chapéu de sol, ele se torna ainda menos temível pelo porte pequeno e pelos discos rombos e texturizados que zunem na ponta de cada braço." />
+    <tag Name="PetResponse" Value="brada em alegria extasiada,chacoalha em assombro,entra em estado de transe,dispara música triunfante por um alto-falante danificado" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Sanderhand" Load="Merge">
+    <part Name="Render" DisplayName="{{W|di}}{{w|sc}}{{K|o }}{{w|zu}}{{W|ni}}{{w|dor}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Snakelite -->
+  <object Name="Snakelite" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Snakelite}}" />
+    <part Name="Description" Short="Produto fora de lugar, este estranho aparelho vaga pelos ermos. Seu nome é {{M|Snakelite}}, um farol de publicidade agressiva apregoando mercadorias na voz de um fabricante morto há muito tempo. Enterrada ao lado do criador de {{M|Snakelite}} jaz a razão de se conceder inteligência artificial a um verme mecânico com uma lanterna elétrica por cabeça. Por que lhe deram o comprimento de uma criança humana? Seu propósito seria defender seu dono com violência desapaixonada e desproporcional? Jamais saberemos. {{M|É Snakelite}}!" />
+    <tag Name="PetResponse" Value="toca uma musiquinha animada" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="SafTCoat" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Chassi Articulado com Revestimento Saf-T}}" />
+    <part Name="Description" Short="O chassi de {{M|Snakelite}} é uma maravilha da engenharia de precisão, gerando força com eficiência energética por um preço acessível. O {{M|Revestimento Saf-T}} em seu Snakelite garante que nenhum dano acometa sua família em decorrência da força extraordinária de Snakelite." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SafTLens" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Lente Saf-T}}" />
+    <part Name="Description" Short="Essa lente de Fresnel reforçada em tetraxenovidro, mais conhecida como {{M|Lente Saf-T}}, garante que a iluminação energeticamente eficiente de {{M|Snakelite}} não inflija à sua família as queimaduras de terceiro grau de que {{M|Snakelite}} é perfeitamente capaz." />
+    <xtagGrammar Gender="F" />
+  </object>
+
+  <!-- Uthabatafah -->
+  <object Name="Uthabatafah" Load="Merge">
+    <part Name="Render" DisplayName="{{M|Uthabatafah}}" />
+    <part Name="Description" Short="Casquinhos batem o chão em fúria treinada, e três chifrinhos arqueiam-se para o céu em miniatura ameaçadora. Na pele escamosa cor de ardósia de seu corpo diminuto estende-se um labirinto de filigrana gravada em cicatrizes e, embora pareça obra de um lapidário meticuloso, trata-se na verdade do rastro de cem escaramuças e de uma redução gratuita de tamanho. Ali, as espirais minúsculas talhadas pela garra do puma logo antes de ser chifrado e espatifado contra o tronco de um diacalipto. Ali, o triângulo diminuto do pique de um guardião, esmagado em uma papa sangrenta e dado aos vermes. Um tranco do destino arrancou de Uthabatafah seu domínio bestial, mas terá lhe dado algo em troca? Por entre a fúria impotente, de que modo existir no mundo em uma nova escala poderia ligá-lo aos outros de maneiras que antes ele jamais teria imaginado?" />
+    <tag Name="SpecialPetResponse" Value="A fúria de {{M|Uthabatafah}} abranda, e ele se aninha contra você." />
+    <tag Name="PetResponse" Value="se aninha em você" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Tiny Rhinox Hoof" Load="Merge">
+    <part Name="Render" DisplayName="casquinho" />
+    <xtagGrammar Gender="M" />
+  </object>
+</objects>

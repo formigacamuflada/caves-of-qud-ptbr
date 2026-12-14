@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="BaseWeeater" Load="Merge">
+    <part Name="Description" Short="A maior parte da forma e da massa deste monte de pelo movido a terra concentra-se na cabeça, onde uma bocarra sem vergonha se escancara como a entrada de uma caverna. Uma tétrade de dentes incisivos está lascada de tanto mastigar fósseis no solo, e um pequeno botão de focinho aponta o caminho para a próxima refeição barrenta." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Weeater" Load="Merge">
+    <part Name="Render" DisplayName="comilinho" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Nutchuck Weeater" Load="Merge">
+    <part Name="Render" DisplayName="comilinho atira-nozes" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Weeater_Nutchuck" Load="Merge">
+    <part Name="Render" DisplayName="atira-nozes" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Projectile_Weeater_Nutchuck" Load="Merge">
+    <part Name="Render" DisplayName="nozes mastigadas" />
+    <part Name="Projectile" PassByVerb="zune" />
+    <xtagGrammar adjunctNoun="bocado" massNoun="false" Gender="FP" />
+  </object>
+  <object Name="Chomping Weeater" Load="Merge">
+    <part Name="Render" DisplayName="comilinho mordedor" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Weeater_Chomping_Bite" Load="Merge">
+    <part Name="Render" DisplayName="mordida estalante" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Matron Weeater" Load="Merge">
+    <part Name="Render" DisplayName="comilinho matriarca" />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <object Name="Weeater Burrow" Load="Merge">
+    <part Name="Render" DisplayName="toca" />
+    <part Name="Description" Short="A terra escavada expõe o bolo em camadas do solo em miniatura; raízes partidas, vermes diminutos e cacos de vidro assentam-se sedimentados pelo corte transversal." />
+    <xtagGrammar Gender="F" />
+  </object>
+
+  <object Name="Ingrown Tugger" Load="Merge">
+    <part Name="Render" DisplayName="puxador encravado" />
+    <part Name="Description" Short="Uma coroa incrustada na parede cintila sob poeira espectral, e seus tentáculos agarram presas para arremessá-las através de fissuras capilares no espaço-tempo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tuggers_Fronds" Load="Merge">
+    <part Name="Render" DisplayName="arpéus" />
+    <xtagGrammar Gender="MP" />
+  </object>
+
+  <object Name="Wink Dog" Load="Merge">
+    <part Name="Render" DisplayName="cão-piscadela" />
+    <part Name="Description" Short="As patas dianteiras do filhote equilibram-se no fio afiado da expectativa, e =pronouns.subjective= =verb:ofega:afterverb= na jubilosa imaginação do que pode vir a seguir. Um redemoinho de poeira e pelos, conjurado de algum canto do outro lado da sala, forma um halo em torno de seu focinho comprido." />
+    <mutation Entry="Teleport Others" ActivationMessage="=subject.T= =verb:late=! O espaço-tempo gorgoleja na região." />
+    <tag Name="PetResponse" Value="=subject.T= =verb:late=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <object Name="Jolly Walker" Load="Merge">
+    <part Name="Render" DisplayName="andarilho-alegre" />
+    <part Name="Description" Short="Sua raiz principal bifurca-se em um par de pernas de passo altivo; sua folhagem brota rumo ao sol com confiança. Impelido por enchentes glaciais e outras correntes migratórias, ele e seu povo da terra arrancaram-se mutuamente de seu jardim feérico e marcharam juntos pelo mundo enlouquecido." />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <object Name="Treasure Grass" Load="Merge">
+    <part Name="Render" DisplayName="capim-tesouro" />
+    <part Name="Description" Short="Folhas sob a inflorescência curvam-se dobradas contra o vento na guarda de um entulho brilhante." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Treasure Grass Blade" Load="Merge">
+    <part Name="Render" DisplayName="folha de capim" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Giant Treasure Grass" Load="Merge">
+    <part Name="Render" DisplayName="capim-tesouro gigante" />
+    <part Name="Description" Short="Folhas gigantes sob a inflorescência curvam-se dobradas contra o vento na guarda de um entulho brilhante." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Giant Treasure Grass Blade" Load="Merge">
+    <part Name="Render" DisplayName="folha de capim gigante" />
+    <xtagGrammar Gender="F" />
+  </object>
+
+  <!-- Sphinxes -->
+  <object Name="BaseSphinx" Load="Merge">
+    <tag Name="LairName" Value="poleiro" />
+    <tag Name="LairPulldownMessage" Value="Um súbito morro talha um bisel escuro no horizonte. Deseja investigar?" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Desert Sphinx" Load="Merge">
+    <part Name="Render" DisplayName="esfinge do deserto" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Snow Sphinx" Load="Merge">
+    <part Name="Render" DisplayName="esfinge da neve" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sea Sphinx" Load="Merge">
+    <part Name="Render" DisplayName="esfinge do mar" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Jungle Sphinx" Load="Merge">
+    <part Name="Render" DisplayName="esfinge da selva" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Moon Sphinx" Load="Merge">
+    <part Name="Render" DisplayName="esfinge lunar" />
+    <xtagGrammar Gender="F" />
+  </object>
+
+  <!-- NPCs -->
+  <object Name="Axiothea" Load="Merge">
+    <part Name="Render" DisplayName="Axiothea" />
+    <part Name="Description" Short="Houve um dia, depois que uma caravana de mercadores de dromedários e estrangeiros vindos das grandes cavidades da terra roçou a borda do pântano salgado e encolheu à escala de sonho no horizonte, em que o gato da vila arrebitou as orelhas. Os lavradores de umidade são treinados na arte de reparar, e seguiram o olhar da criatura até uma pilha de cestos derrubados por um vento não sentido. Sob um deles, nas longas sombras do Sol-Poente, uma filhote de orelhas cheias de sal dormia quieta. =pronouns.Subjective= acordou (por fim), comeu, latiu e saltitou de alegria. Depois veio o sono outra vez. Os lavradores sorriram, sabendo que o arrepio na pele de um novo ritmo de vida só se sente um punhado de vezes antes que todo sentir se torne memória." />
+    <xtagGrammar Proper="true" Gender="F" />
+  </object>
+</objects>

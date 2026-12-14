@@ -98,7 +98,7 @@
   <string Context="Growl Success" ID="=subject.Does:subdue= =object.the.name= into joining =subject.them=.">=subject.Does:subjuga= =object.the.name=, que se junta ao grupo.</string>
 
   <!-- Objetos pendurados e colheita -->
-  <string Context="Hangable DisplayName Tag" ID="{{y|[hanging]}}" OrderAdjust="0">{{y|[pendurado]}}</string>
+  <string Context="Hangable DisplayName Tag" ID="{{y|[hanging]}}" OrderAdjust="0">{{y|[pendurad{g:o:a:e}]}}</string>
   <string Context="Hangable DisplayName Tag" ID="{{y|[on ground]}}" OrderAdjust="0">{{y|[no chão]}}</string>
   <string Context="Harvestable DefaultVerb" ID="harvest">colhe</string>
   <string Context="Harvestable FromRandomTable" ID="=subject.Does#verb= =result.a.name= =subject.from.its.direction:ifAny#direction=.">=subject.Does#verb= =result.a.name= =subject.from.its.direction:ifAny#direction=.</string>
@@ -191,10 +191,10 @@
   <string Context="HydrationStage Amphibious Wet" ID="Wet">Molhado</string>
 
   <!-- Hydropon e orientação de flechas -->
-  <string Context="Hydropon Discovery Text" ID="You discovered the Hydropon.">Você descobriu o Hydropon.</string>
-  <string Context="Hydropon Terrain Short Description" ID="It's the hydropon.">É o Hydropon.</string>
-  <string Context="HydroponSurface Discovery Mural Text" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the Hydropon.">=spice:commonPhrases.intrepid.!random|capitalize= =name= descobriu o Hydropon.</string>
-  <string Context="HydroponTerrain DisplayName" ID="Hydropon">Hydropon</string>
+  <string Context="Hydropon Discovery Text" ID="You discovered the Hydropon.">Você descobriu o Hidropon.</string>
+  <string Context="Hydropon Terrain Short Description" ID="It's the hydropon.">É o Hidropon.</string>
+  <string Context="HydroponSurface Discovery Mural Text" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the Hydropon.">=spice:commonPhrases.intrepid.!random|capitalize= =name= descobriu o Hidropon.</string>
+  <string Context="HydroponTerrain DisplayName" ID="Hydropon">Hidropon</string>
   <string Context="IArrowGuidanceModification Status Off" ID="Arrow guidance is off.">A orientação das flechas está desligada.</string>
   <string Context="IArrowGuidanceModification Status On" ID="Arrow guidance is on.">A orientação das flechas está ligada.</string>
 
@@ -343,7 +343,7 @@
   <!-- Joppa: zelotes e construção do mundo -->
   <string Context="JollyWalkers New Friend" ID="The jolly befriend =object.a.name=!">Os joviais fazem amizade com =object.a.name=!</string>
   <string Context="Joppa Zealot Yell" ID="=subject.Does:yell=, {{W|'=message='}}">=subject.Does:grita=, {{W|'=message='}}</string>
-  <string Context="Joppa Zealot Yells" ID="Who ventures into the Great Salt Desert, and nearer the Six Day Stilt?">Quem se aventura pelo Grande Deserto de Sal, e cada vez mais perto do Six Day Stilt?</string>
+  <string Context="Joppa Zealot Yells" ID="Who ventures into the Great Salt Desert, and nearer the Six Day Stilt?">Quem se aventura pelo Grande Deserto de Sal, e cada vez mais perto da Palafita dos Seis Dias?</string>
   <string Context="Joppa Zealot Yells" ID="Hmm, what of your artifacts? Make an offering of them to Shekhinah at the Sacred Well.">Hmm, e quanto aos seus artefatos? Faça uma oferenda deles a Shekhinah no Sacred Well.</string>
   <string Context="Joppa Zealot Yells" ID="The beauty! My stomach is in stirs.">Que beleza! Meu estômago se revira.</string>
   <string Context="Joppa Zealot Yells" ID="Is it a dybbuk that possesses the robot? It should be sacred and still.">Será um dybbuk que possui o robô? Ele deveria ser sagrado e imóvel.</string>

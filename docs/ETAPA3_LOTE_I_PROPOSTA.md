@@ -1,7 +1,6 @@
 # Etapa 3 — Lote I: Objetos ocultos (fim de jogo) — PROPOSTA DE TERMOS
 
-> **Status: proposta, aguardando aprovação do usuário** (preparada em 2026-12-12). Nada foi traduzido nos arquivos do mod.
-> Depois de aprovada, os termos vão para `GLOSSARIO.md` seção 7 e o lote é traduzido. **Contém spoilers do fim de jogo.**
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; todas as 8 decisões aprovadas conforme recomendado, incluindo `Mover` → **andor**, `Arrivarium` → **Chegadouro**, `Northwise moors` → **ancoradouros rumo-norte**, `orquídea-estelar` com hífen e `anéis esmagadores`). Pronta para tradução.
 
 - **Volume:** 310 objetos / ~657 textos (lista em `.decomp/etapa3_lotes/I_ocultos.tsv`).
 - **Origem:** `Base/ExampleLanguage/HiddenObjects.example.xml` (texto com ▶) e `Base/ObjectBlueprints/HiddenObjects.xml`

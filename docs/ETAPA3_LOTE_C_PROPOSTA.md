@@ -1,4 +1,6 @@
-# Etapa 3 — Lote C (Artefatos e utensílios): proposta de termos — **proposta, aguardando aprovação**
+# Etapa 3 — Lote C (Artefatos e utensílios): proposta de termos — **APROVADA em 2026-12-14**
+
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; todas as 10 decisões aprovadas conforme recomendado). Pronta para tradução.
 
 - **Volume:** 330 objetos / 522 textos (228 `DisplayName`, 238 `Short`, 14 `RulesDescription Text` + 10 `GenotypeAlt`
   dos tônicos, e o resto em mensagens, `adjunctNoun`, `massNoun`, artigos e `NameForStatus`).

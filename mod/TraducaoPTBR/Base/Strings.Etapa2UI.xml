@@ -307,7 +307,7 @@
   <string Context="GlimmerAlteration Decreases" ID="Reduces psychic glimmer by =amount=.">Reduz a cintilação psíquica em =amount=.</string>
   <string Context="QuickenMind Ability Name" ID="Quicken Mind">Acelerar Mente</string>
   <string Context="RocketSkates GetRunningBehavior Ability Name" ID="Power Skate">Patinação a Jato</string>
-  <string Context="SkybearShroud ActivatedAbility Name" ID="Activate Flume-Flier">Ativar Flume-Flier</string>
+  <string Context="SkybearShroud ActivatedAbility Name" ID="Activate Flume-Flier">Ativar Voa-Vapor</string>
   <string Context="Stopsvaalinn ActivatedAbility Name" ID="Activate Stopsvalinn">Ativar Stopsvalinn</string>
   <string Context="SummoningCurio TargetPicker Label" ID="Fabricate =creature.displayNameOnlyDirect|strip=">Fabricar =creature.displayNameOnlyDirect|strip=</string>
   <string Context="TemperatureController Ability Name" ID="Set Target Temperature">Definir Temperatura-Alvo</string>
@@ -503,7 +503,7 @@
   <string Context="Search Input - Placeholder text" ID="{{K|&lt;search&gt;}}">{{K|&lt;buscar&gt;}}</string>
   <string ID="Deactivate Holographic Decoy">Desativar Chamariz Holográfico</string>
   <string ID="Activate Holographic Decoy">Ativar Chamariz Holográfico</string>
-  <string ID="Activate Flume-Flier">Ativar Flume-Flier</string>
+  <string ID="Activate Flume-Flier">Ativar Voa-Vapor</string>
   <string ID="Activate Stopsvalinn">Ativar Stopsvalinn</string>
   <string ID="Change Grip">Mudar Empunhadura</string>
   <string ID="Confusion">Confusão</string>

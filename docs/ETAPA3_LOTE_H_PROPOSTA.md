@@ -1,4 +1,6 @@
-# Etapa 3 — Lote H: Terreno e lugares — PROPOSTA DE TERMOS (**proposta, aguardando aprovação**)
+# Etapa 3 — Lote H: Terreno e lugares — PROPOSTA DE TERMOS (**APROVADA em 2026-12-14**)
+
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; todas as 10 decisões aprovadas conforme recomendado, incluindo manter grafia do jogo nos nomes bíblicos, `Breu-de-Baixo`, `Rio Opala` e incluir `Worlds.xml` no lote). Pronta para tradução.
 
 Volume: **336 objetos / ~785 textos** (`.decomp/etapa3_lotes/H_terreno.tsv`) + `Biomes.example.xml` (4 biomas, 22 textos).
 Origem: `Walls.example.xml` (paredes, gemas de parede, cercas, paredes holográficas, armadilhas, campos de força, Palafita,

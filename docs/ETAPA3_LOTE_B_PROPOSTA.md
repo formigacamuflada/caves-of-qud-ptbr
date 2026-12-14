@@ -1,4 +1,6 @@
-# Etapa 3 — Lote B: Armaduras e escudos (**proposta, aguardando aprovação**)
+# Etapa 3 — Lote B: Armaduras e escudos (**APROVADA em 2026-12-14**)
+
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; todas as 10 decisões aprovadas conforme recomendado, incluindo `adjunctNoun="par"` + armaduras contáveis, `rondure` → **orbe** para esferas / **Redomas** só para Iber, `Flume-Flier` → **Voa-Vapor**, `Great Machine` → **Grande Máquina**). Pronta para tradução.
 
 - **Volume:** 239 objetos / ~622 textos (nome, descrição, textos de regra, verbos e mensagens).
 - **Origem:** `Items.example.xml`, seções "Body" → "End Armor" (corpo, costas, cabeça, rosto, braço, mãos, pés,

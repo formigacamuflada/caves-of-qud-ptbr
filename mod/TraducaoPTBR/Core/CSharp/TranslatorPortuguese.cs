@@ -125,15 +125,29 @@ namespace TraducaoPTBR.Language
 
         public override string DefiniteArticle(DefiniteArticleParams Params)
         {
-            if (IsProperObject(Params.Object))
+            if (!Params.UsingAdjunctNoun && IsProperObject(Params.Object))
             {
                 return Params.UseAsDefault ?? string.Empty;
+            }
+
+            if (Params.UsingAdjunctNoun)
+            {
+                ResolveGenderAndNumber(null, Params.Word, out bool adjFem, out bool adjPl);
+                string adjArt = adjFem ? (adjPl ? "as" : "a") : (adjPl ? "os" : "o");
+                return ApplyCapitalAndSpace(adjArt, Params.Capital);
             }
 
             string custom = GetBlueprintGrammarTag(Params.Object, "DefiniteArticle");
             if (!string.IsNullOrEmpty(custom))
             {
                 return ApplyCapitalAndSpace(custom, Params.Capital);
+            }
+
+            if (Params.Object != null && Params.Object.Brain != null)
+            {
+                GeneroPT g = PortugueseGender.Classify(Params.Object);
+                string artCriatura = PortugueseGender.Pick(g, "o", "a", "le", "le", "os", "as");
+                return ApplyCapitalAndSpace(artCriatura, Params.Capital);
             }
 
             ResolveGenderAndNumber(Params.Object, Params.Word, out bool isFeminine, out bool isPlural);
@@ -158,15 +172,29 @@ namespace TraducaoPTBR.Language
                 if (w.Length > 0 && (char.IsDigit(w[0]) || (k < w.Length && char.IsDigit(w[k])) || w[0] == '+' || w[0] == '-'))
                     return string.Empty;
             }
-            if (IsProperObject(Params.Object))
+            if (!Params.UsingAdjunctNoun && IsProperObject(Params.Object))
             {
                 return string.Empty;
+            }
+
+            if (Params.UsingAdjunctNoun)
+            {
+                ResolveGenderAndNumber(null, Params.Word, out bool adjFem, out bool adjPl);
+                string adjArt = adjFem ? (adjPl ? "umas" : "uma") : (adjPl ? "uns" : "um");
+                return ApplyCapitalAndSpace(adjArt, Params.Capital);
             }
 
             string custom = GetBlueprintGrammarTag(Params.Object, "IndefiniteArticle");
             if (!string.IsNullOrEmpty(custom))
             {
                 return ApplyCapitalAndSpace(custom, Params.Capital);
+            }
+
+            if (Params.Object != null && Params.Object.Brain != null)
+            {
+                GeneroPT g = PortugueseGender.Classify(Params.Object);
+                string artCriatura = PortugueseGender.Pick(g, "um", "uma", "ume", "ume", "uns", "umas");
+                return ApplyCapitalAndSpace(artCriatura, Params.Capital);
             }
 
             ResolveGenderAndNumber(Params.Object, Params.Word, out bool isFeminine, out bool isPlural);
@@ -301,6 +329,38 @@ namespace TraducaoPTBR.Language
             return trimmed + " ";
         }
 
+        /// <summary>
+        /// Adjetivo de bioma depois do nome da zona e concordando com gênero/número
+        /// (ex.: "pântano salgado gosmento", "dunas de sal gosmentas", "selva fechada enferrujada").
+        /// </summary>
+        public override void MutateZoneName(MutateZoneNameParams Params)
+        {
+            var buffer = Params.Buffer;
+            if (buffer == null) return;
+            string zoneNameSurface = ZoneNameSurface;
+            if (buffer.Length == 0 || buffer.Equals(zoneNameSurface))
+            {
+                buffer.Rebase(Params.Noun);
+                return;
+            }
+            if (string.IsNullOrEmpty(Params.Adjective))
+            {
+                base.MutateZoneName(Params);
+                return;
+            }
+
+            string baseName = buffer.ToString();
+            string clean = baseName;
+            ExtractArticle(ref clean, out _);
+            ResolveGenderAndNumber(null, clean, out bool fem, out bool plural);
+            GeneroPT gen = plural
+                ? (fem ? GeneroPT.PluralFeminino : GeneroPT.PluralMasculino)
+                : (fem ? GeneroPT.Feminino : GeneroPT.Masculino);
+
+            string adj = TabelaDePadroes.GeneroPorTipo(Params.Adjective, gen);
+            buffer.Append(' ').Append(adj);
+        }
+
         public static void ResolveGenderAndNumber(GameObject obj, string word, out bool isFeminine, out bool isPlural)
         {
             isFeminine = false;
@@ -308,20 +368,19 @@ namespace TraducaoPTBR.Language
 
             if (obj != null)
             {
-                if (obj.IsPlural)
-                {
-                    isPlural = true;
-                }
-
                 string xGender = GetBlueprintGrammarTag(obj, "Gender");
                 if (!string.IsNullOrEmpty(xGender))
                 {
                     isFeminine = xGender.StartsWith("F", StringComparison.OrdinalIgnoreCase);
-                    if (xGender.IndexOf("P", StringComparison.OrdinalIgnoreCase) >= 0)
-                    {
-                        isPlural = true;
-                    }
+                    // Se o XML define gênero explícito singular (ex.: Cloth Overalls -> macacão M),
+                    // só fica plural se o próprio tag indicar P ou se houver pilha (Count > 1).
+                    isPlural = xGender.IndexOf("P", StringComparison.OrdinalIgnoreCase) >= 0 || obj.Count > 1;
                     return;
+                }
+
+                if (obj.IsPlural)
+                {
+                    isPlural = true;
                 }
 
                 var gender = obj.GetGender();

@@ -1,0 +1,1715 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="WaveformWorm_Crush" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|anéis esmagadores}}" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="White Esh" Load="Merge">
+    <part Name="Render" DisplayName="esh branco" />
+    <part Name="Description" Short="Penas brancas como chama se curvam num sinuoso arco de repouso. Suas pernas finas feito gravetos e seu bico de pescador emolduram o corpo em tons de coral e orquídea." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="WhiteEsh_Beak" Load="Merge">
+    <part Name="Render" DisplayName="{{K|bico em gancho}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BaseElderBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-sopro anciã" />
+    <part Name="Description" Short="Escamas ondulantes ladrilham sua forma monstruosa e curvada, e gotículas de condensado salpicam seu queixo inchado. Sua cauda é esticada e rachada pela idade avançada." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ElderFireBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-chama anciã" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ElderFireBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-chama anciã" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ElderIceBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-geada anciã" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ElderIceBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-geada anciã" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ElderCorrosiveBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-azeda anciã" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ElderCorrosiveBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-azeda anciã" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ElderNormalityBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-nula anciã" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ElderNormalityBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-nula anciã" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ElderPoisonBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-fel anciã" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ElderPoisonBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-fel anciã" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ElderSleepBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-sonho anciã" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ElderSleepBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-sonho anciã" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ElderStunBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-pasmo anciã" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ElderStunBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-pasmo anciã" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ElderConfusionBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-labirinto anciã" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ElderConfusionBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-labirinto anciã" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MopangoCharioteer" Load="Merge">
+    <part Name="Render" DisplayName="mopango auriga" />
+    <part Name="Description" Short="Esta criatura curvada, luminosa e encouraçada repousa permanentemente afixada a um chassi de veículo rebaixado, no qual se monta um par de rodas imaculadas. =pronouns.Subjective= =verb:rola:afterpronoun= por aí com precisão treinada, numa velocidade que supera a de seus parentes andarilhos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MopangoPilgrim" Load="Merge">
+    <part Name="Render" DisplayName="mopango peregrine" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:repousa:afterpronoun= de cócoras num halo suave de luz fria que emana diretamente das placas de sua carapaça blindada e do pelo entre elas. Cada movimento é acompanhado de uma música sibilante enquanto as placas deslizam umas sobre as outras, sussurrando uma prece sem palavras." />
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Humilde,Inescrutável,Impassível,Simples,Singel{g:o:a:e},Longev{g:o:a:e},Deliberad{g:o:a:e}" />
+    <tag Name="HeroNameTitleMayorSyn" Value="sábi{g:o:a:e},oráculo,vidente,farol" />
+    <tag Name="HeroNameTitleMayorSynCap" Value="Sábi{g:o:a:e},Oráculo,Vidente,Farol" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MopangoTombdweller" Load="Merge">
+    <part Name="Render" DisplayName="mopango tumbícola" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:repousa:afterpronoun= de cócoras num halo suave de luz fria que emana diretamente das placas de sua carapaça blindada e do pelo entre elas. Cada movimento é acompanhado de uma música sibilante enquanto as placas deslizam umas sobre as outras, sussurrando uma prece sem palavras." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MopangoWatcher" Load="Merge">
+    <part Name="Render" DisplayName="mopango vigia" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:repousa:afterpronoun= de cócoras num halo suave de luz fria que emana diretamente das placas de sua carapaça blindada e do pelo entre elas. Cada movimento é acompanhado de uma música sibilante enquanto as placas deslizam umas sobre as outras, sussurrando uma prece sem palavras." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Svardym Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de svardym" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Svardym Egg Sac" Load="Merge">
+    <part Name="Render" DisplayName="bolsa de ovos de svardym" />
+    <part Name="Description" Short="Sua membrana nodosa estufa e pulsa enquanto =pronouns.subjective= =verb:luta:afterpronoun= para conter a massa contorcida de vida anfíbia embrionária lá dentro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Svardym Hatchling" Load="Merge">
+    <part Name="Render" DisplayName="svardym filhote" />
+    <part Name="Description" Short="Pés verdes, lustrosos e desproporcionais tamborilam como gotas de chuva: silenciosos quando sozinhos e ensurdecedores em bando. Movido por um metabolismo fulminante e sacudido por pontadas atrozes de fome, =pronouns.subjective= =verb:anseia:afterpronoun= por agarrar a presa com suas patas dianteiras pegajosas e roê-la até o osso." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Svardym_WebbedFoot" Load="Merge">
+    <part Name="Render" DisplayName="pé palmado" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Svardym Scrounge" Load="Merge">
+    <part Name="Render" DisplayName="svardym fuçador" />
+    <part Name="Description" Short="Embora ainda jovem, =pronouns.subjective= =verb:acumulou:afterpronoun= astúcia além da de um filhote e agora também =verb:junta:afterpronoun= bugigangas reluzentes para entesourar. Triturando pólipos de coral na boca e envolvendo os cacos em saliva pegajosa, =pronouns.subjective= =verb:molda:afterpronoun= pelotas de estilhaços afiados feito navalha para lançar contra quem =pronouns.objective= ameaça." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Svardym_Spit" Load="Merge">
+    <part Name="Render" DisplayName="boca de pólipos esmagados" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileSvardymSpit" Load="Merge">
+    <part Name="Render" DisplayName="bolota de restos" />
+    <part Name="Projectile" PassByVerb="esguicha" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Svardym Jut" Load="Merge">
+    <part Name="Render" DisplayName="svardym lasca" />
+    <part Name="Description" Short="Embora ainda jovem, =pronouns.subjective= =verb:acumulou:afterpronoun= astúcia além da de um filhote e agora também =verb:recolhe:afterpronoun= armas para caçar melhor. Partindo um pedaço de coral ao longo de suas linhas de clivagem e mascando-o até gastar, =pronouns.subjective= =verb:talha:afterpronoun= o estilhaço num gume frágil, mas mortal." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Svardym Eld" Load="Merge">
+    <part Name="Render" DisplayName="svardym ancião" />
+    <part Name="Description" Short="Este svardym realizou o que tão poucos outros conseguiram: =pronouns.subjective= =verb:envelheceu:afterpronoun=. De cérebro verrugoso e mais corpulento que seus pares, =pronouns.subjective= =verb:percorre:afterpronoun= a região com seus subalternos, envolto em mantos, à procura de presas vulneráveis aos seus desvios psicais." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Arch Dervish of the Sightless Way" Load="Merge">
+    <part Name="Render" DisplayName="arquidervixe da Senda sem Vista" />
+    <part Name="Description" Short="A gordura foi aparada de seus membros esguios no torno psíquico. As íris de seus olhos são padronizadas com formas que não podem ser traçadas nas geometrias do mundo natural, e =pronouns.subjective= =verb:usa:afterpronoun= uma venda para resguardar seus segredos. Sua arma é imaterial, porém inseparável; foi fiada da mesma substância de pensamento que seu ego. Em torno do pescoço, =pronouns.subjective= =verb:traz:afterpronoun= a gola ornamental; seu domínio do combate abriu a =pronouns.objective= acesso a uma visão mais antiga que a vista." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Astral Tabby" Load="Merge">
+    <part Name="Render" DisplayName="malhado astral" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:tremeluz:afterpronoun= por trás de sua pelagem marmorizada, habitando sincronicamente esta dimensão enquanto espreita os corredores oníricos de seu próprio mundo quimérico." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Astral_Tabby_Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Chrome Pyramid" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pirâmide de cromo}}" />
+    <part Name="Description" Short="Espaço e tempo chacoalham fora de seus gonzos e rasgam sua percepção em pedaços. Através da nova trama cruzada da consciência, o som só chega em ondas, o lustre do cromo explode em supernova e você lentamente toma ciência do volume sulcado de ar ao redor da silhueta de uma pirâmide monstruosa." />
+    <part Name="FabricateFromSelf" NameForStatus="Fábrica de Munições" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ChromePyramid_SpacetimeDistortion" Load="Merge">
+    <part Name="Render" DisplayName="campo de distorção" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dawning Ape" Load="Merge">
+    <part Name="Render" DisplayName="símio da alvorada" />
+    <part Name="Description" Short="Braços metálicos esmagadores e um andar pendular põem em movimento a ideia de que caminhar sobre os nós dos dedos era uma iteração entre vida e máquina. Almofadas faciais artificiais inflam a um tamanho aterrorizante ao redor de sua cabeça de franja cromada, e seu visor facial exprime emoções na clave do poder." />
+    <stag Name="HardMaterial" Value="carcaça" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dawning ape fist" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|punho de símio}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Decarbonizer" Load="Merge">
+    <part Name="Render" DisplayName="descarbonizador" />
+    <part Name="Description" Short="Partículas giram no planetário molecular de seu motor e zumbem contra seu chassi cromado. Fiapos de vida empoeiram o interior de seu canhão elíptico." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileDecarbonizer" Load="Merge">
+    <part Name="Render" DisplayName="{{C|feixe de canhão molecular}}" />
+    <part Name="Projectile" PassByVerb="chia" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dreamcrungle" Load="Merge">
+    <part Name="Render" DisplayName="dreamcrungle" />
+    <part Name="Description" Short="Hastes-âncora úmidas de uma película sem nome se agarram teimosamente ao solo. Um pires cravejado de protuberâncias se encurva para cima e, pousado dentro dele, um globo fumegante gorgoleja sons do outro mundo. Há processos em curso naquelas nuvens úmidas e interiores, mas suas regras permanecem trancadas além do saber." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileCrungleGaze" Load="Merge">
+    <part Name="Render" DisplayName="{{B|olhar crunglante}}" />
+    <part Name="Projectile" PassByVerb="esvoaça" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Sated Dreamcrungle" Load="Merge">
+    <part Name="Render" DisplayName="dreamcrungle saciado" />
+    <part Name="Description" Short="Suas hastes aquietaram-se após o frêmito onírico; o pires escorifica, e o globo fumega com o calor da vida imaginada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Galgal" Load="Merge">
+    <part Name="Render" DisplayName="galgal" />
+    <part Name="Description" Short="Uma trinca de rodas monstruosas e reluzentes orbita uma esfera central de nuvens de xenônio e relâmpagos de gálio. Os raios são de cristaço laminado purgado de suas imperfeições esmeraldas, e os aros são de epitélio leitoso — uma única íris esticada à topologia de um toro — axadrezados por baixo com pupilas. Seu movimento traça a carpintaria dos mundos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Naser Cannon" Load="Merge">
+    <part Name="Render" DisplayName="canhão naser" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileNaserCannon" Load="Merge">
+    <part Name="Render" DisplayName="{{K|feixe naser}}" />
+    <part Name="Projectile" PassByVerb="vibra" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Gamma Moth" Load="Merge">
+    <part Name="Render" DisplayName="mariposa-gama" />
+    <part Name="Description" Short="Vastas asas diáfanas pintadas nos padrões bifurcados da geometria fractalizada açoitam o ar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Gamma Moth Gaze" Load="Merge">
+    <part Name="Render" DisplayName="olhar mutagênico" />
+    <part Name="EnergyAmmoLoader" NameForStatus="Lente Gama" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileGammaMothGaze" Load="Merge">
+    <part Name="Render" DisplayName="{{M|lampejo de luz}}" />
+    <part Name="Projectile" PassByVerb="tremeluz" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Grand Newfather" Load="Merge">
+    <part Name="Render" DisplayName="Grão-Novopai" />
+    <part Name="Description" Short="Grandes lábios brancos pendem de seu rosto encapuzado e de maxilar exagerado na assimetria da decepção. Seu cenho esmaga a maciez para fora de seus olhos antigos e descorados. =pronouns.Subjective= olha para seus grão-novofilhos com uma mistura de afeto cortante e asco. Para =pronouns.objective=, são pequenos fantoches; seus membros precisam ser enrolados em torno das juntas com precisão amorosa, ou acabam esparramados pela própria vontade, inúteis e quebrados." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Gyre Wight Apotheote" Load="Merge">
+    <part Name="Render" DisplayName="espectro do Giro apoteota" />
+    <part Name="Description" Short="Seu ventre está oleoso e inchado pela hemolinfa talhada, e seus membros encolheram e dobraram-se. Agora =pronouns.subjective= =verb:é:afterpronoun= o receptáculo do númen metamórfico; as cicatrizes de seu genoma revolvido subscrevem seu corpo desabado como crostas reluzentes." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Apotheote_Claws" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|garra de unhas reluzentes}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Apotheote_Bite" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|presas limadas}}" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Great Magma Crab" Load="Merge">
+    <part Name="Render" DisplayName="{{R|grande caranguejo de magma}}" />
+    <part Name="Description" Short="Na sua infância, a rocha correu pelo planeta em plumas de magma, derramou-se em cavernas silenciosas e despertou poças de protoplasma a partir de sua inércia quieta. Placas deslizaram e a matéria foi esmagada, pressurizada. Mais tarde, quando a entropia abriu fendas na crosta, seres pegajosos fundiram-se à pedra e avançaram aos tropeços. Em termos geológicos são coisinhas mínimas, mas você insiste que essa escala é a errada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Great Magma Crab Claw" Load="Merge">
+    <part Name="Render" DisplayName="{{R|pinça em brasa}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Leering Stalker" Load="Merge">
+    <part Name="Render" DisplayName="{{r|espreitador escarnecedor}}" />
+    <part Name="Description" Short="Um quarteto de prensas industriais foi arrancado dos tetos abobadados de suas usinas subterrâneas e soldado ao caixão de uma escavadeira. Duas antenas tocam o fluxo perene de dados no ar morto, e um jato de luz vermelha alarga um olho semicerrado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="LeeringStalker_PneumaticPiston" Load="Merge">
+    <part Name="Render" DisplayName="pistão pneumático" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Giant Heap of Chrome Scrap" Load="Merge">
+    <part Name="Render" DisplayName="pilha gigante de sucata de {{c|cromo}}" />
+    <part Name="Description" Short="Chapas e peças de cromo foram arrancadas de suas juntas soldadas e empilhadas num monte gigantesco de sucata." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Monad" Load="Merge">
+    <part Name="Render" DisplayName="mônada" />
+    <part Name="Description" Short="Uma tríade de transformações ganha contornos agudos contra a física difusa do tempo terrestre. O triângulo é inerte e de substância algébrica, mas a quietude escorre de seus braços incolores; objetos ao redor de =pronouns.objective= são forçados a conjuntos desconhecidos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="n-Dimensional Starshell" Load="Merge">
+    <part Name="Render" DisplayName="casco-estelar n-dimensional" />
+    <part Name="Description" Short="Escudos pontiagudos e expressivos se espalham pelo dorso largo como um mosaico cartográfico. A topografia de um outro-lugar está gravada em queratina interdimensional." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Starshell_Bite" Load="Merge">
+    <part Name="Render" DisplayName="mordida {{K|umbral}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Phase Cannon Tinker" Load="Merge">
+    <part Name="Render" DisplayName="artífice de canhão de fase" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Saltwurm" Load="Merge">
+    <part Name="Render" DisplayName="kraken do sal" />
+    <part Name="Description" Short="Uma avalanche de sal que desaba de uma falsa duna revela algo saído do sonho dolorido do mundo tardio: uma gruta viva de iodo, nutrida até seu porte implausível pela vasta e flutuante planície de ondas de Moghra'yi. Uma cortina de chuva de vidro escorre pela entrada de seu filtro alimentar e, atrás dele, o planeta ingerido se deposita em faixas pulverizadas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Saltwurm_Crush" Load="Merge">
+    <part Name="Render" DisplayName="anéis esmagadores" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Saltwurm Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de kraken do sal" />
+    <part Name="Food" Message="Delicioso!" />
+    <part Name="Description" Short="Anéis colossais de corpo esponjoso de verme jazem murchos e imóveis. Cerdas do tamanho de espadas arranham a terra." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Star Kraken" Load="Merge">
+    <part Name="Render" DisplayName="kraken estelar" />
+    <part Name="Description" Short="Uma plataforma continental inteira de massa corporal semicalcificada, cor de orquídea-estelar, rasteja sobre a terra fazendo tremer pedra, cromo, madeira e latão. Centenas de milhares de espinhos ventrais põem em movimento seu quincunce de braços ciclópicos, e um delta de músculos estomacais em subducção agarra e absorve a matéria para dentro de seus limites estelares somáticos. Em seu rastro ergue-se uma arcologia de fragmentos de mundo desarranjados." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="StarKraken_Arm" Load="Merge">
+    <part Name="Render" DisplayName="braço ciclópico" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Unimax" Load="Merge">
+    <part Name="Render" DisplayName="unimax" />
+    <part Name="Description" Short="Crina equina atapeta sua bela musculatura como chuva branca sobre o Mar Pálido, açoitada por flâmulas de juba magenta. Ela e sua cauda são estandartes de um reino Perdido e Jamais. Sobre a cabeça, um sonho é prometido: o osso corre para si mesmo até um ponto-nada e é embainhado pelo sopro do Tempo na queratina da cintilância." />
+    <tag Name="IndefiniteArticle" Value="um" />
+    <tag Name="SimpleConversation" Value="{{emote|*relincho baixo*}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Unimax_Kick" Load="Merge">
+    <part Name="Render" DisplayName="coice" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Unimax Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de unimax" />
+    <part Name="Description" Short="Uma forma branca desaba como uma cidade-colina abandonada. Seus estandartes púrpuras jazem imóveis." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Vantabloom" Load="Merge">
+    <part Name="Render" DisplayName="vantaflor" />
+    <part Name="Description" Short="Pétalas sombrias inclinam-se para um ponto interior de harmonia e formam um belo cálice floral. A luz escorre da borda de sua influência e infiltra-se no vazio." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Zero Jell" Load="Merge">
+    <part Name="Render" DisplayName="{{y|geleia-zero}}" />
+    <part Name="Description" Short="Partículas estalam numa placenta vítrea que separa o mundo desordenado de uma grande cúpula interior de desordem ainda mais vasta. =pronouns.Subjective= move-se num foxtrote quantizado, tremulando pela fronteira do espaço-tempo local e só se fixando em algum lugar quando o emaranhamento exige." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Entropic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode entrópico}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="VehicleTemplarMech" Load="Merge">
+    <part Name="RulesDescription" Text="Esta criatura não se cura sozinha e precisa ser reparada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mech_Kick" Load="Merge">
+    <part Name="Render" DisplayName="chute" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="VehicleTemplarMech1" Load="Merge">
+    <part Name="Render" DisplayName="mecha do templo Mk Ia" />
+    <part Name="Description" Short="Um traje hominídeo de cromo foi articulado a partir de peças arrancadas ao bolo em camadas do tempo: escoras de equilíbrio marteladas de dirigíveis estelares esmagados, molas de eixo principal extraídas de capelas flutuantes, atuadores talhados dos corações mecânicos de centros urbanos, tomadas sopradas de vidro fundido de luminárias. Um dos braços termina numa lâmina gigante, usinada à forma final nas prensas dos Devoradores que estampam obras de arte no modo perpétuo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MachinedEdge" Load="Merge">
+    <part Name="Render" DisplayName="{{c|gume usinado}}" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="VehicleTemplarMech2" Load="Merge">
+    <part Name="Render" DisplayName="mecha do templo Mk Ib" />
+    <part Name="Description" Short="Um traje hominídeo de cromo foi articulado a partir de peças arrancadas ao bolo em camadas do tempo: escoras de equilíbrio marteladas de dirigíveis estelares esmagados, molas de eixo principal extraídas de capelas flutuantes, atuadores talhados dos corações mecânicos de centros urbanos, tomadas sopradas de vidro fundido de luminárias. Uma haste de prótons coroa cada ombro, lascada no raio Z nas oficinas de espelhos da terra inferior." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ShoulderMountedLightCannon" Load="Merge">
+    <part Name="Render" DisplayName="canhão de luz de ombro" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileShoulderMountedLightCannon" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|feixe de prótons}}" />
+    <part Name="Projectile" PassByVerb="crepita" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="VehicleTemplarMech3" Load="Merge">
+    <part Name="Render" DisplayName="mecha do templo Mk II" />
+    <part Name="Description" Short="Um traje-deus de cromo brilha no óleo-sangue batismal da Grande Cisterna, onde, mesmo de pé na bacia mais funda, =pronouns.subjective= rompeu as vigas da caverna. Tranças de uuflax cingidas com laços de folha de ouro extramundana derramam-se da coroa-radar sobre seu chassi deltoide. Cada peça de seu vidro e cromo veio do coração arcológico, envolta em resina, içada por correntes e escovada a quente na fundição do templo. A escotilha de entrada ostenta o tapete sigilar do piloto, que entrou para ancorar-se ali anos atrás e agora comunga com a Deidade." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="GiganticMachineHull" Load="Merge">
+    <part Name="Render" DisplayName="{{c|casco de máquina}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="MechaPowerCore" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de energia do mecha" />
+    <part Name="Description" Short="Uma gaiola escaldante de torrente termonuclear é reforçada por semicondutores. Há reentrâncias na carcaça para transporte assistido." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Vertical Launcher" Load="Merge">
+    <part Name="Render" DisplayName="lançador vertical" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileVerticalLauncher" Load="Merge">
+    <part Name="Render" DisplayName="{{b|feixe de mira}}" />
+    <part Name="Projectile" PassByVerb="risca o ar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="VLImpactTarget" Load="Merge">
+    <part Name="Render" DisplayName="" />
+  </object>
+  <object Name="Daughter of Exile" Load="Merge">
+    <part Name="Render" DisplayName="filha do Exílio" />
+    <part Name="Description" Short="Manchas de óleo e queimaduras de arco elétrico riscam a carne que espreita sob o frusto de seu hábito, e as ferramentas presas ao cinturão fazem seus calções cederem ao peso. =pronouns.Subjective= =verb:segue:afterpronoun= guiada pelo bordado do emblema diaspórico de sua ordem, guarnecido com uma agulha magnética que aponta para os jardins selvagens além da muralha." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Giant Clam" Load="Merge">
+    <part Name="Render" DisplayName="marisco gigante" />
+    <part Name="Description" Short="Imensas meias-conchas onduladas de cálcio estão polvilhadas de musgo e algas. Elas repousam num ângulo aberto e convidativo, e o músculo-portal em seu centro palpita com regularidade espaço-temporal." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="PsychicSeekerHunter" Load="Merge">
+    <part Name="Render" DisplayName="caçador da Senda sem Vista" />
+    <part Name="Description" Short="Envolvendo o corpo frágil desta figura errante está o hábito de sua ordem: vestes cor de massa cinzenta e uma venda sobre os olhos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="TinkerTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|torreta}}" />
+    <part Name="Description" Short="Uma arma está montada sobre as pernas abertas de um tripé automatizado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SecurityTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|torreta de mosquete}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="RifleTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|torreta de fuzil}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Microturret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|microtorreta}}" />
+    <part Name="FabricateFromSelf" NameForStatus="Fábrica de Munições" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ChaingunTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|torreta de metralhadora}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="LaserTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{B|torreta laser}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ChainLaserEmplacement" Load="Merge">
+    <part Name="Render" DisplayName="{{B|posto de laser de rajada}}" />
+    <part Name="Description" Short="Três canos de aço encaixam-se num triângulo de arestas arqueadas e ritualismo luminoso. Eles repousam sobre uma base servoarticulada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="RocketTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{G|torreta de foguetes}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Plant Turret" Load="Merge">
+    <part Name="Render" DisplayName="{{g|planta cuspidora}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="LiquidLichen" Load="Merge">
+    <part Name="Render" DisplayName="{{B|líquen líquido}}" />
+    <part Name="Description" Short="Seus lobos folhosos ruborizam e umedecem-se de líquido." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="honeyLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{w|mel}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{w|mel}} gigante" message="Você avista uma lágrima de {{w|mel}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="honeyLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{w|mel}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{w|mel}}" message="Você avista uma lágrima de {{w|mel}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="waxLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{Y|cera}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{Y|cera}} gigante" message="Você avista uma lágrima de {{Y|cera}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="waxLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{Y|cera}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{Y|cera}}" message="Você avista uma lágrima de {{Y|cera}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="inkLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{K|tinta}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{K|tinta}} gigante" message="Você avista uma lágrima de {{K|tinta}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="inkLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{K|tinta}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{K|tinta}}" message="Você avista uma lágrima de {{K|tinta}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="sapLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{W|seiva}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{W|seiva}} gigante" message="Você avista uma lágrima de {{W|seiva}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="sapLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{W|seiva}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{W|seiva}}" message="Você avista uma lágrima de {{W|seiva}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="lavaLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{lava|lava}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{lava|lava}} gigante" message="Você avista uma lágrima de {{lava|lava}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="lavaLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{lava|lava}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{lava|lava}}" message="Você avista uma lágrima de {{lava|lava}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="acidLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{G|ácido}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{G|ácido}} gigante" message="Você avista uma lágrima de {{G|ácido}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="acidLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{G|ácido}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{G|ácido}}" message="Você avista uma lágrima de {{G|ácido}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="wineLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{m|vinho}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{m|vinho}} gigante" message="Você avista uma lágrima de {{m|vinho}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="wineLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{m|vinho}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{m|vinho}}" message="Você avista uma lágrima de {{m|vinho}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="slimeLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{g|gosma}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{g|gosma}} gigante" message="Você avista uma lágrima de {{g|gosma}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="slimeLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{g|gosma}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{g|gosma}}" message="Você avista uma lágrima de {{g|gosma}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ciderLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{R|sidra}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{R|sidra}} gigante" message="Você avista uma lágrima de {{R|sidra}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ciderLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{R|sidra}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{R|sidra}}" message="Você avista uma lágrima de {{R|sidra}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="waterLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{B|água}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{B|água}} gigante" message="Você avista uma lágrima de {{B|água}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="waterLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{B|água}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{B|água}}" message="Você avista uma lágrima de {{B|água}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="gelLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{Y|gel}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{Y|gel}} gigante" message="Você avista uma lágrima de {{Y|gel}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="gelLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{Y|gel}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{Y|gel}}" message="Você avista uma lágrima de {{Y|gel}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="asphaltLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{K|asfalto}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{K|asfalto}} gigante" message="Você avista uma lágrima de {{K|asfalto}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="asphaltLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{K|asfalto}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{K|asfalto}}" message="Você avista uma lágrima de {{K|asfalto}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="saltLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{Y|sal}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{Y|sal}} gigante" message="Você avista uma lágrima de {{Y|sal}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="saltLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{Y|sal}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{Y|sal}}" message="Você avista uma lágrima de {{Y|sal}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="oilLichen" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{K|óleo}} gigante" />
+    <part Name="SecretObject" text="Uma lágrima de {{K|óleo}} gigante" message="Você avista uma lágrima de {{K|óleo}} gigante." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="oilLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="lágrima de {{K|óleo}}" />
+    <part Name="SecretObject" text="Uma lágrima de {{K|óleo}}" message="Você avista uma lágrima de {{K|óleo}}." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SoupSludge" Load="Merge">
+    <part Name="Render" DisplayName="lama {{c|caldosa}}" />
+    <part Name="Description" Short="Despertada para a vida — ou algo próximo da vida — pela troca iônica entre uma sopa primordial ultrarreativa e seu primo líquido, a lama repete um processo encenado em trilhões de mundos-rocha que orbitam estrelas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Acidic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{G|pseudópode ácido}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Magmatic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{R|pseudópode magmático}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Honeyed Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{w|pseudópode adocicado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Sugary Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode açucarado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Waxen Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode ceroso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tarry Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode betuminoso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Watery Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{B|pseudópode aquoso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Salty Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode salgado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Slimy Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{g|pseudópode gosmento}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Unctuous Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode untuoso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Inky Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode manchado de tinta}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Oily Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode oleoso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bloody Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{r|pseudópode ensanguentado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Lush Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{m|pseudópode inebriante}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Spiced Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{r|pseudópode condimentado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Sludgy Pseudopod2" Load="Merge">
+    <part Name="Render" DisplayName="{{w|pseudópode lamacento}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Gooey Pseudopod2" Load="Merge">
+    <part Name="Render" DisplayName="{{G|pseudópode melecado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Putrid Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode pútrido}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Oozing Pseudopod2" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode lodoso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Luminous Pseudopod2" Load="Merge">
+    <part Name="Render" DisplayName="{{C|pseudópode luminoso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Neutronic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode {{neutronic|neutrônico}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Homogenized Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode homogeneizado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Nervous Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode {{nervous|nervoso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Algal Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode {{g|algáceo}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Radiant Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode {{radiant|radiante}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Prey Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim pastador" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Prey Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim pastador mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Baboons Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim babuíno" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Baboons Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim babuíno mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Apes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim símio" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Apes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim símio mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Crabs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim caranguejo" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Crabs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim caranguejo mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bears Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim urso" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Bears Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim urso mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Winged Mammals Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim morcego" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Winged Mammals Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim morcego mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Birds Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim ave" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Birds Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim ave mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fish Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim peixe" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Fish Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim peixe mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Insects Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim inseto" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Insects Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim inseto mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Swine Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim suíno" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Swine Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim suíno mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Reptiles Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim réptil" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Reptiles Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim réptil mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cannibals Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim canibal" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Cannibals Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim canibal mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Arachnids Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim aranha" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Arachnids Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim aranha mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cats Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim gato" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Cats Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim gato mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dogs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim cão" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Dogs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim cão mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mollusks Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim molusco" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Mollusks Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim molusco mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tortoises Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim tartaruga" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Tortoises Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim tartaruga mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Robots Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim robô" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Robots Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim robô mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Baetyls Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim bétilo" />
+    <part Name="Description" Short="" />
+    <part Name="PartsGas" NameForStatus="Repulsão de Partículas" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Baetyls Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim bétilo mecânico" />
+    <part Name="Description" Short="" />
+    <part Name="PartsGas" NameForStatus="Repulsão de Partículas" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Antelopes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim antílope" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Antelopes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim antílope mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Worms Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim verme" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Worms Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim verme mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Oozes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim lodo" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Oozes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim lodo mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Equines Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim equino" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Equines Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim equino mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Newly Sentient Beings Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim de cerâmica" />
+    <part Name="Description" Short="" />
+    <xtagTextFragments Skin="esmalte" PoeticFeatures="arte refinada,quietude gentil,encanto infantil" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Newly Sentient Beings Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim de cerâmica mecânico" />
+    <part Name="Description" Short="" />
+    <xtagTextFragments Skin="esmalte" PoeticFeatures="arte refinada,quietude gentil,encanto infantil" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Hermits Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim eremita" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Hermits Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim eremita mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Frogs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim sapo" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Frogs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim sapo mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Strangers Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim forasteiro" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Strangers Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim forasteiro mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Flowers Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim flor" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Flowers Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim flor mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Roots Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim raiz" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Roots Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim raiz mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fungi Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim cogumelo" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Fungi Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim cogumelo mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Vines Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim trepadeira" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Vines Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim trepadeira mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Urchins Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim ouriço" />
+    <part Name="Description" Short="" />
+    <xtagTextFragments Skin="carne lingual" PoeticFeatures="espinhos em quincunce,esfericidade,porte atemporal" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Urchins Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim ouriço mecânico" />
+    <part Name="Description" Short="" />
+    <xtagTextFragments Skin="carne lingual" PoeticFeatures="espinhos em quincunce,esfericidade,porte atemporal" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Succulents Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim fractus" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Succulents Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim fractus mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Trees Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim árvore" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Trees Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim árvore mecânico" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cherubic Bite" Load="Merge">
+    <part Name="Render" DisplayName="mordida querúbica" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mechanical Cherubic Bite" Load="Merge">
+    <part Name="Render" DisplayName="{{c|mordida querúbica mecânica}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cherubic Pistil" Load="Merge">
+    <part Name="Render" DisplayName="pistilo querúbico" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Cherubic Pistil" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pistilo querúbico mecânico}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cherubic Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra querúbica" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cherubic Hand Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra querúbica" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mechanical Cherubic Claw" Load="Merge">
+    <part Name="Render" DisplayName="{{c|garra querúbica mecânica}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mechanical Cherubic Hand Claw" Load="Merge">
+    <part Name="Render" DisplayName="{{c|garra querúbica mecânica}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cherubic Fist" Load="Merge">
+    <part Name="Render" DisplayName="punho querúbico" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Cherubic Fist" Load="Merge">
+    <part Name="Render" DisplayName="{{c|punho querúbico mecânico}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cherubic Nodule" Load="Merge">
+    <part Name="Render" DisplayName="nódulo querúbico" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Cherubic Nodule" Load="Merge">
+    <part Name="Render" DisplayName="{{c|nódulo querúbico mecânico}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cherubic Handle" Load="Merge">
+    <part Name="Render" DisplayName="asa querúbica" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mechanical Cherubic Handle" Load="Merge">
+    <part Name="Render" DisplayName="{{c|asa querúbica mecânica}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cherubic Strangle" Load="Merge">
+    <part Name="Render" DisplayName="gravata querúbica" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mechanical Cherubic Strangle" Load="Merge">
+    <part Name="Render" DisplayName="{{c|gravata querúbica mecânica}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cherubic Spines" Load="Merge">
+    <part Name="Render" DisplayName="espinhos querúbicos" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Mechanical Cherubic Spines" Load="Merge">
+    <part Name="Render" DisplayName="{{c|espinhos querúbicos mecânicos}}" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Cherubic Bark" Load="Merge">
+    <part Name="Render" DisplayName="casca querúbica" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mechanical Cherubic Bark" Load="Merge">
+    <part Name="Render" DisplayName="{{c|casca querúbica mecânica}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cherubic Spade" Load="Merge">
+    <part Name="Render" DisplayName="pá querúbica" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mechanical Cherubic Spade" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pá querúbica mecânica}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Cherubic Bands" Load="Merge">
+    <part Name="Render" DisplayName="anéis querúbicos" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Mechanical Cherubic Bands" Load="Merge">
+    <part Name="Render" DisplayName="{{c|anéis querúbicos mecânicos}}" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Cherubic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode querúbico" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Cherubic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pseudópode querúbico mecânico}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cherubic Foot" Load="Merge">
+    <part Name="Render" DisplayName="pé querúbico" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Cherubic Foot" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pé querúbico mecânico}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cherubic Kick" Load="Merge">
+    <part Name="Render" DisplayName="coice querúbico" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mechanical Cherubic Kick" Load="Merge">
+    <part Name="Render" DisplayName="{{c|coice querúbico mecânico}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cherubic Talons" Load="Merge">
+    <part Name="Render" DisplayName="garras de rapina querúbicas" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Mechanical Cherubic Talons" Load="Merge">
+    <part Name="Render" DisplayName="{{c|garras de rapina querúbicas mecânicas}}" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="BaseNephal" Load="Merge">
+    <part Name="Render" DisplayName="nefal" />
+    <part Name="Honorifics" Ordinary="Girsh" />
+    <tag Name="StaticLikeReason" Value="algum motivo de que ninguém se lembra" />
+    <tag Name="StaticHateReason" Value="ter devorado um de seus filhotes" />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Nephal_Weapon" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileIrisdualBeam" Load="Merge">
+    <part Name="Render" DisplayName="{{rainbow|lampejo de neon}}" />
+    <part Name="Projectile" PassByVerb="tremeluz" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Agolgot" Load="Merge">
+    <part Name="Render" DisplayName="Agolgot" />
+    <part Name="Description" Short="Uma criatura de imensidão assoma à linha superior do olhar. A cabeça monstruosa e desabada é salpicada de verrugas e sardas, e uma barbela encharcada faz chover caldo pútrido no chão. Anos curvado sob encanamentos esmagaram sua espinha de diacalipto, e a porosidade da matéria deixou =pronouns.objective= fervendo e enfermo com o que o cerca. Por fim, a luz irisdual que ferve sob sua pele de vidro-tx filtra-se num matiz nauseante e irradia-se para fora do corpo em espirais de lituus." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Nephal_Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra malhada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Bethsaida" Load="Merge">
+    <part Name="Render" DisplayName="Bethsaida" />
+    <part Name="Description" Short="Uma criatura de imensidão assoma à linha superior do olhar. Trapézios de couro incham sob o bombeio de capilares hiperbifurcados, vapor adere às suas narinas sem estrelas e longos pés-mãos se ramificam em cem dedos cada. Sobre as corcovas em carne viva de seu corpo, até os tecidos mais mortos (pelos, unhas) despertam em movimento e contorcem-se como larvas sobressaltadas. Por fim, a luz irisdual que ferve sob sua pele de vidro-tx filtra-se num matiz visceral e irradia-se para fora do corpo em espirais de lituus." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Nephal_Talon" Load="Merge">
+    <part Name="Render" DisplayName="garra de rapina fractal" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Rermadon" Load="Merge">
+    <part Name="Render" DisplayName="Rermadon" />
+    <part Name="Description" Short="Uma criatura de imensidão assoma à linha superior do olhar. Gás estelar ferve a partir de seus espinhos de coral, e sua cauda expandiu-se em largura de barbatana pelas pressões seletivas de ondas aquáticas em torno do círculo unitário. Uma nuvem de fungos marinhos sufoca e estoura em suas vastas guelras sugadoras e — por fim — a luz irisdual que ferve sob sua pele de vidro-tx filtra-se num matiz auroral e irradia-se para fora do corpo em espirais de lituus." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Nephal_Tail" Load="Merge">
+    <part Name="Render" DisplayName="cauda com barbatanas" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Qas" Load="Merge">
+    <part Name="Render" DisplayName="Qas" />
+    <part Name="Description" Short="Uma criatura de imensidão assoma à linha superior do olhar. Força quantizada moldou seu focinho colossal numa forma estranhamente quadrada, e tranças de energia potencial diluem sua cernelha num borrão sem sentido. Sob seu tronco volumoso e curvado, joelhos elefantinos travam-se em ângulos retos. Por fim, a luz irisdual que ferve sob sua pele de vidro-tx filtra-se num matiz polar e irradia-se para fora do corpo em espirais de lituus." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Nephal_Kick" Load="Merge">
+    <part Name="Render" DisplayName="chute desviante" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Qon" Load="Merge">
+    <part Name="Render" DisplayName="Qon" />
+    <part Name="Description" Short="Uma criatura de imensidão assoma à linha superior do olhar. Sua garganta encordoada como o Svy abraçado por árvores grasna o Canto Fúnebre dos Números por um bico monádico. As penas de sua gigantesca cauda de pipa iridescem na cintilância do Fuso e compõem um retrato desconcertante de desacerto universal. Por fim, a luz irisdual que ferve sob sua pele de vidro-tx filtra-se num matiz ofuscante e irradia-se para fora do corpo em espirais de lituus." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Nephal_Flap" Load="Merge">
+    <part Name="Render" DisplayName="abas raspadoras" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Shugruith" Load="Merge">
+    <part Name="Render" DisplayName="Shug'ruith" />
+    <part Name="Description" Short="Uma criatura de imensidão assoma à linha superior do olhar. Anéis temperados de túnel, feitos de vísceras de verme extrudadas, arrotam pó de xisto como chuva de caverna, e uma colônia de espinhos estelares cresce sobre seu dorso-mundo inclinado. Numa guirlanda ao redor de sua boca escavadora, cerca de cem olhos brotaram para beber cada fóton dos refúgios cravejados e sem sol da terra de outrora. Por fim, a luz irisdual que ferve sob sua pele de vidro-tx filtra-se num matiz de fumaça e citrino e irradia-se para fora do corpo em espirais de lituus." />
+    <part Name="Epithets" Primary="o Escavador" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Nephal_CordedTail" Load="Merge">
+    <part Name="Render" DisplayName="cauda encordoada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseGirshCresh" Load="Merge">
+    <part Name="Render" DisplayName="creche de girshlings" />
+    <part Name="Description" Short="" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseVehicleGolem" Load="Merge">
+    <part Name="Render" DisplayName="golem" />
+    <part Name="Description" Short="Barro magnetizado entrelaça-se por circuitos que traçam feições colossais e familiares: =body.features=. Uma mistura luminosa de sopa primordial e =catalyst= corre por suas artérias de vidro e, sob seu brilho suave, sua postura evoca a presença de =atzmus.creature.an=. Membros diamantinos de metacromo são esculpidos à maneira de =armament.skill.snippet= e, em posição de destaque em seu corpo, =pronouns.subjective= =verb:ostenta:afterpronoun= o amuleto sagrado de =hamsa.an=." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Antelope Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem antílope" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Ape Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem símio" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Baboon Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem babuíno" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Baetyl Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem bétilo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bat Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem morcego" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bear Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem urso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bed Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de cama" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bipedal Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem robô bípede" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bird Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem ave" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bush Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem arbusto" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cat Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem gato" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Chair Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de cadeira" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Clam Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem marisco" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Crab Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem caranguejo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Cragmensch Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem cragmensch" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Crystal Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de cristal" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dawnglider Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem planador-da-aurora" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dog Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem cão" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Door Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de porta" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dromad Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem dromad" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Equine Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem equino" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fish Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem peixe" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Flower Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem flor" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fractus Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem fractus" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Frog Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem sapo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fungus Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem fungo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Goat Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem cabra" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Goatfolk Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem goatfolk" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Hexapodal Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem robô hexápode" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Hindren Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem hindren" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Hover Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem flutuante" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Human Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem humano" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Humanoid Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem robô humanoide" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Infrastructure Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de infraestrutura" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Insect Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem inseto" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Iron Maiden Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de donzela de ferro" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Jelly Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem geleia" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Lichen Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem líquen" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mopango Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem mopango" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mopango Charioteer Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem mopango auriga" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Nest Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de ninho" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Oddity Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem esquisito" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Ooze Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem lodo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Quadrupedal Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem robô quadrúpede" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Reptile Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem réptil" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Root Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem raiz" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Slug Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem lesma" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Slynth Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem slynth" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Snail Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem caracol" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Snapjaw Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem snapjaw" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Spider Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem aranha" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Succulent Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem suculenta" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Svardym Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem svardym" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Swine Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem suíno" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Table Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de mesa" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tortoise Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem tartaruga" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tripedal Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem robô trípode" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tree Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem árvore" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Troll Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem troll" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Turret Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de torreta" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Urchin Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem ouriço" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Urshiib Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem urshiib" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Vine Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem trepadeira" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Wall Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de parede" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Wheeled Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem robô com rodas" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Worm Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem verme" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metachrome Weapon" Load="Merge">
+    <part Name="Render" DisplayName="arma de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="clava de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Axe" Load="Merge">
+    <part Name="Render" DisplayName="machado de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metachrome LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="lâmina longa de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="adaga de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Hand Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="manopla de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Hand Axe" Load="Merge">
+    <part Name="Render" DisplayName="pá de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Hand LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="lâmina de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Hand ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="ponta de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Face Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="molares de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Metachrome Face Axe" Load="Merge">
+    <part Name="Render" DisplayName="trinas de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Metachrome Face LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="presas de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Metachrome Face ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="presas de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Metachrome Head Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="bulbo de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metachrome Head Axe" Load="Merge">
+    <part Name="Render" DisplayName="crista de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Head LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="proa de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Head ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="chifre de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metachrome Foot Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="cormo de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Metachrome Foot Axe" Load="Merge">
+    <part Name="Render" DisplayName="pá de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Foot LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="lâmina de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Foot ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="ponta de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Arm Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="discos de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Metachrome Arm Axe" Load="Merge">
+    <part Name="Render" DisplayName="cristas de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Metachrome Arm LongBlade" Load="Merge">
+    <part Name="Render" DisplayName="escamas de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Metachrome Arm ShortBlade" Load="Merge">
+    <part Name="Render" DisplayName="espinhos de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Metachrome Body Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="anéis de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Metachrome Body Axe" Load="Merge">
+    <part Name="Render" DisplayName="anéis de {{metachrome|metacromo}} estriados" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Metachrome Body LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="anéis de {{metachrome|metacromo}} com lâminas" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Metachrome Body ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="anéis de {{metachrome|metacromo}} pontiagudos" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Metachrome Tail Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="cauda de {{metachrome|metacromo}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Tail Axe" Load="Merge">
+    <part Name="Render" DisplayName="cauda de {{metachrome|metacromo}} estriada" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Tail LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="cauda de {{metachrome|metacromo}} com lâminas" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Metachrome Tail ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="cauda de {{metachrome|metacromo}} pontiaguda" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Doyoba" Load="Merge">
+    <part Name="Render" DisplayName="Doyoba" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:repousa:afterpronoun= de cócoras num halo suave de luz fria que emana diretamente das placas de sua carapaça blindada e do pelo entre elas. Cada movimento é acompanhado de uma música sibilante enquanto as placas deslizam umas sobre as outras, sussurrando uma prece sem palavras.&#xA;&#xA;Este mopango puxa sua rede de molly, verificando sem cessar a segurança de seu conteúdo." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Dadogom" Load="Merge">
+    <part Name="Render" DisplayName="Dadogom" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:repousa:afterpronoun= de cócoras num halo suave de luz fria que emana diretamente das placas de sua carapaça blindada e do pelo entre elas. Cada movimento é acompanhado de uma música sibilante enquanto as placas deslizam umas sobre as outras, sussurrando uma prece sem palavras.&#xA;&#xA;Este mopango move-se pouco e assemelha-se a uma rocha fosforescente." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Gyamyo" Load="Merge">
+    <part Name="Render" DisplayName="Gyamyo" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:repousa:afterpronoun= de cócoras num halo suave de luz fria que emana diretamente das placas de sua carapaça blindada e do pelo entre elas. Cada movimento é acompanhado de uma música sibilante enquanto as placas deslizam umas sobre as outras, sussurrando uma prece sem palavras.&#xA;&#xA;Este mopango exibe uma longa cauda e remexe-se em hábito calmo." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Yona" Load="Merge">
+    <part Name="Render" DisplayName="Yona" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:repousa:afterpronoun= de cócoras num halo suave de luz fria que emana diretamente das placas de sua carapaça blindada e do pelo entre elas. Cada movimento é acompanhado de uma música sibilante enquanto as placas deslizam umas sobre as outras, sussurrando uma prece sem palavras.&#xA;&#xA;Este mopango adorna-se com a sucata erodida da Tumba." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Vivira" Load="Merge">
+    <part Name="Render" DisplayName="Vivira" />
+    <part Name="Description" Short="Três canos de aço encaixam-se num triângulo de arestas arqueadas e ritualismo luminoso. Eles repousam sobre uma base servoarticulada. Acima, um par de câmeras articuladas separadamente gira com um tanto mais de vida do que normalmente se esperaria de uma arma automatizada." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Agyra" Load="Merge">
+    <part Name="Render" DisplayName="Agyra" />
+    <part Name="Description" Short="Bolsas de sucata da Tumba e utensílios de cozinha espalham-se e pendem da carapaça deste mopango. Seu semblante irradia cuidado familiar e acolhimento." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="Lebah" Load="Merge">
+    <part Name="Render" DisplayName="Lebah" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:brilha:afterpronoun= mais suavemente do que outros mopango, bioluminescendo em matizes pálidos e gentis que disfarçam =pronouns.objective= contra as paredes esbranquiçadas de vida fossilizada." />
+    <xtagGrammar Proper="true" Gender="M" />
+  </object>
+  <object Name="AgateSeveranceStar" Load="Merge">
+    <part Name="Render" DisplayName="Agate Severance Star" />
+    <xtagGrammar Proper="true" Gender="F" />
+    <part Name="Description" Short="Uma =pronouns.personTerm= hindren severa =verb:veste:afterpronoun= um tabardo branco imaculado de longas abas talhadas para cair sobre seu dorso alongado. Flancos malhados ostentam alforjes carregados de engenhocas esotéricas, e uma crosta branco-azulada cresce sobre seu rosto, tornando seu olhar penetrante ainda mais marcante." />
+  </object>
+  <object Name="SapientBear" Load="Merge">
+    <part Name="Render" DisplayName="urso falante" />
+    <xtagGrammar Gender="M" />
+  </object>
+</objects>

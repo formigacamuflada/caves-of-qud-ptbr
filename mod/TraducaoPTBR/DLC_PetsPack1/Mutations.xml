@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mutations Lang="pt-BR" Encoding="utf-8">
+  <category Name="Mental">
+    <mutation Name="ErosTeleportaion" DisplayName="Teletransportar até o Líder" BearerDescription="os teletransportadores">
+      <description>
+        <p>Você se teletransporta para um local próximo ao seu líder.</p>
+      </description>
+      <leveltext>
+        <statline Name="Cooldown" DisplayName="Recarga" />
+      </leveltext>
+    </mutation>
+  </category>
+</mutations>

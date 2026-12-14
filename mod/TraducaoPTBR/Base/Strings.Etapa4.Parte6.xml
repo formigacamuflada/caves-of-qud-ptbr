@@ -226,7 +226,7 @@
   <string Context="TemplarPhylactery NameForStatus" ID="ContinuityEngine">Motor de Continuidade</string>
   <string Context="TemplarPhylactery Spawn Activates" ID="=subject.Does:activate= =object.the.name=.">=subject.Does:ativa= =object.the.name=.</string>
   <string Context="TemplarPhylactery Spawn Appears" ID="=subject.Does:appear=.">=subject.Does:aparece=.</string>
-  <string Context="TempleDedication Plaque Inscription Text" ID="This temple was built in 638,01qy by the Exhaustiers' Guild, who detached from their egregore =spice:egregorePrefix.!random|title= =spice:nouns.!random|title= in the =spice:nouns.!random|title= Era">Este templo foi construído em 638,01qy pela Exhaustiers' Guild, que se desligou de sua egrégora =spice:egregorePrefix.!random|title= =spice:nouns.!random|title= na Era =spice:nouns.!random|title=</string>
+  <string Context="TempleDedication Plaque Inscription Text" ID="This temple was built in 638,01qy by the Exhaustiers' Guild, who detached from their egregore =spice:egregorePrefix.!random|title= =spice:nouns.!random|title= in the =spice:nouns.!random|title= Era">Este templo foi construído em 638,01qy pela Guilda dos Exaustores, que se desligou de sua egrégora =spice:egregorePrefix.!random|title= =spice:nouns.!random|title= na Era =spice:nouns.!random|title=</string>
   <string Context="TemporalFugue blur message" ID="=subject.Does:blur= through spacetime.">=subject.Does:passa= como um borrão pelo espaço-tempo.</string>
   <string Context="TemporalFugue Copy Context Default ('your CONTEXT clone')" ID="Temporal Fugue">Fuga Temporal</string>
   <string Context="TemporalFugue Copy Prefixed DisplayName" ID="=prefix|spaceAfter==subject.displayNameOnlyDirect=">=prefix|spaceAfter==subject.displayNameOnlyDirect=</string>
@@ -260,7 +260,7 @@
   <string Context="ThickBark Compatibility Plant" ID="Must be a plant.">Precisa ser uma planta.</string>
   <string Context="ThickFur Extra Physical Feature" ID="thick fur">pelagem espessa</string>
   <string Context="Thinker Recharge not recharge" ID="=object.The.name= can't be recharged that way.">=object.The.name= não =object.verb:aceita= recarga dessa forma.</string>
-  <string Context="ThinWorld ZoneFactory DisplayName" ID="Garden at the Gate to Brightsheol">Garden at the Gate to Brightsheol</string>
+  <string Context="ThinWorld ZoneFactory DisplayName" ID="Garden at the Gate to Brightsheol">Jardim no Portão de Brightsheol</string>
   <string Context="Thurible SmokeThurible Announce" ID="=subject.Does:incense= =object.the.name=.">=subject.Does:incensa= =object.the.name=.</string>
   <string Context="TileBuilding Load Status Bar Message" ID="Loading BuildingTiles.txt">Carregando BuildingTiles.txt</string>
   <string Context="TimeCube Failure Popup" ID="{{R|Fraudulent}} {{W|ONEness}} is taught by {{O|evil}} {{G|educators}}! Nothing happens!">A {{W|UNIdade}} {{R|Fraudulenta}} é ensinada por {{G|educadores}} {{O|malignos}}! Nada acontece!</string>
@@ -666,8 +666,8 @@
   <string ID="the village lair of {{M|Mamon Souldrinker}}">o covil na vila de {{M|Mamon Souldrinker}}</string>
   <string ID="Bey Lah">Bey Lah</string>
   <string ID="outskirts">arredores</string>
-  <string ID="Hydropon">Hydropon</string>
-  <string ID="the Hydropon">o Hydropon</string>
+  <string ID="Hydropon">Hidropon</string>
+  <string ID="the Hydropon">o Hidropon</string>
   <string ID="Hamilcrab's shop">a loja de Hamilcrab</string>
   <string ID="some flattened remains">alguns restos achatados</string>
   <string ID="a secluded merchant from the Consortium of Phyta">um mercador recluso do Consórcio de Phyta</string>

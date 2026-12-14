@@ -9,6 +9,19 @@
 
 ## ✅ Bateria das Etapas 1, 2 e 4 concluída (2026-12-12). Próximo: Etapa 3.
 
+## Etapa 3 — 1ª rodada completa (2026-12-14, 15 prints em Joppa e criação)
+- ✅ Mascotes (`Escolher Mascote`): todos os 18 nomes em PT (`um / outro`, `Lusco-Fusco`, `peixe importante`, `Iopinax, o Jovem`, `Abre-Homens`, `Lorent Epsome, Cavaleiro-Fantasma Aberrante`); o sprite de asterisco do Lorent Epsome é original do DLC (`LorentEpsomeSummoner` herda de `Widget`).
+- ✅ Objetos, mobília e log em Joppa: `"santuário de Resheph, o Último Sultão"`, `"rede gravada"`, `"Perfeita"`, `"Você passa por uma porta / uma cama robusta / uma almofada de chão / um talo-salino / uma vinha-d'água / um vaso / uma poça de sal açucarado"`, `"colhe uma bolacha-de-vinha"`, `"se senta na almofada de chão"`, `"cai no sono"`, `"Guardiã Yrame"`.
+- ❌→🔧 **`O lavradora de vinha-d'água`** (artigo masculino em NPC feminina): `DefiniteArticle`/`IndefiniteArticle` em `TranslatorPortuguese.cs` liam `<xtagGrammar Gender="M" />` antes de consultar o gênero da criatura (`PortugueseGender.Classify`). Corrigido: criaturas (`Brain != null`) usam `PortugueseGender.Classify(obj)` direto (`A lavradora`, `O lavrador`, `Le lavradore`, mantendo `FromWord` para animais epicenos e plantas).
+- ❌→🔧 **`yells, 'Que beleza!...'`** e **`'s glow dims until it's extinguished.`** (`Luminous.cs`): padrões adicionados em `Base/Strings.Fixas.Manual.xml` (`* yells, '*'`, `* yells, {{*|'*'}}`, `Your glow dims...`, `*'s glow dims...`).
+- ❌→🔧 **`rede gravada [pendurado]`** (sem concordância): `Strings.Etapa4.Parte3.xml` (`Hangable DisplayName Tag`) ajustado para `{{y|[pendurad{g:o:a:e}]}}`.
+- ❌→🔧 **Tela `Active Effects - lavradora de vinha-d'água [lying on uma cama]` e detalhes de `Prone`** (`-6 Agility. / -5 DV. / -80 move speed. / Must spend a turn to stand up.`): `PortugueseDescriptionBuilder.ToString()` agora traduz `[{{B|lying on ...}}]`, `[{{B|prone}}]`, `[{{B|sitting ...}}]` com `{g:o:a:e}`; `BookUIShowBookPatch` em `PortugueseStage3Patches.cs` traduz `Active Effects` → `Efeitos Ativos`, `No active effects.` e o resumo de `Prone`.
+- ❌→🔧 **`In sacred ritual you shared your água with Mehmet.`** (`WaterRitual.cs` → `JournalAPI.AddAccomplishment`): `JournalAccomplishmentPatch` em `PortugueseStage3Patches.cs` traduz entradas fixas da Cronologia (ritual da água e `You ate X.`).
+- ❌→🔧 **Abas do Diário (`Sultan Histories`, `Chronology`...):** adicionadas as 7 abas em `Rótulo de Tela` (`Base/Strings.Efeitos.xml`) para traduzir na UI sem alterar as chaves internas do `JournalScreen.cs`.
+- ⏳ **Etapa 5** (esperado em inglês): diálogos do Mehmet (`A waterhand? Aye...`, `[begin trade]`, `[End]`), missões (`What's Eating the Watervine?`, `Fetch Argyve a Knickknack`, `Quest Giver`).
+- ⏳ **Etapa 6** (esperado em inglês): nomes de facções (`antelopes`, `Apes`, `Arachnids`, `the villagers of Joppa`, `the Fellowship of Wardens`), coluna de segredos na Reputação, textos procedurais de santuário/gravura/história de sultão (`The shrine depicts...`, `=sultanTerm=` = `sultan`, `After striking a deal...`, `the Spiceborn Order`, `known by the villagers of Joppa`).
+- **Próximo reteste:** reabrir o jogo e conferir `A lavradora de vinha-d'água`, `grita: '...'`, `rede gravada [pendurada]`, tela `Efeitos Ativos` (`[deitada em uma cama]`), abas do Diário e **baú cheio e vazio**!
+
 ## Etapa 3 — líquidos e nomes (2026-12-12, primeiro teste)
 - ✅ "O salthopper **ensanguentado** acerta você", "uma **poça de sangue**", "dogthorn tree **manchado de sangue**",
   "clone de Wepoldorletarch... **melada de seiva**" (feminino), "Lyy **ensanguentado salgado**", "uma poça de **seiva

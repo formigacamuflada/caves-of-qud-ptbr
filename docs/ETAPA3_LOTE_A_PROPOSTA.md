@@ -1,7 +1,6 @@
 # Etapa 3 — Lote A: Armas e materiais — PROPOSTA DE TERMOS
 
-> **Status: proposta, aguardando aprovação do usuário** (preparada em 2026-12-12). Nada foi traduzido nos arquivos do mod.
-> Depois de aprovada, os termos vão para `GLOSSARIO.md` seção 7 e o lote é traduzido.
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; alteração na decisão 2: `Hand-E-Nuke` → **Atômica-de-Bolso**; demais 9 decisões aprovadas conforme recomendado). Pronta para tradução.
 
 - **Volume:** 414 objetos / ~860 textos (lista em `.decomp/etapa3_lotes/A_armas.tsv`).
 - **Origem:** `Items.example.xml` (do começo até "End thrown weapons": clavas, adagas, machados, chicotes, lâminas longas,

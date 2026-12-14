@@ -1,4 +1,6 @@
-# Etapa 3 — Lote D (Criaturas: espécies) — termos propostos (**proposta, aguardando aprovação**)
+# Etapa 3 — Lote D (Criaturas: espécies) — termos propostos (**APROVADA em 2026-12-14**)
+
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; todas as 10 decisões aprovadas conforme recomendado, incluindo `goatfolk` mantido). Pronta para tradução.
 
 * **Volume:** 759 objetos / ~1.418 textos (718 nomes, 256 descrições, ~440 textos curtos: falas, ruídos, verbos,
   mensagens de comida, fragmentos para a Etapa 6).

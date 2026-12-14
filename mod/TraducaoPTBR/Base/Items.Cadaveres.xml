@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Albino Ape Pelt" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pele de símio albino}}" />
+    <part Name="Description" Short="Um trapézio branco como a neve de fina pelagem símia, apreciado por sua beleza e calor." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ogre Ape Pelt" Load="Merge">
+    <part Name="Render" DisplayName="{{W|pele de símio-ogro}}" />
+    <part Name="Description" Short="Uma manta de pelos grossos e dourados salpicada de sangue em dois tons." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="EyelessCrabShell" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|carapaça de caranguejo-cego}}" />
+    <part Name="Description" Short="A carapaça nacarada curva-se em torno de um esporão manual e pode ser usada para aparar golpes corpo a corpo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SalthopperMandible" Load="Merge">
+    <part Name="Render" DisplayName="{{G|mandíbula de gafanhoto-do-sal}}" />
+    <part Name="Description" Short="Uma haste-lâmina serrilhada de quitina descorada ainda traz grudados os pedaços sangrentos da última refeição de um gafanhoto-do-sal morto." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Corpse" Load="Merge">
+    <part Name="Description" Short="Um cadáver." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Animal Corpse" Load="Merge">
+    <part Name="Description" Short="Um monte de pelos úmidos e carne em decomposição ergue uma saliência no chão." />
+    <part Name="Food" Message="A carne é dura." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Small Animal Corpse" Load="Merge">
+    <part Name="Description" Short="Um pequeno monte de pelos úmidos e carne em decomposição faz um calombo no chão." />
+    <part Name="Food" Message="A carne é dura." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Humanoid Corpse" Load="Merge">
+    <part Name="Description" Short="Um monte de pelos úmidos e carne em decomposição ergue uma saliência no chão." />
+    <part Name="Food" Message="A carne é dura." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Arthropod Corpse" Load="Merge">
+    <part Name="Description" Short="Seu torso jaz de barriga para cima e brota um buquê de patas retorcidas." />
+    <part Name="Food" Message="Depois de triturar o exoesqueleto, vem uma carne macia que se desfaz na língua." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Crab Corpse" Load="Merge">
+    <part Name="Description" Short="Seu torso encouraçado jaz de barriga para cima e brota um buquê de patas retorcidas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Winged Arthropod Corpse" Load="Merge">
+    <part Name="Description" Short="Seu torso jaz de barriga para cima e brota um buquê de patas retorcidas. Todo o conjunto está envolto numa mortalha translúcida de asas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Scaled Reptile Corpse" Load="Merge">
+    <part Name="Description" Short="Escamas quebradas jazem num mosaico plano." />
+    <part Name="Food" Message="Mastigar as escamas é como morder pedra. A carne é magra, mas sustenta." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fish Corpse" Load="Merge">
+    <part Name="Description" Short="Escamas úmidas jazem num mosaico plano." />
+    <part Name="Food" Message="A carne macia se solta das espinhas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Frog Corpse" Load="Merge">
+    <part Name="Description" Short="Patas espalmadas e pernas quebradas dobram-se sob um corpo achatado." />
+    <part Name="Food" Message="A carne é macia." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Worm Corpse" Load="Merge">
+    <part Name="Description" Short="Anéis de corpo esponjoso de verme jazem murchos e imóveis. Pequenas cerdas arranham a terra." />
+    <part Name="Food" Message="É mastigar e mastigar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Snail Corpse" Load="Merge">
+    <part Name="Description" Short="Uma concha vazia jaz rachada ao longo de sua espiral e tingida de muco seco." />
+    <part Name="Food" Message="Você tritura a concha e sua boca se enche de gosma quente." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Robot Corpse" Load="Merge">
+    <part Name="Description" Short="Um cadáver." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="GenericFace" Load="Merge">
+    <part Name="EatenAccomplishment" Text="Você comeu =this.an=." Hagiograph="Ai dos vencidos! =name= banqueteou-se com =this.an= à luz da Lua-Besouro." Gospel="No dia =day= de =month=, numa taverna perto de =landmark.nearest=, =name= encontrou um grupo de merceeiros e, sob inspiração divina de =spice:elements.entity@elements[random].practices.!random=, cozinhou e se banqueteou com =this.refname=." />
+  </object>
+  <object Name="PlantFace" Load="Merge">
+    <part Name="EatenAccomplishment" Text="Você comeu =this.an=." Hagiograph="Ai dos vencidos! =name= banqueteou-se com =this.an= à luz da Lua-Besouro." Gospel="No dia =day= de =month=, numa taverna perto de =landmark.nearest=, =name= encontrou um grupo de merceeiros e, sob inspiração divina de =spice:elements.entity@elements[random].practices.!random=, cozinhou e se banqueteou com =this.refname=." />
+  </object>
+  <object Name="FungusFace" Load="Merge">
+    <part Name="EatenAccomplishment" Text="Você comeu =this.an=." Hagiograph="Ai dos vencidos! =name= banqueteou-se com =this.an= à luz da Lua-Besouro." Gospel="No dia =day= de =month=, numa taverna perto de =landmark.nearest=, =name= encontrou um grupo de merceeiros e, sob inspiração divina de =spice:elements.entity@elements[random].practices.!random=, cozinhou e se banqueteou com =this.refname=." />
+  </object>
+  <object Name="RobotLimb" Load="Merge">
+    <part Name="Description" Short="Um pedaço de destroço metálico." />
+  </object>
+  <object Name="Human Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver humano" />
+    <part Name="Description" Short="As forças da carnificina rearranjaram partes do corpo. Você pondera como rearranjar significa algo distinto em cada contexto: peças num tabuleiro, cortesãos prediletos no salão de um rei e partes de um corpo." />
+    <part Name="Food" Message="Uma refeição nojenta de tendões." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Charred Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver carbonizado" />
+    <part Name="Food" Message="Está carbonizado." />
+    <part Name="Description" Short="O fogo subtraiu a luz deste corpo. Sua imobilidade se contorce contra o solo mutável." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Mangled Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver mutilado" />
+    <part Name="Food" Message="Está pútrido." />
+    <part Name="Description" Short="As forças da carnificina rearranjaram partes do corpo. Você pondera como rearranjar significa algo distinto em cada contexto: peças num tabuleiro, cortesãos prediletos no salão de um rei e partes de um corpo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Ancient Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver mumificado" />
+    <part Name="Food" Message="Tem gosto de vazio." />
+    <part Name="Description" Short="Quem preservou as peles e vísceras deste ser imóvel? Terá sido o ar seco de Moghra'yi? Ou a persistência devota do ritual humano? Faz alguma diferença?" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fresh Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver fresco" />
+    <part Name="Food" Message="Está pútrido." />
+    <part Name="Description" Short="O sangue ainda está úmido. Nunca antes você havia encarado a umidade como uma espécie de relógio, até agora." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Moldering Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver mofado" />
+    <part Name="Food" Message="Tem gosto de mofo." />
+    <part Name="Description" Short="Aqui jaz um humanoide que jamais teria imaginado que seu torso abrigaria o pó das lamelas de minúsculos cogumelos — mas deveria ter imaginado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="TarBones" Load="Merge">
+    <part Name="Render" DisplayName="{{K|ossos incrustados de piche}}" />
+    <part Name="Description" Short="O tecido mineralizou-se enquanto crescia e então foi arrancado da árvore dos seres vivos para tornar-se um artefato da vida. Depois foi cozido em turfa queimada e transformado numa meleca rígida." />
+    <part Name="Food" Message="Melequento demais para o seu gosto." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Ashes" Load="Merge">
+    <part Name="Render" DisplayName="cinzas" />
+    <part Name="Description" Short="A matéria foi esmagada, queimada e granulada num pó macio." />
+    <xtagGrammar adjunctNoun="monte" massNoun="true" Gender="FP" />
+  </object>
+  <object Name="Bones" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|ossos}}" />
+    <part Name="Description" Short="O tecido mineralizou-se enquanto crescia e então foi arrancado da árvore dos seres vivos para tornar-se um artefato da vida." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="ExileCorpse" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|restos humanos}}" />
+    <part Name="Food" Message="Tem gosto encharcado e melancólico." />
+    <part Name="Description" Short="Despontando de uma poça de resina de coral estão os ossos não branqueados de um humano adulto. Seus restos semearam um bosque de cogumelos de outro mundo." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="JoppaCorpse" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|restos humanos}}" />
+    <part Name="Description" Short="Despontando de uma moita de talo-salino estão os ossos não branqueados de um humano adulto." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="CaverCorpse" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|ossos antigos}}" />
+    <part Name="Food" Message="As delicadas lâminas de osso se esfarelam." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="SkrefCorpse" Load="Merge">
+    <part Name="Render" DisplayName="restos achatados" />
+    <part Name="Food" Message="A panqueca de carne está macia." />
+    <part Name="Description" Short="Estes parecem ser os restos achatados de algum humanoide vanglorioso." />
+    <xtagGrammar Gender="MP" />
+  </object>
+</objects>

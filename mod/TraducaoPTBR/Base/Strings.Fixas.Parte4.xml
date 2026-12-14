@@ -28,7 +28,7 @@
   <string Context="Mensagem Fixa" ID="* [collapse] under the pressure of normality and [implode].">{1} {v:colapsa} sob a pressão da normalidade e {v:implode}.</string>
 
   <!-- RecoilAbility.cs, RefreshAllCooldownsOnEat.cs, RequiresPowerToEquip.cs -->
-  <string Context="Mensagem Fixa" ID="You do not have any recoilers.">Você não tem nenhum teletransportador reativo.</string>
+  <string Context="Mensagem Fixa" ID="You do not have any recoilers.">Você não tem nenhum retornador.</string>
   <string Context="Mensagem Fixa" ID="You suddenly feel ready to use * again.">De repente, você se sente em condições de usar {1} novamente.</string>
   <string Context="Mensagem Fixa" ID="* [stop] operating; you unequip *.">{1} {v:para} de funcionar; você remove o equipamento.</string>
 

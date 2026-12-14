@@ -166,11 +166,15 @@
   <string Context="Mensagem Fixa" ID="+ This *'s rank is increased by * due to *.">+ O nível aumenta em {2} por causa de {3}.</string>
   <string Context="Mensagem Fixa" ID="+ * ranks cannot be reduced below 1.">+ O nível de {1} não pode ficar abaixo de 1.</string>
 
-  <!-- Projétil passando (verbo de passagem do projétil: "whiz" vem do dado do item; "zune" é a tradução do padrão) -->
+  <!-- Projétil passando (verbo de passagem do projétil: "whiz" vem do dado do item; demais já traduzidos nos XMLs da Etapa 3) -->
   <string Context="Mensagem Fixa" ID="* [whiz] past *.">{1} {v:passa} zunindo, vindo {2}.</string>
   <string Context="Mensagem Fixa" ID="* [whiz] past *!">{1} {v:passa} zunindo, vindo {2}!</string>
   <string Context="Mensagem Fixa" ID="* zune past *!">{1} passa zunindo, vindo {2}!</string>
   <string Context="Mensagem Fixa" ID="* zunem past *!">{1} passam zunindo, vindo {2}!</string>
+  <string Context="Mensagem Fixa" ID="* zune past *.">{1} passa zunindo, vindo {2}.</string>
+  <string Context="Mensagem Fixa" ID="* zunem past *.">{1} passam zunindo, vindo {2}.</string>
+  <string Context="Mensagem Fixa" ID="* past *.">{1}, vindo {2}.</string>
+  <string Context="Mensagem Fixa" ID="* past *!">{1}, vindo {2}!</string>
 
   <!-- Dano com origem (TakeDamage + Message "from %t ...": %t vira "the X's"/"your") -->
   <string Context="Mensagem Fixa" ID="* [take] * damage from your explosion!">{1} {v:sofre} {2} de dano da sua explosão!</string>
@@ -183,6 +187,12 @@
   <string Context="Mensagem Fixa" ID="* [slip] on the slime!">{1} {v:escorrega} na gosma!</string>
   <string Context="Mensagem Fixa" ID="You regain your bearings.">Você se reorienta.</string>
   <string Context="Mensagem Fixa" ID="Spacetime gurgles in the local region.">O espaço-tempo borbulha na região.</string>
+
+  <!-- Falas gritadas (Preacher / AmbientConversation) e brilho de efeito Luminous -->
+  <string Context="Mensagem Fixa" ID="* yells, {{*|'*'}}">{1} grita: {{{2}|'{3}'}}</string>
+  <string Context="Mensagem Fixa" ID="* yells, '*'">{1} grita: '{2}'</string>
+  <string Context="Mensagem Fixa" ID="Your glow dims until it's extinguished.">Seu brilho enfraquece até se extinguir.</string>
+  <string Context="Mensagem Fixa" ID="*'s glow dims until it's extinguished.">O brilho de {1} enfraquece até se extinguir.</string>
 
   <!-- Dano com mensagem já traduzida nos dados (Liquids.xml: "por beber ácido!", "pelo ácido!") -->
   <string Context="Mensagem Fixa" ID="* [take] * damage por *!">{1} {v:sofre} {2} de dano por {3}!</string>

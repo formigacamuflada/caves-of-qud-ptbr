@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <strings Lang="pt-BR" Encoding="utf-8">
   <!-- Modificações de itens (Artefataria), parte 1 -->
-  <string Context="ModAirfoil Description" ID="Airfoil: This item can be thrown at +4 throwing range.">Aerofólio: Este item pode ser arremessado com +4 de alcance de arremesso.</string>
+  <string Context="ModAirfoil Description" ID="Airfoil: This item can be thrown at +4 throwing range.">Aerodinâmico: Este item pode ser arremessado com +4 de alcance de arremesso.</string>
   <string Context="ModBeamsplitter Description" ID="Fitted with beamsplitter: This weapon has =split.a.number=-way spread with each shot at -1 penetration roll.">Com divisor de feixe: Esta arma dispara em leque de =split.a.number= feixes, cada um com -1 na rolagem de penetração.</string>
   <string Context="ModBeamSplitter Display Adjective" ID="{{R-R-r-r-g-g-G-G-B-B-b-b sequence|beamsplitter}}" OrderAdjust="0">{{R-R-r-r-g-g-G-G-B-B-b-b sequence|com divisor de feixe}}</string>
   <string Context="ModBeamSplitter TechScanning NameForStatus" ID="Beamsplitter">Divisor de Feixe</string>
@@ -53,7 +53,7 @@
   <string Context="ModDisguise Not Familiar" ID="You aren't familiar enough with any creatures to make a disguise.">Você não conhece nenhuma criatura bem o bastante para fazer um disfarce.</string>
   <string Context="ModDisguise Popup Title" ID="Choose a disguise to make.">Escolha um disfarce para fazer.</string>
   <string Context="ModDisplacer Description" ID="Displacer: When powered, this weapon randomly teleports its target =min=-=max= tiles away on a successful hit.">Deslocador: Quando energizada, esta arma teletransporta o alvo aleatoriamente para =min=-=max= quadrados de distância ao acertar.</string>
-  <string Context="ModDisplacer DisplayName Adjective" ID="{{displacer|displacer}}" OrderAdjust="5">{{displacer|deslocador}}</string>
+  <string Context="ModDisplacer DisplayName Adjective" ID="{{displacer|displacer}}" OrderAdjust="5">{{displacer|deslocador{g::a:e}}}</string>
   <string Context="ModDisplacer Examine Failure" ID="=subject.Does:bump= into =object.the.name=.">=subject.Does:esbarra= em =object.the.name=.</string>
   <string Context="ModDisplacer Examine Failure Popup" ID="You are suddenly elsewhere!">De repente, você está em outro lugar!</string>
   <string Context="ModDisplacer Techscanning NameForStatus" ID="SpatialTransposer">Transpositor Espacial</string>
@@ -212,7 +212,7 @@
   <string Context="ModNav Display Adjective" ID="{{r|nav}}" OrderAdjust="0">{{r|nav}}</string>
   <string Context="ModNewVersion NewVersionAvailable" ID="=modtitle= has a new version available: =version=.">=modtitle= tem uma nova versão disponível: =version=.</string>
   <string Context="ModNulling Armor Description" ID="Nulling: When powered, this armor astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: Quando energizada, esta armadura sobrecarrega astralmente quem a veste. O poder de computação na treliça local aumenta a eficácia deste efeito.</string>
-  <string Context="ModNulling Display Adjective" ID="{{K|nulling}}" OrderAdjust="0">{{K|anulador}}</string>
+  <string Context="ModNulling Display Adjective" ID="{{K|nulling}}" OrderAdjust="0">{{K|anulador{g::a:e}}}</string>
   <string Context="ModNulling Generic Description" ID="Nulling: When powered on a weapon, this item astrally burdens its target on hit. When powered on a piece of armor or shield, this item astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: Quando energizado em uma arma, este item sobrecarrega astralmente o alvo ao acertar. Quando energizado em uma armadura ou escudo, este item sobrecarrega astralmente quem o usa. O poder de computação na treliça local aumenta a eficácia deste efeito.</string>
   <string Context="ModNulling Shield Description" ID="Nulling: When powered, this shield astrally burdens its wielder. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: Quando energizado, este escudo sobrecarrega astralmente quem o empunha. O poder de computação na treliça local aumenta a eficácia deste efeito.</string>
   <string Context="ModNulling Weapon Description" ID="Nulling: When powered, this weapon astrally burdens its target on hit. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: Quando energizada, esta arma sobrecarrega astralmente o alvo ao acertar. O poder de computação na treliça local aumenta a eficácia deste efeito.</string>
@@ -227,7 +227,7 @@
   <string Context="ModPadded Techscanning NameForStatus" ID="Padding">Acolchoamento</string>
   <string Context="ModPainted Description Adjective" ID="{{painted|painted}}" OrderAdjust="0">{{painted|pintad{g:o:a:e}}}</string>
   <string Context="ModPainted Story Marred" ID="&lt;marred and unreadable&gt;">&lt;rasurado e ilegível&gt;</string>
-  <string Context="ModPhaseConjugate" ID="{{K|phase-conjugate}}" OrderAdjust="0">{{K|conjugado de fase}}</string>
+  <string Context="ModPhaseConjugate" ID="{{K|phase-conjugate}}" OrderAdjust="0">{{K|conjugad{g:o:a:e} de fase}}</string>
   <string Context="ModPhaseConjugate Description" ID="Phase-conjugate: This explosive shifts phase immediately before detonating.">Conjugado de fase: Este explosivo muda de fase imediatamente antes de detonar.</string>
   <string Context="ModPhaseHarmonic Description" ID="Phase-Harmonic: This weapon can affect both in-phase and out-of-phase objects.">Harmônico de fase: Esta arma pode afetar objetos tanto em fase quanto fora de fase.</string>
   <string Context="ModPhaseHarmonic Display Adjective" ID="{{phase-harmonic|phase-harmonic}}" OrderAdjust="0">{{phase-harmonic|harmônic{g:o:a:e} de fase}}</string>
@@ -255,7 +255,7 @@
   <string Context="ModRadioPowered Display Adjective" ID="{{C|radio-powered}}" OrderAdjust="0">{{C|radioalimentad{g:o:a:e}}}</string>
   <string Context="ModRecycling Description With Liquid Volume" ID="Recycling: This item collects, purifies, and stores up to =max.cardinal.things:dram= of the wearer's wastewater.">Reciclador: Este item coleta, purifica e armazena até =max.cardinal.things:dracma= das águas residuais de quem o usa.</string>
   <string Context="ModRecycling Description Without Liquid Volume" ID="Recycling: This item collects and purifies the wearer's wastewater.">Reciclador: Este item coleta e purifica as águas residuais de quem o usa.</string>
-  <string Context="ModRecycling Display Adjective" ID="{{B|recycling}}" OrderAdjust="0">{{B|reciclador}}</string>
+  <string Context="ModRecycling Display Adjective" ID="{{B|recycling}}" OrderAdjust="0">{{B|reciclador{g::a:e}}}</string>
   <string Context="ModRefractive Description" ID="Refractive: This item has a chance to refract light-based attacks.">Refrativo: Este item tem chance de refratar ataques baseados em luz.</string>
   <string Context="ModRefractive Display Adjective" ID="{{refractive|refractive}}" OrderAdjust="0">{{refractive|refrativ{g:o:a:e}}}</string>
   <string Context="ModRefractive Instance Description" ID="Refractive: This item has =refractChance.a.number=% chance to refract light-based attacks.">Refrativo: Este item tem =refractChance.a.number=% de chance de refratar ataques baseados em luz.</string>
@@ -273,7 +273,7 @@
   <string Context="ModSereneVisage Display Adjective" ID="{{Y|serene}} visage" OrderAdjust="0">semblante {{Y|sereno}}</string>
   <string Context="ModSereneVisage Techscanning NameForStatus" ID="SereneVisage">Semblante Sereno</string>
   <string Context="ModSerrated Description" ID="Serrated: This weapon has a chance to dismember opponents.">Serrilhado: Esta arma tem chance de desmembrar oponentes.</string>
-  <string Context="ModSerrated Display Adjective" ID="{{Y|serra{{R|t}}ed}}" OrderAdjust="0">{{Y|serri{{R|l}}hado}}</string>
+  <string Context="ModSerrated Display Adjective" ID="{{Y|serra{{R|t}}ed}}" OrderAdjust="0">{{Y|serri{{R|l}}had{g:o:a:e}}}</string>
   <string Context="ModSerrated Instance Description" ID="Serrated: This weapon has =chance.a.number=% chance to dismember opponents.">Serrilhado: Esta arma tem =chance.a.number=% de chance de desmembrar oponentes.</string>
   <string Context="ModSharp Description" ID="Sharp: +1 to penetration rolls">Afiado: +1 nas rolagens de penetração</string>
   <string Context="ModSharp Display Adjective" ID="sharp" OrderAdjust="-20">afiad{g:o:a:e}</string>
@@ -420,7 +420,7 @@
   <string Context="NormalityBreather =breathName=" ID="normality gas">gás de normalidade</string>
   <string Context="NorthSheva - Failure mesasge, can't spiral borer" ID="You cannot do that here.">Você não pode fazer isso aqui.</string>
   <string Context="NorthSheva - Failure message, can't leave world map on this square" ID="You can't land here.">Você não pode pousar aqui.</string>
-  <string Context="NorthSheva - Failure message, can't leave world map on this square - Ruined Stop" ID="That stop is too ruined for the mover to land.">Esta parada está arruinada demais para o transportador pousar.</string>
+  <string Context="NorthSheva - Failure message, can't leave world map on this square - Ruined Stop" ID="That stop is too ruined for the mover to land.">Esta parada está arruinada demais para o andor pousar.</string>
   <string Context="NorthSheva - Failure message, only Movers on world map" ID="You can't travel in this environment.">Você não pode viajar neste ambiente.</string>
 
   <!-- Notas de regras de armas -->

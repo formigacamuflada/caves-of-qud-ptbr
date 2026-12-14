@@ -1,7 +1,6 @@
 # Etapa 3 — Lote E: Criaturas — povoados e NPCs — PROPOSTA DE TERMOS
 
-> **Status: proposta, aguardando aprovação do usuário** (preparada em 2026-12-12). Nada foi traduzido nos arquivos do mod.
-> Depois de aprovada, os termos vão para `GLOSSARIO.md` seção 7 e o lote é traduzido.
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; todas as 10 decisões aprovadas conforme recomendado + alinhamentos: `Holy Rhombus` → **Losango Sagrado**, `Kasaphescence` → **Kasafescência**, Anexo de espécies alinhado com D/F/A incluindo `rinox`, `voider`, `crocodilo-sultão`, `minadora Mk III`, `focinho-de-bala de duas cabeças`). Pronta para tradução.
 
 - **Volume:** 347 objetos / ~803 textos (lista em `.decomp/etapa3_lotes/E_povoados.tsv`).
 - **Origem:** `Creatures.example.xml`, seções Hindren, Naphtaali, Urshiib, Dromads, Apothecaries, Tinkers, Specialty

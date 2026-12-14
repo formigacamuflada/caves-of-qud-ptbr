@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <!-- Partially known names -->
+  <object Name="UnknownTail" Load="Merge">
+    <part Name="Render" DisplayName="envoltório de cauda" />
+    <part Name="Description" Short="Um casulo para a cauda, costurado com propósito desconhecido." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSpear" Load="Merge">
+    <part Name="Render" DisplayName="lança" />
+    <part Name="Description" Short="Uma ponta de lança de comprimento considerável atravessa uma estranha arma de haste." />
+    <xtagGrammar Gender="F" />
+  </object>
+</objects>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mods Lang="pt-BR" Encoding="utf-8">
+  <mod Part="ModLacquered" TinkerCategory="utilidade" TinkerDisplayName="laqueado" Description="Laqueado: Este item não pode enferrujar." />
+  <mod Part="ModSturdy" TinkerCategory="utilidade" TinkerDisplayName="robusto" Description="Robusto: Este item não pode quebrar." />
+  <mod Part="ModSlender" TinkerCategory="utilidade" TinkerDisplayName="esguio" Description="Esguio: Este item pesa menos que o normal." />
+  <mod Part="ModWillowy" TinkerCategory="utilidade" TinkerDisplayName="esbelto" Description="Esbelto: Este item pesa muito menos que o normal." />
+  <mod Part="ModSuspensor" TinkerCategory="utilidade" TinkerDisplayName="com suspensores" />
+  <mod Part="ModJewelEncrusted" TinkerCategory="utilidade" TinkerDisplayName="cravejado de joias" Description="Cravejado de joias: Este item vale muito mais que o normal e concede +100 de reputação com barões da água a quem o usa." />
+  <mod Part="ModDrumLoaded" TinkerCategory="fuzis" TinkerDisplayName="de tambor" Description="De tambor: Esta arma comporta 20% a mais de munição." />
+  <mod Part="ModScoped" TinkerCategory="fuzis" TinkerDisplayName="com luneta" Description="Com luneta: Esta arma tem precisão aumentada." />
+  <mod Part="ModLiquidCooled" TinkerCategory="fuzis" TinkerDisplayName="refrigerado a líquido" />
+  <mod Part="ModBeamsplitter" TinkerCategory="fuzis" TinkerDisplayName="com divisor de feixe" />
+  <mod Part="ModNanon" TinkerCategory="fuzis" TinkerDisplayName="nanon" />
+  <mod Part="ModSharp" TinkerCategory="armas corpo a corpo" TinkerDisplayName="afiado" Description="Afiado: +1 nas rolagens de penetração" />
+  <mod Part="ModMasterwork" TinkerCategory="armas corpo a corpo" TinkerDisplayName="primoroso" Description="Primoroso: Esta arma acerta golpes críticos com o dobro da frequência." />
+  <mod Part="ModDisplacer" TinkerCategory="armas corpo a corpo" TinkerDisplayName="deslocador" />
+  <mod Part="ModMorphogenetic" TinkerCategory="armas corpo a corpo" TinkerDisplayName="morfogenético" />
+  <mod Part="ModSerrated" TinkerCategory="armas corpo a corpo" TinkerDisplayName="serrilhado" Description="Serrilhado: Esta arma tem 3% de chance de desmembrar oponentes." />
+  <mod Part="ModGigantic" TinkerCategory="utilidade" TinkerDisplayName="gigantesco" />
+  <mod Part="ModElectrified" TinkerCategory="armas corpo a corpo" TinkerDisplayName="eletrificado" />
+  <mod Part="ModFreezing" TinkerCategory="armas corpo a corpo" TinkerDisplayName="congelante" />
+  <mod Part="ModFlaming" TinkerCategory="armas corpo a corpo" TinkerDisplayName="flamejante" />
+  <mod Part="ModCounterweighted" TinkerCategory="armas corpo a corpo" TinkerDisplayName="contrapesado" />
+  <mod Part="ModReinforced" TinkerCategory="armadura" TinkerDisplayName="reforçado" Description="Reforçado: +1 AV" />
+  <mod Part="ModFlexiweaved" TinkerCategory="armadura" TinkerDisplayName="flexitramado" />
+  <mod Part="ModRecycling" TinkerCategory="armadura" TinkerDisplayName="reciclador" Description="Reciclador: Este item coleta, purifica e armazena até 8 dracmas de água residual de quem o usa." />
+  <mod Part="ModDisguise" TinkerCategory="armadura" TinkerDisplayName="disfarce" />
+  <mod Part="ModVisored" TinkerCategory="armadura" TinkerDisplayName="com viseira" Description="Com viseira: +1 DV" />
+  <mod Part="ModPadded" TinkerCategory="armadura" TinkerDisplayName="acolchoado" />
+  <mod Part="ModLanterned" TinkerCategory="armadura" TinkerDisplayName="com lanterna" Description="Com lanterna: Este item fornece luz." />
+  <mod Part="ModFilters" TinkerCategory="armadura" TinkerDisplayName="com filtros" />
+  <mod Part="ModTwoFaced" TinkerCategory="armadura" TinkerDisplayName="bifronte" Description="Bifronte: Este item concede um espaço adicional de rosto." />
+  <mod Part="ModTerrifyingVisage" TinkerCategory="armadura" TinkerDisplayName="de semblante aterrorizante" Description="De semblante aterrorizante: Este item reduz a recarga de Repreender, Intimidar e Olhar Ameaçador em 10 rodadas. Além disso, ocupa os espaços de cabeça e rosto." />
+  <mod Part="ModSereneVisage" TinkerCategory="armadura" TinkerDisplayName="de semblante sereno" Description="De semblante sereno: +1 de Vontade e reduz a recarga de Meditar em 40 rodadas. Além disso, este item ocupa os espaços de cabeça e rosto." />
+  <mod Part="ModCoProcessor" TinkerCategory="armadura" TinkerDisplayName="coprocessador" />
+  <mod Part="ModSpiked" TinkerCategory="armadura" TinkerDisplayName="com espigões" />
+  <mod Part="ModRefractive" TinkerCategory="armadura" TinkerDisplayName="refrativo" />
+  <mod Part="ModSixFingered" TinkerCategory="armadura" TinkerDisplayName="de seis dedos" Description="De seis dedos: +1 de Agilidade" />
+  <mod Part="ModGesticulating" TinkerCategory="armadura" TinkerDisplayName="gesticulante" />
+  <mod Part="ModFeathered" TinkerCategory="armadura" TinkerDisplayName="emplumado" Description="Emplumado: Este item concede +250 de reputação com aves a quem o usa." />
+  <mod Part="ModScaled" TinkerCategory="armadura" TinkerDisplayName="escamado" Description="Escamado: Este item concede +250 de reputação com répteis sem casco a quem o usa." />
+  <mod Part="ModWooly" TinkerCategory="armadura" TinkerDisplayName="lanudo" Description="Lanudo: Este item concede resistência a calor e frio." />
+  <mod Part="ModSnailEncrusted" TinkerCategory="armadura" TinkerDisplayName="incrustado de caracóis" Description="Incrustado de caracóis: Este item concede +250 de reputação com moluscos a quem o usa." />
+  <mod Part="ModSpringLoaded" TinkerCategory="armadura" TinkerDisplayName="com molas" Description="Com molas: +5-10 de velocidade de movimento" />
+  <mod Part="ModCleated" TinkerCategory="armadura" TinkerDisplayName="com travas" />
+  <mod Part="ModPolarized" TinkerCategory="armadura" TinkerDisplayName="polarizado" />
+  <mod Part="ModNav" TinkerCategory="armadura" TinkerDisplayName="nav" />
+  <mod Part="ModNulling" TinkerCategory="utilidade" TinkerDisplayName="anulador" />
+  <mod Part="ModHighCapacity" TinkerCategory="munição e células de energia" TinkerDisplayName="de alta capacidade" />
+  <mod Part="ModMetered" TinkerCategory="munição e células de energia" TinkerDisplayName="com medidor" />
+  <mod Part="ModRadioPowered" TinkerCategory="munição e células de energia" TinkerDisplayName="radioalimentado" />
+  <mod Part="ModIlluminated" TinkerCategory="utilidade" TinkerDisplayName="iluminado" Description="Iluminado: Este livro é adornado com margens decorativas e ilustrações. Vale 30% a mais." />
+  <mod Part="ModExtradimensional" TinkerCategory="utilidade" TinkerDisplayName="extradimensional" Description="Extradimensional: Este item se materializou recentemente, herdando algumas propriedades de sua dimensão de origem." />
+  <mod Part="ModAirfoil" TinkerCategory="granadas" TinkerDisplayName="aerodinâmico" />
+  <mod Part="ModPhaseConjugate" TinkerCategory="granadas" TinkerDisplayName="conjugado de fase" />
+  <mod Part="ModHardened" TinkerCategory="utilidade" TinkerDisplayName="com blindagem eletromagnética" />
+  <mod Part="ModJacked" TinkerCategory="utilidade" TinkerDisplayName="conectável" />
+  <mod Part="ModOverloaded" TinkerCategory="utilidade" TinkerDisplayName="sobrecarregado" />
+  <mod Part="ModPhaseHarmonic" TinkerCategory="utilidade" TinkerDisplayName="harmônico de fase" />
+  <mod Part="ModEngraved" TinkerCategory="utilidade" TinkerDisplayName="gravado" Description="Gravado: Este item é gravado com a representação de um evento histórico." />
+  <mod Part="ModPainted" TinkerCategory="utilidade" TinkerDisplayName="pintado" Description="Pintado: Este item é pintado com a representação de um evento histórico." />
+</mods>

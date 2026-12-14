@@ -132,6 +132,24 @@
   <string Context="Efeito" ID="+1 STR">+1 FOR</string>
   <string Context="Efeito" ID="+3 Str for the next three hours">+3 FOR pelas próximas três horas</string>
 
+  <!-- Tônicos (nomes aprovados no Lote C, GLOSSARIO.md seção 7) -->
+  <string Context="Efeito" ID="{{Y|salve}} tonic">tônico de {{Y|unguento}}</string>
+  <string Context="Efeito" ID="under the effects of {{Y|salve}} tonic">sob efeito do tônico de {{Y|unguento}}</string>
+  <string Context="Efeito" ID="{{ubernostrum|ubernostrum}} tonic">tônico de {{ubernostrum|ubernostrum}}</string>
+  <string Context="Efeito" ID="under the effects of {{ubernostrum|ubernostrum}} tonic">sob efeito do tônico de {{ubernostrum|ubernostrum}}</string>
+  <string Context="Efeito" ID="{{G|hulk}} {{w|honey}} tonic">tônico de {{w|mel}} de {{G|brutamontes}}</string>
+  <string Context="Efeito" ID="under the effects of {{G|hulk}} {{w|honey}} tonic">sob efeito do tônico de {{w|mel}} de {{G|brutamontes}}</string>
+  <string Context="Efeito" ID="{{rubbergum|rubbergum}} tonic">tônico de {{rubbergum|borrachiclete}}</string>
+  <string Context="Efeito" ID="under the effects of {{rubbergum|rubbergum}} tonic">sob efeito do tônico de {{rubbergum|borrachiclete}}</string>
+  <string Context="Efeito" ID="{{shade|shade oil}} tonic">tônico de {{shade|óleo de sombra}}</string>
+  <string Context="Efeito" ID="under the effects of {{shade|shade oil}} tonic">sob efeito do tônico de {{shade|óleo de sombra}}</string>
+  <string Context="Efeito" ID="{{skulk|skulk}} tonic">tônico de {{skulk|espreita}}</string>
+  <string Context="Efeito" ID="under the effects of {{skulk|skulk}} tonic">sob efeito do tônico de {{skulk|espreita}}</string>
+  <string Context="Efeito" ID="{{sphynx|sphynx}} {{Y|salt}} tonic">tônico de {{Y|sal}} de {{sphynx|esfinge}}</string>
+  <string Context="Efeito" ID="under the effects of {{sphynx|sphynx}} {{Y|salt}} tonic">sob efeito do tônico de {{Y|sal}} de {{sphynx|esfinge}}</string>
+  <string Context="Efeito" ID="{{amorous|love}} tonic">tônico do {{amorous|amor}}</string>
+  <string Context="Efeito" ID="under the effects of {{amorous|love}} tonic">sob efeito do tônico do {{amorous|amor}}</string>
+
   <!-- Texto Flutuante (ParticleText); ID sem os asteriscos de enfeite -->
   <string Context="Texto Flutuante" ID="remains stunned">continua atordoad{g:o:a:e}</string>
   <string Context="Texto Flutuante" ID="made save vs. stun">resistiu ao atordoamento</string>
@@ -240,6 +258,15 @@
   <string Context="Rótulo de Tela" ID="Swap">Trocar de lugar</string>
   <string Context="Rótulo de Tela" ID="Copy">Copiar</string>
   <string Context="Rótulo de Tela" ID="Dismiss">Dispensar</string>
+
+  <!-- Abas do Diário (JournalScreen.cs: chaves internas mantidas no código, traduzidas só na UI) -->
+  <string Context="Rótulo de Tela" ID="Locations">Locais</string>
+  <string Context="Rótulo de Tela" ID="Gossip and Lore">Boatos e Folclore</string>
+  <string Context="Rótulo de Tela" ID="Sultan Histories">Histórias de Sultões</string>
+  <string Context="Rótulo de Tela" ID="Village Histories">Histórias de Vilas</string>
+  <string Context="Rótulo de Tela" ID="Chronology">Cronologia</string>
+  <string Context="Rótulo de Tela" ID="General Notes">Notas Gerais</string>
+  <string Context="Rótulo de Tela" ID="Recipes">Receitas</string>
   <string Context="Rótulo de Tela" ID="Beguile">Encantar</string>
   <string Context="Rótulo de Tela" ID="Blueprint">Esquema</string>
   <string Context="Rótulo de Tela" ID="Lay Mine">Armar Mina</string>

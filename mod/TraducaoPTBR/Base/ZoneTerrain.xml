@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Plant" Load="Merge">
+    <stag Name="Plank" Value="tábua" />
+    <stag Name="Fiber" Value="tira" />
+    <stag Name="FiberMaterial" Value="casca" />
+  </object>
+  <object Name="Shimscale Mangrove Tree_blue" Load="Merge">
+    <part Name="Render" DisplayName="mangue-de-escama-cintilante" />
+    <part Name="Description" Short="A luz espreita em estilhaços por entre suas folhas úmidas, e suas raízes parecem uma colunata de cera derretida num labirinto e resolidificada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Shimscale Mangrove Tree" Load="Merge">
+    <part Name="Render" DisplayName="mangue-de-escama-cintilante" />
+    <part Name="Description" Short="A luz espreita em estilhaços por entre suas folhas úmidas, e suas raízes parecem uma colunata de cera derretida num labirinto e resolidificada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Banana Tree" Load="Merge">
+    <part Name="Render" DisplayName="bananeira" />
+    <part Name="Description" Short="Pencas frutadas escalam os talos da árvore ardilosa. Quando a luz alcança a superfície do bulbo exposto, o cintilar do Fuso devolve-a ao bananal amplo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Dogthorn Tree" Load="Merge">
+    <part Name="Render" DisplayName="espinheiro-cão" />
+    <part Name="Description" Short="Um ninho emaranhado de raízes derrama-se pela terra. A casca estilhaça-se em espinhos pontiagudos. As folhas são gordurosas e fétidas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Leafless Dogthorn Tree" Load="Merge">
+    <part Name="Render" DisplayName="espinheiro-cão" />
+    <part Name="Description" Short="Um ninho emaranhado de raízes derrama-se pela terra. A casca estilhaça-se em espinhos pontiagudos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fracti" Load="Merge">
+    <part Name="Render" DisplayName="fractus" />
+    <part Name="Description" Short="Uma moita de Peano particularmente espinhosa." />
+    <stag Name="Plank" Value="tira" />
+    <stag Name="Fiber" Value="tira" />
+    <stag Name="FiberMaterial" Value="fibra" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Starapple Tree" Load="Merge">
+    <part Name="Render" DisplayName="macieira-estrela" />
+    <part Name="Description" Short="Maçãs-estrela pendem de galhos cinzentos, partículas de luz rubra e suculenta num quadro descorado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Starapple Tree Ripe" Load="Merge">
+    <part Name="Render" DisplayName="macieira-estrela" />
+    <part Name="Description" Short="Maçãs-estrela pendem de galhos cinzentos, partículas de luz rubra e suculenta num quadro descorado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Witchwood Tree" Load="Merge">
+    <part Name="Render" DisplayName="pau-de-bruxa" />
+    <part Name="Description" Short="Frondes douradas desenrolam-se quando o vento do deserto umedece. Pedaços de casca, reunidos em diminutos anéis entrecruzados, foram roídos por pastadores de madeira." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dreadroot" Load="Merge">
+    <part Name="Render" DisplayName="raiz-do-pavor" />
+    <part Name="Description" Short="A pele descasca no ventre do tubérculo enquanto ele zumbe com um grave telúrico, e os brotos latejam num staccato perturbador." />
+    <stag Name="Plank" Value="massa" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sunflower" Load="Merge">
+    <part Name="Render" DisplayName="girassol" />
+    <part Name="Description" Short="Florzinhas reluzentes irrompem de um disco central de florzinhas mais escuras em espiral. Juntas, parecem um pequeno sol." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dicalyptus Tree" Load="Merge">
+    <part Name="Render" DisplayName="diacalipto" />
+    <part Name="Description" Short="Um tronco da grossura de uma cabana, de casca roída por insetos, dispara rumo ao céu etéreo e desdobra-se numa coroa de folhagem." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Lahbloom" Load="Merge">
+    <part Name="Render" DisplayName="flor-de-lah" />
+    <part Name="Description" Short="Insetos rodeiam e zumbem em torno de um quarteto de pétalas marrom-douradas que pendem sobre seu talo encorpado. Quando algo a toca, a flor chicoteia para cima numa fúria sonhadora." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yuckwheat" Load="Merge">
+    <part Name="Render" DisplayName="trigo-eca" />
+    <part Name="Description" Short="Pétalas cor de coral brotam do topo de um talo frágil. Um casco de metal ou de osso esmagou seus irmãos e espalhou suas fibras ácidas pelo solo." />
+    <stag Name="Fiber" Value="cordão" />
+    <stag Name="FiberMaterial" Value="palha" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Watervine" Load="Merge">
+    <part Name="Render" DisplayName="vinha-d'água" />
+    <part Name="Description" Short="O sal acumula-se em seus sulcos. Em vez de folhas, está cravejada de bolachas inchadas de umidade." />
+    <stag Name="Plank" Value="palha" />
+    <stag Name="Fiber" Value="corda" />
+    <stag Name="FiberMaterial" Value="cipó" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Gnawed Watervine" Load="Merge">
+    <part Name="Render" DisplayName="vinha-d'água roída" />
+    <part Name="Description" Short="O sal acumula-se em seus sulcos. Em vez de folhas, está cravejada de bolachas inchadas de umidade, e parece estar meio comida." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Brinestalk" Load="Merge">
+    <part Name="Render" DisplayName="talo-salino" />
+    <part Name="Description" Short="Estacas bojudas de podridão salina fibrosa demarcam estas poças de salmoura. Não pertencem a ninguém." />
+    <stag Name="Plank" Value="feixe" />
+    <stag Name="Fiber" Value="corda" />
+    <stag Name="FiberMaterial" Value="fibra" />
+    <xtagGrammar massNoun="true" Gender="M" />
+  </object>
+  <object Name="Swarmshade Tree_blue" Load="Merge">
+    <part Name="Render" DisplayName="sombra-de-enxame" />
+    <part Name="Description" Short="Uma nebulosa de folhas em forma de pá farfalha com rangidos secos e mastigares de besouros." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Swarmshade Tree" Load="Merge">
+    <part Name="Render" DisplayName="sombra-de-enxame" />
+    <part Name="Description" Short="Uma nebulosa de folhas em forma de pá farfalha com rangidos secos e mastigares de besouros." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Ziv Bough_blue" Load="Merge">
+    <part Name="Render" DisplayName="galho-de-ziv" />
+    <part Name="Description" Short="A coluna do tronco enrosca-se em saca-rolhas pela trilha radial da luz e floresce numa coroa de louros da vitória." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Ziv Bough" Load="Merge">
+    <part Name="Render" DisplayName="galho-de-ziv" />
+    <part Name="Description" Short="A coluna do tronco enrosca-se em saca-rolhas pela trilha radial da luz e floresce numa coroa de louros da vitória." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Star Palm" Load="Merge">
+    <part Name="Render" DisplayName="palmeira-estrela" />
+    <part Name="Description" Short="Frondes saciadas de sol pendem contra um tronco marcado por insetos na forma de uma estrela derretida." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Slime Grass" Load="Merge">
+    <part Name="Render" DisplayName="capim-escuma" />
+    <part Name="Description" Short="Os fios reluzem com uma película espumante." />
+    <xtagGrammar iArticle="um pouco de" adjunctNoun="tufo" Gender="M" />
+    <stag Name="Plank" Value="palha" />
+    <stag Name="Fiber" Value="barbante" />
+    <stag Name="FiberMaterial" Value="palha" />
+  </object>
+  <object Name="Grave Moss" Load="Merge">
+    <part Name="Render" DisplayName="musgo-de-sepultura" />
+    <part Name="Description" Short="É acromático e quebradiço; estala sob os pés. O modo como se agrupa em tapetes deve moldar-se aos bancos de corpos úmidos de vida dos quais outrora floresceu — e dos quais, com sangue vermelho-escuro, tornará a florescer." />
+    <xtagGrammar iArticle="um pouco de" Gender="M" />
+  </object>
+  <object Name="Stillvine" Load="Merge">
+    <part Name="Render" DisplayName="vinha-quieta" />
+    <part Name="Description" Short="Canas fantasmagóricas enroscam-se numa quietude pictórica, e a umidade condensa-se em seus brotos." />
+    <stag Name="Plank" Value="palha" />
+    <stag Name="Fiber" Value="corda" />
+    <stag Name="FiberMaterial" Value="cipó" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Nimbus Beam" Load="Merge">
+    <part Name="Render" DisplayName="viga-nimbo" />
+    <part Name="Description" Short="Halos fofos de folhas verde-ácido e verde-murta cingem a extensão de um minarete de madeira voltado para o céu. O cume rompe o dossel para vencer o jogo de beber o sol." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Nachash Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore-nachash" />
+    <part Name="Description" Short="Brotos escorregadios de musgo enrodilham-se na copa de um tronco curvado como a medusa. O ar os desgrenha em desalinho ainda maior." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Urberry Bush" Load="Merge">
+    <part Name="Render" DisplayName="urbagueira" />
+    <part Name="Description" Short="Por baixo de uma treliça abobadada de raízes, folhas apontam em ângulos perfeitos para peneirar a luz solar e banhar ur-brotos num calor dourado suave." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="n-Ary Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore n-ária" />
+    <part Name="Description" Short="Folhas reluzentes como lantejoulas cintilam em constelações índigo, e galhos bifurcam-se através do fungo entrópico." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Glitchwood Tree" Load="Merge">
+    <part Name="Render" DisplayName="pau-de-falha" />
+    <part Name="Description" Short="Raízes tortas abrem túneis para o alto até uma copa difusa. O olhar tenta traçar contornos em torno de folhas isoladas, mas suas linhas de luz falham e perdem as derivadas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Icosahedar" Load="Merge">
+    <part Name="Render" DisplayName="icosacedro" />
+    <part Name="Description" Short="Ramos cerosos curvam-se ao peso dos tubérculos algébricos. Cada um é perfeito e regular, com faces foscas cobertas de um orvalho platônico sem brilho." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Noisegrass" Load="Merge">
+    <part Name="Render" DisplayName="capim-ruído" />
+    <part Name="Description" Short="Potencial real surfa o rizoma em ondas agitadas e quantiza-se em folhas lenhosas de capim." />
+    <xtagGrammar iArticle="um pouco de" Gender="M" />
+  </object>
+  <object Name="Yempuris" Load="Merge">
+    <part Name="Render" DisplayName="yempuris phi" />
+    <part Name="Description" Short="Bolhas de estípulas verdes dispõem-se em anéis de crescimento reticular acelerado. O ritmo é feiticieiro; a vontade sincera e sempre avante do mundo vegetal está aqui capturada um milhão de vezes." />
+    <stag Name="Plank" Value="fronde" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fungus" Load="Merge">
+    <stag Name="Plank" Value="massa" />
+  </object>
+  <object Name="Godshroom" Load="Merge">
+    <part Name="Render" DisplayName="{{o|elcatl}}" />
+    <part Name="Description" Short="De aspecto embebido em coral lúcido, este cogumelo prende seu olhar como nenhum outro. Qud não conhece tal matiz, e assim você pergunta a =player.reflexive=: que sorte de chuva radiante tingiu sua carne? Seria uma parcela dos próprios Devoradores, mumificada no solo do Bosque Arco-Íris?" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Brightshroom" Load="Merge">
+    <part Name="Render" DisplayName="cogumelo-lume" />
+    <part Name="Description" Short="Hifas resplandecentes vertem sua luz suave para o chapéu orbicular da lâmpada da terra." />
+    <stag Name="HardMaterial" Value="carne" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Spotted Shagspook" Load="Merge">
+    <part Name="Render" DisplayName="fantasma-felpudo pintado" />
+    <part Name="Description" Short="Seu estipe tem a grossura de um tronco, e um pó reveste as manchas de seu chapéu descomunal. O pigmento de sua pele é tinta líquida vinda de uma lágrima próxima." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Dandy Cap" Load="Merge">
+    <part Name="Render" DisplayName="chapéu-janota" />
+    <part Name="Description" Short="A natureza legou um chapéu janota ao estipe esguio e curvado e às lamelas que se franzem em sua face inferior. O pigmento de sua pele é tinta líquida vinda de uma lágrima próxima." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Arsplice Hyphae" Load="Merge">
+    <part Name="Render" DisplayName="hifas de arsplice" />
+    <part Name="Description" Short="Anéis de fada de híbridos trançados de capim, coral e fungo despontam ao longo de sua rede sombria e excretam escoras replicadas como bainha." />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Coral" Load="Merge">
+    <stag Name="Plank" Value="colônia" />
+    <stag Name="Fiber" Value="pólipo" />
+    <stag Name="FiberMaterial" Value="calcário" />
+  </object>
+  <object Name="PolypCache" Load="Merge">
+    <part Name="Render" DisplayName="bulbo inchado" />
+    <part Name="Description" Short="Grudado nos tentáculos de um aglomerado de pólipos e pendendo sobre uma escora corroída, há um caroço inchado de película. Um caldo brilhante de meleca de platina derretida em carbono arde lá dentro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Coral Polyp" Load="Merge">
+    <part Name="Render" DisplayName="pólipo de coral" />
+    <part Name="Description" Short="Tentáculos balançam em coroa sobre uma coluna esquelética em forma de vaso. O lado aboral está unido a outros pólipos, formando uma arcologia fossilizada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Coral and Palladium Strut" Load="Merge">
+    <part Name="Render" DisplayName="escora de paládio" />
+    <part Name="Description" Short="Pólipos arqueados colonizam a topologia cilíndrica da treliça e desenham uma vizinhança ortogonal numa rede de vida." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Finger Coral" Load="Merge">
+    <part Name="Render" DisplayName="coral-dedo" />
+    <part Name="Description" Short="Seres de corpo mole excretam as paredes calcificadas de suas arcologias como agulhas que escalam o ar. Têm textura de pedra e abrigam microvida em suas cavidades." />
+    <stag Name="Plank" Value="dedo" />
+    <stag Name="Fiber" Value="pólipo" />
+    <stag Name="FiberMaterial" Value="calcário" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Palladium Strut" Load="Merge">
+    <part Name="Render" DisplayName="escora de paládio" />
+    <part Name="Description" Short="Revestimento compactado por criogenia salpica cilindros unidos em ângulos retos. Por entre ele desponta o brilho do metal mais macio: paládio branco-prateado que outrora conduzia água e eletricidade por uma vasta treliça arcológica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sponge" Load="Merge">
+    <stag Name="Plank" Value="aglomerado" />
+    <stag Name="Fiber" Value="bola" />
+    <stag Name="FiberMaterial" Value="esponja" />
+  </object>
+  <object Name="Tunnel Sponge" Load="Merge">
+    <part Name="Render" DisplayName="esponja-túnel" />
+    <part Name="Description" Short="Esqueletos porosos de espongina projetam os morros de túneis invertidos, semelhantes a pedra, em ângulos salientes." />
+    <stag Name="Plank" Value="túnel" />
+    <stag Name="Fiber" Value="anel" />
+    <stag Name="FiberMaterial" Value="esponja" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Bop Sponge" Load="Merge">
+    <part Name="Render" DisplayName="esponja balofa" />
+    <part Name="Description" Short="É uma geleia laminada moldada em globoide com poros para filtrar e devorar algas — e ela balança." />
+    <stag Name="Plank" Value="tira" />
+    <stag Name="Fiber" Value="bochecha" />
+    <stag Name="FiberMaterial" Value="esponja" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Crystal" Load="Merge">
+    <stag Name="Plank" Value="prisma" />
+    <stag Name="Fiber" Value="estilhaço" />
+    <stag Name="FiberMaterial" Value="cristal" />
+  </object>
+  <object Name="Psychal Rhythm Rock" Load="Merge">
+    <part Name="Render" DisplayName="rocha de ritmo psical" />
+    <part Name="Description" Short="Prismas estalactíticos gaguejam e zumbem a substância-pensamento comprimida de trilhões através do mar psíquico." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Chavvah Branch" Load="Merge">
+    <part Name="Render" DisplayName="galho cristalino" />
+    <part Name="Description" Short="Microcolunas de cristal incandescente agrupam-se em ramalhetes densos e ramificam-se pelo céu em fractais magníficos. Lançam luar de um lado para o outro entre si." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Chavvah Dense Leaves" Load="Merge">
+    <part Name="Render" DisplayName="folhas de cristal densas" />
+    <part Name="Description" Short="Gotas de orvalho estático borram as arestas afiadas de cristal. As próprias lâminas são radiantes e farfalham numa brisa psíquica. Em gestalt, fluem como lantejoulas reversíveis através da fronteira mente/corpo." />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Chavvah Sparse Leaves" Load="Merge">
+    <part Name="Render" DisplayName="folhas de cristal esparsas" />
+    <part Name="Description" Short="Gotas de orvalho estático borram as arestas afiadas de cristal. As próprias lâminas são radiantes e farfalham numa brisa psíquica. Em gestalt, fluem como lantejoulas reversíveis através da fronteira mente/corpo." />
+    <xtagGrammar Gender="FP" />
+  </object>
+  <object Name="Chavvah Chime Left" Load="Merge">
+    <part Name="Render" DisplayName="pedra sonante" />
+    <part Name="Description" Short="Seus cantos foram desgastados pela estática e seus bulbos de cristal ardem com luar transduzido. Ela ressoa em tonalidades próximas e distantes." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Chavvah Chime Right" Load="Merge">
+    <part Name="Render" DisplayName="pedra sonante" />
+    <part Name="Description" Short="Seus cantos foram desgastados pela estática e seus bulbos de cristal ardem com luar transduzido. Ela ressoa em tonalidades próximas e distantes." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Chavvah Taproot Floor" Load="Merge">
+    <part Name="Render" DisplayName="raiz-mestra cristalina" />
+    <part Name="Description" Short="Pequenos brotos de cristal foram comprimidos por puro peso de ego num transdutor bojudo, robusto e equidimensional de maciez-pensamento transitória. Emoção e memória descoeridas cristalizam-se ao disparar raiz acima." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Crystalline Root" Load="Merge">
+    <part Name="Render" DisplayName="raiz cristalina" />
+    <part Name="Description" Short="Fibras hexagonais de cristal delicado entrelaçam-se pela terra e impelem o brilho psical ambiente pelo floema acima até as pedras sonantes sapientes." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Crystalline Radicle" Load="Merge">
+    <part Name="Render" DisplayName="raiz cristalina jovem" />
+    <part Name="Description" Short="Fibras hexagonais de cristal delicado, recém-desprendido, entrelaçam-se pela terra e vibram com plenitude pré-psical. Irradiam um brilho nascente." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="TauSoft" Load="Merge">
+    <part Name="Render" DisplayName="maciez luminosa" />
+    <part Name="Description" Short="Raízes-coração emaranham-se no nexo psical escancarado da árvore de cristal. Ardem com a luz de substância-sentir gasosa — todos os vestígios de ordem ambiente no solo e na rocha animados por uma dobra dimensional mais profunda. Esta é uma margem do mar psíquico." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BaseStalagmite" Load="Merge">
+    <part Name="Render" DisplayName="estalagmite" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="MiasmaticStalagmite" Load="Merge">
+    <part Name="Description" Short="Um esquadrão de membros de espeleotema agarra o chão da caverna, e um tronco listrado de calcita espeta o ar podre. Seu ápice espiralado envolve-se em osso feito vapor." />
+    <part Name="Render" DisplayName="estalagmite cinzenta" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="DirtFloor" Load="Merge">
+    <part Name="Render" DisplayName="chão de terra batida" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="DirtPath" Load="Merge">
+    <part Name="Render" DisplayName="caminho de terra" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="DirtRoad" Load="Merge">
+    <part Name="Render" DisplayName="caminho de terra" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="SaltPath" Load="Merge">
+    <part Name="Render" DisplayName="caminho de pedra-sal" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="PaintedFlowers" Load="Merge">
+    <part Name="Render" DisplayName="caminho de pedra-sal" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="WhiteTile" Load="Merge">
+    <part Name="Render" DisplayName="ladrilho branco" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="GreenTile" Load="Merge">
+    <part Name="Render" DisplayName="ladrilho verde" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="RedTile" Load="Merge">
+    <part Name="Render" DisplayName="ladrilho vermelho" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="FungalTrailBrick" Load="Merge">
+    <part Name="Render" DisplayName="caminho de coral" />
+    <part Name="Description" Short="Tijolos de coral tesselam o caminho rumo a um outro-lugar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="CryptTrail" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore negro" />
+    <part Name="Description" Short="Retângulos de mármore negro tesselam o caminho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="StiltTile" Load="Merge">
+    <part Name="Render" DisplayName="ladrilho branco" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Bridge" Load="Merge">
+    <part Name="Render" DisplayName="ponte" />
+    <part Name="Description" Short="Retângulos de tijolo tesselam o caminho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="MetalWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de metal" />
+    <part Name="Description" Short="Retângulos de metal tesselam o caminho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BrickWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de tijolos" />
+    <part Name="Description" Short="Retângulos de tijolo tesselam o caminho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="MarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore" />
+    <part Name="Description" Short="Retângulos de mármore tesselam o caminho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="CyanMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore" />
+    <part Name="Description" Short="Retângulos de mármore tesselam o caminho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BlackMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore negro" />
+    <part Name="Description" Short="Retângulos de mármore negro tesselam o caminho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="GreyMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore" />
+    <part Name="Description" Short="Retângulos de mármore cinzento tesselam o caminho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="WoodFloor" Load="Merge">
+    <part Name="Render" DisplayName="assoalho" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BrineBridge" Load="Merge">
+    <part Name="Render" DisplayName="ponte" />
+    <part Name="Description" Short="Uma ponte feita de talo-salino seco." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SaltDune" Load="Merge">
+    <part Name="Render" DisplayName="duna de sal" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="HighSaltDune" Load="Merge">
+    <part Name="Render" DisplayName="duna de sal" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sunken Room Stairs" Load="Merge">
+    <part Name="Render" DisplayName="degraus de mármore" />
+    <part Name="Description" Short="Retângulos de mármore mosqueado servem de degraus para entrar e sair do fosso." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Primal Grass" Load="Merge">
+    <part Name="Render" DisplayName="grama primordial" />
+    <stag Name="Plank" Value="palha" />
+    <stag Name="Fiber" Value="folha" />
+    <stag Name="FiberMaterial" Value="grama" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SmallHexFloor" Load="Merge">
+    <part Name="Render" DisplayName="piso estranho" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="FoamcreteFloor" Load="Merge">
+    <part Name="Render" DisplayName="piso de espumacreto" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Web" Load="Merge">
+    <part Name="Render" DisplayName="teia" />
+    <part Name="Description" Short="Seda reluzente foi fiada numa espiral de captura e estendida sobre uma série de fios-ponte." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="FrostWeb" Load="Merge">
+    <part Name="Render" DisplayName="teia gélida" />
+    <part Name="Description" Short="Seda reluzente foi fiada numa espiral de captura e estendida sobre uma série de fios-ponte. Fractais de geada texturizam os fios fora do plano 2D." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="PhaseWeb" Load="Merge">
+    <part Name="Render" DisplayName="teia de fase" />
+    <part Name="Description" Short="Seda reluzente foi fiada numa espiral de captura e estendida sobre uma série de fios-ponte. O filamento vibra entre dimensões na variedade espacial." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Stairs" Load="Merge">
+    <part Name="Render" DisplayName="escada" />
+    <xtagGrammar massNoun="false" Gender="F" />
+  </object>
+  <object Name="StairsUp" Load="Merge">
+    <part Name="Render" DisplayName="escada para cima" />
+    <part Name="Description" Short="A poeira floresce sobre a escada que sobe." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="StairsDown" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo" />
+    <part Name="Description" Short="A luz reflui pela escada que desce." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="SlimyShaft" Load="Merge">
+    <part Name="Render" DisplayName="poço gosmento" />
+    <part Name="StairsDown" PullMessage="Você cai pelo poço gosmento!" />
+    <part Name="Description" Short="Tons maquínicos abafam-se contra as paredes úmidas de gosma de um poço sombrio. Abaixo, há um vazio." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="OpenShaft" Load="Merge">
+    <part Name="Render" DisplayName="poço profundo" />
+    <part Name="Description" Short="A escuridão transborda do espaço vazio." />
+    <xtagGrammar massNoun="false" Gender="M" />
+  </object>
+  <object Name="Air" Load="Merge">
+    <part Name="Render" DisplayName="ar livre" />
+    <part Name="StairsDown" PullMessage="Você cai!" JumpPrompt="Parece uma queda terrivelmente longa. Tem certeza de que quer pular?" />
+    <part Name="Description" Short="O espaço está esvaziado de impedimentos sólidos." />
+    <tag Name="FallPreposition" Value="por" />
+    <xtagGrammar massNoun="true" Gender="M" />
+  </object>
+  <object Name="Pit" Load="Merge">
+    <part Name="Render" DisplayName="ar livre" />
+    <part Name="StairsDown" PullMessage="Você desce aos tropeços por uma saliência escarpada." JumpPrompt="Parece uma queda terrivelmente longa. Tem certeza de que quer pular?" />
+    <part Name="Description" Short="O espaço está esvaziado de impedimentos sólidos." />
+    <xtagGrammar massNoun="true" Gender="M" />
+  </object>
+  <object Name="ElevatorShaft" Load="Merge">
+    <part Name="Render" DisplayName="poço de elevador" />
+    <part Name="Description" Short="Uma amarra sem carga pende por um canal vasto e escuro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ReefOpenShaft" Load="Merge">
+    <part Name="Render" DisplayName="fosso de coral" />
+    <part Name="StairsDown" PullMessage="" />
+    <part Name="Description" Short="A escuridão transborda pelas bordas juncadas de pólipos de um fosso aberto." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="PondDown" Load="Merge">
+    <part Name="Render" DisplayName="fenda pequena" />
+    <part Name="Description" Short="Uma fenda na pedra vermelha abre-se para uma névoa d'água do subsolo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yd StairsDown Kitchen" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até a cozinha" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yd StairsDown Columbarium" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até o columbário" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yd StairsDown Library" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até a biblioteca" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yd StairsDown Living Quarters" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até os alojamentos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yd StairsDown Workshop" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até a oficina" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yd StairsDown Infirmary" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até a ala de convalescença" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yd StairsDown Market" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até o mercado" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yd StairsDown Many Eyes" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até Muitos Olhos" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Yd StairsDown Salon" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até o salão" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Chavvah Spiral StairsUp" Load="Merge">
+    <part Name="Render" DisplayName="escada em espiral para cima" />
+    <part Name="Description" Short="Frustos lisos e nublados pairam numa hélice de suspensão psiônica." />
+    <xtagGrammar iArticle="uma" Gender="F" />
+  </object>
+  <object Name="Chavvah Spiral StairsDown" Load="Merge">
+    <part Name="Render" DisplayName="escada em espiral para baixo" />
+    <part Name="Description" Short="Frustos lisos e nublados pairam numa hélice de suspensão psiônica." />
+    <xtagGrammar iArticle="uma" Gender="F" />
+  </object>
+</objects>

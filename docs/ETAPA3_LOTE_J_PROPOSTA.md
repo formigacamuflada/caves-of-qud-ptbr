@@ -1,7 +1,6 @@
 # Etapa 3 — Lote J: DLCs (*Diaspora* e *Pets of Harvest Dawn*) — PROPOSTA DE TERMOS
 
-> **Status: proposta, aguardando aprovação do usuário** (preparada em 2026-12-12). Nada foi traduzido nos arquivos do mod.
-> Depois de aprovada, os termos vão para `GLOSSARIO.md` seção 7 e o lote é traduzido.
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; todas as 8 decisões aprovadas conforme recomendado). Pronta para tradução.
 
 - **Volume:**
   - *Diaspora* `Objects/`: `Items.xml` (54 objetos, ~90 textos; o astrolábio de redoma já está traduzido em

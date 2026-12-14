@@ -48,7 +48,16 @@ namespace TraducaoPTBR.Language
         public override string ToString()
         {
             string s = base.ToString();
-            if (s != null && s.IndexOf("{g:", StringComparison.Ordinal) >= 0)
+            if (string.IsNullOrEmpty(s)) return s;
+            // Etiquetas de estado montadas fixas em inglês por efeitos (Prone.cs, Sitting.cs)
+            if (s.IndexOf("[{{B|", StringComparison.Ordinal) >= 0)
+            {
+                s = s.Replace("[{{B|lying on ", "[{{B|deitad{g:o:a:e} em ");
+                s = s.Replace("[{{B|prone}}]", "[{{B|caíd{g:o:a:e}}}]");
+                s = s.Replace("[{{B|sitting on ", "[{{B|sentad{g:o:a:e} em ");
+                s = s.Replace("[{{B|sitting}}]", "[{{B|sentad{g:o:a:e}}}]");
+            }
+            if (s.IndexOf("{g:", StringComparison.Ordinal) >= 0)
             {
                 try { s = TabelaDePadroes.GeneroPorTipo(s, GeneroDoNome()); } catch (Exception) { }
             }

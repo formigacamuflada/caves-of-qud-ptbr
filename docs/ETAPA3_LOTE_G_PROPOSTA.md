@@ -1,4 +1,6 @@
-# Etapa 3 — Lote G (Mobília): proposta de termos — **proposta, aguardando aprovação**
+# Etapa 3 — Lote G (Mobília): proposta de termos — **APROVADA em 2026-12-14**
+
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; todas as decisões aprovadas conforme recomendado, `Smoke Lounge` → **Fumódromo**, e alinhamentos: `Kasafescência`, `Pais Argênteos`, `retransmissor de sinal dos cromelinhos`, `Muitos Olhos`, `donzela de ferro`). Pronta para tradução.
 
 - **Volume:** 445 objetos, 966 textos (241 nomes distintos; o resto são descrições, falas de placa, tags).
 - **Origem:** `Base/ExampleLanguage/Furniture.example.xml` (texto) + `Base/ObjectBlueprints/Furniture.xml` (herança).

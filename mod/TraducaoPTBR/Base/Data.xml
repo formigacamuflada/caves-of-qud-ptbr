@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="BaseUnknown" Load="Merge">
+    <part Name="Render" DisplayName="artefato esquisito" />
+    <part Name="Description" Short="A poeira empoa o dispositivo enigmático." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownGigantic" Load="Merge">
+    <part Name="Description" Short="A poeira empoa o dispositivo gigantesco." />
+    <part Name="SizeAdjective" Adjective="gigantesc{g:o:a:e}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownOddTrinket" Load="Merge">
+    <part Name="Render" DisplayName="bugiganga curiosa" />
+    <part Name="Description" Short="A luz reluz nas bordas de uma pequena curiosidade." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownStrangeTubes" Load="Merge">
+    <part Name="Render" DisplayName="tubos estranhos" />
+    <part Name="Description" Short="Tubos de propósito desconhecido se abrem em juntas soldadas." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="UnknownStrangeFurniture" Load="Merge">
+    <part Name="Render" DisplayName="mobília estranha" />
+    <part Name="Description" Short="Um objeto de assento de intuito vago apanha poeira e luz oblíqua." />
+    <xtagGrammar adjunctNoun="peça" massNoun="true" Gender="F" />
+  </object>
+  <object Name="UnknownBizarreContraption" Load="Merge">
+    <part Name="Render" DisplayName="engenhoca bizarra" />
+    <part Name="Description" Short="Botões e rebites entrecruzam a máquina inescrutável." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownMed" Load="Merge">
+    <part Name="Render" DisplayName="tubo" />
+    <part Name="Description" Short="Uma substância estranha preenche um canal de vidro." />
+    <part Name="SizeAdjective" Adjective="pequen{g:o:a:e}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownStrangeMeat" Load="Merge">
+    <part Name="Render" DisplayName="pedaço de carne estranho" />
+    <part Name="Description" Short="Um órgão desconhecido bale com o desespero da vida." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownStrangePlant" Load="Merge">
+    <part Name="Render" DisplayName="planta estranha" />
+    <part Name="Description" Short="Uma gavinha verde desconhecida, em bainha foliar, enrosca-se sobre si mesma." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownPistol" Load="Merge">
+    <part Name="Render" DisplayName="pistola" />
+    <part Name="Description" Short="Manchas atravessam o cano curto de uma arma não identificada." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownRifle" Load="Merge">
+    <part Name="Render" DisplayName="fuzil" />
+    <part Name="Description" Short="Manchas atravessam o cano longo de uma arma não identificada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownCannon" Load="Merge">
+    <part Name="Render" DisplayName="canhão" />
+    <part Name="Description" Short="Cicatrizes de fumaça enegrecem a mira de ferro e se estendem pelo conduto principal do grande canhão." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownBow" Load="Merge">
+    <part Name="Render" DisplayName="arco" />
+    <part Name="Description" Short="Um fio tensionado liga as pontas de um arco não identificado." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownGrenade" Load="Merge">
+    <part Name="Render" DisplayName="granada" />
+    <part Name="Description" Short="Um cilindro explosivo está revestido em metal indecifrado." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownClub" Load="Merge">
+    <part Name="Render" DisplayName="porrete" />
+    <part Name="Description" Short="Um bloco de material fundido forma um bastão de espancar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownKnife" Load="Merge">
+    <part Name="Render" DisplayName="faca" />
+    <part Name="Description" Short="Um gume afiado coroa um punho estranho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownSword" Load="Merge">
+    <part Name="Render" DisplayName="espada" />
+    <part Name="Description" Short="Uma lâmina de comprimento considerável atravessa um punho estranho." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownAxe" Load="Merge">
+    <part Name="Render" DisplayName="machado" />
+    <part Name="Description" Short="Uma borda laminada pende sobre um cabo manchado de dedos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownShield" Load="Merge">
+    <part Name="Render" DisplayName="escudo" />
+    <part Name="Description" Short="Um anteparo curvo de material resistente a impactos é empunhado por uma alça soldada." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownArmor" Load="Merge">
+    <part Name="Render" DisplayName="armadura" />
+    <part Name="Description" Short="Uma couraça moldada de origem desconhecida protege boa parte de um corpo." />
+    <xtagGrammar massNoun="true" Gender="F" />
+  </object>
+  <object Name="UnknownHelmet" Load="Merge">
+    <part Name="Render" DisplayName="elmo" />
+    <part Name="Description" Short="Uma cobertura de cabeça foi moldada para um propósito desconhecido." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownMask" Load="Merge">
+    <part Name="Render" DisplayName="máscara" />
+    <part Name="Description" Short="Um rosto falso foi moldado à feição e costurado com intuito desconhecido." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownGoggles" Load="Merge">
+    <part Name="Render" DisplayName="óculos" />
+    <part Name="Description" Short="Lentes arredondadas são presas por uma tira." />
+    <xtagGrammar adjunctNoun="par" Gender="MP" />
+  </object>
+  <object Name="UnknownGloves" Load="Merge">
+    <part Name="Render" DisplayName="luvas" />
+    <part Name="Description" Short="Luvas estranhas servem na maioria dos pulsos e dedos." />
+    <xtagGrammar adjunctNoun="par" Gender="FP" />
+  </object>
+  <object Name="UnknownJewelry" Load="Merge">
+    <part Name="Render" DisplayName="joia" />
+    <part Name="Description" Short="Um torque arredondado reluz para olhos inesperados." />
+    <xtagGrammar adjunctNoun="peça" Gender="F" />
+  </object>
+  <object Name="UnknownCloak" Load="Merge">
+    <part Name="Render" DisplayName="manto" />
+    <part Name="Description" Short="Um tecido de algum tipo foi suturado para um fim desconhecido." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownBackpack" Load="Merge">
+    <part Name="Render" DisplayName="mochila" />
+    <part Name="Description" Short="Um saco com alças foi costurado para carregar algo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownBoots" Load="Merge">
+    <part Name="Render" DisplayName="botas" />
+    <part Name="Description" Short="Marcas de longo uso atravessam a superfície do calçado." />
+    <xtagGrammar adjunctNoun="par" Gender="FP" />
+  </object>
+  <object Name="UnknownBottle" Load="Merge">
+    <part Name="Render" DisplayName="garrafa" />
+    <part Name="Description" Short="É um recipiente de feitura apurada e incomum." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownDataDisk" Load="Merge">
+    <part Name="Render" DisplayName="disco de dados" />
+    <part Name="Description" Short="Bits dormem até serem animados dentro de seu esquife retangular." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownTool" Load="Merge">
+    <part Name="Render" DisplayName="ferramenta" />
+    <part Name="Description" Short="O conjunto de peças estranhas se soma numa espécie de ferramenta." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="UnknownEmptyMed" Load="Merge">
+    <part Name="Render" DisplayName="tubo" />
+    <part Name="Description" Short="Ar vazio pressuriza um canal de vidro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallMilkyTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{Y|leitoso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallSmokeyTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{K|enfumaçado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallRoseyTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{R|rosado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallTurquoiseTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{C|turquesa}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallCobaltTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{b|cobalto}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallMossyTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{g|musgoso}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallGoldFleckedTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{W|salpicado de ouro}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallMuddyTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{w|lamacento}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallVioletTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{m|violeta}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="UnknownSmallPlatinumTube" Load="Merge">
+    <part Name="Render" DisplayName="tubo {{y|platinado}}" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_artifacts" Load="Merge">
+    <tag Name="Description" Value="de artefatos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_thirst" Load="Merge">
+    <tag Name="Description" Value="de água e sede" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_secrets" Load="Merge">
+    <tag Name="Description" Value="de segredos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_darkness" Load="Merge">
+    <tag Name="Description" Value="de escuridão" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_armor" Load="Merge">
+    <tag Name="Description" Value="de armadura" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_plantMinor" Load="Merge">
+    <tag Name="Description" Value="simples de plantas" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_plantHighTier" Load="Merge">
+    <tag Name="Description" Value="poderosos de plantas" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_electric" Load="Merge">
+    <tag Name="Description" Value="de eletricidade" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_cold" Load="Merge">
+    <tag Name="Description" Value="de frio" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_heat" Load="Merge">
+    <tag Name="Description" Value="de calor e fogo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_love" Load="Merge">
+    <tag Name="Description" Value="de amor e lealdade" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_teleport" Load="Merge">
+    <tag Name="Description" Value="de teletransporte" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_regenLowtier" Load="Merge">
+    <tag Name="Description" Value="de regeneração e cura" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_regenHightier" Load="Merge">
+    <tag Name="Description" Value="poderosos de regeneração e cura" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_medicinal" Load="Merge">
+    <tag Name="Description" Value="de prevenção e cura de doenças" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_acid" Load="Merge">
+    <tag Name="Description" Value="de ácido" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_fungus" Load="Merge">
+    <tag Name="Description" Value="de fungos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_phase" Load="Merge">
+    <tag Name="Description" Value="de faseamento" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_HP" Load="Merge">
+    <tag Name="Description" Value="de HP" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_reflectHighTier" Load="Merge">
+    <tag Name="Description" Value="poderosos de reflexão de dano" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_reflect" Load="Merge">
+    <tag Name="Description" Value="de reflexão de dano" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_willpower" Load="Merge">
+    <tag Name="Description" Value="simples de Vontade" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_strength" Load="Merge">
+    <tag Name="Description" Value="de Força" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_burrowing" Load="Merge">
+    <tag Name="Description" Value="de escavação" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_agility" Load="Merge">
+    <tag Name="Description" Value="de Agilidade" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_fear" Load="Merge">
+    <tag Name="Description" Value="de medo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_fireBreath" Load="Merge">
+    <tag Name="Description" Value="de sopro de fogo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderFireBreath" Load="Merge">
+    <tag Name="Description" Value="poderosos de sopro de fogo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_iceBreath" Load="Merge">
+    <tag Name="Description" Value="de sopro de gelo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderIceBreath" Load="Merge">
+    <tag Name="Description" Value="poderosos de sopro de gelo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_corrosiveGasBreath" Load="Merge">
+    <tag Name="Description" Value="de sopro de gás corrosivo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderCorrosiveGasBreath" Load="Merge">
+    <tag Name="Description" Value="poderosos de sopro de gás corrosivo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_sleepGasBreath" Load="Merge">
+    <tag Name="Description" Value="de sopro de gás sonífero" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderSleepGasBreath" Load="Merge">
+    <tag Name="Description" Value="poderosos de sopro de gás sonífero" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_normalityGasBreath" Load="Merge">
+    <tag Name="Description" Value="de sopro de gás de normalidade" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderNormalityGasBreath" Load="Merge">
+    <tag Name="Description" Value="poderosos de sopro de gás de normalidade" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_poisonGasBreath" Load="Merge">
+    <tag Name="Description" Value="de sopro de gás venenoso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderPoisonGasBreath" Load="Merge">
+    <tag Name="Description" Value="poderosos de sopro de gás venenoso" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_stunGasBreath" Load="Merge">
+    <tag Name="Description" Value="de sopro de gás atordoante" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderStunGasBreath" Load="Merge">
+    <tag Name="Description" Value="poderosos de sopro de gás atordoante" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_confusionGasBreath" Load="Merge">
+    <tag Name="Description" Value="de sopro de gás de confusão" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderConfusionGasBreath" Load="Merge">
+    <tag Name="Description" Value="poderosos de sopro de gás de confusão" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_starch" Load="Merge">
+    <tag Name="Description" Value="especiais de Rapidez" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_lignin" Load="Merge">
+    <tag Name="Description" Value="especiais de regeneração" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_starchPlant" Load="Merge">
+    <tag Name="Description" Value="especiais mentais e de resistência" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_ligninPlant" Load="Merge">
+    <tag Name="Description" Value="especiais físicos e de resistência" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_quicknessMinor" Load="Merge">
+    <tag Name="Description" Value="simples de Rapidez" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_density" Load="Merge">
+    <tag Name="Description" Value="voláteis de densidade" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_attributes" Load="Merge">
+    <tag Name="Description" Value="incertos de atributos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_slimeSpitting" Load="Merge">
+    <tag Name="Description" Value="de cuspir gosma" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_regenLowtierMinor" Load="Merge">
+    <tag Name="Description" Value="simples de regeneração e cura" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_coldMinor" Load="Merge">
+    <tag Name="Description" Value="simples de frio" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_heatMinor" Load="Merge">
+    <tag Name="Description" Value="simples de calor e fogo" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_medicinalMinor" Load="Merge">
+    <tag Name="Description" Value="simples de prevenção de doenças" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_acidMinor" Load="Merge">
+    <tag Name="Description" Value="simples de ácido" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_tastyMinor" Load="Merge">
+    <tag Name="Description" Value="simples de sabor" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_cloningMinor" Load="Merge">
+    <tag Name="Description" Value="simples de clonagem" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_stabilityMinor" Load="Merge">
+    <tag Name="Description" Value="simples de estabilidade" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_selfPoison" Load="Merge">
+    <tag Name="Description" Value="de autoenvenenamento" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_selfGlotrot" Load="Merge">
+    <tag Name="Description" Value="de autocontágio" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_rubberLowTier" Load="Merge">
+    <tag Name="Description" Value="de borracha" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_rubberHighTier" Load="Merge">
+    <tag Name="Description" Value="poderosos de borracha" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_tongue" Load="Merge">
+    <tag Name="Description" Value="de língua" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_dissociation" Load="Merge">
+    <tag Name="Description" Value="dissociativos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_random" Load="Merge">
+    <tag Name="Description" Value="aleatórios" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_randomHighTier" Load="Merge">
+    <tag Name="Description" Value="aleatórios, geralmente poderosos" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProceduralCookingIngredient_ego" Load="Merge">
+    <tag Name="Description" Value="de Ego" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BitType_0_R_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{R|sucata de sistemas de energia}}" />
+    <tag Name="DisplayCharacter" Value="A" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BitType_0_G_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{G|sucata de cristal}}" />
+    <tag Name="DisplayCharacter" Value="B" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BitType_0_B_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{B|sucata de metal}}" />
+    <tag Name="DisplayCharacter" Value="C" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BitType_0_C_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{C|sucata eletrônica}}" />
+    <tag Name="DisplayCharacter" Value="D" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BitType_1_r_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{r|sistemas de energia fásicos}}" />
+    <tag Name="DisplayCharacter" Value="1" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="BitType_2_g_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{g|cristal impecável}}" />
+    <tag Name="DisplayCharacter" Value="2" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="BitType_3_b_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{b|liga pura}}" />
+    <tag Name="DisplayCharacter" Value="3" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BitType_4_c_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{c|eletrônicos imaculados}}" />
+    <tag Name="DisplayCharacter" Value="4" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="BitType_5_K_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{K|nanomateriais}}" />
+    <tag Name="DisplayCharacter" Value="5" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="BitType_6_W_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{W|fotônica}}" />
+    <tag Name="DisplayCharacter" Value="6" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="BitType_7_Y_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{Y|microcontroladores de IA}}" />
+    <tag Name="DisplayCharacter" Value="7" />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="BitType_8_M_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{M|metacristal}}" />
+    <tag Name="DisplayCharacter" Value="8" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Data_Asterisk_SpiceVillage" Load="Merge">
+    <tag Name="Postfix" Value="Está gravado com ícones dedicados a =spice.entity:sacredThing:o ato de procriar=." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Data_Asterisk_Joppa" Load="Merge">
+    <tag Name="DisplayName" Value="Joppa" />
+    <tag Name="Postfix" Value="Tem esculpida em relevo uma vinha-d'água que rasteja ao longo de cada ponta." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Data_Asterisk_GritGate" Load="Merge">
+    <tag Name="DisplayName" Value="Portão do Pedrisco" />
+    <tag Name="Postfix" Value="Tem em alto-relevo linhas angulares que evocam esquemas e circuitos." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Data_Asterisk_BeyLah" Load="Merge">
+    <tag Name="DisplayName" Value="Bey Lah" />
+    <tag Name="Postfix" Value="Está gravado com pegadas de cascos cervinos que vão dos raios até o centro." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Data_Asterisk_Kyakukya" Load="Merge">
+    <tag Name="DisplayName" Value="Kyakukya" />
+    <tag Name="Postfix" Value="Tem gravados minúsculos cogumelos por toda a superfície." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Data_Asterisk_Ezra" Load="Merge">
+    <tag Name="DisplayName" Value="Ezra" />
+    <tag Name="Postfix" Value="Tem esculpidos em relevo vários tipos de musa." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Data_Asterisk_YdFreehold" Load="Merge">
+    <tag Name="DisplayName" Value="Terra Franca de Yd" />
+    <tag Name="Postfix" Value="Tem esculpidas em relevo figuras de svardym saltando dos raios em direção ao núcleo." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Data_Asterisk_SixDayStilt" Load="Merge">
+    <tag Name="DisplayName" Value="Palafita dos Seis Dias" />
+    <tag Name="Postfix" Value="Tem gravado um pregador, de mão estendida, sobre cada raio." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Data_Asterisk_Mopango" Load="Merge">
+    <tag Name="DisplayName" Value="mopango" />
+    <tag Name="Postfix" Value="Tem em alto-relevo estrelas radiantes ao longo de cada raio e um orbe circular ao redor do núcleo." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Data_Asterisk_Pariahs" Load="Merge">
+    <tag Name="DisplayName" Value="párias" />
+    <tag Name="Postfix" Value="Está gravado com estradas sinuosas percorridas por uma única figura solitária." />
+    <xtagGrammar Gender="MP" />
+  </object>
+  <object Name="Data_Asterisk_Chavvah" Load="Merge">
+    <tag Name="DisplayName" Value="Chavvah" />
+    <tag Name="Postfix" Value="Está gravado com raízes cristalinas entrelaçando cada raio." />
+    <xtagGrammar Gender="F" />
+  </object>
+</objects>

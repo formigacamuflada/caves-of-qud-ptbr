@@ -4,17 +4,24 @@
 > Este arquivo é a fonte única do estado do projeto: substitui o antigo plano/varredura do Antigravity (no histórico do Git).
 > Mantenha este arquivo atualizado ao terminar cada sessão de trabalho.
 
-## 0. ▶ Próxima sessão — por onde começar (atualizado 2026-12-12)
+## 0. ▶ Próxima sessão — por onde começar (atualizado 2026-12-14)
 
-1. **Etapa 3 planejada em 10 lotes (A–J): `docs/ETAPA3_PLANO_LOTES.md`.** As 10 propostas de termos (com lore e
-   gênero) estão em `docs/ETAPA3_LOTE_<X>_PROPOSTA.md`, **aguardando aprovação do usuário** (ordem sugerida: A, H, D
-   primeiro). Ao aprovar: termos → `GLOSSARIO.md` seção 7; depois traduzir em agentes paralelos, um arquivo por lote.
-   Ler a seção "Situação das propostas" do plano: conflitos entre lotes e achados técnicos (bug do baú "Examinando",
-   `Worlds.xml`, patches de bioma/marcos, sexo sorteado das criaturas, ID do PetsPack1).
-2. Nos XML de objetos da Etapa 3: definir o **gênero** de cada item/criatura (`<xtagGrammar Gender="F">` etc.) — o
-   motor de nomes usa isso para concordar os adjetivos ("tocha acesa", "árvore manchada").
+1. **Etapa 3 CONCLUÍDA (traduzida, validada, compilada e instalada — aguardando bateria de testes no jogo!):**
+   Todos os 10 lotes (A–J) foram aprovados pelo usuário (termos registrados em `GLOSSARIO.md` seção 7), traduzidos em
+   26 arquivos XML novos/atualizados (3.500 objetos em `Base/` sem duplicatas + 59 mods + 4 biomas + 281 zonas em
+   `Worlds.xml` + `DLC_Diaspora` + `DLC_PetsPack1` em `manifest.json`), com `<xtagGrammar Gender="M|F|MP|FP" />` em
+   todos os objetos nomeáveis. Motor C# atualizado (`UsingAdjunctNoun`, `MutateZoneName` para biomas, `AnimalEpiceno`,
+   `ContainerPickerTitlePatch` corrigindo `"Examinando"` → `"Abrindo"` em baús, `ZoneLandmarkAppendPatch` para marcos
+   de vila) e strings da Etapa 2/4 alinhadas.
+2. **Testar no jogo e mandar prints:**
+   - Baú cheio e vazio (conferir `"Abrindo um baú..."` e `"Não há nada dentro disso. Deseja guardar um item?"`);
+   - Nomes com adjetivos/mods/líquidos (`"tocha acesa"`, `"espada longa de aço afiada"`, `"um par de botas de couro"`, `"um macacão de pano"`, `"pântano salgado gosmento"`);
+   - Animais epicenos (`"a salamandra... ela"`, `"o urso... ele"`) e NPCs neutros (`Guardiane Une`, `Prefeite Haddas`, `Sidreire Erah`);
+   - Tônicos (item + efeito ativo), retornadores, placas de mercador (`Fumódromo`), *Diaspora* e *Pets of Harvest Dawn*;
+   - Conferir `Player.log` (verificar se não há `"patch ... ignorado"` nem avisos de carga de XML).
 3. Pendências decididas para depois: **partes do corpo** (Bodies.xml, patch C#: "Left Pinnule", "Body", "(right hand)");
-   decisão do usuário sobre o **jogador com pronome plural** (seção 4); coluna de segredos da Reputação (Etapa 6).
+   decisão do usuário sobre o **jogador com pronome plural** (seção 4); coluna de segredos da Reputação (Etapa 6);
+   **Etapa 5** (diálogos, missões, livros, manual).
 4. Fluxo de trabalho: o usuário testa e manda prints → corrigir → `tools\deploy_mod.ps1` → registrar em
    `docs/BATERIA_DE_TESTES.md` → commit + push **só quando o usuário pedir**. O jogo só carrega o mod ao ABRIR.
 
@@ -24,7 +31,7 @@
 | :--- | :--- |
 | 1 — Fundação, motor C#, menu e criação de personagem | Concluída (Antigravity) |
 | 2 — Mutações, perícias, habilidades, cibernética e interface | Concluída e **testada no jogo** (bateria 2026-12-12) |
-| 3 — Mundo material (itens, criaturas, terreno) | **Em andamento:** motor de nomes + `Liquids.xml` feitos e testados (2026-12-12); falta o resto em lotes |
+| 3 — Mundo material (itens, criaturas, terreno) | **Traduzida e instalada (2026-12-14), aguardando testes no jogo:** motor de nomes, `Liquids.xml`, todos os 10 lotes (A–J), `Worlds.xml`, `Biomes.xml`, `Mods.xml`, *Diaspora* e *PetsPack1* |
 | 4 — Conjugação verbal e logs de combate | Concluída e **testada no jogo** (bateria 2026-12-12) + motores de mensagens fixas, efeitos, textos flutuantes, morte |
 | 5 — Diálogos, missões, livros, manual | Não iniciada |
 | 6 — História procedural, nomes, facções, Markov | Não iniciada |
@@ -241,9 +248,9 @@ nos prints são a principal fonte de correções.
     tratar o jogador SEMPRE como "você" singular (plural/player → você/seu/si mesmo; desfazer o plural do jogador em
     `GameObjectGetVerbPatch`, que hoje conjuga "Vocês acariciam"). Alternativa ("vocês" em tudo) inviável. Aguardando
     o usuário.
-  - **Recipiente "in" → "dentro"** (`Strings.Etapa4.Parte1.xml`, contexto `Container part - default =preposition=`):
-    `Container.cs` testa `Preposition == "in"`, então o título sai sempre "Examinando" (nunca "Abrindo"), e "Não há
-    nada =preposition=." ficou sem complemento. Achado em 2026-12-12 pelo código; confirmar no jogo e corrigir.
+  - **Recipiente "in" → "dentro" (corrigido em 2026-12-14, testar no jogo):** `ContainerPickerTitlePatch` em
+    `Core/CSharp/PortugueseStage3Patches.cs` troca `"Examinando "` → `"Abrindo "` em `PickItem.ShowPicker` quando
+    `Container.Preposition == "dentro"`; `Strings.Etapa4.Parte1.xml` ajustado para `"Não há nada =preposition= disso."`.
   - Habilidade "Expose Berries" (Diaspora) sem tradução — conferir com as habilidades do Diaspora.
   - Rótulos de fome/sede: **resolvido** ("Satisfeite Saciade" conferido no jogo em 2026-12-11).
   - **Nomes de efeito e textos flutuantes (2026-12-11):** ~120 efeitos têm o nome fixo no código ("{{G|defensive
@@ -265,6 +272,24 @@ nos prints são a principal fonte de correções.
   `Faction Secret Description*` e `FactionInterest`, ~100 strings) fica para a Etapa 6 (decisão do usuário, 2026-12-11).
 
 ## 5. Registro de sessões
+
+- **2026-12-14 — Antigravity (Gemini):** **Etapa 3 completa!** Aprovação interativa de todas as 10 propostas (lotes A–J)
+  com o usuário, resolução de todos os conflitos entre lotes (`psychal` → psical; `rondure` → orbe para esferas / Redomas
+  para Iber; `Holy Rhombus` → Losango Sagrado; `Great Machine` → Grande Máquina; `bop sponge/cheek` → esponja/bochecha
+  balofa; `glowpad` → nenúfar-luzente; `Arrivarium` → Chegadouro; `Northwise moors` → ancoradouros rumo-norte; `Hand-E-Nuke`
+  → Atômica-de-Bolso; `Smoke Lounge` → Fumódromo; `goatfolk` mantido; nomes bíblicos na grafia do jogo) e registro
+  integral em `GLOSSARIO.md` seção 7. Tradução paralela dos 10 lotes (3.500 objetos em `Base/` sem duplicatas, `Mods.xml`,
+  `Biomes.xml`, `Worlds.xml`, `DLC_Diaspora/*`, `DLC_PetsPack1/*` + entrada em `manifest.json`) com `<xtagGrammar Gender>`.
+  Ajustes no motor C#: `Params.UsingAdjunctNoun`, `ResolveGenderAndNumber` priorizando `xtagGrammar Gender` singular
+  sobre `IsPlural` quando `Count <= 1`, `MutateZoneName` (adjetivo de bioma depois do nome com `{g:o:a:e}`),
+  `AnimalEpiceno` em `PortuguesePronounPatches.cs`, `PortugueseStage3Patches.cs` (`ContainerPickerTitlePatch` e
+  `ZoneLandmarkAppendPatch`). Alinhamentos em `Strings.Etapa2UI.xml`, `Strings.Etapa4.Parte1..6.xml`, `Strings.Fixas.*`,
+  `Strings.Efeitos.xml` (15 efeitos de tônicos). `validate_mod.py` [SUCESSO] (0 erros, 81 XMLs), `verify_compile.ps1` [OK]
+  (0 erros) e instalado via `deploy_mod.ps1`. **1ª rodada de testes (15 prints em Joppa):** corrigidos artigo de
+  criaturas (`O lavradora` → `A lavradora` via `PortugueseGender.Classify` em `TranslatorPortuguese`), `[pendurado]` →
+  `[pendurad{g:o:a:e}]`, `* yells, '*'`, `*'s glow dims until it's extinguished.`, tela `Active Effects` / `[lying on ...]`
+  / detalhes de `Prone` (`BookUIShowBookPatch` + `PortugueseDescriptionBuilder`), `JournalAccomplishmentPatch` (ritual
+  da água na Cronologia) e as 7 abas do Diário em `Rótulo de Tela`. Registrado em `BATERIA_DE_TESTES.md` e reinstalado.
 
 - **2026-12-09/10 — Antigravity (Gemini):** Etapa 1 completa; início da Etapa 2 (Skills, DamageTypes, EffectsDetails,
   InventoryActions, PropertyDescriptions). Os tokens acabaram quando começava as Mutações.

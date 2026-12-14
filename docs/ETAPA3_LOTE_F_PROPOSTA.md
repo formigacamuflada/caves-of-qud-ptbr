@@ -1,4 +1,6 @@
-# Etapa 3 — Lote F: Flora, fungos e comida — PROPOSTA DE TERMOS (**aguardando aprovação**)
+# Etapa 3 — Lote F: Flora, fungos e comida — PROPOSTA DE TERMOS (**APROVADA em 2026-12-14**)
+
+> **Status: APROVADA pelo usuário em 2026-12-14** (termos registrados em `GLOSSARIO.md` seção 7; todas as 10 decisões aprovadas conforme recomendado, com alinhamentos: `psychal gland` → **glândula psical**, `bop sponge / bop cheek` → **esponja balofa / bochecha balofa**, `glowpad` → **nenúfar-luzente**, `breathbeards` e `escorpioque` conforme Lote D). Pronta para tradução.
 
 * **Volume:** 182 objetos / ~473 textos (`.decomp/etapa3_lotes/F_comida.tsv`).
 * **Origem:** `Foods` (138 objetos: açougue, colheitas, conservas, charque, pastas de breathbeard, crescidos no corpo,

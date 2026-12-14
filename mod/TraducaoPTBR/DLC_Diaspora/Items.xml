@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <!-- Natural weapon boosters -->
+  <object Name="BaseAugment" Load="Merge">
+    <part Name="Render" DisplayName="[Aumento]" />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Maws -->
+  <object Name="BaseMaw" Load="Merge">
+    <part Name="RulesDescription" Text="Modificações de arma neste item são transferidas para a arma natural na qual ele está equipado.&#xA;Número máximo de modificações de arma: 2" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Iron Maw" Load="Merge">
+    <part Name="Render" DisplayName="bocarra de {{y|ferro}}" />
+    <part Name="Description" Short="Mandíbulas de ferro para equipar um focinho, unidas no ponto da dobradiça." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Carbide Maw" Load="Merge">
+    <part Name="Render" DisplayName="bocarra de {{b|carboneto}}" />
+    <part Name="Description" Short="Mandíbulas de carboneto para equipar um focinho, unidas no ponto da dobradiça." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Fullerite Maw" Load="Merge">
+    <part Name="Render" DisplayName="bocarra de {{K|fulerita}}" />
+    <part Name="Description" Short="Mandíbulas de fulerita para equipar um focinho, unidas no ponto da dobradiça." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Crysteel Maw" Load="Merge">
+    <part Name="Render" DisplayName="{{K|bocarra de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Mandíbulas de cristaço para equipar um focinho, unidas no ponto da dobradiça." />
+    <xtagGrammar Gender="F" />
+  </object>
+
+  <!-- Cesti -->
+  <object Name="BaseCestus" Load="Merge">
+    <part Name="RulesDescription" Text="Modificações de arma neste item são transferidas para a arma natural na qual ele está equipado.&#xA;Número máximo de modificações de arma: 2" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Iron Cestus" Load="Merge">
+    <part Name="Render" DisplayName="cesto de {{y|ferro}}" />
+    <part Name="Description" Short="Uma cunha de ferro presa por tiras de couro ajusta-se com firmeza a uma variedade de extremidades semelhantes a patas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Carbide Cestus" Load="Merge">
+    <part Name="Render" DisplayName="cesto de {{b|carboneto}}" />
+    <part Name="Description" Short="Uma cunha de carboneto presa por tiras de couro ajusta-se com firmeza a uma variedade de extremidades semelhantes a patas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fullerite Cestus" Load="Merge">
+    <part Name="Render" DisplayName="cesto de {{K|fulerita}}" />
+    <part Name="Description" Short="Uma cunha de fulerita presa por tiras de couro ajusta-se com firmeza a uma variedade de extremidades semelhantes a patas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Crysteel Cestus" Load="Merge">
+    <part Name="Render" DisplayName="{{K|cesto de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Um prisma de cristaço preso por tiras de couro ajusta-se com firmeza a uma variedade de extremidades semelhantes a patas." />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Spears -->
+  <object Name="Bronze Spear" Load="Merge">
+    <part Name="Render" DisplayName="lança de {{w|bronze}}" />
+    <part Name="Description" Short="Ao longo de uma alta haste de madeira, uma lâmina de bronze de sino se afila em ponta de lança." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Iron Spear" Load="Merge">
+    <part Name="Render" DisplayName="lança de {{y|ferro}}" />
+    <part Name="Description" Short="As primeiras pintas de ferrugem salpicam o bico da arma de haste." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Steel Spear" Load="Merge">
+    <part Name="Render" DisplayName="lança de {{Y|aço}}" />
+    <part Name="Description" Short="Uma lâmina reluzente e esguia encaixa-se no soquete na ponta de uma haste de madeira." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Carbide Spear" Load="Merge">
+    <part Name="Render" DisplayName="lança de {{b|carboneto}}" />
+    <part Name="Description" Short="Metal azul-celeste afila-se em uma ponta a dois comprimentos de braço de quem a empunha." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Folded Carbide Spear" Load="Merge">
+    <part Name="Render" DisplayName="lança de {{B|carboneto dobrado}}" />
+    <part Name="Description" Short="Cobalto vivo arde na luz além da longa haste, como um maçarico de solda." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Fullerite Spear" Load="Merge">
+    <part Name="Render" DisplayName="lança de {{K|fulerita}}" />
+    <part Name="Description" Short="Uma vara marcada por cicatrizes estende-se desde o punho até a ponta afiada de metal fosco e sem estrelas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Crysteel Spear" Load="Merge">
+    <part Name="Render" DisplayName="{{K|lança de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças se atomizaram e liberaram vanádio — o lampejo verde — no interior do molde, tornando o metal imperfeito e conferindo-lhe sua tonalidade característica." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Flawless Crysteel Spear" Load="Merge">
+    <part Name="Render" DisplayName="{{K|lança de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram carbono a temperaturas solares e o verteram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças se atomizaram e liberaram vanádio — o lampejo verde — no interior do molde, tornando o metal imperfeito e conferindo-lhe sua tonalidade característica. As peças manchadas por partículas de poeira foram descartadas e dadas aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Zetachrome Spear" Load="Merge">
+    <part Name="Render" DisplayName="lança de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons resfriou-se rapidamente e extinguiu-se nos picos do vazio do universo primordial, salvo onde os glóbulos ficaram presos em dobras 6D do espaço-tempo. Ali deslizaram na esteira por bilhões de anos até que seres os descobriram, construíram máquinas para extraí-los e resfriá-los e os reaqueceram em suas fornalhas estelares." />
+    <xtagGrammar Gender="F" />
+  </object>
+
+  <!-- Tail gear -->
+  <object Name="Rear Parasol" Load="Merge">
+    <part Name="Render" DisplayName="sombrinha de cauda" />
+    <part Name="Description" Short="Um dossel colorido espirala nos padrões em voga da borda noroeste do Mar Pálido, onde urodelos rivais se abrigam do alto sol de sal." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Iron Tail Club" Load="Merge">
+    <part Name="Render" DisplayName="porrete de cauda de ferro" />
+    <part Name="Description" Short="Um bloco de ferro permanece firmemente preso na porção inferior da cauda para açoitar e esmagar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Tail Netting" Load="Merge">
+    <part Name="Render" DisplayName="rede de cauda" />
+    <part Name="Description" Short="Cordame esticado ao longo do eixo caudal permite que a criatura carregue provisões extras." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Tail Fin" Load="Merge">
+    <part Name="Render" DisplayName="barbatana caudal" />
+    <part Name="Description" Short="Uma barbatana esguia e hidrodinâmica transforma a cauda de um animal em uma nadadeira feita para cortar as águas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Kite Sail" Load="Merge">
+    <part Name="Render" DisplayName="vela-pipa" />
+    <part Name="Description" Short="Lagartos na prancha do mundo das Sunderlies saltam de crista em crista cárstica, erguidos pelas correntes ascendentes quentes que revolvem a bacia esboroante ao sair de Moghra'yi." />
+    <part Name="RulesDescription" Text="Este item aumenta a distância de Saltar em 2." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Carbide Tail Club" Load="Merge">
+    <part Name="Render" DisplayName="porrete de cauda de carboneto" />
+    <part Name="Description" Short="Um bloco de carboneto permanece firmemente preso na porção inferior da cauda para açoitar e esmagar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Vanity Mirror" Load="Merge">
+    <part Name="Render" DisplayName="espelho de penteadeira" />
+    <part Name="Description" Short="O cabo sulcado (feito para enrolar uma cauda ao redor) permite inclinações no ângulo superior. A ideia veio aos primeiros estilistas animais das iluminuras marginais nos códices da Grande Biblioteca de Nanru. Não se sabe se os ilustradores do passado profundo documentavam uma moda da época ou imaginavam um futuro mais elegante." />
+    <part Name="RefractLight" Verb="reflete" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Rubber Sheath" Load="Merge">
+    <part Name="Render" DisplayName="bainha de borracha" />
+    <part Name="Description" Short="Um 'verme estripado' de isolamento mantém o animal ameaçado livre de descargas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Electric Kite Sail" Load="Merge">
+    <part Name="Render" DisplayName="vela-pipa elétrica" />
+    <part Name="Description" Short="Lagartos mais engenhosos diante de Irisveld pegaram o desenho de leque e vara das Sunderlies em favo e acoplaram-lhe um motor de bater de asas. A inovação provavelmente resultou da proximidade com os bandos de mil aves da Bacia." />
+    <part Name="RulesDescription" Text="Quando energizado, este item aumenta a distância de Saltar em 3 e permite que o usuário salte sobre criaturas." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Lightning Rod" Load="Merge">
+    <part Name="Render" DisplayName="para-raios" />
+    <part Name="Description" Short="Pilones magnéticos atraem a carga ambiente e eriçam os pelos ou cerdas ao longo de uma cauda natural. A haste está chamuscada de antigas eletrocussões." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fullerite Tail Club" Load="Merge">
+    <part Name="Render" DisplayName="porrete de cauda de fulerita" />
+    <part Name="Description" Short="Um bloco de fulerita permanece firmemente preso na porção inferior da cauda para açoitar e esmagar." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Oscillating Tail Fan" Load="Merge">
+    <part Name="Render" DisplayName="ventilador de cauda oscilante" />
+    <part Name="Description" Short="Uma rosca sem-fim faz as pás do ventilador varrerem de um lado ao outro, soprando poeira e outras toxinas para longe da cauda que o equipa." />
+    <part Name="PartsGas" NameForStatus="MotorRotativo" />
+    <part Name="TemperatureAdjuster" BehaviorDescription="Fornece resfriamento." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Crysteel Tail Club" Load="Merge">
+    <part Name="Render" DisplayName="porrete de cauda de cristaço" />
+    <part Name="Description" Short="Um bloco de cristaço permanece firmemente preso na porção inferior da cauda para açoitar e esmagar." />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Unique gear -->
+  <object Name="Rondure Garboard" Load="Merge">
+    <part Name="Render" DisplayName="resbordo de redoma" />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Fishing Spear" Load="Merge">
+    <part Name="Render" DisplayName="lança de pesca" />
+    <part Name="Description" Short="Velhas torretas cortantes de metal corroído pelo oceano sobressaem de uma antiga arma de haste, ornadas com flâmulas de algas. Por quantos mares, em quantas praias acariciadas pelo sol, este pique atravessou raízes de árvores e ergueu sua haste para o céu?" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Sea Skin" Load="Merge">
+    <part Name="Render" DisplayName="{{b|pele-do-mar}}" />
+    <part Name="Description" Short="Borracha diáfana foi descascada dos tambores de fórum de arcologias submersas, estendida para secar no ar marinho acariciado pelo sol e então recortada às silhuetas esbeltas dos delfinos. O traje é um justo compromisso para quando as águas geladas do oceano tornam nociva a jovial desinibição da casta." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Moon Ebber" Load="Merge">
+    <part Name="Render" DisplayName="vazante-da-{{moon|lua}}" />
+    <part Name="Description" Short="Um azul cada vez mais vivo brilha da campânula de uma água-viva de águas rasas. Quando as marés recuam, ela floresce em voo aéreo e raspa as ondas da superfície como um fogo-fátuo do mar." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="AlgalHairTangle" Load="Merge">
+    <part Name="Render" DisplayName="{{g|e}}{{G|m}}{{W|a}}{{w|r}}{{c|a}}{{C|n}}{{G|h}}{{g|a}}{{w|d}}{{W|o}} {{C|d}}{{c|e}} {{g|c}}{{G|a}}{{W|b}}{{w|e}}{{c|l}}{{C|o}}-{{G|d}}{{g|e}}-{{w|a}}{{W|l}}{{C|g}}{{c|a}}" />
+    <part Name="Description" Short="Tranças de frondes marinhas irrompem ao longo da espinha, onde os apressórios se colaram sob a pele humana. Toda uma ecologia trança-se em simbiose: não apenas o homem e a alga, mas também outras linhagens de algas presas às lâminas papiráceas e os insetos marinhos que delas se alimentam." />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Bows -->
+  <object Name="Smart Bow" Load="Merge">
+    <part Name="Render" DisplayName="arco {{B|inteligente}}" />
+    <part Name="EnergyAmmoLoader" NameForStatus="NavFlecha" />
+    <part Name="MagazineAmmoLoader" NameForStatus="EncaixeProjétil" />
+    <part Name="RulesDescription" Text="Quando ligado, as flechas disparadas por este arco tentam traçar rota até o alvo hostil mais próximo." />
+    <part Name="Description" Short="Uma pinça mecânica em miniatura no laço da corda acopla um servo microscópico às flechas carregadas, aplicando torque para desviá-las rumo a alvos viáveis." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="Homing Bow" Load="Merge">
+    <part Name="Render" DisplayName="arco {{R|teleguiado}}" />
+    <part Name="EnergyAmmoLoader" NameForStatus="NavFlechaPrecisão" />
+    <part Name="RulesDescription" Text="Quando ligado, você mantém visibilidade sobre o seu alvo mesmo sem linha de visão.&#xA;Quando ligado, as flechas disparadas por este arco tentam traçar rota até o seu alvo." />
+    <part Name="Description" Short="Uma pinça mecânica em miniatura no laço da corda acopla um servo microscópico de precisão às flechas carregadas, aplicando torque para desviá-las rumo a um alvo específico." />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Guns -->
+  <object Name="Shrink Ray" Load="Merge">
+    <part Name="Render" DisplayName="{{shrinkray|raio encolhedor}}" />
+    <part Name="Description" Short="Duplas hélices sobre o cano revestido de vidro codificam o remendo de wetware epigenético que comprime a biomatéria do alvo por um fator inteiro." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileShrinkRay" Load="Merge">
+    <part Name="Render" DisplayName="{{C|raio encolhedor}}" />
+    <part Name="Projectile" PassByVerb="zumbe" />
+    <xtagGrammar Gender="M" />
+  </object>
+
+  <!-- Projectiles -->
+  <object Name="Drillpoint Arrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{c|ponta-broca}}" />
+    <part Name="Description" Short="Caneluras em espiral na ponta da flecha perfuram as paredes que atingem." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="ProjectileDrillpointArrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha de {{c|ponta-broca}}" />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Mapper Bolt" Load="Merge">
+    <part Name="Render" DisplayName="virote {{W|mapeador}}" />
+    <part Name="Description" Short="Um servo microscópico na crista e um leitor infravermelho na ponta guiam o virote por corredores de cavernas e alcovas." />
+    <xtagGrammar Gender="M" />
+  </object>
+  <object Name="ProjectileMapperBolt" Load="Merge">
+    <part Name="Render" DisplayName="{{g|v}}irote mapeador" />
+    <xtagGrammar Gender="M" />
+  </object>
+</objects>
