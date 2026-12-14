@@ -284,6 +284,20 @@
   <string Context="DidX" ID="shimmer into existence in [obj's] grasp">=verb:surge= cintilando nas mãos de [obj]</string>
   <string Context="DidX" ID="voice a short prayer beneath [obj]">=verb:murmura= uma breve prece diante de [obj]</string>
 
+  <!-- Sangramento / vazamento com DisplayNameStripped vindo de Liquids.xml (Bleeding.cs) -->
+  <string Context="DidX" ID="begin sangrando">=verb:começa= a sangrar</string>
+  <string Context="DidX" ID="begin sangrando from another wound">=verb:começa= a sangrar por outro ferimento</string>
+  <string Context="DidX" ID="stop sangrando">=verb:para= de sangrar</string>
+  <string Context="DidX" ID="begin vazando">=verb:começa= a vazar</string>
+  <string Context="DidX" ID="begin vazando from another wound">=verb:começa= a vazar por outro ferimento</string>
+  <string Context="DidX" ID="stop vazando">=verb:para= de vazar</string>
+  <string Context="DidX" ID="begin escorrendo">=verb:começa= a escorrer</string>
+  <string Context="DidX" ID="begin escorrendo from another wound">=verb:começa= a escorrer por outro ferimento</string>
+  <string Context="DidX" ID="stop escorrendo">=verb:para= de escorrer</string>
+  <string Context="DidX" ID="begin fluindo">=verb:começa= a fluir</string>
+  <string Context="DidX" ID="begin fluindo from another wound">=verb:começa= a fluir por outro ferimento</string>
+  <string Context="DidX" ID="stop fluindo">=verb:para= de fluir</string>
+
   <!-- Emissões, sons e mutações -->
   <string Context="DidX" ID="emit a {{fiery|plume of flame}}">=verb:emite= uma {{fiery|coluna de chamas}}</string>
   <string Context="DidX" ID="emit an electromagnetic pulse">=verb:emite= um pulso eletromagnético</string>

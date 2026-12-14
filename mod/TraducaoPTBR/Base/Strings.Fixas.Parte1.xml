@@ -37,7 +37,6 @@
   <string Context="Mensagem Fixa" ID="You have all available *.">Não há mais {1} disponíveis para você.</string>
   <string Context="Mensagem Fixa" ID="You have all available mutations.">Você já tem todas as mutações disponíveis.</string>
   <string Context="Mensagem Fixa" ID="*You may not raise an attribute above 100.">{1}Você não pode elevar um atributo acima de 100.</string>
-  <string Context="Mensagem Fixa" ID="You have increased your * to {{C|*}}!">Você elevou o atributo {1} para {{C|{2}}}!</string>
   <string Context="Mensagem Fixa" ID="*You have no attribute points to raise this attribute.">{1}Você não tem pontos de atributo para elevar este atributo.</string>
 
   <!-- IA -->
@@ -82,11 +81,8 @@
   <string Context="Mensagem Fixa" ID="You are too far from * to perform the water ritual.">Você está longe demais de {1} para realizar o Ritual da Água.</string>
   <string Context="Mensagem Fixa" ID="You don't have enough * to begin the ritual.">Você não tem {1} suficiente para iniciar o ritual.</string>
   <string Context="Mensagem Fixa" ID="* has no more secrets to share.">{1} não tem mais segredos para compartilhar.</string>
-  <string Context="Mensagem Fixa" ID="* [share] a recipe with you.">{1} {v:compartilha} uma receita com você.</string>
-  <string Context="Mensagem Fixa" ID="* [share] the location of *.">{1} {v:compartilha} a localização de {2}.</string>
-  <string Context="Mensagem Fixa" ID="* [share] an event from the life of a sultan with you.&#10;&#10;&quot;*&quot;">{1} {v:compartilha} com você um acontecimento da vida de um sultão.&#10;&#10;&quot;{2}&quot;</string>
-  <string Context="Mensagem Fixa" ID="* [share] the recipe for {{W|*}}!">{1} {v:compartilha} a receita de {{W|{2}}}!</string>
-  <string Context="Mensagem Fixa" ID="Despite your genetic limitations, * [teach] you to improvise {{M|*}}!">Apesar de suas limitações genéticas, {1} {v:ensina} você a improvisar {{M|{2}}}!</string>
+  <string Context="Mensagem Fixa" ID="* [share] an event from the life of a sultan with you.&#10;&#10;&quot;*&quot;">{1} compartilha com você um acontecimento da vida de um sultão.&#10;&#10;&quot;{2}&quot;</string>
+  <string Context="Mensagem Fixa" ID="Despite your genetic limitations, * [teach] you to improvise {{M|*}}!">Apesar de suas limitações genéticas, {1} ensina você a improvisar {{M|{2}}}!</string>
   <string Context="Mensagem Fixa" ID="You don't have enough skill points.">Você não tem pontos de perícia suficientes.</string>
   <string Context="Mensagem Fixa" ID="You can't be mutated.">Você não pode sofrer mutações.</string>
   <string Context="Mensagem Fixa" ID="You can't gain * mutations.">Você não pode ganhar mutações do tipo {1}.</string>

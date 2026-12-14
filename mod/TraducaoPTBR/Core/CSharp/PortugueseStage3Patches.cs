@@ -213,4 +213,43 @@ namespace TraducaoPTBR.Language
             catch (Exception) { }
         }
     }
+
+    /// <summary>
+    /// PitMaterial.PaintPit sobrescreve em código hardcoded DisplayName="craggy ledge", OverrideIArticle="a"
+    /// e Description._Short="Ground material splinters and opens onto a void.".
+    /// Traduzimos após PaintPit para "saliência escarpada" (F).
+    /// </summary>
+    [HarmonyPatch]
+    public static class PitMaterialPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Parts.PitMaterial");
+            return t == null ? null : AccessTools.Method(t, "PaintPit");
+        }
+
+        public static void Postfix(object __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null) return;
+            try
+            {
+                var part = __instance as IPart;
+                var go = part?.ParentObject;
+                if (go == null) return;
+                if (go.Render != null && string.Equals(go.Render.DisplayName, "craggy ledge", StringComparison.OrdinalIgnoreCase))
+                {
+                    go.Render.DisplayName = "saliência escarpada";
+                    go.SetStringProperty("OverrideIArticle", "uma");
+                }
+                var desc = go.GetPart<Description>();
+                if (desc != null && string.Equals(desc._Short, "Ground material splinters and opens onto a void.", StringComparison.Ordinal))
+                {
+                    desc._Short = "O terreno se estilhaça e se abre para o vazio.";
+                }
+            }
+            catch (Exception) { }
+        }
+    }
 }

@@ -116,6 +116,8 @@ namespace TraducaoPTBR.Language
     /// Títulos fixos do layout das telas (texto gravado no próprio componente UITextSkin, fora do código e da tabela:
     /// "SECONDARY ATTRIBUTES", "RESISTANCES" na ficha). Prefixo em UITextSkin.Apply: se o texto inteiro (ou o miolo
     /// de uma cor) estiver na tabela "Rótulo de Tela" (Base/Strings.Efeitos.xml), troca antes de desenhar.
+    /// Também traduz cabeçalhos de categoria de inventário/comércio/baú ("[-] Food", "[-] {{K|Missile Weapons}}")
+    /// consultando o contexto "Physics (Inventory) Category" da tabela de strings.
     /// Só textos exatos: frases montadas continuam com seus próprios motores.
     /// </summary>
     [HarmonyPatch]
@@ -132,6 +134,36 @@ namespace TraducaoPTBR.Language
         private static AccessTools.FieldRef<XRL.UI.UITextSkin, string> Formatado =>
             _formatado ?? (_formatado = AccessTools.FieldRefAccess<XRL.UI.UITextSkin, string>("formattedText"));
 
+        private static bool TentarTraduzirCategoria(string t, out string pt)
+        {
+            pt = null;
+            if (t.Length < 6) return false;
+            if (!t.StartsWith("[-] ", StringComparison.Ordinal) && !t.StartsWith("[+] ", StringComparison.Ordinal))
+                return false;
+
+            string prefixo = t.Substring(0, 4);
+            string resto = t.Substring(4);
+            string corAbre = null;
+            string cat = resto;
+
+            if (resto.Length > 6 && resto.StartsWith("{{", StringComparison.Ordinal) && resto.EndsWith("}}", StringComparison.Ordinal))
+            {
+                int bar = resto.IndexOf('|');
+                if (bar > 2 && bar < resto.Length - 2 && resto.IndexOf("{{", bar, StringComparison.Ordinal) < 0)
+                {
+                    corAbre = resto.Substring(0, bar + 1);
+                    cat = resto.Substring(bar + 1, resto.Length - bar - 3);
+                }
+            }
+
+            if (string.IsNullOrEmpty(cat)) return false;
+            if (!XRL.Language.Strings.TryGetString("Physics (Inventory) Category", cat, out string tr) || string.IsNullOrEmpty(tr) || tr == cat)
+                return false;
+
+            pt = corAbre != null ? prefixo + corAbre + tr + "}}" : prefixo + tr;
+            return true;
+        }
+
         public static void Prefix(XRL.UI.UITextSkin __instance)
         {
             if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null) return;
@@ -139,7 +171,7 @@ namespace TraducaoPTBR.Language
             {
                 string t = __instance.text;
                 if (string.IsNullOrEmpty(t) || t.Length > 60 || t.IndexOf('\n') >= 0) return;
-                if (Tabela.TentarTraduzir(t, null, out string pt) && pt != t)
+                if ((Tabela.TentarTraduzir(t, null, out string pt) || TentarTraduzirCategoria(t, out pt)) && pt != t)
                 {
                     __instance.text = pt;
                     Formatado(__instance) = null;

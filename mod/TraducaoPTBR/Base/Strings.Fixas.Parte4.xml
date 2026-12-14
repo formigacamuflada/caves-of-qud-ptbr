@@ -39,7 +39,6 @@
   <string Context="Mensagem Fixa" ID="A force of repulsion from inside the sarcophagus prevents your entry.&#10;&#10;You do not bear the Mark of Death.">Uma força de repulsão vinda de dentro do sarcófago impede sua entrada.&#10;&#10;Você não carrega a Marca da Morte.</string>
 
   <!-- SixDayZealot.cs, SoupSludge.cs, SpawningEggSac.cs -->
-  <string Context="Mensagem Fixa" ID="The zealot mumbles inaudibly, encased in ice.">O zelote murmura algo inaudível, encerrado no gelo.</string>
   <string Context="Mensagem Fixa" ID="The * catalyzes * into *.">Pela ação catalisadora de {1}, {2} se transforma em {3}.</string>
   <string Context="Mensagem Fixa" ID="The membrane of the egg sac snots apart.">A membrana do saco de ovos se desfaz em ranho.</string>
   <string Context="Mensagem Fixa" ID="The svardym eggs hatch.">Os ovos de svardym eclodem.</string>

@@ -267,6 +267,8 @@
   <string Context="Rótulo de Tela" ID="Chronology">Cronologia</string>
   <string Context="Rótulo de Tela" ID="General Notes">Notas Gerais</string>
   <string Context="Rótulo de Tela" ID="Recipes">Receitas</string>
+  <string Context="Rótulo de Tela" ID="TRADE">NEGOCIAR</string>
+  <string Context="Rótulo de Tela" ID="ALL">TUDO</string>
   <string Context="Rótulo de Tela" ID="Beguile">Encantar</string>
   <string Context="Rótulo de Tela" ID="Blueprint">Esquema</string>
   <string Context="Rótulo de Tela" ID="Lay Mine">Armar Mina</string>

@@ -140,10 +140,30 @@
   <string Context="Mensagem Fixa" ID="*' rank remains at {{C|*}}.">O nível de {1} continua em {{C|{2}}}.</string>
   <string Context="Mensagem Fixa" ID="Choose a species trait to advance by an additional rank:">Escolha um traço da espécie para avançar um nível extra:</string>
 
-  <!-- Dano de sangramento/vazamento (TakeDamage com Message "from bleeding.") -->
+  <!-- Dano de sangramento/vazamento (TakeDamage com Message "from bleeding." ou vindo de Liquids.xml traduzido) -->
   <string Context="Mensagem Fixa" ID="* [take] * damage from bleeding.">{1} {v:sofre} {2} de dano do sangramento.</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage from sangrando.">{1} {v:sofre} {2} de dano do sangramento.</string>
+  <string Context="Mensagem Fixa" ID="* [take] no damage from sangrando.">{1} {v:não sofre} dano do sangramento.</string>
   <string Context="Mensagem Fixa" ID="* [take] * damage from leaking.">{1} {v:sofre} {2} de dano do vazamento.</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage from vazando.">{1} {v:sofre} {2} de dano do vazamento.</string>
   <string Context="Mensagem Fixa" ID="* [take] no damage from leaking.">{1} {v:não sofre} dano do vazamento.</string>
+  <string Context="Mensagem Fixa" ID="* [take] no damage from vazando.">{1} {v:não sofre} dano do vazamento.</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage from escorrendo.">{1} {v:sofre} {2} de dano do escorrimento.</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage from fluindo.">{1} {v:sofre} {2} de dano do fluxo.</string>
+  <string Context="Mensagem Fixa" ID="One of your wounds stops sangrando.">Um dos seus ferimentos para de sangrar.</string>
+  <string Context="Mensagem Fixa" ID="One of *'s wounds stops sangrando.">Um dos ferimentos de {1} para de sangrar.</string>
+  <string Context="Mensagem Fixa" ID="One of your wounds stops vazando.">Um dos seus vazamentos estanca.</string>
+  <string Context="Mensagem Fixa" ID="One of *'s wounds stops vazando.">Um dos vazamentos de {1} estanca.</string>
+
+  <!-- Ataques fora de fase (Combat.cs / LongBladesCore.cs), lixo (Garbage.cs), nomear item, reputação -->
+  <string Context="Mensagem Fixa" ID="Your attack passes through *!">Seu ataque atravessa {1}!</string>
+  <string Context="Mensagem Fixa" ID="*'s attack passes through *!">O ataque de {1} atravessa {2}!</string>
+  <string Context="Mensagem Fixa" ID="You rifle through *, but you find nothing.">Você revira {1}, mas não encontra nada.</string>
+  <string Context="Mensagem Fixa" ID="Você revira *, but you find nothing.">Você revira {1}, mas não encontra nada.</string>
+  <string Context="Mensagem Fixa" ID="You swell with the inspiration to name your *. Do you wish to?">Você sente uma onda de inspiração para dar um nome a {1}. Deseja fazer isso?</string>
+  <string Context="Mensagem Fixa" ID="You select the name '*' for *. Choose a color for it.">Você escolhe o nome '{1}' para {2}. Escolha uma cor para ele.</string>
+  <string Context="Mensagem Fixa" ID="You name * '*'.">Você batiza {1} de '{2}'.</string>
+  <string Context="Mensagem Fixa" ID="You don't have a high enough reputation with *.">Sua reputação com {1} não é alta o bastante.</string>
 
   <!-- Zelote dos Mecanimistas (SixDayZealot.cs): falas fixas. Nomes de lugar (Argent Well) ficam para a Etapa 6. -->
   <string Context="Mensagem Fixa" ID="The zealot mumbles inaudibly, encased in ice.">O zelote murmura algo inaudível, preso no gelo.</string>

@@ -19,7 +19,8 @@
    - Animais epicenos (`"a salamandra... ela"`, `"o urso... ele"`) e NPCs neutros (`Guardiane Une`, `Prefeite Haddas`, `Sidreire Erah`);
    - Tônicos (item + efeito ativo), retornadores, placas de mercador (`Fumódromo`), *Diaspora* e *Pets of Harvest Dawn*;
    - Conferir `Player.log` (verificar se não há `"patch ... ignorado"` nem avisos de carga de XML).
-3. Pendências decididas para depois: **partes do corpo** (Bodies.xml, patch C#: "Left Pinnule", "Body", "(right hand)");
+3. Pendências decididas para depois: **partes do corpo** (Bodies.xml, patch C#: "Left Pinnule", "Body", "(right hand)",
+   e `Body.Dismember` que monta `<criatura>'s <Part.Name>` como `"crocodilo's left hindfoot"`);
    decisão do usuário sobre o **jogador com pronome plural** (seção 4); coluna de segredos da Reputação (Etapa 6);
    **Etapa 5** (diálogos, missões, livros, manual).
 4. Fluxo de trabalho: o usuário testa e manda prints → corrigir → `tools\deploy_mod.ps1` → registrar em
@@ -289,7 +290,13 @@ nos prints são a principal fonte de correções.
   criaturas (`O lavradora` → `A lavradora` via `PortugueseGender.Classify` em `TranslatorPortuguese`), `[pendurado]` →
   `[pendurad{g:o:a:e}]`, `* yells, '*'`, `*'s glow dims until it's extinguished.`, tela `Active Effects` / `[lying on ...]`
   / detalhes de `Prone` (`BookUIShowBookPatch` + `PortugueseDescriptionBuilder`), `JournalAccomplishmentPatch` (ritual
-  da água na Cronologia) e as 7 abas do Diário em `Rótulo de Tela`. Registrado em `BATERIA_DE_TESTES.md` e reinstalado.
+  da água na Cronologia) e as 7 abas do Diário em `Rótulo de Tela`. **2ª rodada de testes (12 prints + `Player.log`):**
+  baú cheio/vazio, lavradora, Diário, loja, Rocha Vermelha, zonas e combate aprovados; zero patches ignorados no log;
+  corrigidos cabeçalhos de categoria de inventário em `TradeLine`/`PickGameObjectLine` (`PortugueseScreenLabelPatch`),
+  `craggy ledge` (`PitMaterialPatch` → `saliência escarpada`), `BuyRandomMutation Gain Mutation` (v2.0.213.23),
+  `begin/stop/damage from sangrando/vazando/escorrendo/fluindo`, `AnimalEpiceno` (`A crocodilo` → `O crocodilo`),
+  `Garbage` (`but you find nothing.`), `Your attack passes through`, nomeação de item inspirado e reputação insuficiente.
+  Registrado em `BATERIA_DE_TESTES.md` e reinstalado.
 
 - **2026-12-09/10 — Antigravity (Gemini):** Etapa 1 completa; início da Etapa 2 (Skills, DamageTypes, EffectsDetails,
   InventoryActions, PropertyDescriptions). Os tokens acabaram quando começava as Mutações.

@@ -194,10 +194,9 @@ namespace TraducaoPTBR.Language
                 var bp = obj.GetBlueprint();
                 if (bp == null) return false;
                 if (!bp.DescendsFrom("BaseAnimal") && !bp.DescendsFrom("Animal")) return false;
-                if (bp.DescendsFrom("BaseHumanoid") || bp.DescendsFrom("Humanoid") || bp.DescendsFrom("Goatfolk")) return false;
-                // Se o blueprint fixa um sexo explícito (ex.: javali M, rainha F), respeita o blueprint;
-                // só torna epiceno o sexo sorteado (RandomGender).
-                if (!string.IsNullOrEmpty(obj.GetPropertyOrTag("Gender")) && string.IsNullOrEmpty(obj.GetPropertyOrTag("RandomGender")))
+                if (bp.DescendsFrom("BaseHumanoid") || bp.DescendsFrom("Humanoid") || bp.DescendsFrom("Goatfolk")
+                    || bp.DescendsFrom("BaseHindren") || bp.DescendsFrom("BaseUrshiib") || bp.DescendsFrom("BaseDromad")
+                    || bp.DescendsFrom("BaseMopango") || bp.DescendsFrom("BaseSlynth"))
                     return false;
                 return true;
             }

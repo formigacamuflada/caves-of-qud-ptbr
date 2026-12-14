@@ -414,6 +414,7 @@
   <string Context="BuyRandomMutation - Not enough points" ID="You don't have =cost= mutation points!">Você não tem =cost= pontos de mutação!</string>
   <string Context="BuyRandomMutation Confirm Popup Text" ID="Are you sure you want to spend =cost= mutation points to buy a new =subject.mutationTerm=?">Tem certeza de que deseja gastar =cost= pontos de mutação para comprar uma nova =subject.mutationTerm=?</string>
   <string Context="BuyRandomMutation Gain Mutation" ID="=subject.Does:gain= gain =mutation.name=!">=subject.Does:ganha= =mutation.name=!</string>
+  <string Context="BuyRandomMutation Gain Mutation" ID="=subject.Does:gain= =mutation.name=!">=subject.Does:ganha= =mutation.name=!</string>
   <string Context="BuyRandomMutation IrritableGenome" ID="=subject.The.name's= irritable genome acts up.">O genoma irritável de =subject.the.name= se manifesta.</string>
 
   <!-- Calendário -->
@@ -588,6 +589,7 @@
   <string Context="Container Opening Picker Title" ID="=isIn.if:Opening:Examining= =object.a.name|strip=">=isIn.if:Abrindo:Examinando= =object.a.name|strip=</string>
   <string Context="Container part - default =preposition=" ID="in">dentro</string>
   <string Context="Converation GiveReshephSecret XP popup" ID="You gain {{C|=xp=}} XP.">Você ganha {{C|=xp=}} XP.</string>
+  <string Context="Conversation Water Ritual - Failure Popup" ID="You don't have a high enough reputation with =faction.the.name=.">Sua reputação com =faction.the.name= não é alta o bastante.</string>
   <string Context="Converstaion AddSlynthCandidate Tag" ID="{{W|[confirm =sanctuary= as a sanctuary option]}}">{{W|[confirmar =sanctuary= como opção de santuário]}}</string>
   <string Context="CooldownAmmoLoader CooldownDisplay NoReadout" ID="[cooldown]">[recarga]</string>
   <string Context="CooldownAmmoLoader CooldownDisplay WithReadout" ID="[=left= sec]">[=left= s]</string>
