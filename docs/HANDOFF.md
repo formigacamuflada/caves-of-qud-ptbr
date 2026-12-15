@@ -6,23 +6,14 @@
 
 ## 0. ▶ Próxima sessão — por onde começar (atualizado 2026-12-14)
 
-1. **Etapa 3 CONCLUÍDA (traduzida, validada, compilada e instalada — aguardando bateria de testes no jogo!):**
-   Todos os 10 lotes (A–J) foram aprovados pelo usuário (termos registrados em `GLOSSARIO.md` seção 7), traduzidos em
-   26 arquivos XML novos/atualizados (3.500 objetos em `Base/` sem duplicatas + 59 mods + 4 biomas + 281 zonas em
-   `Worlds.xml` + `DLC_Diaspora` + `DLC_PetsPack1` em `manifest.json`), com `<xtagGrammar Gender="M|F|MP|FP" />` em
-   todos os objetos nomeáveis. Motor C# atualizado (`UsingAdjunctNoun`, `MutateZoneName` para biomas, `AnimalEpiceno`,
-   `ContainerPickerTitlePatch` corrigindo `"Examinando"` → `"Abrindo"` em baús, `ZoneLandmarkAppendPatch` para marcos
-   de vila) e strings da Etapa 2/4 alinhadas.
-2. **Testar no jogo e mandar prints:**
-   - Baú cheio e vazio (conferir `"Abrindo um baú..."` e `"Não há nada dentro disso. Deseja guardar um item?"`);
-   - Nomes com adjetivos/mods/líquidos (`"tocha acesa"`, `"espada longa de aço afiada"`, `"um par de botas de couro"`, `"um macacão de pano"`, `"pântano salgado gosmento"`);
-   - Animais epicenos (`"a salamandra... ela"`, `"o urso... ele"`) e NPCs neutros (`Guardiane Une`, `Prefeite Haddas`, `Sidreire Erah`);
-   - Tônicos (item + efeito ativo), retornadores, placas de mercador (`Fumódromo`), *Diaspora* e *Pets of Harvest Dawn*;
-   - Conferir `Player.log` (verificar se não há `"patch ... ignorado"` nem avisos de carga de XML).
-3. Pendências decididas para depois: **partes do corpo** (Bodies.xml, patch C#: "Left Pinnule", "Body", "(right hand)",
-   e `Body.Dismember` que monta `<criatura>'s <Part.Name>` como `"crocodilo's left hindfoot"`);
-   decisão do usuário sobre o **jogador com pronome plural** (seção 4); coluna de segredos da Reputação (Etapa 6);
-   **Etapa 5** (diálogos, missões, livros, manual).
+1. **Etapas 1, 2, 3 e 4 CONCLUÍDAS e TESTADAS NO JOGO (2026-12-14)!**
+   Todos os 10 lotes (A–J) da Etapa 3 foram aprovados, traduzidos (26 arquivos XML, 3.500 objetos em `Base/` + 59 mods + 4 biomas + 281 zonas em `Worlds.xml` + `DLC_Diaspora` + `DLC_PetsPack1`), validados e aprovados em 3 rodadas de teste no jogo (0 erros de XML, 0 patches ignorados).
+   - **Partes do corpo (`Bodies.xml` + patch C#) IMPLEMENTADAS E INSTALADAS (2026-12-14, aguardando teste no jogo):** `Base/Strings.PartesDoCorpo.xml` (178 entradas com gênero `M/F/MP/FP`) + `Core/CSharp/PortugueseBodyPartPatches.cs` (diagrama/lista de Equipamento, lateralidade posposta com concordância, prefixos curtos `No/Na/Nos/Nas`, `BodyPartReplacers`, membros decepados `Body.Dismember` e lista de slots em implantes cibernéticos).
+2. **Próximos passos (em ordem sugerida):**
+   - **Testar Partes do Corpo no jogo** (save atual: tela de Equipamento + combate com desmembramento + implante cibernético) e conferir `Player.log`.
+   - **Etapa 5 (Campanha):** diálogos (`Strings.Conversations`), missões (`Quests`), livros (`Books`), manual (`Manual`) e textos do Diário (`Locations`, `Sultan Histories`, notas de vila).
+   - **Etapa 6 (Procedural e Lore):** `Factions.xml`, `Naming.xml`, `HistorySpice.jsonc` (Base + *Diaspora*), `Relics`, receitas, coluna de segredos da Reputação e `Corpus/`.
+3. **Outras pendências menores:** decisão do usuário sobre o **jogador com pronome plural** (seção 4) e conferir `saliência escarpada` num poço de zona nova quando passar por um.
 4. Fluxo de trabalho: o usuário testa e manda prints → corrigir → `tools\deploy_mod.ps1` → registrar em
    `docs/BATERIA_DE_TESTES.md` → commit + push **só quando o usuário pedir**. O jogo só carrega o mod ao ABRIR.
 
@@ -32,7 +23,7 @@
 | :--- | :--- |
 | 1 — Fundação, motor C#, menu e criação de personagem | Concluída (Antigravity) |
 | 2 — Mutações, perícias, habilidades, cibernética e interface | Concluída e **testada no jogo** (bateria 2026-12-12) |
-| 3 — Mundo material (itens, criaturas, terreno) | **Traduzida e instalada (2026-12-14), aguardando testes no jogo:** motor de nomes, `Liquids.xml`, todos os 10 lotes (A–J), `Worlds.xml`, `Biomes.xml`, `Mods.xml`, *Diaspora* e *PetsPack1* |
+| 3 — Mundo material (itens, criaturas, terreno) | Concluída e **testada no jogo** (bateria 2026-12-14): motor de nomes, `Liquids.xml`, lotes A–J, `Worlds.xml`, `Biomes.xml`, `Mods.xml`, *Diaspora* e *PetsPack1* |
 | 4 — Conjugação verbal e logs de combate | Concluída e **testada no jogo** (bateria 2026-12-12) + motores de mensagens fixas, efeitos, textos flutuantes, morte |
 | 5 — Diálogos, missões, livros, manual | Não iniciada |
 | 6 — História procedural, nomes, facções, Markov | Não iniciada |
@@ -296,7 +287,16 @@ nos prints são a principal fonte de correções.
   `craggy ledge` (`PitMaterialPatch` → `saliência escarpada`), `BuyRandomMutation Gain Mutation` (v2.0.213.23),
   `begin/stop/damage from sangrando/vazando/escorrendo/fluindo`, `AnimalEpiceno` (`A crocodilo` → `O crocodilo`),
   `Garbage` (`but you find nothing.`), `Your attack passes through`, nomeação de item inspirado e reputação insuficiente.
-  Registrado em `BATERIA_DE_TESTES.md` e reinstalado.
+  **3ª rodada + Partes do Corpo (commit pós-`1124f7e`):** Etapa 3 aprovada nos prints (loja do Tam e Equipamento 100% PT-BR);
+  implementado **Partes do Corpo** (`Base/Strings.PartesDoCorpo.xml` com 178 entradas `M/F/MP/FP` + `GLOSSARIO.md` seção 8 +
+  `Core/CSharp/PortugueseBodyPartPatches.cs` cobrindo `BodyPart`, lateralidade posposta com concordância, prefixos curtos
+  `No/Na/Nos/Nas`, `BodyPartReplacers`, `Body.Dismember` e `CyberneticsBaseItem`, testado e aprovado no jogo na anatomia de
+  Caranguejo Mutante do *Diaspora* + Braços Múltiplos); adicionada busca silenciosa `TabelaDePadroes.TentarSilencioso`
+  (elimina spam de `String table miss` no `Player.log`), `GameObjectDisplayName` respeitando `Params.Single` (`as bolacha-de-vinha`
+  → `a bolacha-de-vinha`), `PTBR_Gender` dinâmico, tags hardcoded de efeitos em `PortugueseDescriptionBuilder` (`[vadeando]`,
+  `[nadando]`, `[encerrado em ...]`, `[engolfado por ...]`, `[preso]`, `[enferrujado]`, `[rachado]`), `TonicDescriptionPatch`,
+  `EnergyStorageStatusPatch` (7 estilos de carga), `EquipChargeDescriptionPatch` e strings de comer/zelote/etapa de missão/empale.
+  Validado (`validate_mod.py`, 0 erros, 82 XMLs, 6.835 entradas), compilado (`verify_compile.ps1`, 0 erros) e reinstalado (`deploy_mod.ps1`, 103 arquivos).
 
 - **2026-12-09/10 — Antigravity (Gemini):** Etapa 1 completa; início da Etapa 2 (Skills, DamageTypes, EffectsDetails,
   InventoryActions, PropertyDescriptions). Os tokens acabaram quando começava as Mutações.

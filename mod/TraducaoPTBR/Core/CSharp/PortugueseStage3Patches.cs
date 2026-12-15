@@ -241,6 +241,7 @@ namespace TraducaoPTBR.Language
                 if (go.Render != null && string.Equals(go.Render.DisplayName, "craggy ledge", StringComparison.OrdinalIgnoreCase))
                 {
                     go.Render.DisplayName = "saliência escarpada";
+                    go.SetStringProperty("PTBR_Gender", "F");
                     go.SetStringProperty("OverrideIArticle", "uma");
                 }
                 var desc = go.GetPart<Description>();
@@ -248,6 +249,143 @@ namespace TraducaoPTBR.Language
                 {
                     desc._Short = "O terreno se estilhaça e se abre para o vazio.";
                 }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Tonic.cs define BehaviorDescription hardcoded em inglês como padrão ("This item is a tonic...").
+    /// Traduz antes de anexar às regras na descrição curta de todos os tônicos e cogumelos-tônicos.
+    /// </summary>
+    [HarmonyPatch]
+    public static class TonicDescriptionPatch
+    {
+        private const string PadraoEn = "This item is a tonic. Applying one tonic while under the effects of another may produce undesired results.";
+        private const string PadraoPt = "Este item é um tônico. Aplicar um tônico sob o efeito de outro pode produzir resultados indesejados.";
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Parts.Tonic");
+            var ev = AccessTools.TypeByName("XRL.World.GetShortDescriptionEvent");
+            return t == null || ev == null ? null : AccessTools.Method(t, "HandleEvent", new[] { ev });
+        }
+
+        public static void Prefix(object __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null) return;
+            try
+            {
+                var tonic = __instance as Tonic;
+                if (tonic != null && string.Equals(tonic.BehaviorDescription, PadraoEn, StringComparison.Ordinal))
+                {
+                    tonic.BehaviorDescription = PadraoPt;
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// EnergyStorage.GetChargeStatus retorna rótulos fixos em inglês ("Full", "Fresh", "Used", "Low", "Drained"...).
+    /// Traduz todos os 7 estilos textuais (electrical, clockwork, kinetic, tension, glow, dark, bio) mantendo a cor.
+    /// </summary>
+    [HarmonyPatch]
+    public static class EnergyStorageStatusPatch
+    {
+        private static readonly string[] Electrical = { "Esgotada", "Muito Baixa", "Baixa", "Usada", "Alta", "Cheia" };
+        private static readonly string[] Clockwork = { "Sem Corda", "Quase Sem Corda", "Pouca Corda", "Meia Corda", "Bem Enrolada", "Corda Máxima" };
+        private static readonly string[] Kinetic = { "Parada", "Muito Lenta", "Lenta", "Rápida", "Quase Máxima", "Velocidade Máxima" };
+        private static readonly string[] Tension = { "Frouxa", "Muito Frouxa", "Meio Frouxa", "Pouco Tensa", "Tensa", "Tensão Máxima" };
+        private static readonly string[] Glow = { "Apagada", "Muito Fraca", "Fraca", "Brilho Médio", "Brilhante", "Luminosa" };
+        private static readonly string[] Dark = { "Cinza", "Cinza-Escuro", "Preto Turvo", "Preto", "Preto Profundo", "Preto Puro" };
+        private static readonly string[] Bio = { "Exausta", "Fraca", "Debilitada", "Fadigada", "Vivaz", "Vigorosa" };
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Capabilities.EnergyStorage");
+            return t == null ? null : AccessTools.Method(t, "GetChargeStatus", new[] { typeof(int), typeof(int), typeof(string) });
+        }
+
+        public static void Postfix(int Charge, int MaxCharge, string Style, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Style)) return;
+            try
+            {
+                string[] tab = null;
+                switch (Style)
+                {
+                    case "electrical": tab = Electrical; break;
+                    case "clockwork": tab = Clockwork; break;
+                    case "kinetic": tab = Kinetic; break;
+                    case "tension": tab = Tension; break;
+                    case "glow": tab = Glow; break;
+                    case "dark": tab = Dark; break;
+                    case "bio": tab = Bio; break;
+                }
+                if (tab == null) return;
+                int nivel = XRL.World.Capabilities.EnergyStorage.GetChargeLevel(Charge, MaxCharge);
+                if (nivel < 0 || nivel >= tab.Length) return;
+                __result = XRL.World.Capabilities.EnergyStorage.ColorByChargeLevel(tab[nivel], nivel);
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// EquipCharge.HandleEvent(GetShortDescriptionEvent) monta hardcoded em inglês
+    /// "Regains charge when worn ou held in hand, much more quickly while in combat.".
+    /// </summary>
+    [HarmonyPatch]
+    public static class EquipChargeDescriptionPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Parts.EquipCharge");
+            var ev = AccessTools.TypeByName("XRL.World.GetShortDescriptionEvent");
+            return t == null || ev == null ? null : AccessTools.Method(t, "HandleEvent", new[] { ev });
+        }
+
+        public static void Postfix(object E)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || E == null) return;
+            try
+            {
+                var tb = Traverse.Create(E).Field("Postfix").GetValue<XRL.World.Text.TextBuilder>();
+                if (tb == null || tb.Length == 0) return;
+                string s = tb.ToString();
+                int idx = s.IndexOf("Regains charge when ", StringComparison.Ordinal);
+                if (idx < 0) return;
+                int fim = s.IndexOf(".}}", idx, StringComparison.Ordinal);
+                if (fim < 0) fim = s.Length;
+                string trecho = s.Substring(idx, fim - idx);
+                string pt = trecho
+                    .Replace("Regains charge when ", "Recupera carga quando ")
+                    .Replace(", much more quickly while in combat", ", muito mais rápido em combate")
+                    .Replace(", more quickly while in combat", ", mais rápido em combate")
+                    .Replace(", much less quickly while in combat", ", muito mais devagar em combate")
+                    .Replace(", less quickly while in combat", ", mais devagar em combate")
+                    .Replace(" not in combat", " fora de combate")
+                    .Replace(" in combat", " em combate")
+                    .Replace("used in some indeterminate fashion", "usada de alguma forma indeterminada")
+                    .Replace("objects are nearby", "há objetos por perto")
+                    .Replace("enclosing something", "envolve algo")
+                    .Replace("containing inventory", "contém itens")
+                    .Replace("held in hand", "segura na mão")
+                    .Replace("implanted", "implantada")
+                    .Replace("carried", "carregada")
+                    .Replace("existing", "existe")
+                    .Replace("worn", "equipada");
+                if (pt == trecho) return;
+                string novo = s.Substring(0, idx) + pt + s.Substring(fim);
+                tb.Clear();
+                tb.Append(novo);
             }
             catch (Exception) { }
         }

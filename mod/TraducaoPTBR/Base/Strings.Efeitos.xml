@@ -246,6 +246,7 @@
   <string Context="Texto Flutuante" ID="jarretado">jarretad{g:o:a:e}</string>
   <string Context="Texto Flutuante" ID="decapitado!">decapitad{g:o:a:e}!</string>
   <string Context="Texto Flutuante" ID="desmembrado!">desmembrad{g:o:a:e}!</string>
+  <string Context="Texto Flutuante" ID="impaled">empalad{g:o:a:e}</string>
   <!-- "{{R|*empalado*}}": os asteriscos ficam dentro da cor; casam com os curingas e voltam em {1} e {2} -->
   <string Context="Texto Flutuante" ID="{{R|*empalado*}}">{{R|{1}empalad{g:o:a:e}{2}}}</string>
 

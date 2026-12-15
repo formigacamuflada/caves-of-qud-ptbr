@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!--
+    Traduções das partes do corpo (Bodies.xml Base + variantes do código C# e DLC Diaspora).
+    Motor: Core/CSharp/PortugueseBodyPartPatches.cs.
+    Formato: "Nome em Title Case|Gênero" (M, F, MP, FP).
+    As chaves internas de anatomia (BodyPart.Type, Name, Description) NÃO são modificadas;
+    o patch traduz somente a exibição (Equipamento, logs, replacers, implantes e membros decepados).
+  -->
+
+  <!-- 20 tipos base -->
+  <string Context="Parte do Corpo" ID="Body">Corpo|M</string>
+  <string Context="Parte do Corpo" ID="Head">Cabeça|F</string>
+  <string Context="Parte do Corpo" ID="Face">Rosto|M</string>
+  <string Context="Parte do Corpo" ID="Back">Costas|FP</string>
+  <string Context="Parte do Corpo" ID="Arm">Braço|M</string>
+  <string Context="Parte do Corpo" ID="Hand">Mão|F</string>
+  <string Context="Parte do Corpo" ID="Foot">Pé|M</string>
+  <string Context="Parte do Corpo" ID="Hands">Mãos|FP</string>
+  <string Context="Parte do Corpo" ID="Feet">Pés|MP</string>
+  <string Context="Parte do Corpo" ID="Floating Nearby">Flutuando por Perto|M</string>
+  <string Context="Parte do Corpo" ID="Thrown Weapon">Arma de Arremesso|F</string>
+  <string Context="Parte do Corpo" ID="Missile Weapon">Arma à Distância|F</string>
+  <string Context="Parte do Corpo" ID="Fungal Outcrop">Afloramento Fúngico|M</string>
+  <string Context="Parte do Corpo" ID="Icy Outcrop">Afloramento Glacial|M</string>
+  <string Context="Parte do Corpo" ID="Fin">Barbatana|F</string>
+  <string Context="Parte do Corpo" ID="Roots">Raízes|FP</string>
+  <string Context="Parte do Corpo" ID="Root System">Sistema Radicular|M</string>
+  <string Context="Parte do Corpo" ID="Tail">Cauda|F</string>
+  <string Context="Parte do Corpo" ID="Tread">Esteira|F</string>
+  <string Context="Parte do Corpo" ID="Ammo">Munição|F</string>
+  <string Context="Parte do Corpo" ID="Peduncle">Pedúnculo|M</string>
+
+  <!-- Variantes de Head (18) -->
+  <string Context="Parte do Corpo" ID="Blossom">Flor|F</string>
+  <string Context="Parte do Corpo" ID="Cap">Chapéu|M</string>
+  <string Context="Parte do Corpo" ID="Centerpiece">Peça Central|F</string>
+  <string Context="Parte do Corpo" ID="Central Lobe">Lobo Central|M</string>
+  <string Context="Parte do Corpo" ID="Central Mass">Massa Central|F</string>
+  <string Context="Parte do Corpo" ID="Central Node">Nó Central|M</string>
+  <string Context="Parte do Corpo" ID="Control Unit">Unidade de Controle|F</string>
+  <string Context="Parte do Corpo" ID="Ear">Orelha|F</string>
+  <string Context="Parte do Corpo" ID="Easel">Cavalete|M</string>
+  <string Context="Parte do Corpo" ID="Head Section">Seção da Cabeça|F</string>
+  <string Context="Parte do Corpo" ID="Header">Cabeceira|F</string>
+  <string Context="Parte do Corpo" ID="Neck">Pescoço|M</string>
+  <string Context="Parte do Corpo" ID="Nuclear Protrusion">Protuberância Nuclear|F</string>
+  <string Context="Parte do Corpo" ID="Pillow">Travesseiro|M</string>
+  <string Context="Parte do Corpo" ID="Skull">Crânio|M</string>
+  <string Context="Parte do Corpo" ID="Top Rail">Travessa Superior|F</string>
+  <string Context="Parte do Corpo" ID="Top">Topo|M</string>
+  <string Context="Parte do Corpo" ID="Dome">Cúpula|F</string>
+
+  <!-- Variantes de Face (23) -->
+  <string Context="Parte do Corpo" ID="Access Panel">Painel de Acesso|M</string>
+  <string Context="Parte do Corpo" ID="Antennae">Antenas|FP</string>
+  <string Context="Parte do Corpo" ID="Decoration">Adorno|M</string>
+  <string Context="Parte do Corpo" ID="Extra Face">Rosto Extra|M</string>
+  <string Context="Parte do Corpo" ID="Faceplate">Placa Facial|F</string>
+  <string Context="Parte do Corpo" ID="Feelers">Antenas Táteis|FP</string>
+  <string Context="Parte do Corpo" ID="Knocker">Aldrava|F</string>
+  <string Context="Parte do Corpo" ID="Lip">Lábio|M</string>
+  <string Context="Parte do Corpo" ID="Pillowcase">Fronha|F</string>
+  <string Context="Parte do Corpo" ID="Sensor Array">Conjunto de Sensores|M</string>
+  <string Context="Parte do Corpo" ID="Sensory Bud">Botão Sensorial|M</string>
+  <string Context="Parte do Corpo" ID="Sensory Bulb">Bulbo Sensorial|M</string>
+  <string Context="Parte do Corpo" ID="Sensory Nodule">Nódulo Sensorial|M</string>
+  <string Context="Parte do Corpo" ID="Sensory Frill">Babado Sensorial|M</string>
+  <string Context="Parte do Corpo" ID="Sensory Ganglion">Gânglio Sensorial|M</string>
+  <string Context="Parte do Corpo" ID="Skull Face">Face do Crânio|F</string>
+  <string Context="Parte do Corpo" ID="Splat">Mancha|F</string>
+  <string Context="Parte do Corpo" ID="Mouth">Boca|F</string>
+  <string Context="Parte do Corpo" ID="Eye">Olho|M</string>
+  <string Context="Parte do Corpo" ID="Reflective Surface">Superfície Refletora|F</string>
+  <string Context="Parte do Corpo" ID="Smooth Face">Face Lisa|F</string>
+  <string Context="Parte do Corpo" ID="Writing Surface">Superfície de Escrita|F</string>
+  <string Context="Parte do Corpo" ID="Hands-Face">Rosto de Mãos|M</string>
+
+  <!-- Variantes de Back (9 + Rack) -->
+  <string Context="Parte do Corpo" ID="Blanket">Cobertor|M</string>
+  <string Context="Parte do Corpo" ID="Breadth">Largura|F</string>
+  <string Context="Parte do Corpo" ID="Case">Revestimento|M</string>
+  <string Context="Parte do Corpo" ID="Chassis">Chassi|M</string>
+  <string Context="Parte do Corpo" ID="Equipment Rack">Suporte de Equipamentos|M</string>
+  <string Context="Parte do Corpo" ID="Rack">Suporte|M</string>
+  <string Context="Parte do Corpo" ID="Frame">Armação|F</string>
+  <string Context="Parte do Corpo" ID="Membrane">Membrana|F</string>
+  <string Context="Parte do Corpo" ID="Molding">Moldura|F</string>
+  <string Context="Parte do Corpo" ID="Tablecloth">Toalha de Mesa|F</string>
+
+  <!-- Variantes de Arm (24) -->
+  <string Context="Parte do Corpo" ID="Arm Section">Seção do Braço|F</string>
+  <string Context="Parte do Corpo" ID="Armature">Estrutura|F</string>
+  <string Context="Parte do Corpo" ID="Armbone">Osso do Braço|M</string>
+  <string Context="Parte do Corpo" ID="Bine">Sarmento|M</string>
+  <string Context="Parte do Corpo" ID="Branch">Galho|M</string>
+  <string Context="Parte do Corpo" ID="Cheliped">Quelípode|M</string>
+  <string Context="Parte do Corpo" ID="Fibrous Node">Nó Fibroso|M</string>
+  <string Context="Parte do Corpo" ID="Frond">Fronde|F</string>
+  <string Context="Parte do Corpo" ID="Hinge">Dobradiça|F</string>
+  <string Context="Parte do Corpo" ID="Knot">Nó|M</string>
+  <string Context="Parte do Corpo" ID="Leg">Perna|F</string>
+  <string Context="Parte do Corpo" ID="Lobe">Lobo|M</string>
+  <string Context="Parte do Corpo" ID="Pipe">Cano|M</string>
+  <string Context="Parte do Corpo" ID="Reinforcement">Reforço|M</string>
+  <string Context="Parte do Corpo" ID="Robo-Arm">Robobraço|M</string>
+  <string Context="Parte do Corpo" ID="Side Rail">Travessa Lateral|F</string>
+  <string Context="Parte do Corpo" ID="Stalk">Caule|M</string>
+  <string Context="Parte do Corpo" ID="Stem">Haste|F</string>
+  <string Context="Parte do Corpo" ID="Stud">Prumo|M</string>
+  <string Context="Parte do Corpo" ID="Support Pole">Haste de Suporte|F</string>
+  <string Context="Parte do Corpo" ID="Support Strut">Escora de Suporte|F</string>
+  <string Context="Parte do Corpo" ID="Taproot">Raiz Principal|F</string>
+  <string Context="Parte do Corpo" ID="Oral Arm">Braço Oral|M</string>
+  <string Context="Parte do Corpo" ID="Crystal Prism">Prisma de Cristal|M</string>
+
+  <!-- Variantes de Hand (32 + Psionic Hand + Servo-Claw) -->
+  <string Context="Parte do Corpo" ID="Arm Stump">Toco de Braço|M</string>
+  <string Context="Parte do Corpo" ID="Bifurcation">Bifurcação|F</string>
+  <string Context="Parte do Corpo" ID="Bottom Drawer">Gaveta Inferior|F</string>
+  <string Context="Parte do Corpo" ID="Divider">Divisória|F</string>
+  <string Context="Parte do Corpo" ID="Tray">Bandeja|F</string>
+  <string Context="Parte do Corpo" ID="Drawer">Gaveta|F</string>
+  <string Context="Parte do Corpo" ID="Fine Root">Raiz Fina|F</string>
+  <string Context="Parte do Corpo" ID="Hand Section">Seção da Mão|F</string>
+  <string Context="Parte do Corpo" ID="Handbone">Osso da Mão|M</string>
+  <string Context="Parte do Corpo" ID="Handle">Alça|F</string>
+  <string Context="Parte do Corpo" ID="Hypha">Hifa|F</string>
+  <string Context="Parte do Corpo" ID="Knob">Puxador|M</string>
+  <string Context="Parte do Corpo" ID="Leaf">Folha|F</string>
+  <string Context="Parte do Corpo" ID="Manipulator">Manipulador|M</string>
+  <string Context="Parte do Corpo" ID="Opening">Abertura|F</string>
+  <string Context="Parte do Corpo" ID="Pincer">Pinça|F</string>
+  <string Context="Parte do Corpo" ID="Pinnule">Pínula|F</string>
+  <string Context="Parte do Corpo" ID="Pseudopod">Pseudópode|M</string>
+  <string Context="Parte do Corpo" ID="Rail">Trilho|M</string>
+  <string Context="Parte do Corpo" ID="Robo-Hand">Robomão|F</string>
+  <string Context="Parte do Corpo" ID="Shelf">Prateleira|F</string>
+  <string Context="Parte do Corpo" ID="Side Hypha">Hifa Lateral|F</string>
+  <string Context="Parte do Corpo" ID="Side">Lateral|F</string>
+  <string Context="Parte do Corpo" ID="Small Crack">Fenda Pequena|F</string>
+  <string Context="Parte do Corpo" ID="Tendril">Gavinha|F</string>
+  <string Context="Parte do Corpo" ID="Tentacle">Tentáculo|M</string>
+  <string Context="Parte do Corpo" ID="Tie Point">Ponto de Amarração|M</string>
+  <string Context="Parte do Corpo" ID="Top Drawer">Gaveta Superior|F</string>
+  <string Context="Parte do Corpo" ID="Twig">Raminho|M</string>
+  <string Context="Parte do Corpo" ID="Tactile Pad">Almofada Tátil|F</string>
+  <string Context="Parte do Corpo" ID="Vane">Palheta|F</string>
+  <string Context="Parte do Corpo" ID="Quincunx">Quincôncio|M</string>
+  <string Context="Parte do Corpo" ID="Psionic Hand">Mão Psiônica|F</string>
+  <string Context="Parte do Corpo" ID="Servo-Claw">Servogarra|F</string>
+
+  <!-- Variantes de Hands (26) -->
+  <string Context="Parte do Corpo" ID="Arm Stumps">Tocos de Braço|MP</string>
+  <string Context="Parte do Corpo" ID="Bifurcations">Bifurcações|FP</string>
+  <string Context="Parte do Corpo" ID="Hand Sections">Seções da Mão|FP</string>
+  <string Context="Parte do Corpo" ID="Handbones">Ossos da Mão|MP</string>
+  <string Context="Parte do Corpo" ID="Knobs">Puxadores|MP</string>
+  <string Context="Parte do Corpo" ID="Lateral Hyphae">Hifas Laterais|FP</string>
+  <string Context="Parte do Corpo" ID="Leaves">Folhas|FP</string>
+  <string Context="Parte do Corpo" ID="Manipulators">Manipuladores|MP</string>
+  <string Context="Parte do Corpo" ID="Pincers">Pinças|FP</string>
+  <string Context="Parte do Corpo" ID="Pinnules">Pínulas|FP</string>
+  <string Context="Parte do Corpo" ID="Rails">Trilhos|MP</string>
+  <string Context="Parte do Corpo" ID="Robo-Hands">Robomãos|FP</string>
+  <string Context="Parte do Corpo" ID="Tendrils">Gavinhas|FP</string>
+  <string Context="Parte do Corpo" ID="Tentacles">Tentáculos|MP</string>
+  <string Context="Parte do Corpo" ID="Pseudopods">Pseudópodes|MP</string>
+  <string Context="Parte do Corpo" ID="Twigs">Raminhos|MP</string>
+  <string Context="Parte do Corpo" ID="Vanes">Palhetas|FP</string>
+  <string Context="Parte do Corpo" ID="Quincunces">Quincôncios|MP</string>
+  <string Context="Parte do Corpo" ID="Small Cracks">Fendas Pequenas|FP</string>
+  <string Context="Parte do Corpo" ID="Shelves">Prateleiras|FP</string>
+  <string Context="Parte do Corpo" ID="Tie Points">Pontos de Amarração|MP</string>
+  <string Context="Parte do Corpo" ID="Fine Roots">Raízes Finas|FP</string>
+  <string Context="Parte do Corpo" ID="Drawers">Gavetas|FP</string>
+  <string Context="Parte do Corpo" ID="Openings">Aberturas|FP</string>
+  <string Context="Parte do Corpo" ID="Handles">Alças|FP</string>
+  <string Context="Parte do Corpo" ID="Trays">Bandejas|FP</string>
+
+  <!-- Variantes de Feet (11) -->
+  <string Context="Parte do Corpo" ID="Base">Base|F</string>
+  <string Context="Parte do Corpo" ID="Bottom Rail">Travessa Inferior|F</string>
+  <string Context="Parte do Corpo" ID="Bottom">Fundo|M</string>
+  <string Context="Parte do Corpo" ID="Footbones">Ossos do Pé|MP</string>
+  <string Context="Parte do Corpo" ID="Foundation">Fundação|F</string>
+  <string Context="Parte do Corpo" ID="Front Legs">Pernas Dianteiras|FP</string>
+  <string Context="Parte do Corpo" ID="Legs">Pernas|FP</string>
+  <string Context="Parte do Corpo" ID="Rear Legs">Pernas Traseiras|FP</string>
+  <string Context="Parte do Corpo" ID="Rockers">Balanços|MP</string>
+  <string Context="Parte do Corpo" ID="Support Struts">Escoras de Suporte|FP</string>
+  <string Context="Parte do Corpo" ID="Undercarriage">Chassi Inferior|M</string>
+
+  <!-- Variantes de Roots, Tail, Tread, Fin, Missile Weapon, Thrown Weapon (11) -->
+  <string Context="Parte do Corpo" ID="Support Hyphae">Hifas de Suporte|FP</string>
+  <string Context="Parte do Corpo" ID="Mulch">Cobertura Morta|F</string>
+  <string Context="Parte do Corpo" ID="Stakes">Estacas|FP</string>
+  <string Context="Parte do Corpo" ID="Muscular Foot">Pé Muscular|M</string>
+  <string Context="Parte do Corpo" ID="Wheels">Rodas|FP</string>
+  <string Context="Parte do Corpo" ID="Wheel">Roda|F</string>
+  <string Context="Parte do Corpo" ID="Dorsal Fin">Barbatana Dorsal|F</string>
+  <string Context="Parte do Corpo" ID="Tail Fin">Barbatana Caudal|F</string>
+  <string Context="Parte do Corpo" ID="Hardpoint">Suporte de Arma|M</string>
+  <string Context="Parte do Corpo" ID="Middle Hardpoint">Suporte Central|M</string>
+  <string Context="Parte do Corpo" ID="Grafted Mirror Arm">Braço-Espelho Enxertado|M</string>
+</strings>

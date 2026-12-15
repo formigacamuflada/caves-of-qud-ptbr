@@ -653,4 +653,6 @@
   <string Context="Core Wait Command" ID="Wait Until Morning">Esperar Até o Amanhecer</string>
   <string Context="Core Wait Command Popup Title" ID="Select Wait Style">Selecionar Modo de Espera</string>
   <string Context="Core Wait Turns - Ask number popup" ID="How many turns would you like to wait?">Quantos turnos você gostaria de esperar?</string>
+  <string Context="Joppa Zealot Yell" ID="=subject.Does:yell:withTitles=, {{W|'=message='}}">=subject.Does:grita:withTitles=: {{W|'=message='}}</string>
+  <string Context="Conversation GiveArtifact - Error Popup" ID="You have no artifacts to give.">Você não tem artefatos para entregar.</string>
 </strings>

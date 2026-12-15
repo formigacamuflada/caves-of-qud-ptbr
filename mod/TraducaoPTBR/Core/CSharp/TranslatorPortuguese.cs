@@ -123,6 +123,23 @@ namespace TraducaoPTBR.Language
             }
         }
 
+        [ThreadStatic]
+        private static bool _ForcarSingular;
+
+        public override string GameObjectDisplayName(GameObject GO, out bool AdjunctNounActive, GameObjectDisplayNameParams Params)
+        {
+            bool anterior = _ForcarSingular;
+            _ForcarSingular = Params.Single;
+            try
+            {
+                return base.GameObjectDisplayName(GO, out AdjunctNounActive, Params);
+            }
+            finally
+            {
+                _ForcarSingular = anterior;
+            }
+        }
+
         public override string DefiniteArticle(DefiniteArticleParams Params)
         {
             if (!Params.UsingAdjunctNoun && IsProperObject(Params.Object))
@@ -368,13 +385,17 @@ namespace TraducaoPTBR.Language
 
             if (obj != null)
             {
-                string xGender = GetBlueprintGrammarTag(obj, "Gender");
+                string xGender = obj.GetStringProperty("PTBR_Gender");
+                if (string.IsNullOrEmpty(xGender))
+                {
+                    xGender = GetBlueprintGrammarTag(obj, "Gender");
+                }
                 if (!string.IsNullOrEmpty(xGender))
                 {
                     isFeminine = xGender.StartsWith("F", StringComparison.OrdinalIgnoreCase);
                     // Se o XML define gênero explícito singular (ex.: Cloth Overalls -> macacão M),
-                    // só fica plural se o próprio tag indicar P ou se houver pilha (Count > 1).
-                    isPlural = xGender.IndexOf("P", StringComparison.OrdinalIgnoreCase) >= 0 || obj.Count > 1;
+                    // só fica plural se o próprio tag indicar P ou se houver pilha (Count > 1) e não for Single: true.
+                    isPlural = xGender.IndexOf("P", StringComparison.OrdinalIgnoreCase) >= 0 || (!_ForcarSingular && obj.Count > 1);
                     return;
                 }
 

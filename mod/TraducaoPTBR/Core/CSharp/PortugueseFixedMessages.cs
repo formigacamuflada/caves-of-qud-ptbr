@@ -184,6 +184,26 @@ namespace TraducaoPTBR.Language
         // Termos soltos que o código encaixa nas frases (nome de atributo "Strength"...): tabela "Termo".
         private static object FonteTermos;
         private static IDictionary<string, string> Termos;
+
+        /// <summary>
+        /// Busca silenciosa em qualquer contexto da tabela de strings (via StringsLoader.ContextStrings),
+        /// sem disparar log de "String table miss" quando a chave não existe.
+        /// </summary>
+        internal static bool TentarSilencioso(string contexto, string id, out string valor)
+        {
+            valor = null;
+            if (string.IsNullOrEmpty(contexto) || string.IsNullOrEmpty(id)) return false;
+            try
+            {
+                var t = ContextStrings?.Invoke(null, new object[] { contexto }) as IDictionary<string, string>;
+                if (t != null && t.TryGetValue(id, out valor) && !string.IsNullOrEmpty(valor))
+                    return true;
+            }
+            catch (Exception) { }
+            valor = null;
+            return false;
+        }
+
         internal static string Termo(string c)
         {
             if (string.IsNullOrEmpty(c)) return c;

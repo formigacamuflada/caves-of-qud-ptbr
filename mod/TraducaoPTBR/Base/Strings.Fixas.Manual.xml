@@ -223,6 +223,16 @@
   <string Context="Mensagem Fixa" ID="Your * is {{C|*}}.">{1} atual: {{C|{2}}}.</string>
   <string Context="Mensagem Fixa" ID="Your base * is {{C|*}}, modified to {{*|*}}.">{1} base: {{C|{2}}} (com modificadores: {{{3}|{4}}}).</string>
   <string Context="Mensagem Fixa" ID="You may not raise an attribute above 100.">Você não pode elevar um atributo acima de 100.</string>
+
+  <!-- Comer alimento (Food.cs:209), entrega de artefato e conclusão de etapa de missão -->
+  <string Context="Mensagem Fixa" ID="You eat *.">Você come {1}.</string>
+  <string Context="Mensagem Fixa" ID="That hits the spot!">Caiu muito bem!</string>
+  <string Context="Mensagem Fixa" ID="You are now {{|}} and {{|}}."> </string>
+  <string Context="Mensagem Fixa" ID="You are now  and ."> </string>
+  <string Context="Mensagem Fixa" ID="You are now * and *.">Agora você está {1} e {2}.</string>
+  <string Context="Mensagem Fixa" ID="You have no artifacts to give.">Você não tem artefatos para entregar.</string>
+  <string Context="Mensagem Fixa" ID="You have finished the step, {{G|*}}, of the quest {{W|*}}!">Você concluiu a etapa {{G|{1}}} da missão {{W|{2}}}!</string>
+
   <string Context="Termo" ID="Strength">Força</string>
   <string Context="Termo" ID="Agility">Agilidade</string>
   <string Context="Termo" ID="Toughness">Vigor</string>

@@ -157,7 +157,7 @@ namespace TraducaoPTBR.Language
             }
 
             if (string.IsNullOrEmpty(cat)) return false;
-            if (!XRL.Language.Strings.TryGetString("Physics (Inventory) Category", cat, out string tr) || string.IsNullOrEmpty(tr) || tr == cat)
+            if (!TabelaDePadroes.TentarSilencioso("Physics (Inventory) Category", cat, out string tr) || tr == cat)
                 return false;
 
             pt = corAbre != null ? prefixo + corAbre + tr + "}}" : prefixo + tr;

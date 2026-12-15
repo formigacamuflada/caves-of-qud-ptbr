@@ -7,7 +7,16 @@
 
 ---
 
-## ✅ Bateria das Etapas 1, 2 e 4 concluída (2026-12-12). Próximo: Etapa 3.
+## ✅ Bateria das Etapas 1, 2, 3, 4 e Partes do Corpo concluída (2026-12-14). Próximo: Etapa 5.
+
+## Partes do Corpo (`Bodies.xml` + `PortugueseBodyPartPatches.cs`) — teste no jogo (2026-12-14) — ✅ aprovado
+- ✅ **Tela de Equipamento 100% em PT-BR** (personagem Caranguejo Mutante do *Diaspora* + Braços Múltiplos): `Cabeça`, `Braço Superior Direito/Esquerdo`, `Pinça Superior Direita/Esquerda`, `Nas Pinças Superiores`, `Braço Inferior Esquerdo`, `Mão Inferior Esquerda`, `Perna Dianteira/Média/Traseira Esquerda/Direita`. Quebra de linha e concordância de gênero/número impecáveis.
+- *(Pendente apenas conferir de passagem um membro decepado novo em combate e um implante cibernético.)*
+
+## Etapa 3 — 3ª rodada / Reteste final (2026-12-14, 4 prints pós-reinício) — ✅ aprovado
+- ✅ **Loja do Tam 100% PT-BR:** botão `TUDO`, botão `NEGOCIAR`, todas as categorias (`Armadura`, `Comida`, `Fontes de Luz`, `Armas Corpo a Corpo`, `Armas à Distância`, `Sucata`, `Remédios`, `Recipientes de Água`), modificadores concordando em gênero (`armadura de couro batido escamada`, `capa de couro laqueada`, `chapa de metal amassada`, `Dirthacrab molhada`).
+- ✅ **Ritual da Água e Joppa:** `Guardiã Yrame compartilha a localização de Bloodcleft, vila de goatfolk.` (singular corrigido), `vinha-d'água molhada`, barra de habilidades e HUD completos. (Apenas `the Fellowship of Wardens` em inglês — Etapa 6, `Factions.xml`.)
+- ✅ **Tela de Equipamento (inventário):** `TUDO` e todas as categorias/itens em PT-BR. No diagrama do corpo à esquerda ficaram apenas os slots de **Partes do Corpo** (`Face`, `Head`, `Body`, `Upper Right Pincer`, `Worn on Back`, `Floating Nearby`, `Thrown Weapon`...) — pendência já mapeada (`Bodies.xml` + patch C#).
 
 ## Etapa 3 — 2ª rodada (2026-12-14, 12 prints + `Player.log`: baú, loja, pântano, subterrâneo e combate)
 - ✅ **Reteste aprovado:** baú cheio (`Abrindo um baú`) e baú vazio (`Não há nada dentro disso. Deseja guardar um item?`), `O lavrador` / `A lavradora de vinha-d'água`, `[deitada em uma cama]`, abas do Diário (`Cronologia`, `Histórias de Vilas`) e `Em ritual sagrado, você compartilhou sua água com Mehmet.`, loja do Tam (armas, armaduras, comidas, sucata, odres), mapa-múndi (`Rocha Vermelha`), zonas (`pântano salgado, superfície`, `pântano salgado subterrâneo, 1 estrato abaixo`), combate (`O crocodilo fica estonteado.`, `Abre-Homens fende a armadura do crocodilo.`, `puxador encravado ensanguentado`, `xisto ensanguentado`, `camada de resina extrudada por Shug'ruith`).
