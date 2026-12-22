@@ -117,8 +117,8 @@
   <string Context="RealityStabilized blocked by solid, metal" ID="=subject.the.name= {{electrical|=subject.verb:spark= and =subject.verb:buzz=}} for a moment, but nothing else happens.">=subject.the.name= {{electrical|=subject.verb:faísca= e =subject.verb:zumbe=}} por um momento, mas nada mais acontece.</string>
   <string Context="RealityStabilized Contested - Player Witnessing" ID="You feel a psychic whiff as =object.does:push= past resistance in the structure of spacetime.">Você sente um sopro psíquico quando =object.does:força= passagem pela resistência na estrutura do espaço-tempo.</string>
   <string Context="RealityStabilized Contested - Player Witnessing, not identified" ID="You feel a psychic whiff as someone pushes past resistance in the structure of spacetime.">Você sente um sopro psíquico quando alguém força passagem pela resistência na estrutura do espaço-tempo.</string>
-  <string Context="RealityStabilized Description" ID="{{Y|astrally tethered}}">{{Y|ancorado astralmente}}</string>
-  <string Context="RealityStabilized Description (strength &lt; 100)" ID="{{y|astrally burdened}}">{{y|sobrecarregado astralmente}}</string>
+  <string Context="RealityStabilized Description" ID="{{Y|astrally tethered}}">{{Y|ancorad{g:o:a:e} astralmente}}</string>
+  <string Context="RealityStabilized Description (strength &lt; 100)" ID="{{y|astrally burdened}}">{{y|sobrecarregad{g:o:a:e} astralmente}}</string>
   <string Context="RealityStabilized Details" ID="Cannot distort spacetime in the local region.">Não pode distorcer o espaço-tempo na região local.</string>
   <string Context="RealityStabilized Details (strength &lt; 100)" ID="Has trouble distorting spacetime in the local region.">Tem dificuldade para distorcer o espaço-tempo na região local.</string>
   <string Context="RealityStabilized Effect Name" ID="{{Y|astrally tethered}}">{{Y|ancorado astralmente}}</string>
@@ -690,6 +690,7 @@
   <string Context="SpindleNegotiation Chaos Spiel" ID="Invoke the Chaos Spiel. [????????, +{{C|300}} reputation with {{C|highly entropic beings}}]">Invocar o Discurso do Caos. [????????, +{{C|300}} de reputação com {{C|seres altamente entrópicos}}]</string>
   <string Context="SpindleNegotiation Chaos Spiel" ID="You yell, 'I cannot believe =faction1.formattedName|color:C= don't despise =faction2.getFormattedName|color:C= for =hateReason=.">Você grita: 'Não acredito que =faction1.formattedName|color:C= não desprezam =faction2.getFormattedName|color:C= por =hateReason=.</string>
   <string Context="SpindleNegotiation Chaos Spiel Result" ID="Due to your revelation, =faction1.formattedName= change their opinion of =faction2.formattedName=.">Graças à sua revelação, =faction1.formattedName= mudam de opinião sobre =faction2.formattedName=.</string>
+  <string Context="SpindleNegotiation Choose A Faction 1 out of 2" ID="Choose a faction to share the burden. [-{{C|100}} reputation]">Escolha uma facção para dividir o fardo. [-{{C|100}} de reputação]</string>
   <string Context="SpindleNegotiation Choose To Betray" ID="Choose a faction to betray. [-{{C|800}} reputation]">Escolha uma facção para trair. [-{{C|800}} de reputação]</string>
   <string Context="SpindleNegotiation Choose To Spare" ID="Choose a faction to spare from obligation to Asphodel. [+{{C|200}} reputation and a faction heirloom]">Escolha uma facção para poupar da obrigação com Asphodel. [+{{C|200}} de reputação e uma relíquia da facção]</string>
   <string Context="SpindleNegotiation Council Began" ID="The First Council of Omonporch has begun. Choose how to appease Asphodel.">O Primeiro Concílio de Omonporch começou. Escolha como apaziguar Asphodel.</string>
@@ -697,7 +698,9 @@
   <string Context="SpindleNegotiation Gratitude" ID="The delegate for =faction.formattedName= says, 'Live and drink, =player.formalAddressTerm=. We won't forget this.'">O delegado de =faction.formattedName= diz: 'Viva e beba, =player.formalAddressTerm=. Não esqueceremos isso.'</string>
   <string Context="SpindleNegotiation Gratitude Gift" ID="The delegate for =faction.formattedName= gives you =object.a.name=!">O delegado de =faction.formattedName= dá a você =object.a.name=!</string>
   <string Context="SpindleNegotiation Not Enough Allies" ID="You don't have enough allied factions. Come back when you're favored by {{C|4}} or more factions.">Você não tem facções aliadas suficientes. Volte quando contar com o favor de {{C|4}} ou mais facções.</string>
-  <string Context="SpindleNegotiation Pact Success - Betray" ID="The pact is struck. The Barathrumites may lease control the Spindle.">O pacto está selado. Os Barathrumites podem arrendar o controle do Fuso.</string>
+  <string Context="SpindleNegotiation Pact Success - 2 Factions" ID="The pact is struck. The Barathrumites may lease control of the Spindle, and the chosen factions owe a debt to Asphodel.">O pacto está selado. Os Barathrumitas podem arrendar o controle do Fuso, e as facções escolhidas devem uma dívida a Asphodel.</string>
+  <string Context="SpindleNegotiation Pact Success - All Factions" ID="The pact is struck. The Barathrumites may lease control of the Spindle, and all the attending factions owe a debt to Asphodel.">O pacto está selado. Os Barathrumitas podem arrendar o controle do Fuso, e todas as facções presentes devem uma dívida a Asphodel.</string>
+  <string Context="SpindleNegotiation Pact Success - Betray" ID="The pact is struck. The Barathrumites may lease control the Spindle.">O pacto está selado. Os Barathrumitas podem arrendar o controle do Fuso.</string>
   <string Context="SpindleNegotiation Think About It" ID="Take time to weigh the options.">Reserve um tempo para pesar as opções.</string>
 
   <!-- Curiosidades, ferro espiral e combustão -->

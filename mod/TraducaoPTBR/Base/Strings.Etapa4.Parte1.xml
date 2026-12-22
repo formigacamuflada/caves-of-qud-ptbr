@@ -22,9 +22,9 @@
   <string Context="AcidSlimeGlands Spit" ID="=subject.Does:spit= a stream of corrosive acid.">=subject.Does:cospe= um jato de ácido corrosivo.</string>
   <string Context="Acrobatics Pounce Ability" ID="Pounce">Bote</string>
   <string Context="Acrobatics Pounce Play Ability" ID="Play Pounce">Bote de Brincadeira</string>
-  <string Context="Acrobatics Pounce Play Activate Object" ID="=subject.The.name= =play.if:playfully= =subject.verb:pounce= on =object.the.name=!">=subject.The.name= =play.if:de brincadeira= =subject.verb:dá o bote= em =object.the.name=!</string>
-  <string Context="Acrobatics Pounce Play Activate Object" ID="=subject.The.name= =play.if:playfully= =subject.verb:pounce= over =object.the.name=.">=subject.The.name= =play.if:de brincadeira= =subject.verb:salta= por cima de =object.the.name=.</string>
-  <string Context="Acrobatics Pounce Play Activate Object" ID="=subject.The.name= =play.if:playfully= =subject.verb:pounce=.">=subject.The.name= =play.if:de brincadeira= =subject.verb:dá o bote=.</string>
+  <string Context="Acrobatics Pounce Play Activate Object" ID="=subject.The.name= =play.if:playfully= =subject.verb:pounce= on =object.the.name=!">=subject.The.name= =subject.verb:dá o bote= =play.if:de brincadeira= em =object.the.name=!</string>
+  <string Context="Acrobatics Pounce Play Activate Object" ID="=subject.The.name= =play.if:playfully= =subject.verb:pounce= over =object.the.name=.">=subject.The.name= =subject.verb:salta= =play.if:de brincadeira= por cima de =object.the.name=.</string>
+  <string Context="Acrobatics Pounce Play Activate Object" ID="=subject.The.name= =play.if:playfully= =subject.verb:pounce=.">=subject.The.name= =subject.verb:dá o bote= =play.if:de brincadeira=.</string>
   <string Context="Acrobatics Pounce Verb" ID="pounce">dá o bote</string>
   <string Context="ActivatedAbilities - Gained new ability" ID="You have gained the activated ability {{Y|=abilityName=}}.">Você ganhou a habilidade ativável {{Y|=abilityName=}}.</string>
   <string Context="ActivatedAbilities - Gained new ability - Hasn't used ability menu much appendix" ID="(press =commandKey:CmdAbilities= to use activated abilities)">(pressione =commandKey:CmdAbilities= para usar habilidades ativáveis)</string>
@@ -461,6 +461,8 @@
   <string Context="CatacombsExitTeleporter teleported" ID="You are teleported to an exit.">Você se teletransporta para uma saída.</string>
   <string Context="CellTeleport default arriveVerb" ID="appear">aparece</string>
   <string Context="CellTeleport default LeaveVerb" ID="disappear">desaparece</string>
+  <string Context="Chair SitDown Success" ID="=subject.Does:sit= down on =object.the.name=.">=subject.Does:se senta= em =object.the.name=.</string>
+  <string Context="Chair StandUp Success" ID="=subject.Does:stand= up.">=subject.Does:se levanta=.</string>
   <string Context="Chameleon Camouflage Auditory" ID="=object.Does:hear= =subject.the.name= move!">=object.Does:ouve= =subject.the.name= se mexer!</string>
   <string Context="Chameleon Camouflage Olfactory" ID="=object.Does:sniff= =subject.the.name= out!">=object.Does:fareja= a presença de =subject.the.name=!</string>
   <string Context="CharacterAttributeLine modifiertext" ID="{{=color=|[=value.signed=]}}">{{=color=|[=value.signed=]}}</string>

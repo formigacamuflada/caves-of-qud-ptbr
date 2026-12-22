@@ -15,6 +15,7 @@
   <genotype Name="Mutated Equine" DisplayName="Equino Mutante" />
   <genotype Name="Mutated Flower" DisplayName="Flor Mutante" />
   <genotype Name="Mutated Frog" DisplayName="Sapo Mutante" />
+  <genotype Name="Mutated Spider" DisplayName="Aranha Mutante" />
   <genotype Name="Mutated Tree" DisplayName="Árvore Mutante" />
   <genotype Name="Mutated Vine" DisplayName="Trepadeira Mutante" />
 </genotypes>

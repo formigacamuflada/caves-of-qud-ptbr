@@ -29,8 +29,8 @@ namespace TraducaoPTBR.Language
 
         private static readonly string[] LeadingArticles = new string[]
         {
-            "umas ", "uns ", "uma ", "um ",
-            "as ", "os ", "a ", "o ",
+            "umas ", "uns ", "umes ", "umis ", "uma ", "um ", "ume ", "umi ",
+            "as ", "os ", "ês ", "les ", "a ", "o ", "ê ", "le ",
             "some ", "the ", "an ", "a "
         };
 
@@ -163,13 +163,17 @@ namespace TraducaoPTBR.Language
             if (Params.Object != null && Params.Object.Brain != null)
             {
                 GeneroPT g = PortugueseGender.Classify(Params.Object);
-                string artCriatura = PortugueseGender.Pick(g, "o", "a", "le", "le", "os", "as");
+                string artCriatura = g == GeneroPT.NeutroLe
+                    ? "le"
+                    : PortugueseGender.Pick(g, "o", "a", "ê", "ê", "i", "os", "as", "ês");
                 return ApplyCapitalAndSpace(artCriatura, Params.Capital);
             }
 
             ResolveGenderAndNumber(Params.Object, Params.Word, out bool isFeminine, out bool isPlural);
             int pessoa = GeneroPorPronomes(Params.Object);
-            if (pessoa == 2) return ApplyCapitalAndSpace(isPlural ? "les" : "le", Params.Capital);
+            if (pessoa == 4) return ApplyCapitalAndSpace(isPlural ? "les" : "le", Params.Capital);
+            if (pessoa == 3) return ApplyCapitalAndSpace(isPlural ? "is" : "i", Params.Capital);
+            if (pessoa == 2) return ApplyCapitalAndSpace(isPlural ? "ês" : "ê", Params.Capital);
             if (pessoa >= 0) isFeminine = pessoa == 1;
             string art = isFeminine
                 ? (isPlural ? "as" : "a")
@@ -210,13 +214,14 @@ namespace TraducaoPTBR.Language
             if (Params.Object != null && Params.Object.Brain != null)
             {
                 GeneroPT g = PortugueseGender.Classify(Params.Object);
-                string artCriatura = PortugueseGender.Pick(g, "um", "uma", "ume", "ume", "uns", "umas");
+                string artCriatura = PortugueseGender.Pick(g, "um", "uma", "ume", "ume", "umi", "uns", "umas", "umes");
                 return ApplyCapitalAndSpace(artCriatura, Params.Capital);
             }
 
             ResolveGenderAndNumber(Params.Object, Params.Word, out bool isFeminine, out bool isPlural);
             int pessoa = GeneroPorPronomes(Params.Object);
-            if (pessoa == 2) return ApplyCapitalAndSpace(isPlural ? "umes" : "ume", Params.Capital);
+            if (pessoa == 3) return ApplyCapitalAndSpace(isPlural ? "umis" : "umi", Params.Capital);
+            if (pessoa == 2 || pessoa == 4) return ApplyCapitalAndSpace(isPlural ? "umes" : "ume", Params.Capital);
             if (pessoa >= 0) isFeminine = pessoa == 1;
             string art = isFeminine
                 ? (isPlural ? "umas" : "uma")
@@ -226,8 +231,9 @@ namespace TraducaoPTBR.Language
         }
 
         /// <summary>
-        /// Artigo de criaturas/pessoas pelos PRONOMES (decisão do usuário, 2026-12-11; GLOSSARIO.md seção 6):
-        /// neutros (elu, ilu, el, ile, "they" singular, hartind, elverson, gerados) → 2 (le/les, ume/umes);
+        /// Artigo de criaturas/pessoas pelos PRONOMES (GLOSSARIO.md seção 6):
+        /// i/ilo/i (neuterperson / it pessoal) → 3 (i/is, umi/umis);
+        /// neutros (elu, elus, ilu, ile, "they" singular, hartind, elverson, plural/collective, gerados) → 2 (ê/ês, ume/umes);
         /// conjunto de pronomes ele/ela escolhido (não vindo do Genders.xml) → 0/1, com prioridade sobre o gênero.
         /// Coisas e animais "it" (e gêneros comuns) → -1: segue a regra da palavra/gênero (ResolveGenderAndNumber).
         /// </summary>
@@ -237,7 +243,9 @@ namespace TraducaoPTBR.Language
             try
             {
                 GeneroPT g = PortugueseGender.Classify(obj);
-                if (g == GeneroPT.Neutro || g == GeneroPT.NeutroIle) return 2;
+                if (g == GeneroPT.NeutroLe) return 4;
+                if (g == GeneroPT.NeutroIlo) return 3;
+                if (g == GeneroPT.Neutro || g == GeneroPT.NeutroIle || g == GeneroPT.PluralNeutro) return 2;
                 IPronounProvider p = obj.GetPronounProvider(false, false);
                 if (p != null && !(p is Gender))
                 {

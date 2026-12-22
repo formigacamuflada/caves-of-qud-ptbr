@@ -36,6 +36,9 @@
   <object Name="BodyMutatedFrog" Load="Merge">
     <tag Name="BodyDisplayName" Value="Sapo" />
   </object>
+  <object Name="BodyMutatedSpider" Load="Merge">
+    <tag Name="BodyDisplayName" Value="Aranha" />
+  </object>
 
   <!-- Plants -->
   <object Name="BodyMutatedBush" Load="Merge">

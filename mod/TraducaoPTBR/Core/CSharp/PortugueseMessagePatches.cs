@@ -38,7 +38,11 @@ namespace TraducaoPTBR.Language
         public static void Prefix(ref string Message)
         {
             if (PortugueseGrammarHelper.IsPortugueseActive && !string.IsNullOrEmpty(Message))
+            {
+                if (Message.IndexOf("{{W|Locations > ", StringComparison.Ordinal) >= 0)
+                    Message = Message.Replace("{{W|Locations > ", "{{W|Locais > ");
                 Message = PortugueseGrammarHelper.ApplyContractions(PortugueseFixedMessages.Traduzir(Message));
+            }
         }
     }
 }

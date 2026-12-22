@@ -97,7 +97,80 @@ namespace TraducaoPTBR.Language
             (new Regex(@"\bA os\b", RegexOptions.Compiled), "Aos"),
             (new Regex(@"\bA as\b", RegexOptions.Compiled), "Às"),
             (new Regex(@"\bA o\b", RegexOptions.Compiled), "Ao"),
-            (new Regex(@"\bA a\b", RegexOptions.Compiled), "À")
+            (new Regex(@"\bA a\b", RegexOptions.Compiled), "À"),
+
+            // Contrações com artigo neutro ê/ês (Guia de Ophelia Cassiano — Sistema Elu)
+            (new Regex(@"\bde ês\b", RegexOptions.Compiled), "des"),
+            (new Regex(@"\bde ê\b", RegexOptions.Compiled), "de"),
+            (new Regex(@"\bDe ês\b", RegexOptions.Compiled), "Des"),
+            (new Regex(@"\bDe ê\b", RegexOptions.Compiled), "De"),
+
+            (new Regex(@"\bem ês\b", RegexOptions.Compiled), "nes"),
+            (new Regex(@"\bem ê\b", RegexOptions.Compiled), "ne"),
+            (new Regex(@"\bEm ês\b", RegexOptions.Compiled), "Nes"),
+            (new Regex(@"\bEm ê\b", RegexOptions.Compiled), "Ne"),
+
+            (new Regex(@"\bpor ês\b", RegexOptions.Compiled), "peles"),
+            (new Regex(@"\bpor ê\b", RegexOptions.Compiled), "pele"),
+            (new Regex(@"\bPor ês\b", RegexOptions.Compiled), "Peles"),
+            (new Regex(@"\bPor ê\b", RegexOptions.Compiled), "Pele"),
+
+            (new Regex(@"\ba ês\b", RegexOptions.Compiled), "aes"),
+            (new Regex(@"\ba ê\b", RegexOptions.Compiled), "ae"),
+            (new Regex(@"\bA ês\b", RegexOptions.Compiled), "Aes"),
+            (new Regex(@"\bA ê\b", RegexOptions.Compiled), "Ae"),
+
+            // Contrações com artigo i/is (conjunto i/ilo/i — sensível a maiúsculas para não afetar algarismo romano "I")
+            (new Regex(@"\bde is\b", RegexOptions.Compiled), "dis"),
+            (new Regex(@"\bde i\b", RegexOptions.Compiled), "di"),
+            (new Regex(@"\bDe is\b", RegexOptions.Compiled), "Dis"),
+            (new Regex(@"\bDe i\b", RegexOptions.Compiled), "Di"),
+
+            (new Regex(@"\bem is\b", RegexOptions.Compiled), "nis"),
+            (new Regex(@"\bem i\b", RegexOptions.Compiled), "ni"),
+            (new Regex(@"\bEm is\b", RegexOptions.Compiled), "Nis"),
+            (new Regex(@"\bEm i\b", RegexOptions.Compiled), "Ni"),
+
+            (new Regex(@"\bpor is\b", RegexOptions.Compiled), "pelis"),
+            (new Regex(@"\bpor i\b", RegexOptions.Compiled), "peli"),
+            (new Regex(@"\bPor is\b", RegexOptions.Compiled), "Pelis"),
+            (new Regex(@"\bPor i\b", RegexOptions.Compiled), "Peli"),
+
+            (new Regex(@"\ba is\b", RegexOptions.Compiled), "ais"),
+            (new Regex(@"\ba i\b", RegexOptions.Compiled), "ai"),
+            (new Regex(@"\bA is\b", RegexOptions.Compiled), "Ais"),
+            (new Regex(@"\bA i\b", RegexOptions.Compiled), "Ai"),
+
+            // Contrações de preposição + pronome pessoal (de/em + pronome)
+            (new Regex(@"\bem eles\b", RegexOptions.Compiled), "neles"),
+            (new Regex(@"\bem elas\b", RegexOptions.Compiled), "nelas"),
+            (new Regex(@"\bem elus\b", RegexOptions.Compiled), "nelus"),
+            (new Regex(@"\bem ele\b", RegexOptions.Compiled), "nele"),
+            (new Regex(@"\bem ela\b", RegexOptions.Compiled), "nela"),
+            (new Regex(@"\bem elu\b", RegexOptions.Compiled), "nelu"),
+            (new Regex(@"\bem ile\b", RegexOptions.Compiled), "nile"),
+            (new Regex(@"\bem ilu\b", RegexOptions.Compiled), "nilu"),
+            (new Regex(@"\bem ilo\b", RegexOptions.Compiled), "nilo"),
+            (new Regex(@"\bEm eles\b", RegexOptions.Compiled), "Neles"),
+            (new Regex(@"\bEm elas\b", RegexOptions.Compiled), "Nelas"),
+            (new Regex(@"\bEm elus\b", RegexOptions.Compiled), "Nelus"),
+            (new Regex(@"\bEm ele\b", RegexOptions.Compiled), "Nele"),
+            (new Regex(@"\bEm ela\b", RegexOptions.Compiled), "Nela"),
+            (new Regex(@"\bEm elu\b", RegexOptions.Compiled), "Nelu"),
+            (new Regex(@"\bEm ile\b", RegexOptions.Compiled), "Nile"),
+            (new Regex(@"\bEm ilu\b", RegexOptions.Compiled), "Nilu"),
+            (new Regex(@"\bEm ilo\b", RegexOptions.Compiled), "Nilo"),
+
+            (new Regex(@"\bde elus\b", RegexOptions.Compiled), "delus"),
+            (new Regex(@"\bde elu\b", RegexOptions.Compiled), "delu"),
+            (new Regex(@"\bde ile\b", RegexOptions.Compiled), "dile"),
+            (new Regex(@"\bde ilu\b", RegexOptions.Compiled), "dilu"),
+            (new Regex(@"\bde ilo\b", RegexOptions.Compiled), "dilo"),
+            (new Regex(@"\bDe elus\b", RegexOptions.Compiled), "Delus"),
+            (new Regex(@"\bDe elu\b", RegexOptions.Compiled), "Delu"),
+            (new Regex(@"\bDe ile\b", RegexOptions.Compiled), "Dile"),
+            (new Regex(@"\bDe ilu\b", RegexOptions.Compiled), "Dilu"),
+            (new Regex(@"\bDe ilo\b", RegexOptions.Compiled), "Dilo")
         };
 
         public static string ApplyContractions(string text)

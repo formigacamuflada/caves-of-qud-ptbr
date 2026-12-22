@@ -201,6 +201,8 @@
   <string Context="Mensagem Fixa" ID="* [take] * damage from *'s explosion!">{1} {v:sofre} {2} de dano da explosão de {3}!</string>
   <string Context="Mensagem Fixa" ID="* [take] * damage from your attack.">{1} {v:sofre} {2} de dano do seu ataque.</string>
   <string Context="Mensagem Fixa" ID="* [take] * damage from *'s attack.">{1} {v:sofre} {2} de dano do ataque de {3}.</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage from your flames!">{1} {v:sofre} {2} de dano das suas chamas!</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage from *'s flames!">{1} {v:sofre} {2} de dano das chamas de {3}!</string>
   <string Context="Mensagem Fixa" ID="* [take] * damage pela descarga elétrica de your!">{1} {v:sofre} {2} de dano da sua descarga elétrica!</string>
   <string Context="Mensagem Fixa" ID="* [take] * damage pela descarga elétrica de *'s!">{1} {v:sofre} {2} de dano pela descarga elétrica de {3}!</string>
   <string Context="Mensagem Fixa" ID="* [hit] you (x*) * for * damage!">{1} {v:acerta} você (x{2}) {3}, causando {4} de dano!</string>

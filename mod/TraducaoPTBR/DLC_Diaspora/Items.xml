@@ -251,4 +251,16 @@
     <part Name="Render" DisplayName="{{g|v}}irote mapeador" />
     <xtagGrammar Gender="M" />
   </object>
+
+  <!-- Digging tools (v2.0.213.26) -->
+  <object Name="Digging Maw" Load="Merge">
+    <part Name="Render" DisplayName="bocarra escavadora" />
+    <part Name="Description" Short="Seus dentes são lascas de metal esmerilhado. A poeira presa em seus entalhes finos brilha por todo o espectro opalescente das possibilidades da rocha." />
+    <xtagGrammar Gender="F" />
+  </object>
+  <object Name="Digging Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra escavadora" />
+    <part Name="Description" Short="Suas unhas são lascas de metal esmerilhado. A poeira presa em seus entalhes finos brilha por todo o espectro opalescente das possibilidades da rocha." />
+    <xtagGrammar Gender="F" />
+  </object>
 </objects>

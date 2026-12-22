@@ -57,7 +57,14 @@ caves-of-qud-ptbr/
 
 - [x] **Etapa 1**: Fundação do Mod, Seletor de Idioma `pt-BR`, Motor `TranslatorPortuguese` + Harmony inicial, Menu Principal, Opções e Criação de Personagem completa (Jogo Base + DLC *Diaspora*).
 - [x] **Etapa 2**: Mutações (Base, Ocultas + *Diaspora*), Árvores de Perícias (*Skills*, Base + *Diaspora*), Habilidades Ativáveis (Base + *Diaspora*), Implantes Cibernéticos, Efeitos, Tipos de Dano, Ações de Inventário e Interface (ficha, gerenciador de habilidades, artefataria, cibernética). *Pendências*: tokens de verbo (`=verb:...=`, `=subject.is=`) seguem para a Etapa 4; os implantes ficam em `Items.Cybernetics.xml` e devem ser excluídos ao traduzir `Items` na Etapa 3.
-- [ ] **Etapa 3**: Mundo Material (`Items`, `Creatures`, `Foods`, `Furniture`, `Liquids`, `Terrain` + *PetsPack1*) com metadados `<xtagGrammar>`.
+- [x] **Etapa 3**: Mundo Material (`Items`, `Creatures`, `Foods`, `Furniture`, `Liquids`, `Terrain` + *PetsPack1*) com metadados `<xtagGrammar>`.
 - [x] **Etapa 4**: Conjugação Verbal (motor C# PT-BR) e Logs de Combate/Física (3.689 mensagens). *Em teste no jogo.*
 - [ ] **Etapa 5**: Diálogos (`Strings.Conversations`), Missões (`Quests`), Livros Canônicos (`Books`) e Manual.
 - [ ] **Etapa 6**: História Procedural (`HistorySpice.json`), Epítetos/Relíquias (`Naming`, `Relics`) e Livros de Markov (`Corpus`).
+
+---
+
+## 🤝 Agradecimentos e Consultoria
+
+* **Consultoria de pronomes e linguagem neutra:** Eloi Aguiar Soares (Ele/Ela) *(e demais pessoas consultadas da comunidade não binária — aguardando confirmação de crédito da 1ª pessoa consultada)*.
+* **Referência linguística:** *Guia para Linguagem Neutra (PT-BR)*, de Ophelia Cassiano (Sistema Elu).

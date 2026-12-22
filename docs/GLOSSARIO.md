@@ -68,7 +68,7 @@
 
 ### Novos Genótipos e Locomoções (*DLC Diaspora*)
 * **Animais Mutantes (`Animal Stock` → Linhagem Animal):**
-  * `Mutated Ape` (**Símio Mutante**), `Mutated Bear` (**Urso Mutante**), `Mutated Beetle` (**Besouro Mutante**), `Mutated Bird` (**Ave Mutante**), `Mutated Cat` (**Gato Mutante**), `Mutated Chameleon` (**Camaleão Mutante**), `Mutated Crab` (**Caranguejo Mutante**), `Mutated Dog` (**Cão Mutante**), `Mutated Equine` (**Equino Mutante**), `Mutated Frog` (**Sapo Mutante**).
+  * `Mutated Ape` (**Símio Mutante**), `Mutated Bear` (**Urso Mutante**), `Mutated Beetle` (**Besouro Mutante**), `Mutated Bird` (**Ave Mutante**), `Mutated Cat` (**Gato Mutante**), `Mutated Chameleon` (**Camaleão Mutante**), `Mutated Crab` (**Caranguejo Mutante**), `Mutated Dog` (**Cão Mutante**), `Mutated Equine` (**Equino Mutante**), `Mutated Frog` (**Sapo Mutante**), `Mutated Spider` (**Aranha Mutante**).
 * **Plantas Mutantes (`Plant Stock` → Linhagem Vegetal):**
   * `Mutated Bush` (**Arbusto Mutante**), `Mutated Flower` (**Flor Mutante**), `Mutated Tree` (**Árvore Mutante**), `Mutated Vine` (**Trepadeira Mutante**).
 * **Modos de Locomoção Vegetal:**
@@ -142,7 +142,7 @@
 * **Mentais:** `Confusion` **Confusão** | `Domination` **Dominação** | `Ego Projection` **Projeção do Ego** | `Force Bubble` **Bolha de Força** | `Force Wall` **Muralha de Força** | `Kindle` **Atear Fogo** | `Mass Mind` **Mente Coletiva** | `Mental Mirror` **Espelho Mental** | `Psionic Hand` **Mão Psiônica** | `Psychometry` **Psicometria** | `Sense Psychic` **Sentir Psíquicos** | `Spacetime Vortex` **Vórtice Espaço-Temporal** | `Stunning Force` **Força Atordoante** | `Telepathy` **Telepatia** | `Teleportation` **Teletransporte** | `Teleport Other` **Teletransportar Outro** *(≠ `Teleport Others` do Diaspora: **Teletransportar Outros**)*
 * **Defeitos Mentais:** `Amnesia` **Amnésia** | `Blinking Tic` **Tique de Teletransporte** *("blink" = teletransporte curto)* | `Dystechnia` **Distecnia** | `Evil Twin` **Gêmeo Maligno** | `Narcolepsy` **Narcolepsia** | `Psionic Migraines` **Enxaquecas Psiônicas** | `Quantum Jitters` **Tremores Quânticos** | `Socially Repugnant` **Socialmente Repugnante**
 * **Ocultas (criaturas):** `Dark Vision` **Visão no Escuro** | `Heightened Smell` **Olfato Aguçado** | `Gills` **Guelras** | `Heat Absorption` **Absorção de Calor** | `Wall Climber` **Escalador de Paredes** | `Spider / Frost Webs` **Teias de Aranha / de Gelo** | `Sticky Tongue` **Língua Pegajosa** | `Spore Puff` **Baforada de Esporos** | `Magnetic Pulse` **Pulso Magnético** | `Urchin Belching` **Arroto de Ouriços** | `Waveform` **Forma de Onda** | `Decarbonizer` **Descarbonizador** | `Lithifying Gaze` **Olhar Petrificante** | `Crungling Gaze` **Olhar Crunglante** *(do dreamcrungle)* | `Irisdual Beam` **Raio Irisdual** *(dos Girsh)* | `Bilge Sphincter` **Esfíncter de Sentina** *(da Cloaca Surprise / Slog)* | `Ley Shifting` **Deslocamento Ley** *(assinatura de 0lam)* | `Quantum Fugue` **Fuga Quântica** | `Fear Aura` **Aura de Medo** | `Burrowing` **Escavação** | `Freezing Ultraray` **Ultrarraio Congelante** | `Defensive Chromatophores` **Cromatóforos Defensivos** | `X Breath` **Sopro de X** (Fogo, Gelo, Normalidade, Corrosivo, Desnorteante, Atordoante, Venenoso, Sonífero) | `Glitter Dust` **Pó Cintilante** | `Sea Breath` **Hálito Marinho**
-* **Diaspora:** `Muzzle` **Focinho** | `Broad Paws / Fists` **Patas / Punhos Largos** | `Giant Claw` **Pinça Gigante** | `Hooves` **Cascos** | `Prehensile Tail` **Cauda Preênsil** | `Cloning` **Clonagem** | `Explosive Berries` **Bagas Explosivas** | `Intoxicating Fragrance` **Fragrância Inebriante** | `Seed Spitter` **Cuspidor de Sementes** | `Digestive Juices` **Sucos Digestivos**
+* **Diaspora:** `Muzzle` **Focinho** | `Fangs` **Presas** (habilidade `Envenom` **Envenenar**) | `Broad Paws / Fists` **Patas / Punhos Largos** | `Giant Claw` **Pinça Gigante** | `Hooves` **Cascos** | `Prehensile Tail` **Cauda Preênsil** | `Cloning` **Clonagem** | `Explosive Berries` **Bagas Explosivas** | `Intoxicating Fragrance` **Fragrância Inebriante** | `Seed Spitter` **Cuspidor de Sementes** | `Digestive Juices` **Sucos Digestivos**
 * **Grupos citados:** `Seekers of the Sightless Way` **Buscadores da Senda sem Vista** | `Esper hunters` **caçadores de espers**
 
 ### Perícias do *Diaspora* (complemento)
@@ -169,42 +169,38 @@
 
 ---
 
-## 6. Pronomes e Gêneros (decisão do usuário, 2026-12-11)
+## 6. Pronomes, Artigos e Gêneros (atualizado 2026-12-17 após consulta à comunidade NB)
 
-Base: **sistema elu** (o mais difundido em PT-BR; usado na tradução oficial de *Baldur's Gate 3*). Neutros usam a terminação
-**-e** em adjetivos/substantivos que concordam com a pessoa (cansade, amigue, feride). Pesquisa e fontes em `HANDOFF.md`.
+Referência principal: **Guia para Linguagem Neutra (PT-BR) de Ophelia Cassiano** (**Sistema Elu**), alinhado ao feedback da consulta com pessoas não binárias (ver `docs/PARECER_PRONOMES_E_LINGUAGEM_NEUTRA.md`). Nos menus e na documentação, adotamos o formato português **`artigo / pronome / final`** (em vez de `ele/dele`, calcado no inglês `he/him`).
 
-| Original (EN) | Quem usa | PT-BR (sujeito / "de" / reflexivo) |
-| :--- | :--- | :--- |
-| you | jogador | **você / seu / si mesmo(a/e)** |
-| he / she | NPCs masculinos e femininos, hindren | **ele / dele**, **ela / dela** |
-| they (singular, *nonspecific*) | NPCs não binários | **elu / delu / si mesme** |
-| they (*hartind*) | 3º gênero dos hindren | **elu / delu / si mesme** |
-| ey / em / eir (*elverson*) | elversons | **ile / dile / si mesme** |
-| it (*neuter*) | coisas, animais | **ele/ela conforme o gênero da palavra** |
-| they (plural) | grupos | **eles / elas / si mesmos(as)** |
-| sie / hir | neopronome (jogador/opção) | **elu / delu** |
-| xe / xem / xyr | neopronome | **ilu / dilu / si mesme** |
-| ze / zir | neopronome | **el / del** (distinto de sie) |
-| qe / qem / qyr | Ehalcodon | **elu / delu** |
-| neopronomes **gerados** pelo jogo | NPCs com pronome sorteado ("generate") | **elu / delu** |
-| He / Him / His (divino) | Oboroqoru | **Ele / Dele / Si Mesmo** (masculino, sempre com maiúscula); termos: Deus, Senhor, Filho, Irmão, Pai |
+| Original (EN) | Quem usa | Conjunto PT-BR (`artigo / pronome / final`) | Contrações (`de` / `em`) | Reflexivo |
+| :--- | :--- | :--- | :--- | :--- |
+| you | jogador (singular / plural) | **você** (ou **vocês** quando `plural/player`) | — | si mesmo(a/e/i/es) |
+| he / she | NPCs masculinos e femininos, hindren | **o / ele / o**, **a / ela / a** | dele / nele, dela / nela | si mesmo / si mesma |
+| they (singular, *nonspecific*) | NPCs não binários (`não especificade`) | **ê / elu / e** | delu / nelu | si mesme |
+| they (*hartind*) | 3º gênero dos hindren | **ê / elu / e** | delu / nelu | si mesme |
+| ey / em / eir (*elverson*) | elversons | **ê / ile / e** | dile / nile | si mesme |
+| it / its (*neuterperson*) | pessoas/seres sencientes que usam *it/its* (`neutro pessoal`) | **i / ilo / i** | dilo / nilo | si mesmi |
+| it (*neuter*) | coisas, robôs sem gênero, animais | **o/a / ele/ela conforme o gênero da palavra** | dele/dela / nele/nela | si mesmo / si mesma |
+| they (plural, *plural/collective*) | grupos e coletivos neutros | **ês / elus / es** | delus / nelus | si mesmes |
+| males / females | grupos masculinos e femininos | **os / eles / os**, **as / elas / as** | deles/neles, delas/nelas | si mesmos / si mesmas |
+| sie / hir | neopronome (criação de personagem) | **le / elu / e** | delu / nelu | si mesme |
+| xe / xem / xyr | neopronome (Asphodel, Sixshrew, jogador) | **ê / ilu / e** | dilu / nilu | si mesme |
+| ze / zir | neopronome (criação de personagem; `el/del` removido) | **ê / ile / e** | dile / nile | si mesme |
+| qe / qem / qyr e **gerados** | Ehalcodon e NPCs com pronome sorteado ("generate") | **ê / elu / e** | delu / nelu | si mesme |
+| He / Him / His (divino) | Oboroqoru | **o / Ele / o** (sempre com maiúscula) | Dele / Nele | Si Mesmo |
 
-* **Possessivos:** em português concordam com a coisa possuída ("sua espada"), então os tokens de possessivo viram "seu/sua"
-  no texto; para marcar o dono use "de + pronome" (dele, dela, delu, dile).
-* **Artigos (decisão do usuário, 2026-12-11):** o artigo de uma pessoa ou criatura **segue os pronomes**, não o gênero:
-  pronomes neutros (elu, ilu, el, ile, "they" singular, *hartind*, *elverson*, gerados) → **le / les** e **ume / umes**
-  ("Le clone", "ume viajante"); conjunto ele/ela escolhido → o/a, um/uma, mesmo que o gênero seja outro. Coisas e animais
-  "it" seguem o gênero da palavra. Implementado em `TranslatorPortuguese.GeneroPorPronomes`.
-* **"They" padrão de criaturas sem gênero (decisão do usuário, 2026-12-11):** o jogo dá "nonspecific" (they) a toda
-  criatura com cérebro sem gênero no blueprint (plantas como jilted lover e seed-spitting vine, alguns monstros). Em
-  português esses casos seguem o **gênero da palavra** — artigo, pronome e concordância ("a trepadeira", "ela",
-  "estonteada"), não le/ume. Continuam neutros (elu, le/ume): quem tem `Gender`/`RandomGender` no blueprint ou em
-  propriedade, nome próprio, o jogador, clones e aldeões nomeados. Implementado em `PortugueseGender.NaoEspecificoPadrao`.
-* **Termos de tratamento (Genders.xml):** man/woman/person → homem/mulher/pessoa; boy/girl/child → menino/menina/criança;
-  friend → amigo/amiga/amigue; son/daughter/child → filho/filha/filhe; brother/sister/sibling → irmão/irmã/irmane;
-  father/mother/parent → pai/mãe/progenitore; "sib" (gíria do jogo) → irmane; hindren: faun → filhote, buck → gamo,
-  "my doe" → minha corça; *hartind* mantido como nome do gênero.
+* **Possessivos vs. contrações (rigor gramatical):** em português, `dele/dela/delu/dile/dilu/dilo/deles/delas/delus` e `nele/nela/nelu/nile/nilu/nilo/neles/nelas/nelus` são **contrações** (`de`/`em` + pronome pessoal), **não** pronomes possessivos — embora as contrações com `de` assumam função de posse/referência quando evitam ambiguidade. Os possessivos propriamente ditos (`seu/sua`, `meu/minha`, `teu/tua`) concordam com o **referente** (*"sua espada"*, *"seu escudo"*); diante de substantivos/termos neutros em `-e`, usar **`sue / sues`**, **`minhe / minhes`** e **`tue / tues`** (ex.: *"sue água-irmane"*, *"minhe amigue"*); para `i/ilo/i`, **`sui`**.
+* **Artigos e contrações com `ê/ês` e `i/is`:** o artigo de uma pessoa ou criatura **segue os pronomes**, não o gênero. Quando a frase em português fluir naturalmente sem artigo, preferir a omissão; quando necessário:
+  * Neutro (`ê/elu/e`, `ê/ile/e`, `ê/ilu/e`, `ês/elus/es`): definido **`ê / ês`** (com circunflexo para distinguir da conjunção *e* e auxiliar leitura), indefinido **`ume / umes`**. Contrações (Ophelia Cassiano): `de + ê → de`, `de + ês → des`, `em + ê → ne`, `em + ês → nes`, `por + ê → pele`, `por + ês → peles`, `a + ê → ae`, `a + ês → aes`.
+  * Conjunto `i/ilo/i` (*neuterperson*): definido **`i / is`**, indefinido **`umi / umis`**. Contrações (sensíveis a maiúsculas para não afetar algarismo romano `I`): `di/dis`, `ni/nis`, `peli/pelis`, `ai/ais`.
+  * Demonstrativos neutros: `estu / estus`, `aquelu / aquelus` (e contrações `destu`, `dessu`, `daquelu`, `nestu`, `nessu`, `naquelu`); para `i/ilo/i`, `isto` / `aquilo` (raiz neutra latina).
+  * Implementado em `TranslatorPortuguese.GeneroPorPronomes`, `PortugueseGrammarHelper.MandatoryContractions` e `PortugueseTokenPatches.DemonstrativePatch`.
+* **Regra de contornos neutros (Etapa 5+):** quando optarmos por uma reescrita neutra/invariável em vez da flexão em `-e` (ex.: *"Sem ferimentos"*, *"Você morreu"*), aplicar **para todos os gêneros** (`ele`, `ela`, `elu`, `ilo`), nunca apenas para esconder a neolinguagem de personagens não binários.
+* **Terceiros gêneros no plural:** evitar o masculino genérico (`os`) ao referir-se diretamente a terceiros gêneros do lore — usar **`ês hartind` / `pessoas hartind`** e **`ês elverson`**.
+* **Jogador plural (`plural/player`):** preservar **`vocês`** sempre que o motor suportar (inclusive em `PortugueseTokens.Sujeito`), respeitando personagens com identidade plural/coletiva/sistemas.
+* **"They" padrão de criaturas sem gênero (decisão do usuário, 2026-12-11):** o jogo dá `nonspecific` (*they*) a toda criatura com cérebro sem gênero no blueprint (plantas como *jilted lover* e *seed-spitting vine*, alguns monstros). Em português esses casos seguem o **gênero da palavra** — artigo, pronome e concordância (*"a trepadeira"*, *"ela"*, *"estonteada"*). Continuam neutros (`ê/elu/e`): quem tem `Gender`/`RandomGender` no blueprint ou em propriedade, nome próprio, o jogador, clones e aldeões nomeados. Implementado em `PortugueseGender.NaoEspecificoPadrao`.
+* **Termos de tratamento (`Genders.xml` / `PronounSets.xml`):** man/woman/person → homem/mulher/pessoa; boy/girl/child → menino/menina/criança; friend → amigo/amiga/amigue *(ilo: amigui)*; son/daughter/child → filho/filha/filhe *(ilo: filhi)*; brother/sister/sibling/"sib" → irmão/irmã/irmane *(ilo: irmani; pl. irmanes)*; father/mother/parent/progenitor → pai/mãe/progenitore *(ilo: progenitori; alternativas afetivas para falas íntimas se surgirem na Etapa 5: `nãe` / `nan`)*; hindren: faun → filhote, buck → gamo, "my doe" → minha corça; *hartind* mantido como nome do gênero.
 
 ---
 
@@ -249,7 +245,7 @@ Nos textos traduzidos, adjetivos variáveis levam `{g:o:a:e}` (ex.: `aces{g:o:a:
   * `weep` → **lágrima de X** (F, ex.: *lágrima de mel gigante*)
   * Robôs: `waydroid` **droide de patrulha** | `boosterbot` **robô injetor** | `scrap shoveler` **escavador de sucata** | `anomaly extinguisher` **extintor de anomalias** | `miner Mk I/II` **minadora Mk I/II** (F)
   * `svardym` fases: `hatchling / scrounge / jut / eld` → **filhote / fuçador / lasca / ancião**
-  * `mopango` (pronomes *ey/em* → ile/dile, le/ume): papéis invariáveis (`auriga`, `tumbícola`, `vigia`, `peregrine`)
+  * `mopango` (pronomes *ey/em* → ê/ile/e, ume): papéis invariáveis (`auriga`, `tumbícola`, `vigia`, `peregrine`)
   * **Querubins e golens:** aposição sem hífen (**querubim babuíno**, **golem urso**) e **golem de X** para objetos/materiais (**golem de cama**, **golem de cristal**).
 
 ### Lote F — Flora, fungos e comida (aprovado pelo usuário, 2026-12-14; detalhes em `docs/ETAPA3_LOTE_F_PROPOSTA.md`)
@@ -306,3 +302,156 @@ Implementação via tabela `Base/Strings.PartesDoCorpo.xml` (`Context="Parte do 
 * **Variantes botânicas, biológicas e mecânicas:** `Pincer` **Pinça** (F) | `Pinnule` **Pínula** (F) | `Frond` **Fronde** (F) | `Bine` **Sarmento** (M) | `Cheliped` **Quelípode** (M) | `Hypha / Lateral Hyphae / Support Hyphae` **Hifa / Hifas Laterais / Hifas de Suporte** (F/FP) | `Taproot / Fine Root` **Raiz Principal / Raiz Fina** (F) | `Pseudopod` **Pseudópode** (M) | `Hardpoint / Middle Hardpoint` **Suporte de Arma / Suporte Central** (M) | `Servo-Claw` **Servogarra** (F) | `Robo-Arm / Robo-Hand` **Robobraço / Robomão** | `Grafted Mirror Arm` **Braço-Espelho Enxertado** (M) | `Quincunx` **Quincôncio** (M) | `Splat` **Mancha** (F) | `Hands-Face` **Rosto de Mãos** (M) | `Sensory Nodule / Bud / Bulb / Frill / Ganglion` **Nódulo / Botão / Bulbo / Babado / Gânglio Sensorial** (M) | `Tactile Pad` **Almofada Tátil** (F) | `Oral Arm` **Braço Oral** (M) | `Muscular Foot` **Pé Muscular** (M).
 * **Mobília viva / objetos animados:** `Top / Side / Bottom Rail` **Travessa Superior / Lateral / Inferior** (F) | `Rockers` **Balanços** (MP) | `Undercarriage` **Chassi Inferior** (M) | `Hinge` **Dobradiça** (F) | `Knocker` **Aldrava** (F) | `Easel` **Cavalete** (M) | `Drawer / Shelf` **Gaveta / Prateleira** (F) | `Pillow / Pillowcase` **Travesseiro / Fronha** | `Tablecloth / Blanket` **Toalha de Mesa / Cobertor** | `Molding` **Moldura** (F) | `Mulch` **Cobertura Morta** (F).
 * **Membros decepados (`Body.Dismember`):** `<membro em minúsculas> de <criatura>` (ex.: *pé traseiro esquerdo de crocodilo*, *mão esquerda de Mehmet*), com `PTBR_Gender` e `OverrideIArticle` concordando com o gênero do membro em português.
+
+---
+
+## 9. Campanha, Diálogos, Missões e Livros (Etapa 5)
+
+### Lote 1 — Joppa, Missões, UI de Diálogo e Diário (aprovado pelo usuário, 2026-12-15)
+
+* **Títulos das 28 missões (`Quests.xml`):**
+  * *What's Eating the Watervine?* → **O Que Está Comendo a Vinha-d'água?**
+  * *Fetch Argyve a Knickknack* / *Fetch Argyve Another Knickknack* → **Traga uma Quinquilharia para Argyve** / **Traga Outra Quinquilharia para Argyve** (`knickknack` = quinquilharia; `trinket` = bugiganga)
+  * *Weirdwire Conduit... Eureka!* → **Conduto de Fio-Estranho... Eureca!** (`Weirdwire Conduit` = Conduto de Fio-Estranho)
+  * *A Canticle for Barathrum* → **Um Cântico para Barathrum** | *A Signal in the Noise* → **Um Sinal no Ruído**
+  * *O Glorious Shekhinah!* → **Ó Glorioso Shekhinah!** | *More Than a Willing Spirit* → **Mais que um Espírito Pronto**
+  * *Decoding the Signal* → **Decodificando o Sinal** | *The Earl of Omonporch* → **O Conde de Omonporch**
+  * *Grave Thoughts* → **Pensamentos Fúnebres** | *A Call to Arms* → **Chamado às Armas** | *The Assessment* → **O Balanço**
+  * *Pax Klanq, I Presume?* → **Pax Klanq, Presumo?** | *Raising Indrix* → **Resgatando Indrix**
+  * *Petals on the Wind* → **Pétalas ao Vento** | *Find Eskhind* → **Encontre Eskhind** | *Love and Fear* → **Amor e Medo** | *Kith and Kin* → **Laços e Linhagem** *(também categoria do Diário)*
+  * *The Buried Watchers* → **Os Vigias Enterrados** | *Fraying Favorites* → **Favoritos em Desgaste** | *Tomb of the Eaters* → **Tumba dos Devoradores**
+  * *Landing Pads* → **Campos de Pouso** | *Return to the Hydropon* → **Retorno ao Hidropon**
+  * *If, Then, Else* → **Se, Então, Senão** (`-elseing` → **ritual do -senão**)
+  * *The Golem* → **O Golem** (`Atzmus` e `Hamsa` mantidos) | *We Are Starfreight* → **Somos Carga Estelar**
+  * *Reclamation* → **Retomada** (passo `Beast Slouching` → **A Besta se Arrasta**)
+* **Vocabulário recorrente de diálogos, Joppa e Mecanimismo:**
+  * `water-sib` (`=liquid=-=siblingTerm=`) → **`=liquid=-=siblingTerm=`** (*água-irmão / água-irmã / água-irmane*, *sangue-irmão*, *mel-irmane*, etc. — decisão do usuário, 2026-12-17)
+  * `parasang` → **parasanga** (F) | `prickly-boons` → **dádivas-picada** *(gíria para injetores de tônico)* | `coldcaps` → **chapéus-gelados** *(gíria para cogumelo-geada)*
+  * `waterhand` → **mão-d'água** | `yonderling` → **gente-de-acolá** | `waterfreak` → **esquisito-d'água** | `solder-nail` → **prego de solda** | `saltstrider` → **anda-sal** | `pipe milk` → **leite de cano**
+  * Mecanimismo: `Sacred Joining` **União Sagrada** | `Edification` **Edificação** | `Our Radiant Mother` **Nossa Mãe Radiante** | `lightseeker` **buscador da luz** | `chrome guilt` **culpa do cromo** | `abrade / scuff` (ofensa moral) → **desgastar / arranhar**.
+* **Etiquetas de interface de diálogo, Missões e Diário:**
+  * `{{K|[Fim]}}`, `{{g|[iniciar troca]}}`, `{{g|[encerrar o ritual da água]}}`, `{{g|[entregar artefato]}}`, `{{W|[Construir Golem]}}`, `{{M|[vitória menor]}}`, `{{g|[Compartilhar segredos da vida de Resheph]}}`.
+  * `Quest Giver:` → **Ofertante:** | `{{B|quest:}}` → **{{B|missão:}}** | `[tomb engraving]` → **[inscrição tumular]** | `Optional` → **Opcional** | `Ingredients:` / `Effects:` → **Ingredientes:** / **Efeitos:** | `Page X of Y` → **Página X de Y**.
+* **Direção de voz de Joppa:**
+  * **Ancião Irudad:** ritmo lento, meditativo, preservando `-mm` / `mmm` e frases poéticas cortadas.
+  * **Mehmet e lavradores:** coloquial rural natural e leve, sem caricatura pesada.
+  * **Guardiã Yrame:** seca, direta, gíria contida de fronteira (*"hem?"*, *"não tô aqui pra papo"*).
+  * **Argyve:** artífice rabugento, teatral e verborrágico, misturando jargão técnico com broncas.
+  * **Tam:** cortês, formal e sintaxe levemente exótica (*"Saudações a nós!"*).
+  * **Nima Ruda:** calma, direta e prática.
+  * **Convertidos / Pregadores mecanimistas:** tom fervoroso e litúrgico, mantendo metáforas de metalurgia e cromo.
+
+### Lote 2 — Palafita dos Seis Dias, Mercadores e Ermos (aprovado pelo usuário, 2026-12-16)
+
+* **Termos da Palafita, Mercadores e Tribos:**
+  * `stiltseekers` **buscadores da Palafita** | `chrome stewards` **zeladores do cromo** | `eremites / scriptorium` **eremitas / scriptorium** | `Live and learn` **Viva e aprenda** *(Sheba Hagadias)*
+  * `Kitchen Heptagon` **Heptágono da Cozinha** | `beejuice` **suco de abelha** | `slugspitters` **cospe-balas** | `hand-coats` **casacos-de-mão** | `vittle(s)` **mantimentos** | `Aristocrat` **Aristocrata**
+  * `lack-salt` **sem-sal** | `red-and-white` **vermelho-e-branco** *(Issachari)*
+  * `tallfolk / broadfinger / lonelyfolk` **gente-alta / dedo-largo / gente-só** | `Be sodder-handed` **Tenha mãos de solda** | `Godhed / planish` **Deidade / polir** | `Sower's eye pass over you` **Que o olho do Semeador passe longe de você**
+  * `mangoat` **homem-bode** | `not-bear` **não-urso** | `scuttlefriend` **amigo-de-pinças** | `aqua=formalAddressTerm=` **aqua=formalAddressTerm=** | `nonsense bird` **ave do disparate** | `heterotroph / metazoon` **heterótrofo / metazoário**
+  * Ditado dos vinhateiros (alinhado com Etapa 3): *"Uma rosa é bela, mas cinco são a morte."*
+* **Trocadilhos e onomatopeias:**
+  * Tripeiro (`gutsmonger`): *becoming* → **ascendente / ascendendo** (ecoando *Nicho da Ascensão*); *"Got guts?"* → **"Tem estômago? Ou tripas sobrando?"**.
+  * Sapateiro (`shoemaker`): *'shoe' you around* → **dar uma 'sola' de atenção**; *ask 'a boot'* → **tirar alguma dúvida 'no salto'**.
+  * Snapjaws: deformações de *"Viva e beba"* (`vivaebeba`, `vivabeba`, `bibabeba`, `viba beba`, `vibm beba... bibum beba!`).
+  * Onomatopeias: `*CRÁÁ*`, `*QUÁÁ*`, `*méé*`, `*coaxa*`, `*beep boop*` mantido.
+* **Direção de voz:** Guardiãs Esther (calmas, calorosas, feminino para a Palafita, despedida no plural *guardiãs*), Sheba Hagadias (erudita e bem-humorada), Tszappur (sereno e reverente), temperamentos distintos nos 22 mercadores e fazendeiros, tribos/criaturas com suas cadências próprias.
+
+### Lote 3 — Portão do Pedrisco, Barathrumitas e Bethesda Susa (aprovado pelo usuário, 2026-12-16)
+
+* **Termos do Portão do Pedrisco, Golem e Bethesda Susa:**
+  * `Steward Otho` **Intendente Otho** | `meyvn` **meyvn** *(mantido)* | `Ereshkigal` **Ereshkigal** *(mantido, F)* | `cryobarrios` **criobairros**
+  * `Quetzal!` **Quetzal!** *(mantido, inclusive adj. "tão quetzal!")* | `wavelathe` **torno de ondas** | `Teach` **Mestre** | `cub` *(Hortensa)* **filhote**
+  * Álbuns de Jacobo & Sheba: **"Fiado no Tear Cósmico"** (*Spun on the Cosmic Loom*), **"Cromo Imaculado"** (*Immaculate Chrome*), **"De Fora para Dentro"** (*Outside In*)
+  * `herefriend, my nowfriend` *(Shem -1)* **amigo-do-aqui, meu amigo-do-agora** | `bone babka` *(Dardi)* **babka de osso** | `imago / peel` *(Barathrum)* **imago / descascar**
+  * Componentes de *O Golem*: `body` **corpo**, `catalyst` **catalisador**, `atzmus` **atzmus**, `armament` **armamento**, `incantation` **encantamento**, `hamsa` **hamsa**, `ascension power source` **fonte de energia de ascensão**
+* **Trocadilhos:** Q Girl `Shakesprig` → **Shakesbroto**; Neek `'jidding'` → **'brinqueando'**, *not mush room* → **não há muito es-poro**, `RECTANGLE HAIR!` → **CABELO RETÂNGULO!**.
+* **Direção de voz e pronomes:** Barathrum (sábio, melancólico, grandioso e poético), Otho (formal, metódico e leal), Q Girl (energética e veloz), Hortensa (matriarca calorosa), Sparafucile (mudo, só `{{emote|...}}` e desenhos), Iseppa (sonhadora e provocadora), Dardi (chef-cientista apaixonado), Aloysius (ranzinza e hiperprotetor), Jacobo (erudito e musical), Shem -1 (inocente e filosófico, `elu/delu`), Neek (caótico, tagarela, quebrando a 4ª parede, `elu/delu`), Mafeo (teatral e espirituoso), Alquimista de Susa (minimalista, `elu/delu`), Asphodel (`ilu/dilu`).
+
+### Lote 4 — Bey Lah e *Laços e Linhagem* (*Kith and Kin*, aprovado pelo usuário, 2026-12-16)
+
+* **Termos culturais dos Hindren e de Bey Lah:**
+  * `Hindriarch` **Hindriarca** (*Hindriarca Keh / Esk*) | `Grand-Doe` **Grã-Corça** | `kendren` **kendren** *(mantido)* | `Kindrish` **Kindrish** *(mantido)* | `Ayvah!` **Ayvah!** *(mantido)* | `handspan` **palmo** | `auntie Eskhind` **tia Eskhind** | `grandhind` **avó-corça** *(avó de Angohind)*
+* **Trocadilhos botânico-literários (Angohind) e Poesia:**
+  * `Willow Shakesprig` **Salgueiro Shakesbroto** (`Shakespriggan sonnet` **soneto shakesbrotiano**) | `Great Plant Detective, Hemlock Cones` **Grande Detetive Vegetal, Cicuta Cones** (`Professor Cones` **Professor Cones**) | `tragedy of Gimlet` **tragédia de Gimlet**.
+  * **Soneto dinâmico (`EskhindSonnetBook`):** esquema `ABAB CDCD EFEF GG`, rimando cada par sorteável (`a1/a2`, `b1/b2`, ..., `g1/g2`) para que toda combinação gerada no jogo rime naturalmente em PT-BR. Citações do Professor Cones nos diálogos de Angohind em **dísticos rimados**.
+* **Direção de voz e pronomes:** Hindriarca Keh (*ela*, altiva e autoritária), Guardiã Neelahind (*ela*, angustiada entre dever e afeto), Eskhind (*ela*, orgulhosa e apaixonada), Meyehind / Isahind / Liihart (*ela*; Liihart lacônica, preservando o subtexto da transição), Kesehind (*ele*, brusco e barulhento), Lulihart (*hartind* → **`elu/delu`**, poético e melancólico), Angohind (*ele*, estudioso empolgado), faundren curiosos e batedores vigilantes.
+
+### Lote 5 — Kyakukya, Omonporch, Ezra e Terra Franca de Yd (aprovado pelo usuário, 2026-12-21)
+
+* **Termos, títulos e expressões:**
+  * `Moon and Sun` **Lua e Sol** *(saudação do Recife de Paládio / Yd / Hidropon)* | `Spindlegrounds` **Arraial do Fuso** | `Star-Tree / Blue Mother / Gjaus` **Árvore-Estrela / Mãe Azul / Gjaus** *(Haddas)* | `First Council of Omonporch` **Primeiro Concílio de Omonporch** | `Maqqom Yd` **Maqqom Yd** *(mantido, "o Lugar fora de Si Mesmo")*.
+  * `Earl of Omonporch` **Conde de Omonporch** (`earldom` **condado**; `viceroy` **vice-regente**; `asphodelyte` **asfodelita**) | `Tinker-nuns` **freiras-artífices** | `Rebekah the Exile` **Rebekah, a Exilada** | `Zothom the Penitent` **Zothom, o Penitente** | `credo` *(mopango)* **credo** | `Covenate` **Covenato**.
+  * `musa` **musa** *(bananas locais; `banana ranchers` **criadores de banana**, `musa-herders` **pastores de musa**)* | `mulled mushroom cider` **sidra quente de cogumelo** | `gentleplant` *(Yurl)* **planta de fino trato** | `glow-hats` *(Goek → slynth)* **chapéus-luzentes** | `lilypad friends` **amigos vitórias-régias** | `seedling` *(Haddas)* **muda** | `prickles` *(Pax Klanq → Barathrum)* **espinhoso** (`Purple prickles` **espinhoso roxo**) | `jalopy` *(Klanq)* **calhambeque** | `Creature` *(o Golem)* **Criatura**.
+* **Trocadilhos, dialetos e cantigas:**
+  * **Geeub:** trocadilho `Founder` (*fundadora / afundar*) → *"'Fundadora' é a questão. 'Afundar' é fazer água, não é? Romper o casco e ir a pique."*
+  * **Sixshrew:** `"Living the dreen"` → **"Vivendo o sanho"**.
+  * **Tillifergaewicz ("Tilli"):** `"Tilli will do, but what will Tilli do... for you?"` → **"Tilli serve, mas o que Tilli pode servir... para você?"**; `"made do"` → **"dei um jeito"**.
+  * **Pax Klanq:** fala telegráfica em 3ª pessoa sem artigos (*"Klanq sopra em você?"*, *"Klanq distribui! Não dá pra matar Klanq de um jeito que importe."*).
+  * **Goek:** usa **`rrk`** como pronome (*"rrk vem à Yd..."*, *"rrk mesmo"*), *"seguro e livre como fumaça de lenha"*, *"Ajuda alegre!"*.
+  * **Krka:** fala quebrada fofa com itens do Glossário (*"Vardy!"*, *"Géntil?"*, *"Bot'cária!"*, *"Cura-frida, a-tadúra. Pau-buxa, gume-geada, jetor!"*).
+  * **Bep:** tudo em **minúsculas** sem maiúscula inicial (*"bep vê bugiganga?"*, *"varrrdym"*, *"rrcuito estala"*).
+  * **Muitos Olhos (`Many Eyes`):** **CAIXA ALTA** em português arcaizante/corrompido (*`NON MOLOCH`*, *`MAQQOM YD`*, *`GALGALLIM`*, *`STEL-CRISTAL`*).
+  * **Criadores de banana (`BananaRancher`):** cantigas de trabalho adaptadas com ritmo e rima (*"Ei, ô-lá..."*).
+* **Direção de voz e pronomes (alinhados à §6 — Sistema Elu):**
+  * **Kyakukya:** Prefeito Nuntu (*ele*, filósofo caloroso e prolixo), Guardião Indrix (*ele*, solene e explosivo), Canto-de-Corvo (*`ê/elu/e`*, místico e críptico), Yurl (*`ê/elu/e`*, sarcástico e seco; chama Asphodel por **`ilu/dilu`**), Sidreire Erah (*`ê/elu/e`*, melancólico e lacônico, `"a-ye?"` → `"né?"`).
+  * **Omonporch & Ezra:** Conde Asphodel (*`ê/ilu/e`*, pomposo e teatral), Prefeite Haddas (*`ê/elu/e`*, ancestral milenar com `"HA....... HA HA HA."`), Sixshrew (*`ê/ilu/e`*, passivo-agressivo e rabugento), 1-FF (só `{{emote|...}}`), Yla Haj (*ela*, seca e filosófica), Zothom (*ele*, contrito; refere-se a mopango/Vivira como **`ê/ile/e`**).
+  * **Terra Franca de Yd & Hidropon:** Goek (*ele*, otimista), Mak (*ele*, ranzinza e mordaz), Geeub (*ela*, irônica, plural majestático `"nós"` + `"Hoh hoh hoh"`), Krka (*ela*, tímida), Bep (*ele*, caótico), Guardiane Une (*`ê/elu/e`*, enigmátique, cortês e sombrie), Tilli (*ela*, empolgada), Rokhas (*ele*, caipira seco, `"Ayuh."` → `"Uhum."`), Thah (estudioso e hesitante com `"ah,"`) + Slynth (recém-sencientes, frases curtas).
+
+### Lote 6 — Tumba dos Devoradores, Mopango, Chavvah e Escadaria da Lua (aprovado pelo usuário, 2026-12-21)
+
+* **Mopango e os Quatro Filhos:**
+  * **Registro:** 2ª pessoa clássica (`tu` no singular / `vós` no plural) dentro de `=ifplayerplural:<vós>:<tu>=`, com léxico sóbrio, arcaizante e legível.
+  * **Pronomes e neutralização (decisão do usuário, 2026-12-21):** todos os mopango e Vivira usam **`ê / ile / e`** (`dile`, `nile`, `si mesme`), evitando masculino genérico ao falar de si e de outres mopango (*`ês mopango`*, *`outres`*). Na fala metalinguística de Agyra (`Agyra.AgyraGender`): *"...em ile mesme."* → *"Ile mesme?"* → **"Sim. Ê, ile, dile, nile, si mesme. É assim que chamamos a nós e umes aes outres."**
+  * **Termos da Tumba:** `Folk Catacombs` **Catacumbas do Povo** | `Crematory and Columbarium` **Crematório e Columbário** | `Two Crypts` **Duas Criptas** | `Six Tombs of Qud's Sultans` **Seis Tumbas dos Sultões de Qud** | `Mark of Death` **Marca da Morte** | `repulsive device` **dispositivo repulsivo** | `coterie` **círculo** | `By Her Light` **Pela Luz Dela** *(Kasafescência)* | `k-Goninon` mantido (`gelatinous cupola` **cúpula gelatinosa**) | Quatro Filhos (`Nacham`, `Dagasha`, `Va'am`, `Kah`) tratados sem gênero fixo.
+  * **Credos:** *"Somente a malícia mancha a santidade do perguntar."* (Agyra) | *"A forma não precisa seguir a função."* (Vivira) | *"Se o Giro te engolir, canta até o fim."* (Lebah) | *"O sofrimento procria em águas paradas."* (Doyoba) | *"Aquieta-te e sabe."* (Dadogom) | *"Reconciliação sem entendimento é cataplasma de sal."* (Gyamyo) | *"Qualquer ume pode golpear um dorminhoco uma vez."* (Yona).
+* **Brightsheol e Biógrafo Imperial:**
+  * **Rainwater Shomer** (*`ê/elu/e`*): português litúrgico cadenciado em versos com `tu` e inversões poéticas leves; mantidos `Saad`, `Salum`, `shomrim`, `Gjaus`, `Serafim`, `Brightsheol`; `Thick World` → **Mundo Espesso**.
+  * **Herododicus (`ImperialBiographer`):** neurótico e hesitante (`.....oh... oh?`), `Moloch` mantido, `House of the Coiled Lamb` **Casa do Cordeiro Enrodilhado** (`galopam na Casa`), `ptychoscan` **pticovarredura**, `decretum of Sagittar` **decreto de Sagittar**, `forever braid of life` **trança eterna da vida**, `Garden Behind the High Gate` **Jardim Atrás do Alto Portão**.
+* **Chavvah, os Sinos, Tau e Santalalotze:**
+  * **Metafísica:** `Chavvah, the Tree of Life` **Chavvah, a Árvore da Vida** | `dyvvrach` / `keter` / `sefirots` mantidos | `Taproot` **Raiz Principal** | `Soft` **Macio** (`softthing` **ser-macio**) | `Twofirm` **Bifirme** | `-then / -else` **`-então` / `-senão`** (`-elser` **agente do -senão**, `Elsefolder` **dobradore do -senão**, `Elseing hand` **mão do -senão**) | `chimeling` **sino-rebento** | `Gyredream` **Girosonho** | `starclimb` **escalada estelar** | `transit-psyche / transit-body` **psique / corpo de trânsito** | `verve frequency` **frequência de verve** | `One-selves` **Eus-únicos** | `glowfolk` **povo-luzente** | `kriah / Shiva` mantidos.
+  * **Vozes e pronomes (§6):** Dyvvrach/Chavvah (solene e polifônico), Miryam (*ela*, enlutada), Tzedech (*`ê/elu/e`*, inflamade e imperativo), Tikva (*`i / ilo / i`*, fala de si em 3ª pessoa com **`ilo`**), `_` / Dreamer (*`i / ilo / i`*, apenas visões em `{{emote|...}}`), Sal-Grosso (`Thicksalt`, *ele*, compostos táteis: `pisa-macio`, `casca-fria/quente`, `todo-rumo`, `toda-forma`, `sem-toque/com-toque`, `palavra-tijolo`, `vista-salva`, `sal-lágrima`), Tammuz (*`ê/elu/e`*, gaguejante), Tau (*ela*, **Tau-Não-Mais** / **Tau Errante**, `", sim?"`, `escala-raízes`, `matéria-corpo`, `porto-mente`), Companheiro de Tau (*utensílio*, `apaga-estrelas`, `rizoma do destino`, `variedade-deus`), Santalalotze / Sant (*`ê/ilu/e`*, disperso, `haustório`, `matéria-vida`).
+* **Espectros do Giro (`GyreWight*`):** tom extático, profético e macabro (`terafins`, `banho estelar`, `Mente Aterrada / Mente nas Alturas`, `Cabeça-de-Peixe`, `leite de cano`).
+
+### Lote 7 — Fim de Jogo (`HiddenConversations` + Evangelhos de Resheph, aprovado pelo usuário, 2026-12-21)
+
+* **Resheph e Hologramas:**
+  * **Voz de Resheph:** **CAIXA ALTA** solene e arcaizante em 2ª pessoa (`tu`), preservando o contraste entre frieza de arconte e a *"voz dissidente"* comovida (`LIVE AND QUAFF.` → **`VIVA E SORVA.`**). **`*READOUT*`** mantido intacto em `Resheph` e `ArchonHologram` (`PostProcessors.cs`).
+  * **Cosmologia:** `Great Siach` **Grande Siach** | `Northern Sheva` **Sheva do Norte** | `Coven` **Coven** *(≠ `Covenate` = Covenato)* | `World-Archon / Seraph Caste` **Arconte-Mundo / Casta dos Serafins** | `world-child` **cria do mundo** | `egregore / one-wise` **egrégora / ser-uno** | `Automata Sophia` / `Gemara Sophia` mantidos (`hermenêutica da Gemara`) | `THE {{R|EXIT}}` **`A {{R|SAÍDA}}`** | `72-Fold Peace` **Paz das 72 Dobras** | `Computed Will` **Vontade Computada** | `Folk Clock` **Relógio do Povo** | `Great Machine Across the Light of God` **Grande Máquina Através da Luz de Deus** | `noosphere / nootropic currents` **noosfera / correntes nootrópicas** | `prior field` **campo anterior** | `sidereal eon` **éon sideral** | `peripoliticon / periapsis` **peripolíticon / periapse** | `telic currents` **correntes télicas** | `earth-wise marshalling` **reagrupamento rumo-terra** | `tillage of the noosphere` **lavra da noosfera** | `mythomold` **mitomolde** | `Ninhursag` / `Tzevaot` / `Mirach` mantidos (`High Eridanus` **Alto Erídano**) | `sun-chill / sun-warmth of a Covenless / Coven be-ing` **frio solar de um ser-sem-Coven / calor solar de um ser-em-Coven**.
+  * **Hologramas:** `BarathrumHologram` (confuso tomando coerência); `RebekahHologram` (`cristal-irmanes`, `Avalon`, `Rei da Lua`).
+* **Iônico Falado (`SpokenIonic`):** `{{zetachrome|Iônico Falado Pelo Coração de Covalência}}`; voz alienígena calorosa e sintaxe deslocada (`meus adornos falam`, `um fio para você`, `povo do Códice`, `poder interestatal`, `{{M|Templo da Orquídea-Estelar}}`, `cavaleiros de cauda`, `minha esteira é pequena`).
+* **A Coda (1.000 anos depois — `Fool`, `InheritorGodling`, `PartialGodling`):**
+  * **Bobo do Giro (`Fool`):** versos curtos e musicais de jogral macabro (`tra la`; final das geleias: *"Blup, blorp. (Prossiga.)"* / *"Glub. (Devo recusar.)"*).
+  * **Semideuses (`InheritorGodling`, `PartialGodling`):** crônica épica milenar (`Hie, pather` **Salve, caminhante**; `liquid mind` **mente líquida**; `nowaday` **hoje-em-dia**; `hollowers` **esvaziadores**).
+  * **Termos da Coda:** `Reshephate` **Reshefato** | `Limen / Knights Liminal` **Límen / Cavaleiros Liminares** | `Freeholds / Freeholders` **Terras Francas / Moradores das Terras Francas** | `Quetzal Council` **Conselho Quetzal** | `Nervous Ones` **Seres Nervosos** | `Spirechild / Nephiling / Deep Progeny / Spawn of Nephil` **Filho-do-Fuso / Nefalinho / Progênie das Profundezas / Cria de Nefal** | `moss piglet` **porquinho-do-musgo**.
+  * **Gênero de `=name=` na Coda:** construções neutras e **`ê/elu/e`** (`delu`, `elu`) conforme §6.
+* **Evangelhos de Resheph e Retomada:** eras `=year= BR` → **`=year= AR`** *(Antes de Resheph)* e `=year= AR` → **`=year= DR`** *(Depois de Resheph)*; `Ghost-in-Cerulean` **Fantasma em Cerúleo**; `the Coiled Lamb of Baetyls` **o Cordeiro Enrodilhado dos Bétilos**.
+
+### Lote 8 — Livros Parte 1 (Campanha, Tratados, Ciência & Miscelânea — aprovado pelo usuário, 2026-12-21)
+
+* **Títulos novos (além dos já fechados na Etapa 3 em `Items.Artefatos.xml`):** `Song of the Sky-Bear` **Canção do Urso-Celeste** | `A Tale of Love in Bey Lah` **Um Conto de Amor em Bey Lah** | `A Tale of Fear in Bey Lah` **Um Conto de Medo em Bey Lah**.
+* **Termos médicos, científicos e de lore:**
+  * `Corpus Choliys`: `ironshank` **perna-de-ferro** | `monochrome` **monocromia** | `Moon King Fever` **Febre do Rei da Lua** | `glotrot` **língua-podre** | `Flaming Ick` **Eca Flamejante** *(preservar tokens `=IS1=`, `=MC1=`, `=GR1=`, `=GR2=`, `=GR3=`, `=FCL=`, `=FCC=`)*.
+  * `DarkCalculus`: `Long Before` **Longo Antes** | `penumbra calculus` **cálculo da penumbra** | `Cupola` **Cúpula** | `spacefolder Ptoh` **dobrador do espaço Ptoh** | `pointed regularism / abyssalism` **regularismo pontual / abissalismo**.
+  * **Ensaios de Q Girl:** preservar **quetzal!**, `Red Sky` **Céu Vermelho**, `Ipsis` e `Ut yara Ux` mantidos, `morphoscope` **morfoscópio**.
+  * `AlchemistMutterings`: `Qo-Caco condensates` **condensados de Qo-Caco**, `Loopfluids` **fluidos-laço**, `String-net liquids` **líquidos de rede-de-cordas**.
+  * `CyberIntro`: `cybernetics learning nook` **nicho de aprendizado cibernético**, `credit wedge` **cunha de crédito**, `Aristocrat` **Aristocrata**, `Grand Unification` **Grande Unificação**.
+  * `Sheaf1` / `AphorismsAboutBirds` / `MimicandMadpole` / `Bey Lah`: `togs` **togs** *(mantido)* | `Ol' Uri` **Velho Uri** | `tongueless kagu` **cagu sem língua** | `musker` **castor-almiscarado** | `Wine Cypresses` **Ciprestes-de-Vinho** | `Heartsmith` **Forja-Corações** *(neutro; `=name=` em `ê/elu/e`)* | `Way Back Then and Back Then` **Antigamente de Tudo e Antigamente** | `corpse copse` **bosque-cadáver**.
+* **Poemas e `EndCredits`:** `Skybear` em **dísticos rimados (AABB...)** épico-arcaizantes; `Sonnet` em soneto rimado **ABAB CDCD EFEF GG** coerente com o Lote 4; `ModuloMoonStair` em verso livre filosófico-matemático (`promessa abeliana`, `compressão com perdas`, `Colossos pontuais`, `espaço nulo`, `Nadas`); `EndCredits` traduzindo apenas cabeçalhos e cargos, mantendo nomes próprios e recuos `~`/`~NBSP` intactos.
+
+### Lote 9 — Livros Parte 2 (Lore Literário, Viagens & Crônicas — aprovado pelo usuário, 2026-12-21)
+
+* **Títulos novos (além dos 13 já fechados na Etapa 3):** `Ruin of House Isner` **Ruína da Casa Isner** | `From "The Peerage of Qud and Genealogy of the Noble Families"` **De "O Pariato de Qud e Genealogia das Famílias Nobres"** | `The Black Glass` **O Vidro Negro** | `The Girl in the Sky` **A Menina no Céu** | `Va'am / Kah / Nacham / Dagasha Remembers` **Va'am / Kah / Nacham / Dagasha se Lembra** | `The Recitation of the Drowning of Eudoxia` **A Recitação do Afogamento de Eudóxia**.
+* **Autores, datas e termos recorrentes:**
+  * **Teixoarca Baccata (`Lives1`, `Across1–3`):** `Baccata Yewtarch` **Teixoarca Baccata** | datas `PP` (*Pre-Publication*) → **`AP`** *(Antes da Publicação)* | `The Scattered Age` **A Era Dispersa** | `True Folk` **Povo Verdadeiro** | `Eustace-Sutta` mantido (`eustace-suttano`) | prefácio de `Across1–3` idêntico nos 3 volumes.
+  * **Kaylenn Concha-de-Areia (`FaunsoftheMeadow`, `MurmursPrayer`, `InMaqqomYd`):** `Kaylenn Sand-Shell` **Kaylenn Concha-de-Areia** *(ela)*, nota do editor do **Mosteiro do Ilustre Coração de Cromo** idêntica nos 3 livros | `Carthax the Athlete` **Carthax, o Atleta** | `Murmurs` **Murmúrios** *(preservar moldura ASCII em `MurmursPrayer`)*.
+  * **Diário do Buscador (`Diary`):** preservar `=SEEKERENEMY=` | `Shore of Songs` **Costa das Canções** | `Pale Sea` **Mar Pálido** | `Black Stair` **Escadaria Negra** | `The Ides of Shwut Ux` **Os Idos de Shwut Ux**.
+  * **Outros livros:** `Canticles3` (8 hinos litúrgicos, nomes `Ang`, `Beth`, `Ben-Charonium`, `Crestasia`, `Ignatium`, `Gedonai`, `Eshurium`, `Hebronze` mantidos); `CouncilAtGammaRock` (**566ª Assembleia dos Guardiões**, **Bancada Quetzal**); `TheRecitation` (**bruxas da Fornalha Lunar**, **Plano da Tristeza**, **Eudóxia**); `TheArtlessBeauty` (**feira de sucata em Taggamrod**, **Labirinto de Xisto**); `EtaandtheEarthling1` (**geonautas**, **povo-búzio**); memórias dos Quatro Filhos em 1ª pessoa alinhadas ao Lote 6.
+
+### Lote 10 — Manual, Tutorial e DLC *Pets of Harvest Dawn* (aprovado pelo usuário, 2026-12-21)
+
+* **Manual (`Base/Manual.xml`, raiz `<help>`):** `Quickstart` **Guia Rápido** | `Attributes` **Atributos** | `Skills` **Perícias** | `Mutations and Defects` **Mutações e Defeitos** | `Artifacts` **Artefatos** | `Tonics` **Tônicos** | `Weapons and Armor` **Armas e Armaduras** | `Combat` **Combate** | `Saving Throws` **Testes de Resistência** | `Action Costs` **Custos de Ação** | `Credits` **Créditos** *(cargos/seções em PT-BR; nomes intactos)* | `Open Source Licenses` **Licenças de Código Aberto** *(cabeçalhos localizados; texto jurídico MIT preservado em inglês)*. Preservar todos os atalhos `~Cmd...` e condicionais `{{?KB|...}}` / `{{?Gamepad|...}}`.
+* **Tutorial (`Base/TutorialStaging.xml` + `Base/Strings.Tutorial.xml`):** `clockwork beetle and pariah to its people` → **besouro mecânico e pária de seu povo**; modos de jogo **Clássico**, **Interpretação** e **Errante**.
+* **DLC *Pets of Harvest Dawn* — Livros de história (`DLC_PetsPack1/Books.xml`):**
+  * `I Love You` **Eu Te Amo** *(E-Ros)* | `The Juice Is Inside` **O Suco Está Lá Dentro** *(Ebenshabat)* | `Nenuphars` **Nenúfares** *(um / outro, rimado)* | `The Semiotics of Furniture` **A Semiótica da Mobília** *(Ercolano)* | `Espers, Starapples, and Honey` **Espers, Maçãs-Estrela e Mel** *(Esbear)* | `Feeling Vine` **Novo em Folha** *(Frondzie)* | `The Owls Are Not What They Seem` **As Corujas Não São o Que Parecem** *(Lusco-Fusco, rimado)* | `Apology Letter` **Carta de Desculpas** *(Herman)* | `Courage and Sense` **Coragem e Bom Senso** *(Hylaeus)* | `An Important Fish` **Um Peixe Importante** *(peixe importante)* | `Iopinax the Younger` **Iopinax, o Jovem** *(Iopinax)* | `An Uplifting Substitution` **Uma Substituição Elevadora** *(Lorent Epsome)* | `The Treachery of Frogs` **A Traição das Rãs** *(Lyy)* | `Good Things Don't Last` **Tudo Que É Bom Dura Pouco** *(Abre-Homens, F)* | `Ballad of Fleshy` **Balada do Carnudo** *(Moldfella; `Fleshy` = **Carnudo**)* | `For Want of a Lune-Up` **Por Falta de um Alunamento** *(NaN-N/A)* | `Promotional Materials` **Material Promocional** *(Snakelite)* | `Little Hoof` **Casquinho** *(Uthabatafah)*.
+* **DLC *Pets of Harvest Dawn* — Direção de voz (`DLC_PetsPack1/Strings.Conversations.xml`):** alinhada aos nomes/gêneros de `DLC_PetsPack1/Objects.xml`; **E-Ros** e **Ebenshabat** em CAIXA ALTA; **Ercolano** zen (*O Intervalo é Periódico*); **Esbear** hesitante com pontuação quebrada; **Frondzie** com trocadilhos stand-up adaptados ao PT-BR; **Herman** com gorgolejos insistindo ser "um humano normal"; **Lorent Epsome** cortês em ciano com censuras vermelhas (*Honorário Binário*); **Moldfella** tratando o jogador como mascote (*Carnudo*, corrigindo no PT-BR o bug das 9 iniciais cortadas no XML original, mantendo o `ID` original intacto); **NaN-N/A** arcaico-medieval (`Saad`, `vós/vossa`, `doce Luna`, `arkhyvo corrompido`) alinhado ao Shomer do Lote 6; **Snakelite** em comercial retrô com travamentos (`É o Snakelite!`, `Revestimento Saf-T`, `Lente Saf-T`); tokens `=EitherOrWhisper=`, `=MARKOVSENTENCE|weirdify=` e `=MARKOVSENTENCE|fish=` preservados.

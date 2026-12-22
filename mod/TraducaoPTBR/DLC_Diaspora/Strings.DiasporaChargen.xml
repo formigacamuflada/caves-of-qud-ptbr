@@ -15,6 +15,7 @@
   <string ID="Slanted attribute progression based on plant stock">Progressão de atributos inclinada conforme a linhagem vegetal</string>
   <string ID="Puts out new limb growth every 6 levels">Brota um novo membro corporal a cada 6 níveis</string>
   <string ID="Bonus reputation with species faction and Consortium of Phyta">Reputação bônus com a facção da espécie e o Consórcio de Phyta</string>
+  <string ID="Bonus reputation with species faction &amp;&amp; Consortium of Phyta">Reputação bônus com a facção da espécie e o Consórcio de Phyta</string>
 
   <!-- Extrainfo dos 14 Genótipos Animais e Vegetais (Diaspora) -->
   <string ID="Species trait: Broad Fists rank 2 with fast progression.">Traço de espécie: Punhos Largos nível 2 com progressão rápida.</string>
@@ -85,6 +86,13 @@
   <string ID="Extreme Ego-tilted attribute progression with Strength regression.">Progressão fortemente inclinada para Ego com regressão de Força.</string>
 
   <string ID="Mutated Frog">Sapo Mutante</string>
+  <string ID="Mutated Spider">Aranha Mutante</string>
+  <string ID="Species trait: Spinnerets rank 4 with fast progression.">Traço de espécie: Fiandeiras nível 4 com progressão rápida.</string>
+  <string ID="Species trait: Venomous fangs rank 2 with fast progression.">Traço de espécie: Presas venenosas nível 2 com progressão rápida.</string>
+  <string ID="Species traits: Night Vision and Carnivorous.">Traços de espécie: Visão Noturna e Carnívoro.</string>
+  <string ID="-25 Heat and Cold Resistance">-25 Resistência a Calor e Frio</string>
+  <string ID="+15 move speed while walking on webs">+15 velocidade de movimento ao caminhar em teias</string>
+  <string ID="Splaylegged: Armor worn on feet rounds up instead of down when averaging its AV and DV.">Pernas Afastadas: Armaduras vestidas nos pés arredondam para cima, em vez de para baixo, ao calcular a média de AV e DV.</string>
   <string ID="Species trait: Sticky Tongue rank 4 with fast progression.">Traço de espécie: Língua Pegajosa nível 4 com progressão rápida.</string>
   <string ID="Species trait: Snout with medium progression.">Traço de espécie: Focinho Anfíbio com progressão média.</string>
   <string ID="Species defect: Amphibious.">Defeito de espécie: Anfíbio.</string>
@@ -134,4 +142,12 @@
   <string Context="Chargen Subtype Selection Title" ID="Humanoid Callings">Vocações Humanoides</string>
   <string Context="Chargen Subtype Class" ID="Plant Callings">Vocações Vegetais</string>
   <string Context="Chargen Subtype Class" ID="Animal Callings">Vocações Animais</string>
+
+  <!-- Aranha Mutante e mutação Presas (v2.0.213.26) -->
+  <string Context="MutatedSpider Webwalking" ID="{{Y|webwalking}}">{{Y|sobre teias}}</string>
+  <string Context="Fangs Activated Ability Name" ID="Envenom">Envenenar</string>
+  <string Context="Fangs Target Picker Label" ID="Envenom">Envenenar</string>
+  <string Context="Fangs Failure no fangs found" ID="You don't have fangs.">Você não tem presas.</string>
+  <string Context="Fangs Failure, no combat target" ID="There is no one there to bite.">Não há ninguém ali para morder.</string>
+  <string Context="Fangs envenom message log" ID="=subject.Does:sink= =subject.their= =fangs.name= into =object.aForNPCSubject.name=!">=subject.Does:crava= suas =fangs.name= em =object.aForNPCSubject.name=!</string>
 </strings>

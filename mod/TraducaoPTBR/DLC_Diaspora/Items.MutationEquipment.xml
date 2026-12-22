@@ -13,6 +13,18 @@
   <object Name="Muzzle Frog Snout" Load="Merge">
     <tag Name="VariantName" Value="Focinho Anfíbio" />
   </object>
+  <object Name="Fangs" Load="Merge">
+    <part Name="Render" DisplayName="presas" />
+  </object>
+  <object Name="Fangs Confusion" Load="Merge">
+    <tag Name="VariantName" Value="Presas (Veneno Desnorteante)" />
+  </object>
+  <object Name="Fangs Paralysis" Load="Merge">
+    <tag Name="VariantName" Value="Presas (Veneno Paralisante)" />
+  </object>
+  <object Name="Fangs Poison" Load="Merge">
+    <tag Name="VariantName" Value="Presas (Veneno Tóxico)" />
+  </object>
   <object Name="Broad Paw" Load="Merge">
     <part Name="Render" DisplayName="pata larga" />
     <tag Name="VariantName" Value="Patas Largas" />

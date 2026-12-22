@@ -21,6 +21,23 @@
         <statline Name="Damage" DisplayName="Incremento de dano" />
       </leveltext>
     </mutation>
+    <mutation Name="Fangs" DisplayName="Presas" BearerDescription="os de presas venenosas">
+      <description>
+        <p>Você possui presas que injetam veneno <stat Name="VenomType" /> nos seus inimigos.</p>
+      </description>
+      <leveltext>
+        <statline Name="Damage" DisplayName="Incremento de dano" />
+        <p>Presas são lâminas curtas.</p>
+        <p>20% de chance ao penetrar em combate corpo a corpo de aplicar veneno.</p>
+        <p>Pode usar a habilidade ativável Envenenar para morder com suas presas e acertar, penetrar e aplicar veneno automaticamente.</p>
+        <statline Name="Cooldown" DisplayName="Recarga de Envenenar" />
+        <switch Name="VenomType">
+          <case Value="confusing"><p>O veneno desnorteia oponentes por <stat Name="Duration" /></p></case>
+          <case Value="paralyzing"><p>O veneno paralisa oponentes por <stat Name="Duration" /></p></case>
+          <case Value="poisonous"><p>O veneno envenena oponentes por <stat Name="Duration" /> (incremento de dano <stat Name="PoisonDamage" />)</p></case>
+        </switch>
+      </leveltext>
+    </mutation>
     <mutation Name="Broad Paws" DisplayName="Patas Largas" BearerDescription="os de patas largas">
       <description>
         <p>Suas patas são largas, dotadas de garras e ótimas para espancar.</p>

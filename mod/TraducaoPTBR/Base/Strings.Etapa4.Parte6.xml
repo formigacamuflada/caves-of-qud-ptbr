@@ -321,10 +321,10 @@
   <string Context="TradeLine Category and Collapse" ID="=collapsed.collapsed= =category=">=collapsed.collapsed= =category=</string>
   <string Context="TradeScreen add one command desc" ID="Add One">Adicionar Um</string>
   <string Context="TradeScreen choose sort mode" ID="Choose Sort Mode">Escolher Modo de Ordenação</string>
-  <string Context="TradeScreen left side companion weight totals" ID="{{=color=| =currentweight=/=maxweight= lbs.}}">{{=color=| =currentweight=/=maxweight= lbs.}}</string>
+  <string Context="TradeScreen left side companion weight totals" ID="{{=color=| =currentweight=/=maxweight= lbs.}}">{{=color=| =currentweight=/=maxweight= lb}}</string>
   <string Context="TradeScreen left side total actively trading drams" ID="{{=price|color:B= drams →}}">{{=price|color:B= dracmas →}}</string>
   <string Context="TradeScreen offer command desc" ID="Offer">Oferecer</string>
-  <string Context="TradeScreen player free drams and weight" ID="{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= lbs.}}">{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= lbs.}}</string>
+  <string Context="TradeScreen player free drams and weight" ID="{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= lbs.}}">{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= lb}}</string>
   <string Context="TradeScreen remove one command desc" ID="Remove One">Remover Um</string>
   <string Context="TradeScreen right side total actively trading drams" ID="← {{=price|color:B= drams}}">← {{=price|color:B= dracmas}}</string>
   <string Context="TradeScreen sort mode setting" ID="Sort Mode: =modes.textSelector:w#selected=">Ordenação: =modes.textSelector:w#selected=</string>
@@ -347,7 +347,7 @@
   <string Context="TradeUI Name of target inventory - Trader's Inventory" ID="[ =subject.the.name's:withTitles|color:W= inventory ]">[ Inventário: =subject.the.name:withTitles|color:W= ]</string>
   <string Context="TradeWindow left column item" ID="=item.long=">=item.long=</string>
   <string Context="TradeWindow right column value" ID="[=value:0.00|tradeColor#item=]">[=value:0.00|tradeColor#item=]</string>
-  <string Context="TradeWindow right column weight" ID="[{{K|=weight= lbs.}}]">[{{K|=weight= lbs.}}]</string>
+  <string Context="TradeWindow right column weight" ID="[{{K|=weight= lbs.}}]">[{{K|=weight= lb}}]</string>
 
   <!-- Nomes de zona, Adivinhação no Lixo e grama-tesouro -->
   <string Context="Translator Base - generic surface zone name" ID="surface">superfície</string>
@@ -500,7 +500,7 @@
   <string Context="XRLUITradeUI Have To Pony Up" ID="You'll have to pony up =difference= =difference.pluralize:dram= of fresh water to even up the trade. Agreed?">Você terá de desembolsar =difference= =difference.pluralize:dracma= de água fresca para equilibrar a troca. De acordo?</string>
   <string Context="XRLUITradeUI Inventory" ID="[ {{W|Your inventory}} ]">[ {{W|Seu inventário}} ]</string>
   <string Context="XRLUITradeUI IsAflame" ID="=trader.T= =trader.is= on fire and =trader.is= too busy to trade with you.">=trader.T= =trader.verb:está= pegando fogo e não =trader.verb:tem= tempo para negociar com você.</string>
-  <string Context="XRLUITradeUI Lbs" ID=" {{=color=|=effectiveWeight=/=maxWeight= lbs.}} " Value=" {{=color=|=effectiveWeight=/=maxWeight= lbs.}} " />
+  <string Context="XRLUITradeUI Lbs" ID=" {{=color=|=effectiveWeight=/=maxWeight= lbs.}} " Value=" {{=color=|=effectiveWeight=/=maxWeight= lb}} " />
   <string Context="XRLUITradeUI Left Drams Value" ID=" {{C|=total:0.???=}} drams " Value=" {{C|=total:0.???=}} dracmas " />
   <string Context="XRLUITradeUI No Inventory" ID="=trader.The.name|strip= cannot carry things.">=trader.The.name|strip= não consegue carregar coisas.</string>
   <string Context="XRLUITradeUI NotBroken" ID="=multiple.if:Those items aren't:That item isn't= broken!">=multiple.if:Esses itens não estão quebrados:Esse item não está quebrado=!</string>

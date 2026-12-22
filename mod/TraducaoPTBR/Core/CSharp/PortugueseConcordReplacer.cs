@@ -24,10 +24,12 @@ namespace TraducaoPTBR.Language
             string neu = n > 2 ? Context.Parameters[2] : "e";
             string pm = n > 3 ? Context.Parameters[3] : m + "s";
             string pf = n > 4 ? Context.Parameters[4] : f + "s";
+            string pn = n > 5 ? Context.Parameters[5] : PortugueseGender.ParaPluralNeutro(neu, pm);
+            string ilo = n > 6 ? Context.Parameters[6] : PortugueseGender.ParaI(neu);
             GeneroPT g;
             try { g = PortugueseGender.Classify(Object); }
             catch (Exception) { g = GeneroPT.Masculino; }
-            return PortugueseGender.Pick(g, m, f, neu, neu, pm, pf);
+            return PortugueseGender.Pick(g, m, f, neu, neu, ilo, pm, pf, pn);
         }
     }
 }

@@ -36,29 +36,37 @@ namespace TraducaoPTBR.Language
             catch (Exception) { return false; }
         }
 
-        /// "dele/dela/delu/dile/deles/delas" (ou null para o jogador)
+        /// Contração "dele/dela/delu/dile/dilo/deles/delas/delus" (ou null para o jogador)
         public static string DeQuem(GameObject o)
         {
             if (o == null || IsPlayerYou(o)) return null;
             string[] f = PortugueseGender.Formas(o);
             if (f != null) return f[1];
-            return PortugueseGender.Pick(PortugueseGender.Classify(o), "dele", "dela", "delu", "dile", "deles", "delas");
+            return PortugueseGender.Pick(PortugueseGender.Classify(o), "dele", "dela", "delu", "dile", "dilo", "deles", "delas", "delus");
         }
 
-        /// Pronome sujeito em português (você / ele / ela / elu / ile / eles / elas / neopronome do XML).
+        /// Pronome sujeito em português (você / vocês / ele / ela / elu / ile / ilo / eles / elas / elus / neopronome do XML).
         public static string Sujeito(GameObject o)
         {
-            if (IsPlayerYou(o)) return "você";
+            if (IsPlayerYou(o))
+            {
+                try
+                {
+                    if (o.GetPronounProvider(false, false)?.Plural == true) return "vocês";
+                }
+                catch (Exception) { }
+                return "você";
+            }
             string[] f = PortugueseGender.Formas(o);
             if (f != null) return f[0];
             try
             {
                 IPronounProvider p = o.GetPronounProvider();
                 if (p != null && !(p is Gender) && !string.IsNullOrEmpty(p.Subjective))
-                    return p.Subjective; // PronounSets.xml traduzido (elu, ilu, el...)
+                    return p.Subjective; // PronounSets.xml traduzido (elu, ilu, ile...)
             }
             catch (Exception) { }
-            return PortugueseGender.Pick(PortugueseGender.Classify(o), "ele", "ela", "elu", "ile", "eles", "elas");
+            return PortugueseGender.Pick(PortugueseGender.Classify(o), "ele", "ela", "elu", "ile", "ilo", "eles", "elas", "elus");
         }
 
         public static string Expandida(string d)
@@ -318,8 +326,8 @@ namespace TraducaoPTBR.Language
                 {
                     GeneroPT g = PortugueseGender.Classify(Object);
                     pt = proximal
-                        ? PortugueseGender.Pick(g, "este", "esta", "estu", "estu", "estes", "estas")
-                        : PortugueseGender.Pick(g, "aquele", "aquela", "aquelu", "aquelu", "aqueles", "aquelas");
+                        ? PortugueseGender.Pick(g, "este", "esta", "estu", "estu", "isto", "estes", "estas", "estus")
+                        : PortugueseGender.Pick(g, "aquele", "aquela", "aquelu", "aquelu", "aquilo", "aqueles", "aquelas", "aquelus");
                 }
                 else
                 {

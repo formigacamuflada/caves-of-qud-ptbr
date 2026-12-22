@@ -12,12 +12,15 @@ namespace TraducaoPTBR.Language
     /// </summary>
     public enum GeneroPT
     {
-        Masculino,      // ele
-        Feminino,       // ela
-        Neutro,         // elu (sistema elu): "they" singular, hartind, neopronomes sie/xe/ze
-        NeutroIle,      // ile (sistema ile): elverson (ey/em/eir)
-        PluralMasculino,
-        PluralFeminino
+        Masculino,       // o/ele/o
+        Feminino,        // a/ela/a
+        Neutro,          // ê/elu/e (sistema elu): "they" singular, hartind, xe/xem (ilu)
+        NeutroLe,        // le/elu/e: neopronome sie/hir
+        NeutroIle,       // ê/ile/e (sistema ile): elverson (ey/em/eir), ze/zir
+        NeutroIlo,       // i/ilo/i: neuterperson (it/its pessoal)
+        PluralMasculino, // os/eles/os
+        PluralFeminino,  // as/elas/as
+        PluralNeutro     // ês/elus/es: plural, collective
     }
 
     public static class PortugueseGender
@@ -48,32 +51,55 @@ namespace TraducaoPTBR.Language
                     return GeneroPT.NeutroIle;
                 case "plural":
                 case "collective":
+                    return GeneroPT.PluralNeutro;
                 case "males":
                     return GeneroPT.PluralMasculino;
                 case "females":
                     return GeneroPT.PluralFeminino;
                 case "neuter":
-                case "neuterperson":
                     return FromWord(obj);
+                case "neuterperson":
+                    return GeneroPT.NeutroIlo;
             }
 
             // Conjuntos de pronomes (PronounSets.xml, neopronomes, gerados pelo jogo, divinos).
             if (provider != null && !(provider is Gender))
             {
-                switch (KindOf(provider))
+                PronounKind kind = KindOf(provider);
+                switch (kind)
                 {
                     case PronounKind.Divino:
                     case PronounKind.Masculino: return GeneroPT.Masculino;
                     case PronounKind.Feminino: return GeneroPT.Feminino;
-                    case PronounKind.Plural: return GeneroPT.PluralMasculino;
+                    case PronounKind.Ile: return GeneroPT.NeutroIle;
+                    case PronounKind.Ilo: return GeneroPT.NeutroIlo;
+                    case PronounKind.Plural: return GeneroPT.PluralNeutro;
                     case PronounKind.Coisa: return FromWord(obj);
+                    case PronounKind.JaTraduzido:
+                        switch (provider.Subjective?.ToLowerInvariant())
+                        {
+                            case "ele": return GeneroPT.Masculino;
+                            case "ela": return GeneroPT.Feminino;
+                            case "eles": return GeneroPT.PluralMasculino;
+                            case "elas": return GeneroPT.PluralFeminino;
+                            case "elus": return GeneroPT.PluralNeutro;
+                            case "ile": return GeneroPT.NeutroIle;
+                            case "ilo": return GeneroPT.NeutroIlo;
+                            case "elu":
+                                return name.StartsWith("elu/elu/") || name.StartsWith("sie/")
+                                    ? GeneroPT.NeutroLe
+                                    : GeneroPT.Neutro;
+                            default: return GeneroPT.Neutro;
+                        }
+                    case PronounKind.Elu:
+                        return name.StartsWith("sie/") ? GeneroPT.NeutroLe : GeneroPT.Neutro;
                     default: return GeneroPT.Neutro;
                 }
             }
             if (name.Contains("/")) return GeneroPT.Neutro;
             if (provider != null)
             {
-                if (provider.Plural) return GeneroPT.PluralMasculino;
+                if (provider.Plural) return GeneroPT.PluralNeutro;
                 if (provider.PseudoPlural) return GeneroPT.Neutro;
                 string subj = provider.Subjective?.ToLowerInvariant();
                 if (subj == "she") return GeneroPT.Feminino;
@@ -98,7 +124,16 @@ namespace TraducaoPTBR.Language
         }
 
         /// Tipo de um conjunto de pronomes que NÃO vem do Genders.xml (decisões no GLOSSARIO.md, seção 6).
-        public enum PronounKind { JaTraduzido, Jogador, Masculino, Feminino, Plural, Coisa, Elu, Ilu, El, Divino }
+        public enum PronounKind { JaTraduzido, Jogador, Masculino, Feminino, Plural, Coisa, Elu, Ilu, Ile, Ilo, Divino }
+
+        private static bool EhConjuntoPessoaIt(IPronounProvider p)
+        {
+            if (p == null) return false;
+            string n = p.Name?.ToLowerInvariant() ?? string.Empty;
+            if (n.Contains("/human/") || n.Contains("/pessoa/")) return true;
+            string pt = p.PersonTerm?.ToLowerInvariant() ?? string.Empty;
+            return pt == "human" || pt == "pessoa";
+        }
 
         public static PronounKind KindOf(IPronounProvider p)
         {
@@ -106,13 +141,14 @@ namespace TraducaoPTBR.Language
             string low = subj.ToLowerInvariant();
             switch (low)
             {
-                case "você": case "vocês": case "elu": case "ilu": case "el": case "ile": case "ele": case "ela":
+                case "você": case "vocês": case "elu": case "elus": case "ilu": case "ile": case "ilo":
+                case "ele": case "ela": case "eles": case "elas":
                     return PronounKind.JaTraduzido;   // traduzido pelo PronounSets.xml do mod
                 case "you": return PronounKind.Jogador;
                 case "xe": return PronounKind.Ilu;
-                case "ze": return PronounKind.El;
+                case "ze": case "ey": return PronounKind.Ile;
                 case "sie": return PronounKind.Elu;
-                case "it": return PronounKind.Coisa;
+                case "it": return EhConjuntoPessoaIt(p) ? PronounKind.Ilo : PronounKind.Coisa;
             }
             if (subj == "He") return PronounKind.Divino;       // conjunto divino (ex.: Oboroqoru), com maiúscula
             if (low == "he") return PronounKind.Masculino;
@@ -121,7 +157,7 @@ namespace TraducaoPTBR.Language
             return PronounKind.Elu;                              // gerados pelo jogo, qe/qem/qyr e desconhecidos
         }
 
-        /// Formas em português: sujeito/objeto, "de + pronome", reflexivo. null = manter o texto original.
+        /// Formas em português: sujeito/objeto, contração "de + pronome", reflexivo. null = manter o texto original.
         public static string[] Formas(GameObject obj)
         {
             if (obj == null) return null;
@@ -133,9 +169,9 @@ namespace TraducaoPTBR.Language
                 GeneroPT g = Classify(obj);
                 return new[]
                 {
-                    Pick(g, "ele", "ela", "elu", "ile", "eles", "elas"),
-                    Pick(g, "dele", "dela", "delu", "dile", "deles", "delas"),
-                    Pick(g, "si mesmo", "si mesma", "si mesme", "si mesme", "si mesmos", "si mesmas")
+                    Pick(g, "ele", "ela", "elu", "ile", "ilo", "eles", "elas", "elus"),
+                    Pick(g, "dele", "dela", "delu", "dile", "dilo", "deles", "delas", "delus"),
+                    Pick(g, "si mesmo", "si mesma", "si mesme", "si mesme", "si mesmi", "si mesmos", "si mesmas", "si mesmes")
                 };
             }
             switch (KindOf(p))
@@ -143,13 +179,19 @@ namespace TraducaoPTBR.Language
                 case PronounKind.Divino: return new[] { "Ele", "Dele", "Si Mesmo" };
                 case PronounKind.Masculino: return new[] { "ele", "dele", "si mesmo" };
                 case PronounKind.Feminino: return new[] { "ela", "dela", "si mesma" };
-                case PronounKind.Plural: return new[] { "eles", "deles", "si mesmos" };
+                case PronounKind.Plural: return new[] { "elus", "delus", "si mesmes" };
                 case PronounKind.Ilu: return new[] { "ilu", "dilu", "si mesme" };
-                case PronounKind.El: return new[] { "el", "del", "si mesme" };
+                case PronounKind.Ile: return new[] { "ile", "dile", "si mesme" };
+                case PronounKind.Ilo: return new[] { "ilo", "dilo", "si mesmi" };
                 case PronounKind.Elu: return new[] { "elu", "delu", "si mesme" };
                 case PronounKind.Coisa:
                     GeneroPT g = Classify(obj);
-                    return new[] { Pick(g, "ele", "ela", "ele", "ele", "eles", "elas"), Pick(g, "dele", "dela", "dele", "dele", "deles", "delas"), Pick(g, "si mesmo", "si mesma", "si mesmo", "si mesmo", "si mesmos", "si mesmas") };
+                    return new[]
+                    {
+                        Pick(g, "ele", "ela", "ele", "ele", "ilo", "eles", "elas", "eles"),
+                        Pick(g, "dele", "dela", "dele", "dele", "dilo", "deles", "delas", "deles"),
+                        Pick(g, "si mesmo", "si mesma", "si mesmo", "si mesmo", "si mesmi", "si mesmos", "si mesmas", "si mesmos")
+                    };
                 default: return null; // JaTraduzido / Jogador: o XML do mod já cuida
             }
         }
@@ -203,17 +245,46 @@ namespace TraducaoPTBR.Language
             catch (Exception) { return false; }
         }
 
-        public static bool IsPlural(GeneroPT g) => g == GeneroPT.PluralMasculino || g == GeneroPT.PluralFeminino;
+        public static bool IsPlural(GeneroPT g) =>
+            g == GeneroPT.PluralMasculino || g == GeneroPT.PluralFeminino || g == GeneroPT.PluralNeutro;
+
+        /// Deriva a desinência -i/-is do conjunto i/ilo/i a partir da forma neutra em -e/-es.
+        public static string ParaI(string n)
+        {
+            if (string.IsNullOrEmpty(n)) return n;
+            if (n == "e") return "i";
+            if (n == "E") return "I";
+            if (n == "es") return "is";
+            if (n == "Es") return "Is";
+            if (n.EndsWith("e", StringComparison.Ordinal)) return n.Substring(0, n.Length - 1) + "i";
+            if (n.EndsWith("es", StringComparison.Ordinal)) return n.Substring(0, n.Length - 2) + "is";
+            return n;
+        }
+
+        /// Deriva a forma plural neutra quando o parâmetro pm também está no plural.
+        public static string ParaPluralNeutro(string n, string pm)
+        {
+            if (string.IsNullOrEmpty(n)) return n;
+            bool pmPlural = !string.IsNullOrEmpty(pm) && pm.EndsWith("s", StringComparison.Ordinal);
+            if (!pmPlural || n.EndsWith("s", StringComparison.Ordinal)) return n;
+            return n + "s";
+        }
 
         public static string Pick(GeneroPT g, string m, string f, string n, string ile, string pm, string pf)
+            => Pick(g, m, f, n, ile, ParaI(n), pm, pf, ParaPluralNeutro(n, pm));
+
+        public static string Pick(GeneroPT g, string m, string f, string n, string ile, string ilo, string pm, string pf, string pn)
         {
             switch (g)
             {
                 case GeneroPT.Feminino: return f;
-                case GeneroPT.Neutro: return n;
+                case GeneroPT.Neutro:
+                case GeneroPT.NeutroLe: return n;
                 case GeneroPT.NeutroIle: return ile;
+                case GeneroPT.NeutroIlo: return ilo;
                 case GeneroPT.PluralMasculino: return pm;
                 case GeneroPT.PluralFeminino: return pf;
+                case GeneroPT.PluralNeutro: return pn;
                 default: return m;
             }
         }
@@ -306,11 +377,11 @@ namespace TraducaoPTBR.Language
                 case "girl": return "menina";
                 case "boys": return "meninos";
                 case "girls": return "meninas";
-                case "child": return PortugueseGender.Pick(g, "filho", "filha", "filhe", "filhe", "filhos", "filhas");
+                case "child": return PortugueseGender.Pick(g, "filho", "filha", "filhe", "filhe", "filhi", "filhos", "filhas", "filhes");
                 case "children": return "crianças";
                 case "faun": return "filhote";
-                case "friend": return PortugueseGender.Pick(g, "amigo", "amiga", "amigue", "amigue", "amigos", "amigas");
-                case "friends": return PortugueseGender.Pick(g, "amigos", "amigas", "amigues", "amigues", "amigos", "amigas");
+                case "friend": return PortugueseGender.Pick(g, "amigo", "amiga", "amigue", "amigue", "amigui", "amigos", "amigas", "amigues");
+                case "friends": return PortugueseGender.Pick(g, "amigos", "amigas", "amigues", "amigues", "amiguis", "amigos", "amigas", "amigues");
                 case "buck": return "gamo";
                 case "god": return "deus";
                 case "godling": return "pequeno deus";
@@ -326,15 +397,15 @@ namespace TraducaoPTBR.Language
                 case "brothers": return "irmãos";
                 case "sisters": return "irmãs";
                 case "sib":
-                case "sibling": return PortugueseGender.Pick(g, "irmão", "irmã", "irmane", "irmane", "irmãos", "irmãs");
+                case "sibling": return PortugueseGender.Pick(g, "irmão", "irmã", "irmane", "irmane", "irmani", "irmãos", "irmãs", "irmanes");
                 case "sibs":
-                case "siblings": return "irmanes";
+                case "siblings": return PortugueseGender.Pick(g, "irmãos", "irmãs", "irmanes", "irmanes", "irmanis", "irmãos", "irmãs", "irmanes");
                 case "father": return "pai";
                 case "mother": return "mãe";
                 case "fathers": return "pais";
                 case "mothers": return "mães";
                 case "parent":
-                case "progenitor": return PortugueseGender.Pick(g, "pai", "mãe", "progenitore", "progenitore", "pais", "mães");
+                case "progenitor": return PortugueseGender.Pick(g, "pai", "mãe", "progenitore", "progenitore", "progenitori", "pais", "mães", "progenitores");
                 case "parents":
                 case "progenitors": return "progenitores";
                 default: return null; // termo desconhecido (mod/gerado): mantém o original

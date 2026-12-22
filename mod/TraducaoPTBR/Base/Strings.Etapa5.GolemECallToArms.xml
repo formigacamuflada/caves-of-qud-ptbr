@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Golem Quest Armament" ID="armament">armamento</string>
+  <string Context="Golem Quest Atzmus" ID="atzmus">atzmus</string>
+  <string Context="Golem Quest Body" ID="body">corpo</string>
+  <string Context="Golem Quest Catalyst" ID="catalyst">catalisador</string>
+  <string Context="Golem Quest Catalyst Liquid" ID="=volume|rules= =volume.pluralize:dram= of =liquid.name=">=volume|rules= =volume.pluralize:dracma= de =liquid.name=</string>
+  <string Context="Golem Quest Hamsa" ID="hamsa">hamsa</string>
+  <string Context="Golem Quest Incantation" ID="incantation">encantamento</string>
+  <string Context="Golem Incantation Unit Sultan" ID="Share effects of worn sultan mask">Compartilha os efeitos da máscara de sultão equipada</string>
+  <string Context="Golem Quest Selection No Match" ID="You have nothing that meets the requirement of the =selection=.">Você não possui nada que atenda ao requisito de =selection=.</string>
+  <string Context="Golem Quest Material Selection Pagination Previous" ID="Previous Page">Página Anterior</string>
+  <string Context="Golem Quest Material Selection Pagination Next" ID="Next Page">Próxima Página</string>
+  <string Context="Golem Quest Power Source" ID="ascension power source">fonte de energia de ascensão</string>
+  <string Context="Golem Quest Power Liquid" ID="=volume|rules= =volume.pluralize:dram= of =liquid.name=">=volume|rules= =volume.pluralize:dracma= de =liquid.name=</string>
+  <string Context="Golem Quest Power Chavvah" ID="Chavvah">Chavvah</string>
+  <string Context="Golem Quest Shaping Complete" ID="{{C|Your golem is ready for use.}}">{{C|Seu golem está pronto para uso.}}</string>
+  <string Context="Golem Quest Shaping Prefix" ID="The creature is being shaped.">A criatura está sendo moldada.</string>
+  <string Context="Golem Quest Shaping Duration Soon" ID="It will be finished soon.">Ficará pronta em breve.</string>
+  <string Context="Golem Quest Shaping Duration Days" ID="It will be finished in =duration.cardinal= =duration.pluralize:day=.">Ficará pronta em =duration.cardinal= =duration.pluralize:dia=.</string>
+  <string Context="Golem Quest Mound Hostiles" ID="You can't do that with hostile creatures nearby.">Você não pode fazer isso com criaturas hostis por perto.</string>
+  <string Context="Golem Quest Mound Build Button" ID="Build">Construir</string>
+  <string Context="Golem Quest Mount Build Key" ID="Backspace">Backspace</string>
+  <string Context="Golem Quest Selection Title" ID="Choose =selection|article=">Escolha =selection|article=</string>
+  <string Context="Golem Quest Selection Empty" ID="&lt;make a selection&gt;">&lt;faça uma seleção&gt;</string>
+  <string Context="ScriptCallToArms Result Conversation Start" ID="=name=, I've assessed the losses we suffered in the attack.">=name=, fiz o balanço das perdas que sofremos no ataque.</string>
+  <string Context="ScriptCallToArms Result Conversation Killed List" ID="First and foremost, let us lament the =killedList.pluralize:death= of our =killedList.pluralize:friend=: =killedList.andList:noSerial=. The loss to us is incalculable.&#xA;&#xA;Beyond that," Value="Antes de tudo, lamentemos =killedList.pluralize:a morte:as mortes= de =killedList.pluralize:nosso amigo:nossos amigos=: =killedList.andList:noSerial=. A perda para nós é incalculável.&#xA;&#xA;Além disso," />
+  <string Context="ScriptCallToArms Result Conversation Damage Report" ID="=chromelings.cardinal.no|initCap.if#noKilled= =chromelings.pluralize:robot= perished, =books.cardinal.no= =books.pluralize:book was:books were= burned, =bookshelves.cardinal.no= =bookshelves.pluralize:bookshelf was:bookshelves were= destroyed, =crops.cardinal.no= =crops.pluralize:crop was:crops were= ruined, =gadgets.cardinal.no= =gadgets.pluralize:gadget was:gadgets were= shattered, and =furniture.cardinal.no= =furniture.pluralize:piece= of furniture =furniture.pluralize:was:were= destroyed.">=chromelings.cardinal.no|initCap.if#noKilled= =chromelings.pluralize:robô pereceu:robôs pereceram=, =books.cardinal.no= =books.pluralize:livro foi queimado:livros foram queimados=, =bookshelves.cardinal.no= =bookshelves.pluralize:estante foi destruída:estantes foram destruídas=, =crops.cardinal.no= =crops.pluralize:plantação foi arruinada:plantações foram arruinadas=, =gadgets.cardinal.no= =gadgets.pluralize:engenhoca foi despedaçada:engenhocas foram despedaçadas=, e =furniture.cardinal.no= =furniture.pluralize:peça:peças= de mobília =furniture.pluralize:foi destruída:foram destruídas=.</string>
+</strings>

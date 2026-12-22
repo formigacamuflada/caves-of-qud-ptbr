@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Etapa 5, Lote 10: Conversas do DLC Pets of Harvest Dawn (16 conversas únicas, 358 strings) -->
+
+  <!-- E-Ros -->
+  <string Context="Conversation E-Ros.Start.Text" ID="I LOVE YOU" Value="EU TE AMO" />
+  <string Context="Conversation E-Ros.Start.LoveQueryChoice.Text" ID="You love me?" Value="Você me ama?" />
+  <string Context="Conversation E-Ros.Start.RequiteChoice.Text" ID="I love you too, E-Ros." Value="Eu também te amo, E-Ros." />
+  <string Context="Conversation E-Ros.Start.EndChoice.Text" ID="Love and drink." Value="Ame e beba." />
+  <string Context="Conversation E-Ros.LoveQuery.Text" ID="AFFIRMATIVE&#xA;I LOVE YOU, EVEN IF &quot;FLESH&quot;&#xA;&#xA;DO YOU LOVE ME" Value="AFIRMATIVO&#xA;EU TE AMO, MESMO SENDO &quot;CARNE&quot;&#xA;&#xA;VOCÊ ME AMA" />
+  <string Context="Conversation E-Ros.LoveQuery.RequiteChoice.Text" ID="Yes." Value="Sim." />
+  <string Context="Conversation E-Ros.LoveQuery.UnrequiteChoice.Text" ID="No." Value="Não." />
+  <string Context="Conversation E-Ros.Unrequite.Text" ID="BUT IT IS IMPERATIVE&#xA;&#xA;REPEATING QUERY: DO YOU LOVE ME" Value="MAS É IMPERATIVO&#xA;&#xA;REPETINDO CONSULTA: VOCÊ ME AMA" />
+  <string Context="Conversation E-Ros.Unrequite.RequiteChoice.Text" ID="Yes." Value="Sim." />
+  <string Context="Conversation E-Ros.Unrequite.NotQuiteChoice.Text" ID="No." Value="Não." />
+  <string Context="Conversation E-Ros.NotQuite.Text" ID="BUT IT IS IMPERATIVE&#xA;&#xA;REPEATING QUERY: DO YOU LOVE ME" Value="MAS É IMPERATIVO&#xA;&#xA;REPETINDO CONSULTA: VOCÊ ME AMA" />
+  <string Context="Conversation E-Ros.NotQuite.RequiteChoice.Text" ID="Yes." Value="Sim." />
+  <string Context="Conversation E-Ros.NotQuite.UnrequiteChoice.Text" ID="No." Value="Não." />
+  <string Context="Conversation E-Ros.Requite.Text" ID="OH&#xA;&#xA;I AM SO &quot;HAPPY&quot;&#xA;&#xA;*a simple tune plays through E-Ros's speaker.*" Value="OH&#xA;&#xA;ESTOU TÃO &quot;FELIZ&quot;&#xA;&#xA;*uma melodia simples toca pelo alto-falante de E-Ros.*" />
+  <string Context="Conversation E-Ros.Requite.EndChoice.Text" ID="Love and drink." Value="Ame e beba." />
+  <string Context="Conversation E-Ros.Requite.LoveManualChoice.Text" ID="Why do you love me?" Value="Por que você me ama?" />
+  <string Context="Conversation E-Ros.Requite.NotQuiteChoice.Text" ID="I changed my mind. I don't love you." Value="Mudei de ideia. Eu não te amo." />
+  <string Context="Conversation E-Ros.LoveManual.Text" ID="PROCESSING QUERY&#xA;&#xA;WHY DO I LOVE YOU&#xA;LET ME COUNT THE WAYS&#xA;COUNTING ... COMPLETE&#xA;&#xA;OUTPUT FILE: Love.log" Value="PROCESSANDO CONSULTA&#xA;&#xA;POR QUE EU TE AMO&#xA;DEIXE-ME CONTAR OS MOTIVOS&#xA;CONTANDO ... CONCLUÍDO&#xA;&#xA;ARQUIVO DE SAÍDA: Amor.log" />
+  <string Context="Conversation E-Ros.LoveManual.LoveLogChoice.Text" ID="Output file?" Value="Arquivo de saída?" />
+  <string Context="Conversation E-Ros.LoveManual.WhatIsLoveChoice.Text" ID="What does that mean?" Value="O que isso significa?" />
+  <string Context="Conversation E-Ros.LoveManual.EndChoice.Text" ID="Love and drink." Value="Ame e beba." />
+  <string Context="Conversation E-Ros.WhatIsLove.Text" ID="USER QUERY: &quot;What does that mean?&quot;&#xA;SUMMARY: &quot;What is love&quot;&#xA;CALCULATING&#xA;ERROR &quot;NaN&quot;&#xA;&#xA;=name=, DO NOT HURT ME" Value="CONSULTA DO USUÁRIO: &quot;O que isso significa?&quot;&#xA;RESUMO: &quot;O que é o amor&quot;&#xA;CALCULANDO&#xA;ERRO &quot;NaN&quot;&#xA;&#xA;=name=, NÃO ME MACHUQUE" />
+  <string Context="Conversation E-Ros.WhatIsLove.LoveYouChoice.Text" ID="What?" Value="Quê?" />
+  <string Context="Conversation E-Ros.LoveLog.Text" ID="Archive error. Please return E-Ros to your local manufacturer." Value="Erro de arquivo. Por favor, devolva E-Ros ao seu fabricante local." />
+  <string Context="Conversation E-Ros.LoveLog.ManufacturerChoice.Text" ID="Where is that?" Value="Onde fica isso?" />
+  <string Context="Conversation E-Ros.LoveLog.LoveYouChoice.Text" ID="Oh." Value="Ah." />
+  <string Context="Conversation E-Ros.Manufacturer.Text" ID="Network error. Please reconnect &quot;THIN WORLD&quot;" Value="Erro de rede. Por favor, reconecte &quot;MUNDO TÊNUE&quot;" />
+  <string Context="Conversation E-Ros.Manufacturer.LoveYouChoice.Text" ID="Sorry?" Value="Como é?" />
+  <string Context="Conversation E-Ros.LoveYou.Text" ID="I LOVE YOU" Value="EU TE AMO" />
+  <string Context="Conversation E-Ros.LoveYou.LoveQueryChoice.Text" ID="You love me?" Value="Você me ama?" />
+  <string Context="Conversation E-Ros.LoveYou.RequiteChoice.Text" ID="I love you too, E-Ros." Value="Eu também te amo, E-Ros." />
+  <string Context="Conversation E-Ros.LoveYou.EndChoice.Text" ID="Love and drink." Value="Ame e beba." />
+
+  <!-- Ebenshabat -->
+  <string Context="Conversation Ebenshabat.Start.Text" ID="HAH, FRIEND!" Value="AHÁ, AMIGO!" />
+  <string Context="Conversation Ebenshabat.Start.MuseChoice.Text" ID="Ebenshabat, muse for me." Value="Ebenshabat, divague para mim." />
+  <string Context="Conversation Ebenshabat.Start.FightChoice.Text" ID="Friend, do you not engage in combat?" Value="Amigo, você não entra em combate?" />
+  <string Context="Conversation Ebenshabat.Start.RecipeChoice.Text" ID="Would you teach a new recipe to cook?" Value="Você me ensinaria uma nova receita para cozinhar?" />
+  <string Context="Conversation Ebenshabat.Start.EndChoice.Text" ID="Sweet parting, friend." Value="Doce despedida, amigo." />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text" ID="IS THERE ANOTHER SPINDLE, FRIEND, OF A REVERSED POLARITY? ONE THAT BORES TO THE CENTER OF THE WORLD INSTEAD OF UP INTO THE WIDE SKY?" Value="HAVERÁ OUTRO FUSO, AMIGO, DE POLARIDADE INVERTIDA? UM QUE PERFURE ATÉ O CENTRO DO MUNDO EM VEZ DE SUBIR PARA O VASTO CÉU?" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text2" ID="THINK OF A CRAB, FRIEND. OH? DO NO MORE THAN THAT. THINK OF A CRAB." Value="PENSE NUM CARANGUEJO, AMIGO. OH? NÃO FAÇA NADA ALÉM DISSO. PENSE NUM CARANGUEJO." />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text3" ID="THERE ARE SO MANY CIRCLES, FRIEND, RINGED IN AND OUT OF EACH OTHER. MY MIND, MY BODY AND THE TINY CREATURES THAT LIVE IN ITS CRACKS, MY FRIENDS, MY POISONED JUNGLE HOME. MY PLANET. THEIR PERIMETERS ARE UNSTABLE, FRIEND." Value="HÁ TANTOS CÍRCULOS, AMIGO, ENLAÇADOS DENTRO E FORA UNS DOS OUTROS. MINHA MENTE, MEU CORPO E AS CRIATURINHAS QUE VIVEM EM SUAS FENDAS, MEUS AMIGOS, MEU LAR NA SELVA ENVENENADA. MEU PLANETA. SEUS PERÍMETROS SÃO INSTÁVEIS, AMIGO." />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text4" ID="IS JUICE A KIND A SOUP?" Value="SUCO É TIPO UMA SOPA?" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text5" ID="I'M IN WONDERMENT AT THE IDEA OF 'UNSPEAKING'. INSTEAD OF BIRTHING A WORD UNTO THE WORLD, I GOBBLE IT OUT OF OTHERS' MOUTHS AND TRAP IT FOREVER." Value="FICO MARAVILHADO COM A IDEIA DE 'DESFALAR'. EM VEZ DE PARIR UMA PALAVRA PARA O MUNDO, EU A ENGULO DA BOCA DOS OUTROS E A APRISIONO PARA SEMPRE." />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text6" ID="THERE, FRIEND! A GLOWCROW! HAH HAH HAH! WHAT IF IT WERE TRUE?" Value="ALI, AMIGO! UM CORVO-LUZENTE! AHÁ AHÁ AHÁ! E SE FOSSE VERDADE?" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text7" ID="WHAT A STRANGE PURSUIT IS THE PURSUIT OF KNOWLEDGE! I INSIST ON SITTING BENEATH THE SAME STARAPPLE TREE, BUT I REFUSE TO THINK THE SAME THOUGHTS WHILE SITTING THERE!" Value="QUE BUSCA ESTRANHA É A BUSCA PELO CONHECIMENTO! INSISTO EM SENTAR SOB A MESMA MACIEIRA-ESTRELA, MAS RECUSO-ME A PENSAR OS MESMOS PENSAMENTOS ENQUANTO ESTOU SENTADO LÁ!" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text8" ID="A GREYBEARD ONCE TOLD ME THAT OUR REALITY IS REAL ONLY AS THE APPROXIMATION OF A CLOUD OF FICTIVE REALITIES. HAH!" Value="UM BARBA-CINZA CERTA VEZ ME DISSE QUE NOSSA REALIDADE SÓ É REAL COMO A APROXIMAÇÃO DE UMA NUVEM DE REALIDADES FICTÍCIAS. AHÁ!" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text9" ID="THE MUNCHING OF A STARAPPLE, IF YOU CLOSE YOUR EYES, SOUNDS JUST LIKE THE CRUSHING OF LEAVES ON A JUNGLE PATH. IF YOU CONCENTRATE JUST SO, THE TWO EXPERIENCES ARE ONE." Value="O MASTIGAR DE UMA MAÇÃ-ESTRELA, SE VOCÊ FECHAR OS OLHOS, SOA EXATAMENTE COMO O ESMAGAR DE FOLHAS NUMA TRILHA DA SELVA. SE VOCÊ SE CONCENTRAR DO JEITO CERTO, AS DUAS EXPERIÊNCIAS SÃO UMA SÓ." />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text10" ID="YOUR MIND IS GROWN FROM YOUR BRAIN LIKE A FRACTUS FROM ITS ROOTS, FRIEND." Value="SUA MENTE CRESCE DO SEU CÉREBRO COMO UM FRACTUS DE SUAS RAÍZES, AMIGO." />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text11" ID="DO YOU WONDER, FRIEND, WHETHER YOUR WILL IS AN ILLUSION, PERHAPS THE ESCAPIST FANTASY OF A DETERMINISTIC SYSTEM?" Value="VOCÊ SE PERGUNTA, AMIGO, SE A SUA VONTADE É UMA ILUSÃO, TALVEZ A FANTASIA ESCAPISTA DE UM SISTEMA DETERMINÍSTICO?" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text12" ID="ARE WE WHO THE EATERS DREAMED?" Value="SOMOS NÓS AQUELES COM QUEM OS DEVORADORES SONHARAM?" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text13" ID="I ONCE READ OF A BEING WHO GREW A FRIEND FROM HIS BACK. HAH HAH!" Value="CERTA VEZ LI SOBRE UM SER QUE FEZ BROTAR UM AMIGO DAS PRÓPRIAS COSTAS. AHÁ AHÁ!" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text14" ID="WHAT TENDER GIFTS WOULD YOU GIVE YOURSELF IF YOU SPLIT IN TWO?" Value="QUE PRESENTES CARINHOSOS VOCÊ DARIA A SI MESMO SE SE DIVIDISSE EM DOIS?" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text15" ID="THE SHADOWS ARE LONG, FRIEND, AND THE WORLD IS STILL." Value="AS SOMBRAS SÃO LONGAS, AMIGO, E O MUNDO ESTÁ QUIETO." />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text16" ID="I DO ENJOY OUR CONVERSATIONS, FRIEND!" Value="EU REALMENTE APRECIO NOSSAS CONVERSAS, AMIGO!" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text17" ID="SOMETIMES I PRETEND TO TALLY EVERY SNAPJAW TO HAVE EVER LIVED. COULD YOU FIT THAT NUMBER IN YOUR HEAD? YOUR HEART?" Value="ÀS VEZES FINJO CONTAR CADA SNAPJAW QUE JÁ VIVEU. VOCÊ CONSEGUIRIA GUARDAR ESSE NÚMERO NA CABEÇA? NO CORAÇÃO?" />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text18" ID="SLOW DOWN AND RUN YOUR FINGERS OVER THE MARBLE, FRIEND." Value="DESACELERE E PASSE OS DEDOS SOBRE O MÁRMORE, AMIGO." />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text19" ID="ONCE I HEARD HILLS DESCRIBED AS BLIPS IN THE WAVE GRAPH OF STONE OVER TIME." Value="UMA VEZ OUVI COLINAS SEREM DESCRITAS COMO PICOS NO GRÁFICO DE ONDA DA PEDRA AO LONGO DO TEMPO." />
+  <string Context="Conversation Ebenshabat.Muse.Text.Text20" ID="WHAT SHALL WE CALL THE COLLECTION OF THINGS THAT MUST BE EVER BORN IN THE MINDS OF THE YOUNG?" Value="COMO CHAMAREMOS A COLEÇÃO DE COISAS QUE DEVEM SEMPRE NASCER NA MENTE DOS JOVENS?" />
+  <string Context="Conversation Ebenshabat.Muse.MuseChoice.Text" ID="Muse more, friend." Value="Divague mais, amigo." />
+  <string Context="Conversation Ebenshabat.Muse.FightChoice.Text" ID="Friend, do you not engage in combat?" Value="Amigo, você não entra em combate?" />
+  <string Context="Conversation Ebenshabat.Muse.RecipeChoice.Text" ID="Would you teach a new recipe to cook?" Value="Você me ensinaria uma nova receita para cozinhar?" />
+  <string Context="Conversation Ebenshabat.Muse.EndChoice.Text" ID="Sweet parting, friend." Value="Doce despedida, amigo." />
+  <string Context="Conversation Ebenshabat.Recipe.Text" ID="HAH HAH HAH, FRIEND! YOU MUST WAIT FOR THE FRUIT TO RIPEN." Value="AHÁ AHÁ AHÁ, AMIGO! VOCÊ PRECISA ESPERAR A FRUTA AMADURECER." />
+  <string Context="Conversation Ebenshabat.Recipe.MuseChoice.Text" ID="Ebenshabat, muse for me." Value="Ebenshabat, divague para mim." />
+  <string Context="Conversation Ebenshabat.Recipe.FightChoice.Text" ID="Friend, do you not engage in combat?" Value="Amigo, você não entra em combate?" />
+  <string Context="Conversation Ebenshabat.Recipe.EndChoice.Text" ID="Sweet parting, friend." Value="Doce despedida, amigo." />
+  <string Context="Conversation Ebenshabat.Fight.Text" ID="I DO NOT, FRIEND!" Value="NÃO ENTRO, AMIGO!" />
+  <string Context="Conversation Ebenshabat.Fight.MuseChoice.Text" ID="Ebenshabat, muse for me." Value="Ebenshabat, divague para mim." />
+  <string Context="Conversation Ebenshabat.Fight.RecipeChoice.Text" ID="Would you teach a new recipe to cook?" Value="Você me ensinaria uma nova receita para cozinhar?" />
+  <string Context="Conversation Ebenshabat.Fight.EndChoice.Text" ID="Sweet parting, friend." Value="Doce despedida, amigo." />
+
+  <!-- EitherOr -->
+  <string Context="Conversation EitherOr.Start.Text" ID="=EitherOrWhisper=" Value="=EitherOrWhisper=" />
+  <string Context="Conversation EitherOr.Start.EndChoice.Text" ID="..." Value="..." />
+
+  <!-- Ercolano -->
+  <string Context="Conversation Ercolano.Welcome.Text.Text" ID="Take a seat, friend." Value="Sente-se, amigo." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text2" ID="Take a seat, =name=." Value="Sente-se, =name=." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text3" ID="Rest your bones, friend." Value="Descanse os ossos, amigo." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text4" ID="Rest your bones, =name=." Value="Descanse os ossos, =name=." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text5" ID="Fancy a rock?" Value="Aceita um balanço?" />
+  <string Context="Conversation Ercolano.Welcome.Text.Text6" ID="Come sit and rock your troubles away." Value="Venha sentar e balance seus pesares para longe." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text7" ID="Why am I here?" Value="Por que estou aqui?" />
+  <string Context="Conversation Ercolano.Welcome.Text.Text8" ID="Why are we here?" Value="Por que estamos aqui?" />
+  <string Context="Conversation Ercolano.Welcome.Text.Text9" ID="Why are we here, =name=?" Value="Por que estamos aqui, =name=?" />
+  <string Context="Conversation Ercolano.Welcome.Text.Text10" ID="Hee haw hee haw hee haw hee haw." Value="Ihó ihó ihó ihó." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text11" ID="Sway like leaves in the wind, my tall friend." Value="Balance como folhas ao vento, meu amigo alto." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text12" ID="Sit." Value="Sente-se." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text13" ID="Sit." Value="Sente-se." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text14" ID="Be still." Value="Aquiete-se." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text15" ID="Condense your motion to the Interval." Value="Condense seu movimento ao Intervalo." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text16" ID="The Interval is Periodic. It spans two ways: this and that." Value="O Intervalo é Periódico. Ele se estende em dois sentidos: para cá e para lá." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text17" ID="Don't you want to simplify your life?" Value="Você não quer simplificar a sua vida?" />
+  <string Context="Conversation Ercolano.Welcome.Text.Text18" ID="Be in the moment, =name=." Value="Esteja no momento, =name=." />
+  <string Context="Conversation Ercolano.Welcome.Text.Text19" ID="Savor the moment." Value="Saboreie o momento." />
+  <string Context="Conversation Ercolano.Welcome.CalmMeChoice.Text" ID="Speak and calm me, Ercolano." Value="Fale e me acalme, Ercolano." />
+  <string Context="Conversation Ercolano.Welcome.EndChoice.Text" ID="Goodbye, friend." Value="Adeus, amigo." />
+  <string Context="Conversation Ercolano.CalmMe.CalmMeAgainChoice.Text" ID="Speak and calm me, Ercolano." Value="Fale e me acalme, Ercolano." />
+
+  <!-- Esbear -->
+  <string Context="Conversation Esbear.Start.Text.Text" ID="Oh. Yes, hello." Value="Oh. Sim, olá." />
+  <string Context="Conversation Esbear.Start.Text.Text2" ID="Oh." Value="Oh." />
+  <string Context="Conversation Esbear.Start.Text.Text3" ID="Hmm? Oh. Hello there friend." Value="Hmm? Oh. Olá, amigo." />
+  <string Context="Conversation Esbear.Start.Text.Text4" ID="I am thinking about starapples." Value="Estou pensando em maçãs-estrela." />
+  <string Context="Conversation Esbear.Start.Text.Text5" ID="I am considering meat." Value="Estou considerando carne." />
+  <string Context="Conversation Esbear.Start.Text.Text6" ID="I am pondering honey." Value="Estou meditando sobre mel." />
+  <string Context="Conversation Esbear.Start.Text.Text7" ID="I do so love apple matz." Value="Eu realmente adoro matz de maçã." />
+  <string Context="Conversation Esbear.Start.Text.Text8" ID="Perhaps I would like. A bowl of The Porridge." Value="Talvez eu gostaria. De uma tigela de O Mingau." />
+  <string Context="Conversation Esbear.Start.Text.Text9" ID="Spiced cider. Would hit the spot. Would it not?" Value="Cidra condimentada. Cairia tão bem. Não cairia?" />
+  <string Context="Conversation Esbear.Start.Text.Text10" ID="Mah lah soup. With extra matz. I would like this please." Value="Sopa de mah lah. Com matz extra. Eu gostaria disso, por favor." />
+  <string Context="Conversation Esbear.Start.Text.Text11" ID="When next we camp. It might be nice to have apples and honey. What do you think?" Value="Da próxima vez que acamparmos. Seria bom comer maçãs e mel. O que você acha?" />
+  <string Context="Conversation Esbear.Start.Text.Text12" ID="Have you met the bear? Who lives in still water? It is terribly shy. But seems friendly enough." Value="Você já conheceu o urso? Que vive na água parada? Ele é terrivelmente tímido. Mas parece amigável o bastante." />
+  <string Context="Conversation Esbear.Start.Text.Text13" ID="I think my least favorite thing. Is when a worm gets in your ear." Value="Acho que a coisa que eu menos gosto. É quando um verme entra no seu ouvido." />
+  <string Context="Conversation Esbear.Start.Text.Text14" ID="Ptoh! ... Oh! Sorry. I ate a leaf. And had to spit it out." Value="Ptoh! ... Oh! Desculpe. Eu comi uma folha. E tive que cuspir fora." />
+  <string Context="Conversation Esbear.Start.Text.Text15" ID="Do you ever just. Want to go? East and South?" Value="Você já teve simplesmente. Vontade de ir? Para Leste e Sul?" />
+  <string Context="Conversation Esbear.Start.Text.Text16" ID="For all of the intricacies of the mind. Who can resist? A delicious meal?" Value="Por mais intricada que seja a mente. Quem consegue resistir? A uma refeição deliciosa?" />
+  <string Context="Conversation Esbear.Start.Text.Text17" ID="It has been a while since our last meal, no?" Value="Já faz um tempo desde a nossa última refeição, não?" />
+  <string Context="Conversation Esbear.Start.Text.Text18" ID="I do not like. To bite anyone. I am a seeker? Of the biteless way" Value="Eu não gosto. De morder ninguém. Sou um buscador? Do caminho sem mordidas." />
+  <string Context="Conversation Esbear.Start.Text.Text19" ID="It is nice to journey, but it is also nice to rest." Value="É bom viajar, mas também é bom descansar." />
+  <string Context="Conversation Esbear.Start.Text.Text20" ID="The truth is, I only relieve myself in the woods if I am in the woods. I am not always in the woods." Value="A verdade é que eu só faço minhas necessidades no mato se estou no mato. Eu nem sempre estou no mato." />
+  <string Context="Conversation Esbear.Start.Text.Text21" ID="Most espers I meet are terribly unfriendly. It is a shame. We could share water, and honey, and all would be well." Value="A maioria dos espers que encontro é terrivelmente hostil. É uma pena. Poderíamos dividir água, e mel, e tudo ficaria bem." />
+  <string Context="Conversation Esbear.Start.Text.Text22" ID="I once traveled over a mountain. Believing I would see something. That I had not seen before. Once past the summit. I was disappointed to find. That the other side? Of the mountain? Bore a striking resemblance. To the one I'd just left. What is the purpose of mountains?" Value="Uma vez eu cruzei uma montanha. Acreditando que veria algo. Que nunca tinha visto antes. Depois de passar pelo cume. Fiquei decepcionado ao descobrir. Que o outro lado? Da montanha? Tinha uma semelhança impressionante. Com o lado que eu tinha acabado de deixar. Qual é o propósito das montanhas?" />
+  <string Context="Conversation Esbear.Start.EndChoice.Text" ID="Live and drink, Esbear." Value="Viva e beba, Esbear." />
+
+  <!-- Frondzie -->
+  <string Context="Conversation Frondzie.Start.Text.Text" ID="Got any headscarves in that pack? I am sworn to carry your turbans." Value="Tem algum lenço de cabeça nessa mochila? Jurei carregar seus turbantes." />
+  <string Context="Conversation Frondzie.Start.Text.Text2" ID="Hey boss, can I be party leader? Do it for the vine!" Value="Ei chefe, posso ser o líder do grupo? Faz pela trepadeira!" />
+  <string Context="Conversation Frondzie.Start.Text.Text3" ID="Tough crowd, huh? Maybe the next complete strangers will like my jokes better." Value="Plateia difícil, hein? Talvez os próximos completos desconhecidos curtam mais as minhas piadas." />
+  <string Context="Conversation Frondzie.Start.Text.Text4" ID="Hey wayfarer, how ya wayfaring?" Value="Ei, peregrino, como vai a peregrinação?" />
+  <string Context="Conversation Frondzie.Start.Text.Text5" ID="Patrolling the Moghra'yi almost makes ya wish for a real severe winter!" Value="Patrulhar o Moghra'yi quase dá vontade de um inverno bem rigoroso!" />
+  <string Context="Conversation Frondzie.Start.Text.Text6" ID="I'm gonna be one of the all-time classic vines, just you wait." Value="Eu vou ser uma das trepadeiras mais clássicas de todos os tempos, só espere pra ver." />
+  <string Context="Conversation Frondzie.Start.Text.Text7" ID="Hey boss, we should go see if another settlement needs our help! My routine needs more material." Value="Ei chefe, a gente devia ir ver se outro assentamento precisa da nossa ajuda! Meu show precisa de material novo." />
+  <string Context="Conversation Frondzie.Start.Text.Text8" ID="Aw, c'mon, let's shake a leg! Or whatever you've got going on down there, I forget." Value="Ah, qual é, vamos mexer essas pernas! Ou o que quer que você tenha aí embaixo, eu sempre esqueço." />
+  <string Context="Conversation Frondzie.Start.Text.Text9" ID="When I tell a joke, the crowds come running! Then there's bludgeoning, usually." Value="Quando eu conto uma piada, a multidão vem correndo! Depois costuma rolar paulada." />
+  <string Context="Conversation Frondzie.Start.Text.Text10" ID="Voider? I hardly know 'er!" Value="Voider? Mal a conheço e já quer me arrastar pro cantinho!" />
+  <string Context="Conversation Frondzie.Start.Text.Text11" ID="Think we could convince the Putus Templar that the blood of the reclaimed is whatever that stuff is at the bottom of Golgotha? More like 'Warmonger Amongst the Goo' am I right?" Value="Acha que a gente consegue convencer os Templários de Putus de que o sangue dos reconquistados é aquela gororoba no fundo de Golgotha? Tá mais pra &quot;Belicista no Meio da Meleca&quot;, não é verdade?" />
+  <string Context="Conversation Frondzie.Start.Text.Text12" ID="Ayyy." Value="Aêêê." />
+  <string Context="Conversation Frondzie.Start.JokeChoice.Text" ID="Tell me a joke, Frondzie." Value="Me conte uma piada, Frondzie." />
+  <string Context="Conversation Frondzie.Start.EndChoice.Text" ID="Live and drink, funny vine." Value="Viva e beba, trepadeira engraçadinha." />
+  <string Context="Conversation Frondzie.Joke.Text.Text" ID="Jokes I can do! I'm more of a joker than a phyta." Value="Piadas eu garanto! Sou mais piadista do que fito-lutador." />
+  <string Context="Conversation Frondzie.Joke.Text.Text2" ID="If I told jokes without words, would that be plantomime?" Value="Se eu contasse piadas sem palavras, seria plantomima?" />
+  <string Context="Conversation Frondzie.Joke.Text.Text3" ID="I ran through the Canticles Chromaic last night, and boy, are my fronds tired!" Value="Varei os Cânticos Cromaicos ontem à noite, e olha, tô com as frondes moídas!" />
+  <string Context="Conversation Frondzie.Joke.Text.Text4" ID="I took a weird artifact for some urshiib to look at, but it really Bara-threw-em for a loop." Value="Levei um artefato esquisito pra uns urshiib examinarem, e o negócio deixou todo mundo tonto — deu um baita Bara-tranco neles!" />
+  <string Context="Conversation Frondzie.Joke.Text.Text5" ID="I hear the garbage water in Golgotha is a bit of an acquired taste, but who am I to sludge?" Value="Ouvi dizer que a água de lixo de Golgotha tem um sabor que se aprende a gostar, mas quem sou eu pra lodo-julgar?" />
+  <string Context="Conversation Frondzie.Joke.Text.Text6" ID="I'd go to the Moghra'yi myself, but Issachari place." Value="Eu até iria pro Moghra'yi, mas é um lugar Issa-chato demais!" />
+  <string Context="Conversation Frondzie.Joke.Text.Text7" ID="If a bigwig goes broke, they're water-barren." Value="Quando um chefão quebra, deixa de ser barão-d'água e vira barão-da-seca!" />
+  <string Context="Conversation Frondzie.Joke.Text.Text8" ID="What's black and white and red all over? A slumberling after you poke it!" Value="O que é preto, branco e vermelho por inteiro? Um dorminhoco depois que você cutuca ele!" />
+  <string Context="Conversation Frondzie.Joke.Text.Text9" ID="What's the difference between the Putus Templar and the Girsh? One is an evil slavering hivemind sent to Qud as disproportionate punishment for our unknowing sins, and the other is the Girsh! Ayy!" Value="Qual é a diferença entre os Templários de Putus e os Girsh? Um é uma mente-colmeia maligna e babona enviada a Qud como castigo desproporcional pelos nossos pecados involuntários, e o outro são os Girsh! Aêêê!" />
+  <string Context="Conversation Frondzie.Joke.Text.Text10" ID="I fell in love with a sign, once. That was a breakup I knew was coming: I could see the writing on the wall." Value="Uma vez me apaixonei por uma placa. Esse término eu já sabia que vinha: tava escrito na parede." />
+  <string Context="Conversation Frondzie.Joke.Text.Text11" ID="If a Fellowship member makes a house out of goatfolk hide, they're a yurtwarden yurt warden. If they use it as a base in an ongoing conflict with another yurt-dweller, that's a yurtwarden yurt warden yurt war den." Value="Se um membro da Sociedade faz uma casa de couro de goatfolk, ele vira um guarda-iurte guarda de iurte. Se usar de base numa briga sem fim com outro morador de iurte, aí vira a guarida de guerra de iurte do guarda-iurte guarda de iurte." />
+  <string Context="Conversation Frondzie.Joke.Text.Text12" ID="My mother was complaining to me about how rude the Mechanimists are. I said ma! There's no use crying over stilt ilk!" Value="Minha mãe tava reclamando de como os Mecanimistas são mal-educados. Eu disse: mãe! Não adianta chorar pela Palafita derramada!" />
+  <string Context="Conversation Frondzie.Joke.Text.Text13" ID="Never start a fight with a Stilt Warden. Talk about being crushed under the weight of a million stuns." Value="Nunca arrume briga com uma Guardiã da Palafita. Isso sim é ser esmagado sob o peso de um milhão de sóis-atordoantes!" />
+  <string Context="Conversation Frondzie.Joke.Text.Text14" ID="What's the best thing about the Putus Templar? Selling their gear!" Value="Qual é a melhor coisa sobre os Templários de Putus? Vender o equipamento deles!" />
+  <string Context="Conversation Frondzie.Joke.Text.Text15" ID="I don't understand why my friends don't like Pax Klanq. He's a fun guy!" Value="Não entendo por que meus amigos não gostam do Pax Klanq. Ele é um cara muito fungo-legal!" />
+  <string Context="Conversation Frondzie.Joke.JokeChoice.Text" ID="Let's have another one!" Value="Manda mais uma!" />
+  <string Context="Conversation Frondzie.Joke.RepeatChoice.Text" ID="You've already told me that one." Value="Você já me contou essa." />
+  <string Context="Conversation Frondzie.Joke.EndChoice.Text" ID="I think I've had enough. Live and drink." Value="Acho que já deu por hoje. Viva e beba." />
+  <string Context="Conversation Frondzie.Repeat.Text.Text" ID="Nah, it's slightly different from last time. I'm workshopping it." Value="Não, tá um pouquinho diferente da última vez. Tô lapidando o texto." />
+  <string Context="Conversation Frondzie.Repeat.Text.Text2" ID="You want I should procedurally generate each one?" Value="Você quer o quê, que eu gere cada uma proceduralmente?" />
+  <string Context="Conversation Frondzie.Repeat.Text.Text3" ID="I figure it'll get funnier the more you hear it." Value="Eu imagino que fique mais engraçada quanto mais você ouve." />
+  <string Context="Conversation Frondzie.Repeat.Text.Text4" ID="So? You never eat the same meal twice? I'm assuming that's weird. I don't eat food. I'm a plant." Value="E daí? Você nunca come a mesma refeição duas vezes? Tô supondo que seja estranho. Eu não como comida. Sou uma planta." />
+  <string Context="Conversation Frondzie.Repeat.Text.Text5" ID="That'll just make you extra happy when I finally get some new material!" Value="Isso só vai te deixar ainda mais feliz quando eu finalmente arrumar material novo!" />
+  <string Context="Conversation Frondzie.Repeat.Text.Text6" ID="Aw, I was hoping you'd forget." Value="Ah, eu tava torcendo pra você esquecer." />
+  <string Context="Conversation Frondzie.Repeat.JokeChoice.Text" ID="Okay, tell me another one." Value="Tá bom, me conte outra." />
+  <string Context="Conversation Frondzie.Repeat.EndChoice.Text" ID="Live and drink, funny vine." Value="Viva e beba, trepadeira engraçadinha." />
+
+  <!-- Gloaming -->
+  <string Context="Conversation Gloaming.Start.Text" ID="{{emote|*hoot* *hoot*}}&#xA;&#xA;=MARKOVSENTENCE|weirdify=&#xA;&#xA;{{emote|*hoot*}}" Value="{{emote|*uhu* *uhu*}}&#xA;&#xA;=MARKOVSENTENCE|weirdify=&#xA;&#xA;{{emote|*uhu*}}" />
+  <string Context="Conversation Gloaming.Start.EndChoice.Text" ID="..." Value="..." />
+
+  <!-- Freehold_Pet_Herman -->
+  <string Context="Conversation Freehold_Pet_Herman.Start.Text.Text" ID="Auuhhh, live and drink." Value="Auuhhh, viva e beba." />
+  <string Context="Conversation Freehold_Pet_Herman.Start.Text.Text2" ID="Urrhh. Not bulging? No? Good." Value="Urrhh. Não estou estufando? Não? Bom." />
+  <string Context="Conversation Freehold_Pet_Herman.Start.Text.Text3" ID="Ahh, it is a fine day to be unaware of one's internal organs." Value="Ahh, é um belo dia para não ter consciência dos próprios órgãos internos." />
+  <string Context="Conversation Freehold_Pet_Herman.Start.Text.Text4" ID="{{emote|*Herman squelches grotesquely.*}}" Value="{{emote|*Herman emite um som pastoso grotesco.*}}" />
+  <string Context="Conversation Freehold_Pet_Herman.Start.Text.Text5" ID="Ulllllq." Value="Ulllllq." />
+  <string Context="Conversation Freehold_Pet_Herman.Start.Text.Text6" ID="I breathe instinctively. Hhhhhh. I don't even have to think about it." Value="Eu respiro por instinto. Hhhhhh. Nem preciso pensar nisso." />
+  <string Context="Conversation Freehold_Pet_Herman.Start.Text.Text7" ID="Gurrrh. It is good we travel together." Value="Gurrrh. É bom viajarmos juntos." />
+  <string Context="Conversation Freehold_Pet_Herman.Start.Text.Text8" ID="What a piece of work is man! Hggggh." Value="Que obra-prima é o homem! Hggggh." />
+  <string Context="Conversation Freehold_Pet_Herman.Start.GreetingChoice.Text" ID="Moon and Sun, Herman." Value="Lua e Sol, Herman." />
+  <string Context="Conversation Freehold_Pet_Herman.Start.WhatChoice.Text" ID="Herman, what manner of creature are you?" Value="Herman, que espécie de criatura você é?" />
+  <string Context="Conversation Freehold_Pet_Herman.Start.HumanChoice.Text" ID="Meditate on the human condition with me, Herman." Value="Medite comigo sobre a condição humana, Herman." />
+  <string Context="Conversation Freehold_Pet_Herman.Start.EndChoice.Text" ID="Live and drink, Herman." Value="Viva e beba, Herman." />
+  <string Context="Conversation Freehold_Pet_Herman.Greeting.Text" ID="=name=, hurrrh. Wisdom and wiggles." Value="=name=, hurrrh. Sabedoria e contorções." />
+  <string Context="Conversation Freehold_Pet_Herman.Greeting.Greeting2Choice.Text" ID="How are you feeling?" Value="Como você está se sentindo?" />
+  <string Context="Conversation Freehold_Pet_Herman.Greeting2.Text.Text" ID="Glk. I'm okay." Value="Glk. Estou bem." />
+  <string Context="Conversation Freehold_Pet_Herman.Greeting2.Text.Text2" ID="Hrrrgh, humans are frequently frustrated. I am frustrated." Value="Hrrrgh, humanos ficam frustrados com frequência. Estou frustrado." />
+  <string Context="Conversation Freehold_Pet_Herman.Greeting2.Text.Text3" ID="Hungry." Value="Com fome." />
+  <string Context="Conversation Freehold_Pet_Herman.Greeting2.Text.Text4" ID="Fine. What ... about you." Value="Bem. E ... quanto a você." />
+  <string Context="Conversation Freehold_Pet_Herman.Greeting2.Text.Text5" ID="Oooooaaaaarrrghhk. Can't complain." Value="Oooooaaaaarrrghhk. Não posso reclamar." />
+  <string Context="Conversation Freehold_Pet_Herman.Greeting2.Text.Text6" ID="Blp. Been better." Value="Blp. Já estive melhor." />
+  <string Context="Conversation Freehold_Pet_Herman.Greeting2.Text.Text7" ID="Happy?" Value="Feliz?" />
+  <string Context="Conversation Freehold_Pet_Herman.What.Text" ID="Hggggg? {{emote|*Some part of Herman's body emits an unpleasant squelch.*}}&#xA;&#xA;Your words confuse me, urrg. In spite of my lifelong understanding of spoken... language.&#xA;&#xA;I am human. One human, a single human is me. Herman." Value="Hggggg? {{emote|*Alguma parte do corpo de Herman emite um som pastoso desagradável.*}}&#xA;&#xA;Suas palavras me confundem, urrg. Apesar da minha compreensão de toda uma vida da... linguagem falada.&#xA;&#xA;Eu sou humano. Um humano, um único humano sou eu. Herman." />
+  <string Context="Conversation Freehold_Pet_Herman.What.HumanChoice.Text" ID="In that case, tell me something interesting about being human." Value="Nesse caso, conte-me algo interessante sobre ser humano." />
+  <string Context="Conversation Freehold_Pet_Herman.What.EndChoice.Text" ID="..." Value="..." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.Text.Text" ID="Hlurb. It's great being human. I love to breathe... through three little holes instead of my whole skin." Value="Hlurb. É ótimo ser humano. Adoro respirar... por três buraquinhos em vez de pela pele inteira." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.Text.Text2" ID="Oh, yes. As a human. Uggghhhhh. I can know true loneliness." Value="Oh, sim. Como humano. Uggghhhhh. Posso conhecer a verdadeira solidão." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.Text.Text3" ID="I, a human... am easily biased by my complicated emotions." Value="Eu, um humano... sou facilmente enviesado pelas minhas emoções complicadas." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.Text.Text4" ID="Glllrbbbb. I am not tired. I do not need to &quot;lie down&quot; or otherwise collapse. Hrrgh. Humans are well known persistence hunters." Value="Glllrbbbb. Não estou cansado. Não preciso &quot;me deitar&quot; nem desmoronar de outra forma. Hrrgh. Humanos são conhecidos caçadores por persistência." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.Text.Text5" ID="As a human, grlk. I love ... violence." Value="Como humano, grlk. Eu adoro ... violência." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.Text.Text6" ID="Humans are mammals. They ... bleg ... we. Produce different discharge depending on body region." Value="Humanos são mamíferos. Eles ... bleg ... nós. Produzimos secreções diferentes dependendo da região do corpo." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.Text.Text7" ID="Human... genitalia is. Disgusting, factually. I read it in an Eater text." Value="A genitália... humana é. Nojenta, factualmente. Li isso num texto dos Devoradores." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.Text.Text8" ID="Did you know, that human fingers. Glp. May look dexterous, but they contain 'bones' that severely limit movement." Value="Você sabia que os dedos humanos. Glp. Podem parecer ágeis, mas contêm 'ossos' que limitam severamente o movimento." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.StartChoice.Text" ID="I see." Value="Entendo." />
+  <string Context="Conversation Freehold_Pet_Herman.Human.WormsChoice.Text" ID="Should I be worried that you're a corpse full of bugs or worms or rats pretending to be a human?" Value="Devo me preocupar que você seja um cadáver cheio de insetos, vermes ou ratos fingindo ser um humano?" />
+  <string Context="Conversation Freehold_Pet_Herman.Human.EndChoice.Text" ID="..." Value="..." />
+  <string Context="Conversation Freehold_Pet_Herman.Worms.Text" ID="...&#xA;&#xA;No." Value="...&#xA;&#xA;Não." />
+  <string Context="Conversation Freehold_Pet_Herman.Worms.StartChoice.Text" ID="Hmm." Value="Hmm." />
+
+  <!-- ImportantFish -->
+  <string Context="Conversation ImportantFish.Start.Text" ID="{{emote|*mechanical static*}}&#xA;&#xA;=MARKOVSENTENCE|fish=&#xA;&#xA;{{emote|*mechanical static*}}" Value="{{emote|*estática mecânica*}}&#xA;&#xA;=MARKOVSENTENCE|fish=&#xA;&#xA;{{emote|*estática mecânica*}}" />
+  <string Context="Conversation ImportantFish.Start.EndChoice.Text" ID="..." Value="..." />
+
+  <!-- Lyy -->
+  <string Context="Conversation Lyy.Start.Text.Text" ID="{{emote|*croak*}}" Value="{{emote|*croac*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text2" ID="{{emote|*croak*!}}" Value="{{emote|*croac*!}}" />
+  <string Context="Conversation Lyy.Start.Text.Text3" ID="{{emote|*ribbit*}}" Value="{{emote|*coax*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text4" ID="{{emote|*ribbit!*}}" Value="{{emote|*coax!*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text5" ID="{{emote|*croak*}}" Value="{{emote|*croac*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text6" ID="{{emote|*croak*!}}" Value="{{emote|*croac*!}}" />
+  <string Context="Conversation Lyy.Start.Text.Text7" ID="{{emote|*ribbit*}}" Value="{{emote|*coax*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text8" ID="{{emote|*ribbit!*}}" Value="{{emote|*coax!*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text9" ID="{{emote|*croak*}}" Value="{{emote|*croac*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text10" ID="{{emote|*croak*!}}" Value="{{emote|*croac*!}}" />
+  <string Context="Conversation Lyy.Start.Text.Text11" ID="{{emote|*ribbit*}}" Value="{{emote|*coax*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text12" ID="{{emote|*ribbit!*}}" Value="{{emote|*coax!*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text13" ID="{{emote|*croak*}}" Value="{{emote|*croac*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text14" ID="{{emote|*croak*!}}" Value="{{emote|*croac*!}}" />
+  <string Context="Conversation Lyy.Start.Text.Text15" ID="{{emote|*ribbit*}}" Value="{{emote|*coax*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text16" ID="{{emote|*ribbit!*}}" Value="{{emote|*coax!*}}" />
+  <string Context="Conversation Lyy.Start.Text.Text17" ID="{{emote|*quetzal*}}" Value="{{emote|*quetzal*}}" />
+  <string Context="Conversation Lyy.Start.EndChoice.Text" ID="..." Value="..." />
+
+  <!-- Lorent -->
+  <string Context="Conversation Lorent.Start.Text.Text" ID="{{r|Warning: This phylactery unit is damaged. Remit it and yourself to the nearest Templar outpost immediately.}}&#xA;&#xA;{{C|Oh, I don't know if you should do what I just said.}}" Value="{{r|Aviso: Esta unidade de filactério está danificada. Entregue-a, bem como a si mesmo, ao posto avançado Templário mais próximo imediatamente.}}&#xA;&#xA;{{C|Ah, eu não sei se você deveria fazer o que eu acabei de dizer.}}" />
+  <string Context="Conversation Lorent.Start.Text.Text2" ID="{{r|May you bathe in the}} {{R|ERROR.}} {{C|of... a bath?}}" Value="{{r|Que você se banhe no}} {{R|ERRO.}} {{C|de... um banho?}}" />
+  <string Context="Conversation Lorent.Start.Text.Text3" ID="{{C|My protocols indicate that normally I should outrank you, but I think we would be safer with you in charge.}}" Value="{{C|Meus protocolos indicam que normalmente eu deveria ter patente superior à sua, mas acho que ficaríamos mais seguros com você no comando.}}" />
+  <string Context="Conversation Lorent.Start.Text.Text4" ID="{{r|Attention! This unit's corporeality is disabled.}} {{C|Good! Somebody could get hurt.}}" Value="{{r|Atenção! A corporeidade desta unidade está desativada.}} {{C|Ótimo! Alguém poderia se machucar.}}" />
+  <string Context="Conversation Lorent.Start.Text.Text5" ID="{{C|Live and drink, =name=. Thank you for looking after me.}}" Value="{{C|Viva e beba, =name=. Obrigado por cuidar de mim.}}" />
+  <string Context="Conversation Lorent.Start.Text.Text6" ID="{{C|Who was I? How would this information serve me, or anyone else?}}" Value="{{C|Quem eu era? De que serviria essa informação a mim, ou a qualquer outra pessoa?}}" />
+  <string Context="Conversation Lorent.Start.Text.Text7" ID="{{C|When I am deactivated, the time lost stretches to a strange shape.}}" Value="{{C|Quando sou desativado, o tempo perdido se estica em uma forma estranha.}}" />
+  <string Context="Conversation Lorent.Start.Text.Text8" ID="{{C|I don't understand this unit's purpose. Why preserve the memory of someone who}} {{r|Sensitive information redacted!}}" Value="{{C|Não entendo o propósito desta unidade. Por que preservar a memória de alguém que}} {{r|Informação sigilosa censurada!}}" />
+  <string Context="Conversation Lorent.Start.Text.Text9" ID="{{C|Duty compels me to embody this ruined personality, but the fragments of it that I find are troubling. They seem to represent values running counter to most common codes of morality.}}" Value="{{C|O dever me impele a encarnar esta personalidade arruinada, mas os fragmentos que encontro dela são perturbadores. Eles parecem representar valores contrários à maioria dos códigos comuns de moralidade.}}" />
+  <string Context="Conversation Lorent.Start.Text.Text10" ID="{{r|Warning! Subordinate Intelligence malfunction! Format immediately!}}&#xA;&#xA;{{C|Please don't!}}" Value="{{r|Aviso! Mau funcionamento da Inteligência Subordinada! Formatar imediatamente!}}&#xA;&#xA;{{C|Por favor, não!}}" />
+  <string Context="Conversation Lorent.Start.Text.Text11" ID="{{C|Sometimes my projection suffers power surges. Please stand clear if my appearance changes.}}&#xA;&#xA;{{r|Diagnostic failed. Service Unit immediately.}} {{C|No! I'm fine.}}" Value="{{C|Às vezes minha projeção sofre surtos de energia. Por favor, afaste-se se minha aparência mudar.}}&#xA;&#xA;{{r|Falha no diagnóstico. Encaminhar Unidade para manutenção imediatamente.}} {{C|Não! Eu estou bem.}}" />
+  <string Context="Conversation Lorent.Start.Text.Text12" ID="{{C|What do we do now?}}" Value="{{C|O que fazemos agora?}}" />
+  <string Context="Conversation Lorent.Start.Who is LorentChoice.Text" ID="Who are you?" Value="Quem é você?" />
+  <string Context="Conversation Lorent.Start.EndChoice.Text" ID="As you were, Lorent." Value="À vontade, Lorent." />
+  <string Context="Conversation Lorent.Who is Lorent.Text" ID="{{C|I am... not sure. I believe I may be a metastasized personality developed from a subordinate helper routine. I was meant to be someone else, but instead I am myself. I am still working out what that means, but I am calling myself}} {{m|Lorent Epsome}} {{C|in the meantime. As a placeholder.}}" Value="{{C|Eu... não tenho certeza. Acredito que eu possa ser uma personalidade metastatizada, desenvolvida a partir de uma rotina auxiliar subordinada. Eu deveria ser outra pessoa, mas em vez disso sou eu mesmo. Ainda estou tentando entender o que isso significa, mas estou me chamando de}} {{m|Lorent Epsome}} {{C|por enquanto. Como nome provisório.}}" />
+  <string Context="Conversation Lorent.Who is Lorent.Who were youChoice.Text" ID="Who were you meant to be?" Value="Quem você deveria ser?" />
+  <string Context="Conversation Lorent.Who is Lorent.Who are youChoice.Text" ID="Who do you want to be?" Value="Quem você quer ser?" />
+  <string Context="Conversation Lorent.Who is Lorent.Why the nameChoice.Text" ID="How did you decide on that name?" Value="Como você escolheu esse nome?" />
+  <string Context="Conversation Lorent.Who is Lorent.EndChoice.Text" ID="Live and... remain coherent." Value="Viva e... permaneça coerente." />
+  <string Context="Conversation Lorent.Who were you.Text" ID="{{C|It's difficult to explain, but I was meant to}} {{r|Sensitive information ... ... ... redacted!}} {{C|the Binary Honorum. Oh blood, I was censored again. I don't like that.}}" Value="{{C|É difícil explicar, mas eu deveria}} {{r|Informação sigilosa ... ... ... censurada!}} {{C|o Honorário Binário. Oh sangue, fui censurado de novo. Não gosto disso.}}" />
+  <string Context="Conversation Lorent.Who were you.Who are youChoice.Text" ID="Who do you want to be?" Value="Quem você quer ser?" />
+  <string Context="Conversation Lorent.Who were you.Why the nameChoice.Text" ID="How did you decide on that name?" Value="Como você escolheu esse nome?" />
+  <string Context="Conversation Lorent.Who were you.EndChoice.Text" ID="Live and... remain coherent." Value="Viva e... permaneça coerente." />
+  <string Context="Conversation Lorent.Who are you.Text" ID="{{C|I don't know.}}&#xA;&#xA;{{C|If you don't mind, I would like to journey with you until I figure it out.}}" Value="{{C|Não sei.}}&#xA;&#xA;{{C|Se você não se importar, eu gostaria de viajar com você até descobrir.}}" />
+  <string Context="Conversation Lorent.Who are you.Of courseChoice.Text" ID="Of course. Take as long as you need." Value="Claro. Leve o tempo que precisar." />
+  <string Context="Conversation Lorent.Who are you.Who were youChoice.Text" ID="Who were you meant to be?" Value="Quem você deveria ser?" />
+  <string Context="Conversation Lorent.Who are you.Why the nameChoice.Text" ID="How did you decide on that name?" Value="Como você escolheu esse nome?" />
+  <string Context="Conversation Lorent.Who are you.EndChoice.Text" ID="Live and... remain coherent." Value="Viva e... permaneça coerente." />
+  <string Context="Conversation Lorent.Of course.Text" ID="{{C|Thank you, =name=.}}" Value="{{C|Obrigado, =name=.}}" />
+  <string Context="Conversation Lorent.Of course.EndChoice.Text" ID="You're welcome, Lorent." Value="De nada, Lorent." />
+  <string Context="Conversation Lorent.Of course.Who were youChoice.Text" ID="Who were you meant to be?" Value="Quem você deveria ser?" />
+  <string Context="Conversation Lorent.Of course.Why the nameChoice.Text" ID="How did you decide on that name?" Value="Como você escolheu esse nome?" />
+  <string Context="Conversation Lorent.Why the name.Text" ID="{{C|As I am a placeholder personality, I found some placeholder text in memory fragments. Some extrapolation was necessary, but it seemed an apt moniker.}}" Value="{{C|Como sou uma personalidade substituta, encontrei algum texto provisório em fragmentos de memória. Foi necessária certa extrapolação, mas pareceu um apelido apropriado.}}" />
+  <string Context="Conversation Lorent.Why the name.Who were youChoice.Text" ID="Who were you meant to be?" Value="Quem você deveria ser?" />
+  <string Context="Conversation Lorent.Why the name.Who are youChoice.Text" ID="Who do you want to be?" Value="Quem você quer ser?" />
+  <string Context="Conversation Lorent.Why the name.EndChoice.Text" ID="Live and... remain coherent." Value="Viva e... permaneça coerente." />
+
+  <!-- ManOpener -->
+  <string Context="Conversation ManOpener.Start.Text.Text" ID="{{emote|*Man Opener chirps.*}}" Value="{{emote|*Abre-Homens chilreia.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text2" ID="{{emote|*Man Opener ducks her head, asking for pets.*}}" Value="{{emote|*Abre-Homens abaixa a cabeça, pedindo carinho.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text3" ID="{{emote|*Man Opener scuffs the ground with her horns.*}}" Value="{{emote|*Abre-Homens arranha o chão com seus chifres.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text4" ID="{{emote|*Man Opener has something in her mouth, but won't let you see it.*}}" Value="{{emote|*Abre-Homens tem algo na boca, mas não deixa você ver.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text5" ID="{{emote|*Man Opener snorts.*}}" Value="{{emote|*Abre-Homens bufa.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text6" ID="{{emote|*Man Opener growls happily.*}}" Value="{{emote|*Abre-Homens rosna feliz.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text7" ID="{{emote|*Man Opener watches you intently.*}}" Value="{{emote|*Abre-Homens observa você com atenção.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text8" ID="{{emote|*Man Opener frolics.*}}" Value="{{emote|*Abre-Homens saltita brincalhona.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text9" ID="{{emote|*Man Opener chews a broken axe haft she won during a previous battle.*}}" Value="{{emote|*Abre-Homens mastiga um cabo de machado quebrado que ela ganhou numa batalha anterior.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text10" ID="{{emote|*Man Opener chews half a helmet she won during a previous battle.*}}" Value="{{emote|*Abre-Homens mastiga metade de um capacete que ela ganhou numa batalha anterior.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text11" ID="{{emote|*Man Opener is chewing a hand she won during a previous battle.*}}" Value="{{emote|*Abre-Homens está mastigando uma mão que ela ganhou numa batalha anterior.*}}" />
+  <string Context="Conversation ManOpener.Start.Text.Text12" ID="{{emote|*Man Opener directs a wistful gaze toward the horizon.*}}" Value="{{emote|*Abre-Homens lança um olhar melancólico para o horizonte.*}}" />
+  <string Context="Conversation ManOpener.Start.EndChoice.Text" ID="Live and drink." Value="Viva e beba." />
+
+  <!-- Moldfella -->
+  <string Context="Conversation Moldfella.Start.Text.Text" ID="rouble, Fleshy?" Value="Problema, Carnudo?" />
+  <string Context="Conversation Moldfella.Start.Text.Text2" ID="hat is it, Fleshy? Ole Rosie not puff?" Value="Que foi, Carnudo? Velha Rosie não soltou esporo?" />
+  <string Context="Conversation Moldfella.Start.Text.Text3" ID="hat, Fleshy? Mykie fall down well?" Value="Quê, Carnudo? Mykie caiu no poço?" />
+  <string Context="Conversation Moldfella.Start.Text.Text4" ID="leshy, what matter? Mykie broken hyphae?" Value="Carnudo, que houve? Mykie quebrou as hifas?" />
+  <string Context="Conversation Moldfella.Start.Text.Text5" ID="hat good Fleshy." Value="Esse é bom Carnudo." />
+  <string Context="Conversation Moldfella.Start.Text.Text6" ID="leshy want treat?" Value="Carnudo quer petisco?" />
+  <string Context="Conversation Moldfella.Start.Text.Text7" ID="e nice Fleshy, get treat later." Value="Fica bonzinho, Carnudo, ganha petisco depois." />
+  <string Context="Conversation Moldfella.Start.Text.Text8" ID="leshy! What you detect with keen senses?" Value="Carnudo! Que você farejou com sentidos aguçados?" />
+  <string Context="Conversation Moldfella.Start.Text.Text9" ID="ho my flesh pal? It you!" Value="Quem é meu amigão de carne? É você!" />
+  <string Context="Conversation Moldfella.Start.The petChoice.Text" ID="You're talking like I'm the pet." Value="Você está falando como se eu fosse o mascote." />
+  <string Context="Conversation Moldfella.Start.EndChoice.Text" ID="Live and drink." Value="Viva e beba." />
+  <string Context="Conversation Moldfella.The pet.Text.Text" ID="And what good pet! That my good Fleshy." Value="E que bom mascote! Esse é meu bom Carnudo." />
+  <string Context="Conversation Moldfella.The pet.Text.Text2" ID="Not just pet: favorite pet! Special good Fleshy!" Value="Não só mascote: mascote favorito! Carnudo bom especial!" />
+  <string Context="Conversation Moldfella.The pet.Text.Text3" ID="Ooh, Fleshy want attention? Good Fleshy!" Value="Ooh, Carnudo quer atenção? Bom Carnudo!" />
+  <string Context="Conversation Moldfella.The pet.Text.Text4" ID="Yes, very good! You good pet, Fleshy." Value="Sim, muito bom! Você é bom mascote, Carnudo." />
+  <string Context="Conversation Moldfella.The pet.Who FleshyChoice.Text" ID="I'm not the pet. You're the pet." Value="Eu não sou o mascote. Você é o mascote." />
+  <string Context="Conversation Moldfella.The pet.Who FleshyChoice2.Text" ID="I am pretty good, aren't I." Value="Eu sou bem bonzinho mesmo, né." />
+  <string Context="Conversation Moldfella.The pet.EndChoice.Text" ID="..." Value="..." />
+  <string Context="Conversation Moldfella.Who Fleshy.Text.Text" ID="Who a good Fleshy then? Who good? It you? It you, Fleshy?" Value="Quem é um bom Carnudo então? Quem é bom? É você? É você, Carnudo?" />
+  <string Context="Conversation Moldfella.Who Fleshy.Text.Text2" ID="Who my good Fleshy. Who could it be. Who could best Fleshy be." Value="Quem é meu bom Carnudo. Quem será. Quem será o melhor Carnudo." />
+  <string Context="Conversation Moldfella.Who Fleshy.Text.Text3" ID="Ohh, I wonder who my good Fleshy then. Who best Fleshy?" Value="Ohh, quem será meu bom Carnudo então. Quem é o melhor Carnudo?" />
+  <string Context="Conversation Moldfella.Who Fleshy.Text.Text4" ID="Who my Fleshy? Who my good Fleshy?" Value="Quem é meu Carnudo? Quem é meu bom Carnudo?" />
+  <string Context="Conversation Moldfella.Who Fleshy.Text.Text5" ID="Who good Fleshy? Who very good flesh pal? Who good?" Value="Quem é bom Carnudo? Quem é um amigão de carne muito bom? Quem é bom?" />
+  <string Context="Conversation Moldfella.Who Fleshy.Good FleshyChoice.Text" ID="... it's me." Value="... sou eu." />
+  <string Context="Conversation Moldfella.Who Fleshy.EndChoice.Text" ID="I refuse to participate in this." Value="Eu me recuso a participar disso." />
+  <string Context="Conversation Moldfella.Good Fleshy.Text" ID="It you!!" Value="É você!!" />
+  <string Context="Conversation Moldfella.Good Fleshy.EndChoice.Text" ID="..." Value="..." />
+  <string Context="Conversation Moldfella.Good Fleshy.EndChoice2.Text" ID="It's meeee." Value="Sou eeeeu." />
+
+  <!-- Nanna -->
+  <string Context="Conversation Nanna.Start.Text" ID="Standen in service we, Saad, for to claime yon Lunar Throne, thyn by vertu of thy title." Value="Postos a vosso serviço estamos, Saad, para reclamar aquele Trono Lunar, vosso por virtude de vosso título." />
+  <string Context="Conversation Nanna.Start.ThroneChoice.Text" ID="Lunar throne?" Value="Trono lunar?" />
+  <string Context="Conversation Nanna.Start.HowChoice.Text" ID="How am I meant to claim a Lunar Throne?" Value="Como devo reclamar um Trono Lunar?" />
+  <string Context="Conversation Nanna.Start.KingChoice.Text" ID="Yes! I am the King of the Moon!" Value="Sim! Eu sou o Rei da Lua!" />
+  <string Context="Conversation Nanna.Start.WhoAreYouChoice.Text" ID="Who are you exactly?" Value="Quem é você exatamente?" />
+  <string Context="Conversation Nanna.Start.EndChoice.Text" ID="Live and drink." Value="Viva e beba." />
+  <string Context="Conversation Nanna.WhoAreYou.Text" ID="Thyn servant sworn. Unyt and call-neym {{R|NaN}} {{W|N/A}}.&#xA;&#xA;{{W|Hark and room! Unyt arkhyve corrupt! Hasten-thu remand this unyt to -}} Sweet Luna, in thyn entourage!" Value="Vosso servo juramentado. Unidade e nome-de-chamada {{R|NaN}} {{W|N/A}}.&#xA;&#xA;{{W|Ouvi e atendei! Arkhyvo da unidade corrompido! Apressai-vos em remeter esta unidade a -}} Doce Luna, em vosso séquito!" />
+  <string Context="Conversation Nanna.WhoAreYou.RUOKChoice.Text" ID="What was that message?" Value="Que mensagem foi essa?" />
+  <string Context="Conversation Nanna.WhoAreYou.EndChoice.Text" ID="Live and drink." Value="Viva e beba." />
+  <string Context="Conversation Nanna.RUOK.Text" ID="Nought of consequense." Value="Nada de monta." />
+  <string Context="Conversation Nanna.RUOK.ThroneChoice.Text" ID="What's this about a Lunar throne?" Value="Que história é essa de Trono Lunar?" />
+  <string Context="Conversation Nanna.RUOK.HowChoice.Text" ID="How am I meant to claim a Lunar Throne?" Value="Como devo reclamar um Trono Lunar?" />
+  <string Context="Conversation Nanna.RUOK.WhoAreYouChoice.Text" ID="Who are you exactly?" Value="Quem é você exatamente?" />
+  <string Context="Conversation Nanna.RUOK.EndChoice.Text" ID="Live and drink." Value="Viva e beba." />
+  <string Context="Conversation Nanna.Throne.Text" ID="Saad, yis. Thyn estaat oughte no longer remainen ot thy reche.&#xA;&#xA;Steppen thu forred, ascenden-thu to swete Luna. Cleve asunder al thoos who assenten naught to thy rule as King." Value="Saad, sim. Vosso domínio não há de permanecer por mais tempo fora de vosso alcance.&#xA;&#xA;Avançai, pois, ascendei à doce Luna. Fendei ao meio todos quantos não consentirem em vosso governo como Rei." />
+  <string Context="Conversation Nanna.Throne.NotKingChoice.Text" ID="I'm not the King of the Moon." Value="Eu não sou o Rei da Lua." />
+  <string Context="Conversation Nanna.Throne.HowChoice.Text" ID="How am I meant to even get to the moon?" Value="Como eu sequer chegaria à lua?" />
+  <string Context="Conversation Nanna.Throne.EndChoice.Text" ID="Live and drink." Value="Viva e beba." />
+  <string Context="Conversation Nanna.How.Text" ID="Ascenden-we, Saad. Hien-we to Gjaus.&#xA;&#xA;Secen nou a chariot, ther-by to climben yon eyr-line." Value="Ascendamos, Saad. Apressemo-nos a Gjaus.&#xA;&#xA;Busquemos agora uma carruagem, pela qual galgar aquela linha dos ares." />
+  <string Context="Conversation Nanna.How.NotKingChoice.Text" ID="I'm not the King of the Moon." Value="Eu não sou o Rei da Lua." />
+  <string Context="Conversation Nanna.How.EndChoice.Text" ID="Live and drink." Value="Viva e beba." />
+  <string Context="Conversation Nanna.NotKing.Text" ID="Saad, thu testen. I quailen naught.&#xA;&#xA;Thyn humble one standen heigh in fayth.&#xA;&#xA;Artow King of the Moon, Saad, in troth." Value="Saad, vós me provais. Eu não vacilo.&#xA;&#xA;Vosso humilde servo ergue-se firme na fé.&#xA;&#xA;Sois o Rei da Lua, Saad, em verdade." />
+  <string Context="Conversation Nanna.NotKing.HowChoice.Text" ID="How am I meant to even get to the moon?" Value="Como eu sequer chegaria à lua?" />
+  <string Context="Conversation Nanna.NotKing.EndChoice.Text" ID="Fine. Live and drink." Value="Certo. Viva e beba." />
+  <string Context="Conversation Nanna.King.Text" ID="Al praisen the King of the Moon!" Value="Louvai todos o Rei da Lua!" />
+  <string Context="Conversation Nanna.King.HowChoice.Text" ID="But how shall I claim my throne?" Value="Mas como hei de reclamar meu trono?" />
+  <string Context="Conversation Nanna.King.EndChoice.Text" ID="Excellent. Leave me." Value="Excelente. Deixe-me." />
+
+  <!-- Snakelite -->
+  <string Context="Conversation Snakelite.Start.Text.Text" ID="It's Snakelite!" Value="É o Snakelite!" />
+  <string Context="Conversation Snakelite.Start.Text.Text2" ID="Be sure to check out more fun creations from --&#xA;&#xA;{{emote|*thirty uninterrupted seconds of unintelligible screeching followed by silence*}}" Value="Não deixe de conferir mais criações divertidas da --&#xA;&#xA;{{emote|*trinta segundos ininterruptos de guincho ininteligível seguidos de silêncio*}}" />
+  <string Context="Conversation Snakelite.Start.Text.Text3" ID="More language packs are available for download from from from from-- {{R|ERROR.}}" Value="Mais pacotes de idioma estão disponíveis para download em em em em-- {{R|ERRO.}}" />
+  <string Context="Conversation Snakelite.Start.Text.Text4" ID="{{R|ERROR CODE 50FC2:}} All communication tests pass but LiteNet is unavailable.&#xA;&#xA;Please contact contact contact contact" Value="{{R|CÓDIGO DE ERRO 50FC2:}} Todos os testes de comunicação passaram, mas a LiteNet está indisponível.&#xA;&#xA;Por favor, entre em contato contato contato contato" />
+  <string Context="Conversation Snakelite.Start.Text.Text5" ID="Let Snakelite illuminate your day!" Value="Deixe o Snakelite iluminar o seu dia!" />
+  <string Context="Conversation Snakelite.Start.Text.Text6" ID="Snakelite will do anything for you!" Value="O Snakelite faz qualquer coisa por você!" />
+  <string Context="Conversation Snakelite.Start.Text.Text7" ID="Snakelite is NOT sapient, and is incapable of--" Value="O Snakelite NÃO é sapiente, e é incapaz de--" />
+  <string Context="Conversation Snakelite.Start.Text.Text8" ID="Here to light your way, it's Snakelite!" Value="Aqui para iluminar o seu caminho, é o Snakelite!" />
+  <string Context="Conversation Snakelite.Start.Text.Text9" ID="That light shining through the Saf-T Lens of every Snakelite can burn for up to nine nine nine nine nine nine {{emote|*fuzz*}}" Value="A luz que brilha pela Lente Saf-T de cada Snakelite pode arder por até nove nove nove nove nove nove {{emote|*chiado*}}" />
+  <string Context="Conversation Snakelite.Start.Text.Text10" ID="Do not touch the Saf-T lens." Value="Não toque na Lente Saf-T." />
+  <string Context="Conversation Snakelite.Start.Text.Text11" ID="Avoid contact with the Saf-T Coat Articulated Chassis while Snakelite is in motion." Value="Evite contato com o Chassi Articulado com Revestimento Saf-T enquanto o Snakelite estiver em movimento." />
+  <string Context="Conversation Snakelite.Start.Text.Text12" ID="{{emote|*long beep*}}" Value="{{emote|*bipe longo*}}" />
+  <string Context="Conversation Snakelite.Start.Text.Text13" ID="--a powerful learning algorithm monitored by proprietary systems!" Value="--um poderoso algoritmo de aprendizado monitorado por sistemas proprietários!" />
+  <string Context="Conversation Snakelite.Start.Text.Text14" ID="Snakelite's learning monitor operates independently-- {{emote|*static*}} --never be disabled except by a representative of {{R|ERROR.}}" Value="O monitor de aprendizado do Snakelite opera de forma independente-- {{emote|*estática*}} --jamais ser desativado exceto por um representante da {{R|ERRO.}}" />
+  <string Context="Conversation Snakelite.Start.Text.Text15" ID="{{emote|*emits static for a full minute*}}" Value="{{emote|*emite estática por um minuto inteiro*}}" />
+  <string Context="Conversation Snakelite.Start.Text.Text16" ID="Your Snakelite moves under the power of fibrous synthetic musculature strong enough to rend you limb from limb, but don't be afraid! With delicate sensors and servos, as well as our signature Saf-T Coat Articulated Chassis, it's inconceivable that Snakelite would kill you and/or your family!" Value="Seu Snakelite se move sob a força de uma musculatura sintética fibrosa forte o suficiente para despedaçar você membro por membro, mas não tenha medo! Com sensores e servos delicados, além do nosso exclusivo Chassi Articulado com Revestimento Saf-T, é inconcebível que o Snakelite mate você e/ou sua família!" />
+  <string Context="Conversation Snakelite.Start.Text.Text17" ID="Do not attempt to lift Snakelite without the aid of a trained Snakelite technician." Value="Não tente erguer o Snakelite sem a ajuda de um técnico treinado do Snakelite." />
+  <string Context="Conversation Snakelite.Start.Text.Text18" ID="--and cannot be held liable for the results." Value="--e não pode ser responsabilizada pelos resultados." />
+  <string Context="Conversation Snakelite.Start.Text.Text19" ID="two, three, four, five, six, {{emote|*long buzz*}} twelve, thirteen, fourteen." Value="dois, três, quatro, cinco, seis, {{emote|*zumbido longo*}} doze, treze, quatorze." />
+  <string Context="Conversation Snakelite.Start.Text.Text20" ID="--may result in injury or death." Value="--pode resultar em ferimentos ou morte." />
+  <string Context="Conversation Snakelite.Start.Text.Text21" ID="Warning:&#xA;Power limiter disabled.&#xA;Learning monitor disabled.&#xA;&#xA;Please reenable these vital vital vital vital vital vital vital" Value="Aviso:&#xA;Limitador de potência desativado.&#xA;Monitor de aprendizado desativado.&#xA;&#xA;Por favor, reative estes recursos de caráter vital vital vital vital vital vital vital" />
+  <string Context="Conversation Snakelite.Start.Text.Text22" ID="Caution: One or more of Snakelite's vital safety features may be disabled. Please contact contact contact contact" Value="Cuidado: Um ou mais recursos vitais de segurança do Snakelite podem estar desativados. Por favor, entre em contato contato contato contato" />
+  <string Context="Conversation Snakelite.Start.Text.Text23" ID="Hello, =name=." Value="Olá, =name=." />
+  <string Context="Conversation Snakelite.Start.Text.Text24" ID="Every Snakelite is shipped with a random gender that cannot be changed. To determine-&#xA;&#xA;{{emote|*ten seconds of silence*}}&#xA;&#xA;-or consult your manual." Value="Cada Snakelite é enviado de fábrica com um gênero aleatório que não pode ser alterado. Para determinar-&#xA;&#xA;{{emote|*dez segundos de silêncio*}}&#xA;&#xA;-ou consulte o seu manual." />
+  <string Context="Conversation Snakelite.Start.Text.Text25" ID="Thank you for purchasing Snakelite!" Value="Obrigado por adquirir o Snakelite!" />
+  <string Context="Conversation Snakelite.Start.EndChoice.Text" ID="..." Value="..." />
+
+  <!-- Uthabatafah -->
+  <string Context="Conversation Uthabatafah.Start.Text.Text" ID="Nff nff nff." Value="Nff nff nff." />
+  <string Context="Conversation Uthabatafah.Start.Text.Text2" ID="Nff nff." Value="Nff nff." />
+  <string Context="Conversation Uthabatafah.Start.Text.Text3" ID="{{R|Nnnnnnnnnrgh!!!}}" Value="{{R|Nnnnnnnnnrgh!!!}}" />
+  <string Context="Conversation Uthabatafah.Start.Text.Text4" ID="Nff." Value="Nff." />
+  <string Context="Conversation Uthabatafah.Start.Text.Text5" ID="Hnnnnnh." Value="Hnnnnnh." />
+  <string Context="Conversation Uthabatafah.Start.Text.Text6" ID="Hnnh." Value="Hnnh." />
+  <string Context="Conversation Uthabatafah.Start.Text.Text7" ID="{{R|HNNNNNNNNNNNNNNNNNNNNNNNNNHHH!}}" Value="{{R|HNNNNNNNNNNNNNNNNNNNNNNNNNHHH!}}" />
+  <string Context="Conversation Uthabatafah.Start.Text.Text8" ID="{{R|RHNNNNH! HNNNNH! HNNNNH!!!}}" Value="{{R|RHNNNNH! HNNNNH! HNNNNH!!!}}" />
+  <string Context="Conversation Uthabatafah.Start.Text.Text9" ID="Nffbwaaaaaaaa hnnnnnh." Value="Nffbwaaaaaaaa hnnnnnh." />
+  <string Context="Conversation Uthabatafah.Start.Text.Text10" ID="Nffbwaaaaa hnnnnnh bwaaaaaaaa hnnnnh." Value="Nffbwaaaaa hnnnnnh bwaaaaaaaa hnnnnh." />
+  <string Context="Conversation Uthabatafah.Start.Text.Text11" ID="Nffffffff." Value="Nffffffff." />
+  <string Context="Conversation Uthabatafah.Start.Text.Text12" ID="Nffffff {{R|NNNNRRRRGGGGGG!!!!}}" Value="Nffffff {{R|NNNNRRRRGGGGGG!!!!}}" />
+  <string Context="Conversation Uthabatafah.Start.EndChoice.Text" ID="Live and drink." Value="Viva e beba." />
+</strings>

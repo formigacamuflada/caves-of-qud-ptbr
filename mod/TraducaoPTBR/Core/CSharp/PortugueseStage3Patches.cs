@@ -208,6 +208,33 @@ namespace TraducaoPTBR.Language
                 {
                     string comida = text.Substring(8, text.Length - 9);
                     text = PortugueseGrammarHelper.ApplyContractions($"Você comeu {comida}.");
+                    return;
+                }
+                if (text.StartsWith("On the ", StringComparison.Ordinal))
+                {
+                    int idxOf = text.IndexOf(" of ", 7, StringComparison.Ordinal);
+                    int idxComma = idxOf > 7 ? text.IndexOf(", ", idxOf + 4, StringComparison.Ordinal) : -1;
+                    if (idxComma > 0)
+                    {
+                        string dia = text.Substring(7, idxOf - 7);
+                        if (dia.EndsWith("st", StringComparison.Ordinal) || dia.EndsWith("nd", StringComparison.Ordinal)
+                            || dia.EndsWith("rd", StringComparison.Ordinal) || dia.EndsWith("th", StringComparison.Ordinal))
+                        {
+                            dia = dia.Substring(0, dia.Length - 2) + "º";
+                        }
+                        string mes = text.Substring(idxOf + 4, idxComma - (idxOf + 4));
+                        string motivo = text.Substring(idxComma + 2);
+                        if (motivo.Length > 0)
+                        {
+                            string capMotivo = char.ToUpperInvariant(motivo[0]) + motivo.Substring(1);
+                            string ptMotivo = PortugueseDeathReason.Traduzir(capMotivo);
+                            if (ptMotivo != capMotivo && ptMotivo.Length > 0)
+                            {
+                                ptMotivo = char.ToLowerInvariant(ptMotivo[0]) + ptMotivo.Substring(1);
+                                text = PortugueseGrammarHelper.ApplyContractions($"Em {dia} de {mes}, {ptMotivo}");
+                            }
+                        }
+                    }
                 }
             }
             catch (Exception) { }

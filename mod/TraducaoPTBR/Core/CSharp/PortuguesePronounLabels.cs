@@ -17,34 +17,43 @@ namespace TraducaoPTBR.Language
     {
         private static readonly Dictionary<string, string> Generos = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
         {
-            { "neuter", "neutro (coisa)" },
-            { "nonspecific", "não especificado (elu)" },
-            { "neuterperson", "pessoa neutra (ele/ela conforme o nome)" },
-            { "male", "masculino (ele)" },
-            { "female", "feminino (ela)" },
-            { "plural", "plural (eles)" },
-            { "collective", "coletivo (eles)" },
-            { "males", "masculino plural (eles)" },
-            { "females", "feminino plural (elas)" },
-            { "hindren male", "macho hindren (ele)" },
-            { "hindren female", "fêmea hindren (ela)" },
-            { "hartind", "hartind (elu)" },
-            { "elverson", "elverson (ile)" },
+            { "neuter", "neutro (coisa/objeto)" },
+            { "nonspecific", "não especificade (ê/elu/e)" },
+            { "neuterperson", "neutro pessoal (i/ilo/i)" },
+            { "male", "masculino (o/ele/o)" },
+            { "female", "feminino (a/ela/a)" },
+            { "plural", "plural (ês/elus/es)" },
+            { "collective", "coletivo (ês/elus/es)" },
+            { "males", "masculino plural (os/eles/os)" },
+            { "females", "feminino plural (as/elas/as)" },
+            { "hindren male", "macho hindren (o/ele/o)" },
+            { "hindren female", "fêmea hindren (a/ela/a)" },
+            { "hartind", "hartind (ê/elu/e)" },
+            { "elverson", "elverson (ê/ile/e)" },
         };
 
-        /// Conjuntos derivados dos gêneros (nome calculado em inglês: sujeito/objeto/.../termos).
+        /// Conjuntos no formato português "artigo/pronome/final — termos" (sem calco de "he/him" e sem repetição
+        /// "elu/elu/delu/delu" da concatenação do PronounSets.xml).
         private static readonly Dictionary<string, string> Conjuntos = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
         {
             { "pseudo-plural/they/them/their/theirs/themself/human/child/friend/child/sib/progenitor",
-              "elu/delu/si mesme/pessoa/criança/amigue/filhe/irmane/progenitore" },
+              "ê/elu/e — pessoa, criança, amigue, filhe, irmane, progenitore" },
             { "it/it/its/its/itself/human/child/friend/child/sib/progenitor",
-              "ele ou ela (conforme o nome)/pessoa/criança/amigue/filhe/irmane/progenitore" },
+              "i/ilo/i — pessoa, criança, amigui, filhi, irmani, progenitori" },
             { "he/him/his/his/himself/man/boy/friend/son/brother/father",
-              "ele/dele/si mesmo/homem/menino/amigo/filho/irmão/pai" },
+              "o/ele/o — homem, menino, amigo, filho, irmão, pai" },
             { "she/her/her/hers/herself/woman/girl/friend/daughter/sister/mother",
-              "ela/dela/si mesma/mulher/menina/amiga/filha/irmã/mãe" },
+              "a/ela/a — mulher, menina, amiga, filha, irmã, mãe" },
             { "plural/they/them/their/theirs/themselves/humans/children/friends/children/sibs/progenitors",
-              "eles/deles/si mesmos/humanos/crianças/amigos/filhos/irmãos/progenitores" },
+              "ês/elus/es — pessoas, crianças, amigues, filhes, irmanes, progenitores" },
+            { "elu/elu/delu/delu/si mesme/pessoa/criança/amigue/filhe/irmane/progenitore",
+              "le/elu/e — pessoa, criança, amigue, filhe, irmane, progenitore" },
+            { "ilu/ilu/dilu/dilu/si mesme/pessoa/criança/amigue/filhe/irmane/progenitore",
+              "ê/ilu/e — pessoa, criança, amigue, filhe, irmane, progenitore" },
+            { "ile/ile/dile/dile/si mesme/pessoa/criança/amigue/filhe/irmane/progenitore",
+              "ê/ile/e — pessoa, criança, amigue, filhe, irmane, progenitore" },
+            { "el/el/del/del/si mesme/pessoa/criança/amigue/filhe/irmane/progenitore",
+              "ê/ile/e — pessoa, criança, amigue, filhe, irmane, progenitore" },
         };
 
         public static string Rotulo(string nome)

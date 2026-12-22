@@ -575,3 +575,75 @@ concordância ("ferid**e**") e termos de tratamento ("amigu**e**", "irman**e**")
    `C:\Users\SEU_USUARIO\AppData\LocalLow\Freehold Games\CavesOfQud\Player.log`
    (copie o arquivo para a pasta do projeto ou cole as partes com erro aqui).
 3. Qualquer frase em português que soou estranha, mesmo que "funcione".
+
+---
+
+## 8. Etapa 5 — Campanha, Diálogos e Missões
+
+**Rodada 1 — Joppa, Missões e Ritual da Água (2026-12-16, 8 prints + `Player.log`) — ✅ maioria aprovada, 6 ajustes aplicados**
+- ✅ Chegada em Joppa, diálogo do Mehmet (voz e opções), Ritual da Água com concordância neutra/feminina (`irmane de água`, `irmã de água`, `[encerrar o ritual da água]`), recebimento/conclusão de missões do Argyve no registro, loja do Tam (categorias, itens, tônicos, células de energia).
+- ✅ **`PortugueseQuestLoaderPatch` validado no jogo:** etapa `Retorne a Argyve` concedeu os **75 XP** corretamente (`NV: 1 Exp: 75 / 220`); zero `patch ... ignorado` e zero erros de C#/XML no `Player.log`.
+- ❌→🔧 **Etapa 4 (`Strings.Etapa4.Parte3.xml`):** grito do zelote de Joppa trazia `"no Sacred Well"` → corrigido para `"no Poço Sagrado"`.
+- ❌→🔧 **Etapa 5 / Motor (`PortugueseConversationPatches.cs`):** bloco hardcoded de reputação do Ritual da Água (`Your reputation with ... is ...`, `... can award an additional ... reputation.`) e tags hardcoded de escolha (`[-50 reputation]`, `[begin water ritual; ...]`, `[Accept Quest]`, `[Fight]`, `[Give Books]`, `[Liked by ...]`, etc.) → traduzidos via `WaterRitualDisplayTextPatch` + `ConversationChoiceTagForPatch`/`TryPatch` (+ chave `Converstaion AddSlynthCandidate Tag` em `Strings.Etapa5.UIeDiario.xml`).
+- ❌→🔧 **Etapa 4/5 (`PortugueseMessagePatches.cs`):** `"na seção Locations > Povoados do seu diário"` (`JournalScreen.STR_LOCATIONS` fixo em C#) → substituído `"{{W|Locations > "` por `"{{W|Locais > "`.
+- ❌→🔧 **Etapa 4/5 (`Strings.Fixas.Parte4.xml`):** popup de conclusão de etapa saía `"You have finished the step, Retorne a Argyve, of the quest Traga uma Quinquilharia para Argyve!\nVocê ganha 75 XP!"` porque o padrão guloso `*&#10;You gain {{C|*}} XP!` capturava a 1ª linha sem traduzi-la → trocado para `You gain {{C|*}} XP!` (1 linha), permitindo a tradução linha a linha de ambas as frases.
+- ❌→🔧 **Etapa 3/5 / Motor (`PortugueseConversationPatches.cs`):** `=player.apparentSpecies=` / `=x.species=` saía em inglês (`"human amigue"`) → `SpeciesTokenPatch` traduz todas as 99 espécies do jogo + *Diaspora*, com concordância para `human` (`humano/humana/humane`). Alinhado também `dromade` → `dromad` na fala do Tam (`Strings.Conversations.Joppa.xml`).
+- ❌→🔧 **Etapa 2/4 (`Strings.Etapa4.Parte6.xml`):** `"66/330 lbs."` na tela de comércio → unificado para `"lb"`.
+- ⏳ **Etapa 6 (esperado em inglês por enquanto):** nomes de facções (`the Fellowship of Wardens`, `the Girsh`, `the villagers of Joppa/Shammu/Sutum`) e adjetivo procedural de local (`Pomar de maçãs-estrela remote`).
+- ⏳ **Lote 4 (Etapa 5):** 3 misses no `Player.log` de `Conversation Neelahind.*` e `IQuestKithAndKin.*` (pertencem ao Lote 4 — Bey Lah).
+
+**Rodada 2 — DLC *Diaspora* após atualização `2.0.213.26` (2026-12-18, 1 print) — ❌→🔧 traduzido**
+- ❌→🔧 **Etapa 1/2/3 (`DLC_Diaspora`, novidade da `2.0.213.26`):** o jogo atualizou de `2.0.213.23` para `2.0.213.26` e adicionou o genótipo **`Mutated Spider`** (em inglês na tela *Escolher Linhagem Animal*). Também na mesma atualização entraram a mutação **`Fangs`** (e habilidade `Envenom` + 3 variantes de veneno), 6 personagens prontos do *Diaspora*, `Digging Maw` / `Digging Claw`, a descrição ampliada de camuflagem do camaleão e a troca de `and` por `&&` em `Categories.xml`.
+  - Traduzido em `DLC_Diaspora/Genotypes.xml` (**Aranha Mutante**, sem `<subtypes>`), `BodyObjects.xml` (`BodyMutatedSpider` → **Aranha**), `Strings.DiasporaChargen.xml` (6 linhas de descrição da Aranha Mutante, `&&` em `Categories.xml`, `webwalking` → `sobre teias`, e 5 strings de `Fangs`/`Envenom`), `Mutations.xml` (**Presas**), `Items.MutationEquipment.xml` (`presas` + 3 variantes), `ActivatedAbilities.xml` (**Envenenar** + atualização de `CommandMutatedChameleonCamo`), `Items.xml` (**bocarra escavadora** / **garra escavadora**) e `EmbarkModules.xml` (6 prontos: *Ondina*, *Urso em Dobro*, *Slinx*, *Corvo-de-Fumaça*, *Trepadeira Cospe-Semente*, *Velho Estouro*).
+  - ℹ️ *Besouro Mutante* não apareceu na lista porque `MutatedBeetle.xml` está marcado com `Hidden="true"` no DLC original.
+
+---
+
+### ▶ Bateria de testes final — Etapa 5 completa + *Diaspora* `2.0.213.26` + Sistema Elu (2026-12-21)
+
+> **Antes de começar:** feche o jogo por completo e abra de novo (os 125 arquivos já foram instalados via `deploy_mod.ps1`).
+> Dica: ative `OptionDebugStringTableMisses` nas opções de depuração para o `Player.log` registrar qualquer texto perdido.
+> Ainda **é esperado** em inglês (Etapa 6): nomes de facções (`the Fellowship of Wardens`, `the villagers of ...`, `the Girsh`), segredos da tela de Reputação, textos procedurais de santuários/sultões/vilas aleatórias e livros gerados por Markov (`Corpus/`).
+
+#### Bloco A — Manual, Criação de Personagem (*Diaspora* `2.0.213.26`) e Pronomes (5 min)
+- [ ] **Manual do Jogo** (Menu Principal ou `F1`/Ajuda em jogo): conferir os 12 títulos no índice (`Guia Rápido`, `Atributos`, `Perícias`, `Mutações e Defeitos`, `Artefatos`, `Tônicos`, `Armas e Armaduras`, `Combate`, `Testes de Resistência`, `Custos de Ação`, `Créditos`, `Licenças de Código Aberto`). Abrir `Guia Rápido` e verificar se os atalhos (`~Cmd...`) aparecem renderizados (sem texto cru) e se `Atributos` / `Combate` estão formatados corretamente.
+- [ ] **Aranha Mutante (*Diaspora*):** Novo Jogo → *Animal Mutante* → conferir **Aranha Mutante**, descrição em PT-BR (incluindo *Presas Venenosas*, *sobre teias*, *Pernas Afastadas*), mutação **Presas** e habilidade **Envenenar**; conferir também os 6 personagens prontos do *Diaspora* (*Ondina*, *Urso em Dobro*, *Slinx*, *Corvo-de-Fumaça*, *Trepadeira Cospe-Semente*, *Velho Estouro*).
+- [ ] **Sistema Elu (revisão 2026-12-17):** na criação, conferir rótulos de gênero/pronomes (`não especificade (ê/elu/e)`, `neutro pessoal (i/ilo/i)`, `ê/ile/e` para *ze/zir*, `ê/ilu/e` para *xe/xem*) e confirmar que não há repetição visual (`elu/elu`).
+
+#### Bloco B — Joppa, Missões e Ritual da Água (reteste dos 6 fixes da Rodada 1 — 10 min)
+- [ ] **Zelote de Joppa:** conferir grito `"no Poço Sagrado"` (antes *"no Sacred Well"*).
+- [ ] **Ritual da Água** (Mehmet, Ancião Irudad ou Guardiã Yrame):
+  - Conferir cabeçalho de reputação em PT-BR (sem `"Your reputation with ... is ..."`), tags de escolha (`[iniciar ritual da água; ...]`, `[-50 de reputação]`, `[encerrar o ritual da água]`, `[Aceitar Missão]`, `[Negociar]`) e `água-irmão / água-irmã / água-irmane`.
+  - Conferir que `=player.apparentSpecies=` sai em português (ex.: `"humano"`, `"humana"`, `"humane"`, `"aranha"`, etc. — sem `"human amigue"`).
+- [ ] **Missões e Diário:** aceitar e entregar uma quinquilharia ao Argyve → confirmar popup 100% em PT-BR (`Você concluiu a etapa...` + `Você ganha 75 XP!`), registro `"Locais > Povoados"` (sem `"Locations >"`) e aba de Missões (títulos/etapas/descrições em PT-BR).
+- [ ] **Comércio (Tam):** confirmar peso em `lb` (sem `lbs.`).
+
+#### Bloco C — DLC *Pets of Harvest Dawn* (Livros + Conversas — 10 min)
+- [ ] **Na criação de personagem** (*Escolher Mascote*), abrir o livro de história de 3 ou 4 mascotes diferentes — sugestões para conferir estilo e rimas:
+  - **NaN-N/A** → título **Por Falta de um Alunamento**;
+  - **Frondzie** → título **Novo em Folha**;
+  - **um / outro** (*Nenúfares*) ou **Lusco-Fusco** (*As Corujas Não São o Que Parecem*) → conferir rimas;
+  - **Moldfella** (*Balada do Carnudo*) ou **Abre-Homens** (*Tudo Que É Bom Dura Pouco*, feminino).
+- [ ] **Conversar com mascotes no jogo** (comece com um ou gere outros via `Ctrl+W` digitando o ID exato do blueprint: `Frondzie`, `Moldfella`, `Nanna`, `Lorent Epsome`, `Ercolano`, `Esbear`, `E-Ros`, `Ebenshabat`, `Snakelite`, `Herman`, `Man Opener`):
+  - **Frondzie:** pedir várias piadas (`Conte uma piada, Frondzie.`) e ver o ramo de piada repetida.
+  - **Moldfella:** conferir se as falas de abertura saem limpas (`Problema, Carnudo?`, `Que foi, Carnudo?...` — confirmando que o `ID` com a inicial cortada casou no motor!).
+  - **NaN-N/A (`Nanna`):** conferir registro arcaico (`Saad`, `doce Luna`, `arkhyvo corrompido`) e **Lorent Epsome** (ciano + alertas censurados em vermelho).
+
+#### Bloco D — Livros da Campanha e Lore via `Ctrl+W` (5–10 min)
+Use `Ctrl+W` (Wish) em um save descartável e digite o nome do blueprint do item ou comando:
+- [ ] `Corpus` → abrir o *Corpus Choliys* e conferir se as curas procedurais (`=IS1=`, `=GR1=`...) renderizam os líquidos/ingredientes sem tokens crus.
+- [ ] `Across1` e `MurmursPrayer` → conferir o prefácio unificado de *Através do Moghra'yi* e a moldura ASCII de *Oração aos Murmúrios* (e *Canção do Urso-Celeste* na estante da Palafita ou estátuas/saques).
+- [ ] `reshephgospel` → abrir o Diário (`J`) na aba *Histórias de Sultões* (Resheph) e conferir os Evangelhos com datas em **`AR`** / **`DR`** e nomes em PT-BR.
+
+#### Bloco E — Hubs Avançados, Pronomes Neutros e Fim de Jogo via `Ctrl+W` (10–15 min, em save descartável!)
+Use `Ctrl+W` → `god` (invencibilidade) e teste saltos rápidos pelos hubs da Etapa 5:
+- [ ] **Portão do Pedrisco (`gritgate` ou `stage3`):** falar com **Otho**, **Q Girl**, **Mafeo** e **Barathrum** (conferir vozes, *quetzal!*, interfones).
+- [ ] **Terra Franca de Yd (`ydfreehold`):** falar com **Goek**, **Bep**, **Une**, **Tillifergaewicz** e **ManyEyes** (conferir se o readout criptografado em ciano dispara normalmente — `*READOUT*`).
+- [ ] **Tumba dos Devoradores (`tombbetastart` / `tombbetainside`):** falar com **Agyra** e **Vivira** (Mopango — confirmar linguagem neutra integral `ê/ile/e`, incluindo *"umes aes outres"* na explicação de pronome da Agyra!), **Shomer das Águas da Chuva** (registro arcaico `vós/tu`) e Quatro Filhos.
+- [ ] **Chavvah (`chavvah:warp`):** falar com **Chavvah**, **Tikva** (3ª pessoa `i/ilo/i`), **Tzedech** e **Santalalotze** (`ê/ilu/e`).
+- [ ] **Fim de Jogo (`postgolem` ou `stage10`/`stage11`):** conferir diálogos tardios de **Resheph** (readout `*READOUT*` funcionando) / hologramas / Coda, se quiser dar uma espiada sem spoiler excessivo.
+
+#### Bloco F — Verificação do `Player.log`
+- [ ] Abrir `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Player.log` após a rodada e verificar:
+  - **Zero** linhas `TraducaoPTBR: patch ... ignorado` e **zero** exceções de XML/C# do mod;
+  - Mandar os prints e o trecho final do `Player.log` (se aparecer algum `String table miss` de Etapa 1–5 ou frase estranha em PT-BR).

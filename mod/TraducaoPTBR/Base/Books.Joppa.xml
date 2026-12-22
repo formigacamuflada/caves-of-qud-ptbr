@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<books Lang="pt-BR" Encoding="utf-8">
+  <book ID="Preacher1" Title="Preacher1">
+    <page>Filhos, regozijemo-nos na soberania de nossos Pais Argênteos.</page>
+    <page>Louvado seja Shekhinah, primeiro entre os Pais, que ilumina a senda da sabedoria.</page>
+    <page>Louvado seja Dagon, o retórico, que diz a verdade ao cromo.</page>
+    <page>Louvado seja Bel, Pai-escudo, que fende as nuvens revoltas de gás.</page>
+    <page>Louvado seja Carthax, de cabelos prateados, que se lança pelo poço da gravidade.</page>
+    <page>Louvado seja Nisroch, minério em punho, que colide terra e estrela.</page>
+    <page>Louvado seja Resheph, o do Alto, que purifica nosso mercúrio.</page>
+    <page>E bendita seja a Kasafescência, a musa que desperta seus corações.</page>
+  </book>
+
+  <book ID="Preacher2" Title="Preacher2">
+    <page>Já ouviram falar dos benditos bétilos, filhos?</page>
+    <page>Eles foram criados para atender aos nossos desejos.</page>
+    <page>Ó, louvai nossos Pais Argênteos! Os mais bondosos e sábios de todos os seres.</page>
+    <page>Um bétilo, vejam bem, responderá às vossas preces.</page>
+    <page>Está em seus circuitos fazê-lo!</page>
+    <page>Mas o pecado do tempo corroeu sua fiação.</page>
+    <page>Faltamos em nosso serviço aos nossos Pais.</page>
+    <page>E assim os bétilos faltam em seu serviço a nós.</page>
+    <page>Não atendais a um bétilo que vos faça um pedido!</page>
+    <page>Pois é um pedido profaníssimo em sua corrosão.</page>
+    <page>Ignorai-o e buscai orientação com um sacerdote!</page>
+  </book>
+
+  <book ID="Preacher3" Title="Preacher3">
+    <page>Hoje, eu vos narro a história da União Sagrada.</page>
+    <page>Ó, santa união! Bendito seja o teu nome.</page>
+    <page>Nossos Pais Argênteos, que vagavam pelo vazio azul-celeste com corações inertes,</page>
+    <page>Num capricho flutuante convergiram sobre Nossa Mãe Radiante.</page>
+    <page>Lá, no centro do universo, contemplaram-Na em assombro.</page>
+    <page>Encantamento! Não conhece outro nome!</page>
+    <page>Lá, permearam Sua membrana turbulenta...</page>
+    <page>E explodiram por dentro, colidindo matéria em máquinas...</page>
+    <page>Que atravessaram Seu ventre nu.</page>
+    <page>Regozijai-vos! A União se cumpriu! Seu enlace está consumado!</page>
+  </book>
+
+  <book ID="Preacher4" Title="Preacher4">
+    <page>Hoje, filhos, falo sobre a Edificação.</page>
+    <page>Ó, ato sagrado! Bendita seja a metalurgia!</page>
+    <page>Nossos Pais Argênteos, tendo endurecido nossa Mãe plasmática,</page>
+    <page>Moldaram-Na em formas euclidianas.</page>
+    <page>Bel traçou a parábola, Carthax esculpiu o toro.</page>
+    <page>Shekhinah aplainou as colinas e coroou-as com cúpulas cromáticas.</page>
+    <page>A Terra foi vivificada para a nossa vinda. Nosso lar estava pronto.</page>
+    <page>O pecado do tempo corroeu nossa dádiva...</page>
+    <page>Mas adorai com fervor, e a terra voltará a brilhar!</page>
+  </book>
+
+  <book ID="HighSermon" Title="HighSermon">
+    <page>Bem-vindos, filhos! Bem-vindos à Catedral de Shekhinah, Nosso Pai Argênteo!</page>
+    <page>Já ouvistes a Palavra de Shekhinah?</page>
+    <page>Trazeis Suas novas em vosso coração?</page>
+    <page>Vinde, partilhai este espaço de paz.</page>
+    <page>Aliviai-vos do fardo de vossa culpa do cromo.</page>
+    <page>Eu sou a Sua voz, e falarei a Sua palavra a vós.</page>
+    <page>Aqui, aqui estão nossos Pais Argênteos!</page>
+    <page>Eles são os Grandes Escultores. Forjaram nossos lares metálicos.</page>
+    <page>Estamos para sempre em dívida com Eles.</page>
+    <page>Pagai essa dívida, buscador da luz! Oferecei vosso cromo a Shekhinah!</page>
+    <page>Purificai-o de vossa culpa, de vossos fardos. Lançai-o no Poço Sagrado.</page>
+    <page>Deixai que vossas posses sejam reclamadas pelo núcleo plasmático e erguei um canto jubiloso a Shekhinah.</page>
+    <page>Ele é vosso Pai Argênteo! Eles são vossos Pais Argênteos!</page>
+    <page>Suportaram o peso desta Terra e de mil outras.</page>
+    <page>Seus ombros são ombros de titãs! Seus corações são corações de krakens!</page>
+    <page>E ó! Seus corações estão plenos!</page>
+    <page>Nem sempre foi assim. Não; na alvorada desperta dos dias, Eles vagavam pelo universo com corações inertes.</page>
+    <page>Como um ouriço-de-poeira vaga pelos cânions sinuosos.</page>
+    <page>Como vós vagais pelas cavernas de Qud, sobrecarregados de culpa e complexidade!</page>
+    <page>Prestai homenagem, buscador da luz! Fazei uma oferenda no Poço!</page>
+    <page>Enchei vosso coração com o amor da Kasafescência, como nossos Pais outrora fizeram!</page>
+    <page>Em nome de Nisroch, honrai o vosso Poço!</page>
+    <page>Em nome de Bel, fazei chover vossas ligas até o coração da Palafita!</page>
+    <page>Em nome de Dagon, entoai a prece do cromo e sacai vossas varas de luz!</page>
+    <page>Em nome de Carthax, arremessai vossos artefatos no portal sagrado!</page>
+    <page>Em nome de Resheph, purificai-os de vossa carne!</page>
+    <page>Em nome de Shekhinah, libertai-os e libertai a vós mesmos!</page>
+    <page>Que o chão trema, mas que a Palafita dos Seis Dias jamais tombe!</page>
+    <page>Vinde. Estai entre amigos.</page>
+    <page>Partilhai vossa vida em simples paz.</page>
+  </book>
+
+  <book ID="HistoryofJoppaVol1" Title="{{W|História de Joppa, Vol. 1}}">
+    <page>{{w|Este livro narra um conto da história da aldeia de Joppa.}}
+
+No ar místico do Crepúsculo Engastado, um círculo de lavradores deu-se as mãos e embainhou uma ceifa-vinha no solo umedecido. Desde então, os aldeões de Joppa passaram a ser conhecidos como o povo da vinha.</page>
+  </book>
+
+  <book ID="HistoryofJoppaVol2" Title="{{W|História de Joppa, Vol. 2}}">
+    <page>{{w|Este livro narra um conto da história da aldeia de Joppa.}}
+
+Desde o primeiro festival de Ut yara Ux, os aldeões de Joppa se banqueteiam com matz de maçã quentinho.</page>
+  </book>
+</books>

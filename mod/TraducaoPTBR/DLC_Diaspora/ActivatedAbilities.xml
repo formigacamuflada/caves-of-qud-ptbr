@@ -50,7 +50,9 @@
   </ability>
   <ability Command="CommandMutatedChameleonCamo">
     <description>
-      <p>Camufle-se.</p>
+      <p>Você se camufla para se misturar aos arredores.</p>
+      <p>Quando ativada, a maioria das criaturas não nota você, a menos que esteja adjacente.</p>
+      <p>Criaturas com audição aguçada ou olfato aguçado podem detectar você.</p>
     </description>
   </ability>
   <ability Command="CommandMutatedApeTaunt">
@@ -102,6 +104,19 @@ Quando ativado, as flechas disparadas pelo seu arco teleguiado tentam traçar um
   <ability Command="CommandTogglePsionicHandMelee">
     <description>
       <p>Sua mão psiônica realiza ataques automáticos secundários.</p>
+      <statline Name="Cooldown" DisplayName="Recarga" />
+    </description>
+  </ability>
+  <ability Command="CommandEnvenom">
+    <description>
+      <p>Você morde com suas presas, acertando automaticamente, penetrando ao menos uma vez e aplicando seu veneno <stat Name="VenomType" />.</p>
+      <br />
+      <statline Name="Damage" DisplayName="Dano das presas" />
+      <switch Name="VenomType">
+        <case Value="paralyzing"><p>O veneno paralisa oponentes por <stat Name="Duration" />.</p></case>
+        <case Value="confusing"><p>O veneno desnorteia oponentes por <stat Name="Duration" />.</p></case>
+        <case Value="poisonous"><p>O veneno envenena oponentes por <stat Name="Duration" />.</p></case>
+      </switch>
       <statline Name="Cooldown" DisplayName="Recarga" />
     </description>
   </ability>

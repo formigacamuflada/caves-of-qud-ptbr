@@ -166,7 +166,7 @@
   <string Context="Mensagem Fixa" ID="You have failed the quest *!">Você fracassou na missão {1}!</string>
   <string Context="Mensagem Fixa" ID="You have failed the step, {{R|*}}, of the quest *!">Você fracassou na etapa {{R|{1}}} da missão {2}!</string>
   <string Context="Mensagem Fixa" ID="You have completed the quest *!">Você concluiu a missão {1}!</string>
-  <string Context="Mensagem Fixa" ID="*&#10;You gain {{C|*}} XP!">{1}&#10;Você ganha {{C|{2}}} XP!</string>
+  <string Context="Mensagem Fixa" ID="You gain {{C|*}} XP!">Você ganha {{C|{1}}} de XP!</string>
   <string Context="Mensagem Fixa" ID="You are promoted to the * of *.">Você ascende ao posto de {2}.</string>
 
   <!-- ITombAnchorSystem.cs -->

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<embarkmodules Lang="pt-BR" Encoding="utf-8">
+  <module Class="XRL.CharacterBuilds.Qud.QudPregenModule" Load="Merge">
+    <pregens>
+      <!-- Sangues-Puros -->
+      <pregen ID="Undine" Name="Ondina">
+        <description>
+{{c|∙}} Combatente corpo a corpo baseado em agilidade
+{{c|∙}} Ataca a distância 2 usando lanças
+{{c|∙}} Build inicial com {{W|alta sobrevivência}}
+        </description>
+      </pregen>
+
+      <!-- Animais e Plantas Mutantes -->
+      <pregen ID="Bears Repeating" Name="Urso em Dobro">
+        <description>
+{{c|∙}} Combatente corpo a corpo poderoso
+{{c|∙}} Ruge para inimigos para derrubá-los
+{{c|∙}} Cria cópias de si mesmo como aliadas
+{{c|∙}} Build inicial com {{W|alta sobrevivência}}
+        </description>
+      </pregen>
+
+      <pregen ID="Slinx" Name="Slinx">
+        <description>
+{{c|∙}} Híbrido focado em furtividade
+{{c|∙}} Evita detecção com camuflagem
+{{c|∙}} Atravessa paredes por faseamento
+{{c|∙}} Build inicial com {{W|sobrevivência média}}
+        </description>
+      </pregen>
+
+      <pregen ID="Smoke Crow" Name="Corvo-de-Fumaça">
+        <description>
+{{c|∙}} Conjurador à distância baseado em fogo
+{{c|∙}} Evita inimigos na superfície com voo perfeito
+{{c|∙}} Começa nos ermos
+{{c|∙}} Build inicial {{W|desafiadora}}
+        </description>
+      </pregen>
+
+      <pregen ID="Seed-Spitting Vine" Name="Trepadeira Cospe-Semente">
+        <description>
+{{c|∙}} Combatente principalmente à distância
+{{c|∙}} Cospe sementes nos inimigos
+{{c|∙}} Pode escalar paredes
+{{c|∙}} Build inicial com {{W|alta sobrevivência}}
+        </description>
+      </pregen>
+
+      <pregen ID="Ol' Popper" Name="Velho Estouro">
+        <description>
+{{c|∙}} Híbrido de combate corpo a corpo, à distância e conjuração
+{{c|∙}} Muito blindado e com pontos de vida abundantes
+{{c|∙}} Arremessa bagas explosivas
+{{c|∙}} Move-se lentamente
+{{c|∙}} Começa nos ermos
+{{c|∙}} Build inicial {{W|desafiadora}}
+        </description>
+      </pregen>
+    </pregens>
+  </module>
+</embarkmodules>
