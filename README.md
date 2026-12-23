@@ -65,6 +65,8 @@ caves-of-qud-ptbr/
 
 ## 🚀 Como Instalar
 
+> **⚠️ Requisito (enquanto a v2.0.213+ estiver em beta):** na Steam, clique com o botão direito em *Caves of Qud* → **Propriedades → Betas** → selecione **`lang-experimental`** ou **`diaspora`** (que incluem o seletor nativo de idiomas `XRL.Language`). Dentro do jogo, ative **Permitir mods com scripts** (*Allow scripting mods*) quando solicitado.
+
 ### Via Oficina da Steam (Recomendado — 1 clique)
 1. Inscreva-se no mod oficial na Oficina da Steam: **[Tradução Português (Brasil) — PT-BR (100% + DLCs)](https://steamcommunity.com/sharedfiles/filedetails/?id=3861474014)**.
 2. Abra o **Caves of Qud**, acesse **Mods**, habilite **Tradução Português (Brasil)** e confirme para reiniciar.
