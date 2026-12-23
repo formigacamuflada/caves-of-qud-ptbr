@@ -25,3 +25,6 @@ LibraryCorpus.json
 
 # Codigo descompilado do jogo (consulta local; nunca publicar)
 .decomp/
+
+# Pacotes de release gerados localmente (subir em GitHub Releases)
+dist/

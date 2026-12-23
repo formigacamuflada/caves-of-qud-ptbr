@@ -906,7 +906,7 @@ namespace TraducaoPTBR.Language
                 else if (string.Equals(st, "sculpture", StringComparison.OrdinalIgnoreCase)) { tipoPt = "escultura"; masc = false; }
                 else if (!string.IsNullOrEmpty(st) && !string.Equals(st, "statue", StringComparison.OrdinalIgnoreCase)) { tipoPt = st.ToLowerInvariant(); }
 
-                string criatura = creatureObject.an(int.MaxValue, null, null, AsIfKnown: false, Single: false, NoConfusion: false, NoColor: false, Stripped: true, WithoutTitles: false, Short: true, BaseOnly: true);
+                string criatura = creatureObject.GetDisplayName(int.MaxValue, null, null, AsIfKnown: false, Single: false, NoConfusion: false, NoColor: false, Stripped: true, ColorOnly: false, Visible: true, WithoutTitles: false, ForSort: false, Short: true, BaseOnly: true, WithIndefiniteArticle: true, WithDefiniteArticle: false);
 
                 if (__instance.ParentObject.Render != null)
                 {

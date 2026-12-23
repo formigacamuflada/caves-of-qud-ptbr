@@ -543,6 +543,29 @@ namespace TraducaoPTBR.Language
                 return char.ToUpperInvariant(replacement[0]) + replacement.Substring(1);
             return replacement;
         }
+
+        /// Conjuga um verbo em português para o objeto dado (mesma regra de GameObjectGetVerbPatch,
+        /// sem depender do método obsoleto GameObject.GetVerb).
+        public static string ForObject(GameObject obj, string verb, bool prependSpace = true, bool adjunctAntecedent = false, bool secondPerson = true, bool asIfKnown = false)
+        {
+            if (string.IsNullOrEmpty(verb)) return string.Empty;
+            bool plural = false;
+            try
+            {
+                bool youSubject = secondPerson && obj != null && obj.IsPlayer() && Grammar.AllowSecondPerson;
+                if (!adjunctAntecedent && !youSubject && obj != null)
+                    plural = obj.GetPlurality(asIfKnown);
+                if (youSubject && !adjunctAntecedent)
+                {
+                    var prov = obj.GetPronounProvider();
+                    plural = prov != null && HarmonyLib.Traverse.Create(prov).Property("Plural").GetValue<bool>()
+                        && !HarmonyLib.Traverse.Create(prov).Property("PseudoPlural").GetValue<bool>();
+                }
+            }
+            catch (Exception) { plural = false; }
+            string conj = Conjugate(verb.Trim(), plural);
+            return prependSpace ? " " + conj : conj;
+        }
     }
 
     /// GameObject.GetVerb: flexiona o verbo conforme o sujeito (você/singular → forma dada; plural → plural).
@@ -553,25 +576,7 @@ namespace TraducaoPTBR.Language
         {
             if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Verb) || PortugueseVerbs.LooksEnglish(Verb))
                 return;
-            // Mesma lógica do jogo (GameObject.GetVerb), exceto o "singular they" (pseudoplural):
-            // em português, uma pessoa com pronome neutro continua com o verbo no singular.
-            bool plural = false;
-            try
-            {
-                bool youSubject = SecondPerson && __instance != null && __instance.IsPlayer() && Grammar.AllowSecondPerson;
-                if (!AdjunctAntecedent && !youSubject && __instance != null)
-                    plural = __instance.GetPlurality(AsIfKnown);
-                // Jogador com o conjunto de pronomes plural ("vocês", PronounSets.xml plural/player): "Vocês acariciam".
-                if (youSubject && !AdjunctAntecedent)
-                {
-                    var prov = __instance.GetPronounProvider();
-                    plural = prov != null && HarmonyLib.Traverse.Create(prov).Property("Plural").GetValue<bool>()
-                        && !HarmonyLib.Traverse.Create(prov).Property("PseudoPlural").GetValue<bool>();
-                }
-            }
-            catch (Exception) { plural = false; }
-            string conj = PortugueseVerbs.Conjugate(Verb.Trim(), plural);
-            __result = PrependSpace ? " " + conj : conj;
+            __result = PortugueseVerbs.ForObject(__instance, Verb, PrependSpace, AdjunctAntecedent, SecondPerson, AsIfKnown);
         }
     }
 

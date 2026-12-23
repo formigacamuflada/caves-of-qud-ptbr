@@ -83,6 +83,8 @@ def validate() -> int:
     for path in sorted(mod_dir.rglob("*")):
         if not path.is_file():
             continue
+        if path.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".ico"}:
+            continue
         rel = path.relative_to(mod_dir)
         try:
             raw_text = path.read_text(encoding="utf-8")

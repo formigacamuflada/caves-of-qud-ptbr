@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <embarkmodules Lang="pt-BR" Encoding="utf-8">
-  <module Class="XRL.CharacterBuilds.Qud.QudPregenModule" Load="Merge">
+  <module Class="XRL.CharacterBuilds.Qud.QudPregenModule">
     <pregens>
       <!-- Sangues-Puros -->
       <pregen ID="Undine" Name="Ondina">

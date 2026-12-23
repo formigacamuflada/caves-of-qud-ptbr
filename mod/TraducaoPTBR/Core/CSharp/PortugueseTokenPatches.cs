@@ -230,7 +230,7 @@ namespace TraducaoPTBR.Language
         public static void Postfix(GameObject Object, ref string __result)
         {
             if (!PortugueseGrammarHelper.IsPortugueseActive || Object == null) return;
-            try { __result = Object.GetVerb("está", PrependSpace: false); } catch (Exception) { }
+            try { __result = PortugueseVerbs.ForObject(Object, "está", prependSpace: false); } catch (Exception) { }
         }
     }
 
@@ -257,7 +257,7 @@ namespace TraducaoPTBR.Language
                 string name = __originalMethod.Name;
                 bool cap = name == "get_Itis" || name == "get_Ithas";
                 string verbo = name.EndsWith("is", StringComparison.OrdinalIgnoreCase) ? "está" : "tem";
-                string texto = PortugueseTokens.Sujeito(__instance) + __instance.GetVerb(verbo, PrependSpace: true);
+                string texto = PortugueseTokens.Sujeito(__instance) + PortugueseVerbs.ForObject(__instance, verbo, prependSpace: true);
                 __result = PortugueseTokens.Capitalizar(texto, cap);
             }
             catch (Exception) { }
@@ -276,8 +276,9 @@ namespace TraducaoPTBR.Language
             try
             {
                 string verb = Context.Parameters.Count >= 1 ? Context.Parameters[0] : Context.Default;
+                if (string.IsNullOrEmpty(verb) || PortugueseVerbs.LooksEnglish(verb)) return true;
                 Context.Value.Append(PortugueseTokens.Sujeito(Object))
-                    .Append(Object.GetVerb(verb, PrependSpace: true, PronounAntecedent: true));
+                    .Append(PortugueseVerbs.ForObject(Object, verb, prependSpace: true));
                 if (Context.Capitalize) Translator.InitUpper(Context.Value);
                 return false;
             }
