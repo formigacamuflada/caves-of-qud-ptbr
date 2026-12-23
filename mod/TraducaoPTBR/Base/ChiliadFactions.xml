@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<factions Lang="pt-BR" Encoding="utf-8">
+  <faction Name="Sludges" DisplayName="lodos" />
+  <faction Name="Soups" DisplayName="caldos">
+    <interests>
+      <interest Tags="soups" Description="sopas" />
+      <interest Tags="stews" Description="ensopados" />
+      <interest Tags="messes" Description="gororobas de todo tipo" />
+    </interests>
+  </faction>
+  <faction Name="Gelatinous Polyhedra" DisplayName="poliedros gelatinosos">
+    <interests>
+      <interest Tags="shapes" WillBuy="true" WillSell="false" Description="formas e volumes teóricos" />
+    </interests>
+  </faction>
+  <faction Name="Jellies" DisplayName="geleias">
+    <interests>
+      <interest Tags="gelatin" WillBuy="false" WillSell="true" Description="refeições feitas de gelatina" />
+    </interests>
+  </faction>
+  <faction Name="Slimes" DisplayName="limos" />
+  <faction Name="Amoeba" DisplayName="amebas">
+    <interests>
+      <interest Tags="adhesion" WillBuy="true" WillSell="false" Description="adesão celular" />
+    </interests>
+  </faction>
+  <faction Name="Algae" DisplayName="algas">
+    <interests>
+      <interest Tags="lakesrivers" Description="as localizações de lagos e rios" />
+    </interests>
+  </faction>
+  <faction Name="Cocci" DisplayName="cocos">
+    <interests>
+      <interest Tags="moistproteinrich" Description="as localizações de ambientes úmidos e ricos em proteínas" />
+      <interest Tags="skinnasal" Description="pele e cavidades nasais" />
+    </interests>
+  </faction>
+  <faction Name="Bacilli" DisplayName="bacilos">
+    <interests>
+      <interest Tags="moistproteinrich" Description="as localizações de ambientes úmidos e ricos em proteínas" />
+      <interest Tags="sporedispersal" Description="dispersão de esporos" />
+    </interests>
+  </faction>
+  <faction Name="Spirilla" DisplayName="espirilos">
+    <interests>
+      <interest Tags="moistproteinrich" Description="as localizações de ambientes úmidos e ricos em proteínas" />
+      <interest Tags="spirals" Description="espirais" />
+    </interests>
+  </faction>
+  <faction Name="Vibrios" DisplayName="vibriões">
+    <interests>
+      <interest Tags="moistproteinrich" Description="as localizações de ambientes úmidos e ricos em proteínas" />
+      <interest Tags="coves" WillBuy="true" WillSell="false" Description="as localizações de enseadas e estuários" />
+    </interests>
+  </faction>
+  <faction Name="Spirochaetes" DisplayName="espiroquetas">
+    <interests>
+      <interest Tags="moistproteinrich" Description="as localizações de ambientes úmidos e ricos em proteínas" />
+      <interest Tags="spirals" Description="espirais" />
+    </interests>
+  </faction>
+  <faction Name="Methanogens" DisplayName="metanogênicos">
+    <interests>
+      <interest Tags="methane" WillBuy="false" WillSell="true" Description="as localizações de pântanos de metano" />
+    </interests>
+  </faction>
+  <faction Name="Thermoacidophiles" DisplayName="termoacidófilos" />
+  <faction Name="Halophiles" DisplayName="halófilos" />
+  <faction Name="Molds" DisplayName="bolores">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="as localizações de coisas mortas" />
+      <interest Tags="network" Description="topologia de redes" />
+    </interests>
+  </faction>
+  <faction Name="Mushrooms" DisplayName="cogumelos">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="as localizações de coisas mortas e chapeleiros" />
+    </interests>
+  </faction>
+  <faction Name="Rusts" DisplayName="ferrugens">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="as localizações de coisas mortas" />
+    </interests>
+  </faction>
+  <faction Name="Smuts" DisplayName="carvões">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="as localizações de coisas mortas" />
+      <interest Tags="plantlairs" Description="as localizações de covis de plantas" />
+    </interests>
+  </faction>
+  <faction Name="Mildews" DisplayName="mofos">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="as localizações de coisas mortas" />
+      <interest Tags="moldelders" Description="as localizações de mentores de bolor" />
+    </interests>
+  </faction>
+  <faction Name="Yeasts" DisplayName="leveduras">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="as localizações de coisas mortas" />
+      <interest Tags="beerbreadwine" WillBuy="false" WillSell="true" Description="cerveja, pão e vinho" />
+    </interests>
+  </faction>
+  <faction Name="Crystal" DisplayName="coisas-cristal abertas que reluzem">
+    <interests>
+      <interest Tags="thingsunknown" Description="coisas que outros jamais poderiam saber" />
+    </interests>
+  </faction>
+  <faction Name="Snailfolk" DisplayName="povo-caracol">
+    <interests>
+      <interest Tags="soups" Description="sopas" />
+      <interest Tags="stews" Description="ensopados" />
+      <interest Tags="teas" Description="chás" />
+    </interests>
+  </faction>
+  <faction Name="Walking Ibes" DisplayName="ibis andantes">
+    <interests>
+      <interest Tags="talltrees" WillBuy="true" WillSell="false" Description="as localizações de árvores altas" />
+      <interest Tags="music" WillBuy="false" WillSell="true" Description="apresentações musicais" />
+    </interests>
+  </faction>
+  <faction Name="Elephantines" DisplayName="elefantinos" />
+  <faction Name="Yanshufim" DisplayName="yanshufim" FormatWithArticle="true">
+    <interests>
+      <interest Tags="astral" WillBuy="true" WillSell="false" Description="localizações de fraqueza astral" />
+    </interests>
+  </faction>
+  <faction Name="Foxen" DisplayName="raposos">
+    <interests>
+      <interest Tags="games" Description="jogos de azar" />
+      <interest Tags="rivers" Description="a localização de rios" />
+    </interests>
+  </faction>
+  <faction Name="Batfolk" DisplayName="povo-morcego">
+    <interests>
+      <interest Tags="caves" Description="cavernas" />
+      <interest Tags="vaultedroofs" WillBuy="true" WillSell="false" Description="as localizações de tetos abobadados" />
+    </interests>
+  </faction>
+  <faction Name="Nephilim">
+    <interests>
+      <interest Tags="becoming" Description="tornar-se criaturas de sentido e propósito" />
+      <interest Tags="managingCult" Description="a gestão de adoradores" />
+    </interests>
+  </faction>
+  <faction Name="Knight Liminal" DisplayName="Cavaleiros Liminares" FormatWithArticle="true">
+    <interests>
+      <interest Tags="limen" Description="o Límen" />
+    </interests>
+  </faction>
+  <faction Name="Quetzal Council" DisplayName="Conselho Quetzal" FormatWithArticle="true">
+    <interests>
+      <interest Tags="self-sovereignty" Description="autossoberania" />
+      <interest Tags="plaguemitigation" Description="a mitigação de pragas" />
+    </interests>
+  </faction>
+  <faction Name="Chiliad Mamon" DisplayName="Netos de Mamon" FormatWithArticle="true">
+    <interests>
+      <interest Tags="generationaltrauma" Description="o trauma das cicatrizes geracionais" />
+    </interests>
+  </faction>
+</factions>

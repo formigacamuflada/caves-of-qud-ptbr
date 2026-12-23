@@ -272,6 +272,8 @@ namespace TraducaoPTBR.Language
                     return false;
                 var bp = obj.GetBlueprint();
                 if (bp == null) return false;
+                // Babuínos comuns herdam de BaseApe/BaseHumanoid, mas "babuíno" é epiceno (masculino) em PT-BR
+                if (bp.DescendsFrom("BaseBaboon")) return true;
                 if (!bp.DescendsFrom("BaseAnimal") && !bp.DescendsFrom("Animal")) return false;
                 if (bp.DescendsFrom("BaseHumanoid") || bp.DescendsFrom("Humanoid") || bp.DescendsFrom("Goatfolk")
                     || bp.DescendsFrom("BaseHindren") || bp.DescendsFrom("BaseUrshiib") || bp.DescendsFrom("BaseDromad")

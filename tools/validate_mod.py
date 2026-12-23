@@ -40,7 +40,9 @@ def normalize_token(key: str) -> str:
     if m:
         return (m.group(1) or "").lower() + "<verbo>"
     # =x.name=, =x.the.name=, =x.a.name= são o mesmo nome com artigo diferente: trocar o artigo é tradução legítima.
-    return re.sub(r"\.(the|a|an)\.name\b", ".name", key.lower())
+    # |possessive também pode ser removido em PT-BR (trocado por "de =x=").
+    key = re.sub(r"\|possessive\b", "", key.lower())
+    return re.sub(r"\.(the|a|an)\.name\b", ".name", key)
 
 
 def check_shader_balance(text: str) -> str | None:

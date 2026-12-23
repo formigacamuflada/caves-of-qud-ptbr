@@ -455,3 +455,78 @@ Implementação via tabela `Base/Strings.PartesDoCorpo.xml` (`Context="Parte do 
 * **DLC *Pets of Harvest Dawn* — Livros de história (`DLC_PetsPack1/Books.xml`):**
   * `I Love You` **Eu Te Amo** *(E-Ros)* | `The Juice Is Inside` **O Suco Está Lá Dentro** *(Ebenshabat)* | `Nenuphars` **Nenúfares** *(um / outro, rimado)* | `The Semiotics of Furniture` **A Semiótica da Mobília** *(Ercolano)* | `Espers, Starapples, and Honey` **Espers, Maçãs-Estrela e Mel** *(Esbear)* | `Feeling Vine` **Novo em Folha** *(Frondzie)* | `The Owls Are Not What They Seem` **As Corujas Não São o Que Parecem** *(Lusco-Fusco, rimado)* | `Apology Letter` **Carta de Desculpas** *(Herman)* | `Courage and Sense` **Coragem e Bom Senso** *(Hylaeus)* | `An Important Fish` **Um Peixe Importante** *(peixe importante)* | `Iopinax the Younger` **Iopinax, o Jovem** *(Iopinax)* | `An Uplifting Substitution` **Uma Substituição Elevadora** *(Lorent Epsome)* | `The Treachery of Frogs` **A Traição das Rãs** *(Lyy)* | `Good Things Don't Last` **Tudo Que É Bom Dura Pouco** *(Abre-Homens, F)* | `Ballad of Fleshy` **Balada do Carnudo** *(Moldfella; `Fleshy` = **Carnudo**)* | `For Want of a Lune-Up` **Por Falta de um Alunamento** *(NaN-N/A)* | `Promotional Materials` **Material Promocional** *(Snakelite)* | `Little Hoof` **Casquinho** *(Uthabatafah)*.
 * **DLC *Pets of Harvest Dawn* — Direção de voz (`DLC_PetsPack1/Strings.Conversations.xml`):** alinhada aos nomes/gêneros de `DLC_PetsPack1/Objects.xml`; **E-Ros** e **Ebenshabat** em CAIXA ALTA; **Ercolano** zen (*O Intervalo é Periódico*); **Esbear** hesitante com pontuação quebrada; **Frondzie** com trocadilhos stand-up adaptados ao PT-BR; **Herman** com gorgolejos insistindo ser "um humano normal"; **Lorent Epsome** cortês em ciano com censuras vermelhas (*Honorário Binário*); **Moldfella** tratando o jogador como mascote (*Carnudo*, corrigindo no PT-BR o bug das 9 iniciais cortadas no XML original, mantendo o `ID` original intacto); **NaN-N/A** arcaico-medieval (`Saad`, `vós/vossa`, `doce Luna`, `arkhyvo corrompido`) alinhado ao Shomer do Lote 6; **Snakelite** em comercial retrô com travamentos (`É o Snakelite!`, `Revestimento Saf-T`, `Lente Saf-T`); tokens `=EitherOrWhisper=`, `=MARKOVSENTENCE|weirdify=` e `=MARKOVSENTENCE|fish=` preservados.
+
+---
+
+## 10. Procedural, Facções, Nomes e Lore (Etapa 6)
+
+### Lote 1 — Facções, Segredos da Reputação, Bétilos Cintilantes e Remanescentes `2.0.213.26` (aprovado em 2026-12-22)
+
+* **Facções Base (`Factions.xml`):**
+  * `grazing hedonists` **hedonistas de pasto** | `winged mammals` **mamíferos alados** | `unshelled reptiles` **répteis sem casco** | `highly entropic beings` **seres altamente entrópicos** | `newly sentient beings` **seres recém-sencientes** | `mysterious strangers` **estranhos misteriosos** | `water barons` **barões da água**
+  * `Merchants' Guild` **Guilda dos Mercadores** | `Farmers' Guild` **Guilda dos Lavradores** | `villagers of Joppa / Kyakukya / Ezra` **aldeões de Joppa / Kyakukya / Ezra** | `hindren of Bey Lah` **hindren de Bey Lah** | `denizens of the Yd Freehold` **habitantes da Terra Franca de Yd** | `dromad merchants` **mercadores dromad**
+  * `swine` **suínos** | `oozes` **gosmas** | `succulents` **suculentas** | `urchins` **ouriços** | `domesticated` **domesticad{g:o:a:e}**
+  * Postos Barathrumitas: `apprentice` **aprendiz** | `journeyfriend` **companheire de jornada** | `disciple` **discípulo** | `meyvn` **meyvn** *(mantido)*
+  * Demais facções seguem §§2, 7 e 9 (`Templários de Putus`, `Consórcio de Phyta`, `Sociedade dos Guardiões`, `Culto do Cordeiro Enrodilhado`, `Filhas do Exílio`, `Filhos de Mamon`, `Mecanimistas`, `Barathrumitas`, `Buscadores da Senda sem Vista`, `espectros do Giro`, `Chavvah, a Árvore da Vida`, `tribo Naphtaali/Issachari`, `snapjaws`, `goatfolk`, `cragmensch`, `svardym`, `mopango`, `Girsh`).
+  * **Artigos de facção:** tratados via `Core/CSharp/PortugueseFactionPatches.cs` (`o/a/os/as` conforme gênero/número real de cada facção com `FormatWithArticle="true"`, sem `"the "` em português).
+* **Facções da Coda (`ChiliadFactions.xml`):**
+  * `sludges` **lodos** | `soups` **caldos** | `jellies` **geleias** | `slimes` **limos** *(distinto de `Oozes` = gosmas)* | `gelatinous polyhedra` **poliedros gelatinosos**
+  * `amoeba` **amebas** | `algae` **algas** | `cocci` **cocos** | `bacilli` **bacilos** | `spirilla` **espirilos** | `vibrios` **vibriões** | `spirochaetes` **espiroquetas** | `methanogens` **metanogênicos** | `thermoacidophiles` **termoacidófilos** | `halophiles` **halófilos**
+  * `molds` **bolores** | `mushrooms` **cogumelos** | `rusts` **ferrugens** | `smuts` **carvões** | `mildews` **mofos** | `yeasts` **leveduras**
+  * `splayed crystal-things that glint` **coisas-cristal abertas que reluzem** | `snailfolk` **povo-caracol** | `batfolk` **povo-morcego** | `walking ibes` **ibis andantes** | `elephantines` **elefantinos** | `foxen` **raposos** | `yanshufim` **yanshufim** *(mantido)* | `Grandchildren of Mamon` **Netos de Mamon**
+* **Bétilos cintilantes (`SparkingBaetyls.xml` + `RandomAltarBaetyl`):**
+  * **Direção de voz (decisão do usuário, 2026-12-22):** CAIXA ALTA solene/arcaica, **sem marcação de gênero** tanto para o bétilo quanto para o jogador (`MORTAL INSIGNIFICANTE!`, `MINHA FOME ESTÁ SACIADA, MORTAL. RETIRE-SE.`, `PROEZA APRIMORADA`, `PERÍCIA AGUÇADA`, `GRANDE RENOME`).
+* **Remanescentes `2.0.213.26` e UI:**
+  * `Spew` **Expelir** *(alinhado a `Strings.Etapa4.SemContexto.xml`)* | `Wrecking Charge` **Investida Demolidora** | `Envenom` **Envenenar** | `Equipment Sets` **Conjuntos de Equipamento** | `LibrarianGiveBook` **`{{g|[Doar Livros]}}`**.
+
+### Lote 2 — Nomes, Títulos de Heróis e Dimensões (`Naming.xml`, aprovado em 2026-12-22)
+
+* **Regra geral:** sílabas fonéticas alienígenas (`<prefixes>`, `<infixes>`, `<postfixes>`) mantidas intactas (nós omitidos em `Base/Naming.xml`). Apenas templates e valores de títulos/epítetos/clãs/locais são traduzidos.
+* **Casamento exato (`Naming.xml` ↔ `Strings.Etapa6.NomesEHerois.xml`):**
+  * **Babuínos:** `=rings=-ringed` **de =rings= anéis** | `King / Queen` **Rei / Rainha** | `Philanderer` **Galanteador** | `Riddler` **Enigmista** | `Hermit` **Eremita** | `Sophisticate` **Sofisticado** | `Demagogue` **Demagogo**
+  * **Caranguejo-Rei Cego:** `many-legged` **de muitas patas** | `one-clawed` **de uma pinça** | `massive` **colossal** | `echoing` **ecoante** | `frenetic` **frenético** | `shell-cracked` **de casca rachada** | `Skuttler` **Correria** | `Ancient` **Ancião** | `Deepcrawler` **Rastejador das Profundezas** | `Goliath` **Golias** | `Lord` **Senhor** | `Patriarch` **Patriarca**
+  * **Goatfolk e Clãs:** `Stargazer` **Contempla-Estrelas** | `Heartbiter` **Morde-Corações** | `Twicetalker` **Dupla-Fala** | `Souldrinker` **Bebe-Almas** | `Whitefinger` **Dedo-Branco** | `Clovenhorn` **Chifre-Fendido** | `Clan Hotur / Ibex / Sol / Whitetongue / Yr / Mnim` → **Clã Hotur / Íbex / Sol / Língua-Branca / Yr / Mnim**
+  * **Snapjaw:** `fleet-footed` **de pés ligeiros** | `learned` **erudito** | `stalwart` **destemido** | `fearsome` **temível** | `nimble` **ágil** | `hulking` **corpulento** | `calloused` **calejado** | `Skullsplitter` **Parte-Crânios** | `Firesnarler` **Rosna-Fogo** | `Bear-baiter` **Atiça-Ursos** | `Tot-eater` **Papa-Crias** | `Gutspiller` **Entorna-Tripas** | `King` **Rei**
+  * **Troll:** `frenetic` **frenético** | `everlasting` **eterno** | `bestial` **bestial** | `bloodthirsty` **sanguinário** | `rubberhide` **couro-de-borracha** | `two-headed` **de duas cabeças** | `twisted` **retorcido** | `Skull-collector` **Coleciona-Crânios** | `Heart-eater` **Come-Corações** | `Hunt-master` **Mestre de Caça** | `Man-eater` **Devorador de Homens** | `Caveking` **Rei das Cavernas**
+* **Outros títulos e locais:** `Pipe Milker` **Ordenhador de Cano** | `Gyre-Twin` **Gêmeo do Giro** | `Deep` **Profundo** | `Gasbright` **Brilho-de-Gás** | `Bridesmaid of Qas / Qon` **Aia de Qas / Qon** | `Warmonger amongst the True` **Belicista entre os Puros** | `High Mecha` **Alto Mecha** | `=name=-No-Longer` **=name=-Não-Mais** | `Godhed` **Deidade** | `Tzimtzlum` mantido.
+
+### Lote 3 — `HistorySpice` Base (`spice.itemTypes` ↔ `Relics.xml`, aprovado em 2026-12-22)
+
+* **Regra técnica:** raiz `"lang": "pt-BR"`; todas as chaves de lista terminam em **`=`** (substituem as listas inglesas em `HistoricSpice.MergeModJson`); chaves internas (`glass`, `glassblower`, `Axe`, `@professions` etc.) nunca são traduzidas.
+* **`spice.itemTypes` (acoplado a `Base/Relics.xml` no L4):**
+  * `Axe`: **lâmina** (`edge`), **machadinha** (`hatchet`), **machado** (`fell`), **talhador** (`hew`)
+  * `ShortBlade`: **adaga** (`dirk`), **ponta** (`point`), **estilete** (`shiv`), **faca** (`shank`), **kris** (`kris`)
+  * `LongBlade`: **gume** (`edge`), **espada** (`brand`), **gládio** (`glaive`)
+  * `Cudgel`: **maça** (`mace`), **bastão** (`rod`), **cajado** (`staff`), **porrete** (`cosh`)
+  * `Rifle`: **fuzil** (`rifle`), **canhão** (`cannon`), **escopeta** (`boomstick`), **arma longa** (`long arm`)
+  * `Pistol`: **pistola** (`pistol`), **arma** (`gun`), **arma curta** (`sidearm`)
+  * `Head`: **elmo** (`helm`), **gorro** (`cap`), **capacete** (`lid`), **capuz** (`hood`)
+  * `Face`: **véu** (`veil`), **semblante** (`guise`), **máscara** (`mask`)
+  * `Body`: **couraça** (`breast`), **colete** (`vest`), **cota** (`mail`)
+  * `Arm`: **corrente** (`chain`), **elo** (`link`), **braçadeira** (`band`)
+  * `Feet`: **tamancos** (`clogs`), **coturnos** (`cleats`), **botas** (`sneaks`)
+  * `Hands`: **mitenes** (`mitts`), **luvas grossas** (`muffs`), **luvas** (`gloves`)
+  * `Floating`: **orbe** (`orb`), **esfera** (`sphere`)
+  * `Artifact` / `Curio`: **adorno** (`frill`), **brinquedo** (`toy`), **quinquilharia** (`gaw`)
+  * `Shield`: **resguardo** (`guard`), **égide** (`aegis`), **amparo** (`ward`), **escudo** (`shield`)
+  * `Food`: **pão** (`bread`), **ração** (`feed`), **carne** (`meat`), **gororoba** (`chow`)
+  * `Book`: **códice** (`codex`), **tomo** (`tome`), **volume** (`volume`), **atlas** (`atlas`), **léxico** (`lexicon`), **fólio** (`folio`), **compêndio** (`omnibus`), **opus** (`opus`)
+  * `Implant`: **órgão** (`organ`), **cromo** (`chrome`), **engrenagem** (`gear`), **implante** (`ware`), **fio** (`wire`), **ascensão** (`becoming`), **aprimoramento** (`enhancement`).
+
+### Lote 4 — `HistorySpice` Lore e `Relics.xml` (aprovado em 2026-12-22)
+
+* **`spice.pronouns`:** `subject` **`['ele', 'ela', 'elu']`** | `object` **`['ele', 'ela', 'elu']`** | `possessive` **`['seu', 'sua', 'sue']`**.
+* **Tom:** túmulos (`tombstones`) e provérbios (`proverbs`/`proverbsCoda`) em registro arcaico, poético e melancólico, preservando o humor ácido original.
+* **`Base/Relics.xml`:** acoplado integralmente a `spice.itemTypes` (incluindo **`compêndio`** para `omnibus`, atualizado também no L3).
+
+### Lote 5 — Culinária Procedural e *Diaspora* (aprovado em 2026-12-22)
+
+* **`cookTemplate`:** *"Você joga =ingredients.andList= numa panela e mexe."*, *"Você reúne alguns acompanhamentos: ..."*.
+* **`pinchOf`:** `uma pitada de`, `um pouco de`, `um toque de`, `um tiquinho de`, `uma polvilhada de`, `uma gota de`, `um dracma de`.
+* **Livros de receitas e autoria:** `=spice:cooking.cookbooks.genericName.!random= de Chef =chefName=` (sem `'s`); receitas `=displayName= de Chef =chefName=`.
+* **Ingredientes:** alinhados ao Glossário §7 (`bolacha-de-vinha`, `trigo-eca`, `cogumelo-geada`, `maçã-estrela`, `salmoura cerebral`, `estática morna`, `musa`, `charque de X`, `geleia de X`) + *Diaspora* `PlantStarch` **amido** e `PlantLignin` **lignina**.
+
+### Lotes 6 e 7 — História dos Sultões (`100%` `Strings.example.xml`) e Corpus de Markov (concluídos em 2026-12-22)
+
+* **`Base/Strings.Etapa6.HistoriaEVilas.xml` (`445` strings):** fechou **`6.244/6.244` (`100%`)** de `Strings.example.xml`, mantendo o registro mítico/arcaizante dos Evangelhos de Resheph, reordenando possessivos `|'s`/`'s` com `de =...=` e alinhando substring `ntropic` → `ntrópic` (`FakedDeath.cs:31`).
+* **Corpus de Markov (`Base/LibraryCorpus.pt-BR.json` + `Core/CSharp/PortugueseMarkovPatch.cs`):** ordem 2 (`35.357` palavras, `28.447` estados, `776 KB`), combinando 51 livros traduzidos de Qud + trechos em domínio público de *Os Sertões: A Terra III–V* (Euclides da Cunha) e *A Filosofia da Natureza dos Naturalistas* (Antero de Quental, Gutenberg #26776), com ortografia modernizada. Carregado **exclusivamente em `pt-BR`**, com fix do sufixo duplicado `: Unabridged`, proteção contra loop infinito em `GenerateSeedFromWord` e pistas de *Ruína da Casa Isner* (`LoreGenerator.RuinOfHouseIsnerLore`) em PT-BR engatadas em `sobre a`, `para a`, `com a` e `em sua`.

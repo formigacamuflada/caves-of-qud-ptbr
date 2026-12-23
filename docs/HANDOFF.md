@@ -6,11 +6,14 @@
 
 ## 0. ▶ Próxima sessão — por onde começar (atualizado 2026-12-22)
 
-1. **Etapas 1, 2, 3, 4, Partes do Corpo e ETAPA 5 (CAMPANHA — 10/10 lotes + DLC *Pets of Harvest Dawn*) CONCLUÍDAS, TESTADAS EM JOGO (Rodadas 1–5), VALIDADAS (0 erros), COMPILADAS (0 erros) E INSTALADAS (125 arquivos sincronizados)!**
-   - **Alterações das Rodadas 3–5 + PDF de apresentação:** commitadas e enviadas para `origin/main` (2026-12-22), cobrindo 20 arquivos de código/XML/docs (`Core/CSharp/*`, `Base/Strings.*.xml`, `tools/validate_mod.py`, `docs/BATERIA_DE_TESTES.md`, `docs/HANDOFF.md`) + `docs/APRESENTACAO_CAVES_OF_QUD_PTBR.pdf` (12 páginas A4), já validadas (`12.288` `<string>`, 0 erros), compiladas (0 erros) e instaladas (`125 arquivos sincronizados`).
-   - **Etapa 5 completa (Lotes 1–10, 2026-12-15 a 2026-12-22):** 100% de cobertura em `2.0.213.26` (**4.572/4.572** falas, **53/53** livros, **28/28** missões, **12/12** tópicos do Manual com índice lateral em PT-BR, **148/148** Tutorial, **21/21** livros + **16/16** conversas do *Pets of Harvest Dawn*, *Diaspora* `2.0.213.26` e Sistema Elu), com **`Player.log` limpo** (0 `patch ... ignorado`, 0 exceções C#/XML).
-2. **Próximos passos (em ordem sugerida):**
-   - **Etapa 6 (Procedural e Lore):** levantamento e divisão em lotes em andamento (mesmo fluxo: propor termos/estilo → aprovação → `docs/GLOSSARIO.md` → traduzir → validar/instalar) cobrindo `Factions.xml`, `ChiliadFactions.xml`, `Naming.xml`, `HistorySpice.jsonc` (Base + *Diaspora*), `Relics.xml`, `SparkingBaetyls`, receitas/culinária procedural, coluna de segredos da Reputação (`Faction Secret Description*` / `FactionInterest`), `HistoricEvent*`, `Genders.xml`, `Names.FlaunaGenotypes.xml` (*Diaspora*) e `Corpus/` / `LibraryCorpus.json` (Markov).
+1. **TODAS AS 6 ETAPAS (1, 2, 3, Partes do Corpo, 4, 5 e ETAPA 6 — 7/7 lotes + DLCs *Diaspora* e *Pets of Harvest Dawn*) CONCLUÍDAS, TESTADAS IN-GAME, VALIDADAS (`0` erros), COMPILADAS (`0` erros), INSTALADAS (`142` arquivos sincronizados) E ENVIADAS PARA `origin/main`!**
+   - **100% de cobertura em `2.0.213.26`:** `Strings.example.xml` (**6.244/6.244**), `Strings.Conversations.example.xml` (**4.572/4.572**), `Strings.appendix.example.xml` (**14/14**), `Books` (**53/53**), `Quests` (**28/28**), `Manual` (**12/12**), `Tutorial` (**148/148**), `Factions` (**73/73**), `ChiliadFactions` (**77/77**), `SparkingBaetyls` (**8/8**), `Relics` (**102** mapeamentos sincronizados com `spice.itemTypes`), `Naming` (**364** templates/valores; sílabas alienígenas originais preservadas), `HistorySpice.jsonc` Base (**5.804** strings em 3 JSONs com `=`) + *Diaspora* (`PlantStarch`/`PlantLignin`), e **Corpus de Markov PT-BR** (`Base/LibraryCorpus.pt-BR.json`, **35.357 palavras** = 51 livros traduzidos de Qud + *Os Sertões: A Terra III–V* + *A Filosofia da Natureza dos Naturalistas* de Antero de Quental).
+   - **Novos patches C# da Etapa 6 (`0` erros de compilação):** `Core/CSharp/PortugueseFactionPatches.cs` (artigos `o/a/os/as/ês` para facções + detecção de gênero em cultos procedurais, fix `Factions.HandleFactionNode` preservando `Parent`, override oficial de `=sultanTerm=`, `PostProcessorArticlePortuguesePatch` para `|article=`, `GivesRepContractionsPatch`, `JournalScreenGetSultansDisplayNamePatch` e `JournalLineSetDataContractionsPatch`) e `Core/CSharp/PortugueseMarkovPatch.cs` (`EnsureCorpusLoaded` só em `pt-BR`, fix `: Unabridged`, `GenerateSeedFromWord` sem loop infinito e `LoreGenerator.RuinOfHouseIsnerLore` em PT-BR).
+   - **Testes in-game da Etapa 6 (24 prints + `Player.log`):** aprovados bétilo faiscante sem gênero, livros de Markov em PT-BR (`LibraryCorpus.pt-BR.json` carregando limpo), livros de receitas, heróis lendários (`Naming.xml`), tela de Reputação (Clássico e Errante), santuário de Resheph e log de combate; aplicados todos os 12 ajustes finos pós-prints (incluindo `BaseBaboon` em `AnimalEpiceno`, espaço em `", "` de receitas e `You learn to cook *!`).
+   - **Validação & deploy:** `validate_mod.py` `[SUCESSO]` (`6 JSONs`, `112 XMLs`, `13.030 <string>`, `0` erros), `verify_compile.ps1` `[OK]` (`0` erros), `deploy_mod.ps1` `[OK]` (`142` arquivos sincronizados).
+2. **Próximos passos (pós-Etapa 6 / polimento contínuo):**
+   - Reteste rápido opcional no jogo dos últimos 2 ajustes (`Histórias de Sultões > Resheph` no popup e `-conhecido pelos aldeões de Joppa` no Diário + `sultão`/`sultões` nos segredos).
+   - Revisão de jogabilidade longa / fechamento de pendências menores (crédito da 1ª pessoa consultada no `README.md`, limpeza futura dos 4 avisos inofensivos `CS0618` e atualização do PDF de apresentação/README para refletir 100% das 6 etapas concluídas).
 3. **Outras pendências menores / decisões registradas:**
    - **Unidade de peso (`lb` vs `kg`):** o usuário decidiu **deixar em `lb` por enquanto** (2026-12-22).
    - Aguardando confirmação de crédito da 1ª pessoa consultada no parecer de linguagem neutra (`README.md`).
@@ -26,8 +29,8 @@
 | 2 — Mutações, perícias, habilidades, cibernética e interface | Concluída e **testada no jogo** (+ `Fangs`/`Envenom` da `2.0.213.26`) |
 | 3 — Mundo material (itens, criaturas, terreno) | Concluída e **testada no jogo** (+ Partes do Corpo `Bodies.xml` + `PortugueseBodyPartPatches.cs` aprovadas) |
 | 4 — Conjugação verbal e logs de combate | Concluída e **testada no jogo** + motores de mensagens fixas, efeitos, textos flutuantes, morte |
-| 5 — Diálogos, missões, livros, manual e DLC *PetsPack1* | **Concluída (10/10 lotes, 100% cobertura) e testada no jogo (Rodadas 1–5 + `Player.log` limpo); correções pós-testes instaladas (aguardando commit/push)** |
-| 6 — História procedural, nomes, facções, Markov | Próxima etapa (não iniciada) |
+| 5 — Diálogos, missões, livros, manual e DLC *PetsPack1* | **Concluída (10/10 lotes, 100% cobertura) e testada no jogo (Rodadas 1–5 + `Player.log` limpo); enviada para `origin/main` (`0c1a64f`)** |
+| 6 — História procedural, nomes, facções, Markov | **Concluída (7/7 lotes, 100% cobertura), testada in-game (24 prints + `Player.log` limpo), validada, compilada, instalada (`142` arquivos) e enviada para `origin/main`** |
 
 ### Escopo de cada etapa (arquivos do jogo e volume)
 
@@ -260,11 +263,22 @@ nos prints são a principal fonte de correções.
     fora de propósito (Etapas 5/6): HistoricEvent, Sultan*, Village*, Relic*, RandomAltarBaetyl, Faction Secret/Gossip,
     Hero Naming, Golem Quest, Journal*, GameSummary, Resheph Gospel, CookingRecipe (nomes procedurais), Cookbook.
 - **Etapa 5:** concluída (10/10 lotes, 100% cobertura em `2.0.213.26`) e testada em jogo (Rodadas 1–5 + `Player.log` em `docs/BATERIA_DE_TESTES.md` §8); alterações das Rodadas 3–5 + PDF enviadas ao remoto em 2026-12-22.
-- **Etapa 6:** nomes de facções ("antelopes", "goatfolk", "vines"), `HistorySpice.jsonc` (Base + *Diaspora*), `Naming.xml`, `Relics.xml`, receitas procedurais, `Corpus/` (Markov).
-  Coluna de segredos da tela de Reputação ("X are interested in trading secrets about the locations of...": contextos
-  `Faction Secret Description*` e `FactionInterest`, ~100 strings) fica para a Etapa 6 (decisão do usuário, 2026-12-11).
+- **Etapa 6:** concluída (7/7 lotes em `docs/ETAPA6_PLANO_LOTES.md`), testada in-game (24 prints + `Player.log`), corrigida nos 12 ajustes finos, validada (`0` erros), compilada (`0` erros), instalada (`142` arquivos) e enviada para `origin/main` (2026-12-22).
 
 ## 5. Registro de sessões
+
+- **2026-12-22 (noite) — Antigravity (Gemini):** **Commit + push das Rodadas 3–5/PDF (`0c1a64f`) e ETAPA 6 (Procedural e Lore) 100% concluída (7/7 lotes), validada, compilada e instalada!**
+  - **Commit/push prévio:** `0c1a64f` enviado para `origin/main` (22 arquivos das Rodadas 3–5 + `docs/APRESENTACAO_CAVES_OF_QUD_PTBR.pdf`).
+  - **Planejamento e aprovação:** `docs/ETAPA6_PLANO_LOTES.md` (7 lotes L1–L7) e todas as decisões registradas em `docs/GLOSSARIO.md` §10.
+  - **L1 — Facções, Segredos, Bétilos e Remanescentes `2.0.213.26`:** `Base/Factions.xml`, `Base/ChiliadFactions.xml`, `Base/SparkingBaetyls.xml` (sem gênero), `Base/Strings.Etapa6.FaccoesEBatilos.xml`, `Base/Strings.Etapa6.RemanescentesUI.xml`, `Core/CSharp/PortugueseFactionPatches.cs` (artigos `o/a/os/as/ês` por facção, `GetFormattedGroupName`, `faction.the.name#color`) e suporte a remoção de `|possessive` em `tools/validate_mod.py`.
+  - **L2 — Nomes, Heróis e Dimensões:** `Base/Naming.xml` (364 templates/valores; sílabas alienígenas originais preservadas) + `Base/Strings.Etapa6.NomesEHerois.xml` (79 strings 100% sincronizadas com `Naming.xml`).
+  - **L3 — `HistorySpice` Base:** `Base/historyspice.pt-BR.base.json` (`2.825` strings, 0 arrays sem `=`, `compêndio` para `omnibus`).
+  - **L4 — `HistorySpice` Lore & Relíquias:** `Base/historyspice.pt-BR.lore.json` (`1.194` strings, `spice.pronouns` em `ele/ela/elu` e `seu/sua/sue`) + `Base/Relics.xml` (`102` mapeamentos acoplados a `spice.itemTypes`).
+  - **L5 — `HistorySpice` Culinária & *Diaspora*:** `Base/historyspice.pt-BR.culinaria.json` (`1.785` strings), `DLC_Diaspora/historyspice.pt-BR.diaspora.json` (`amido`/`lignina`) e `Base/Strings.Etapa6.Culinaria.xml` (`32` strings).
+  - **L6 — Fecho 100% de `Strings.example.xml`:** `Base/Strings.Etapa6.HistoriaEVilas.xml` (`445` strings → **`6.244/6.244` = `100%`**!).
+  - **L7 — Corpus de Markov & Micro-patches:** `Base/LibraryCorpus.pt-BR.json` (`776 KB`, **35.357 palavras** = 51 livros de Qud + *Os Sertões: A Terra III–V* + *A Filosofia da Natureza dos Naturalistas* de Antero de Quental; `28.447` estados, `0` dead-ends) + `Core/CSharp/PortugueseMarkovPatch.cs` (`EnsureCorpusLoaded` só em `pt-BR`, fix `: Unabridged`, `GenerateSeedFromWord` sem loop infinito e `LoreGenerator.RuinOfHouseIsnerLore` em PT-BR).
+  - **Testes in-game da Etapa 6 (24 prints + `Player.log`) e 12 ajustes finos:** aprovados bétilo faiscante sem gênero, livros de Markov PT-BR (`LibraryCorpus.pt-BR.json` carregado sem erros), livros de receitas, heróis lendários (`Naming.xml`), Reputação (Clássico/Errante), santuário de Resheph e log de combate; corrigidos `Factions.HandleFactionNode` (`Parent` preservado), `=sultanTerm=` override oficial (`sultão`/`sultões`), artigos femininos em cultos procedurais (`A Linhagem de...`), `PostProcessorArticlePortuguesePatch` (`|article=` → `um/uma/uns/umas`), `embraced=` em particípio (`abraçado/aceito/adotado/esquecido`), `GivesRepContractionsPatch` (contrações inclusive com tags de cor), `JournalScreenGetSultansDisplayNamePatch` (`Histórias de Sultões`), `JournalLineSetDataContractionsPatch` (`-conhecido pelos aldeões de Joppa`), `You learn to cook *!`, `Value=", "` em receitas e `BaseBaboon` em `AnimalEpiceno`.
+  - **Validação final & push:** `validate_mod.py` `[SUCESSO]` (`6 JSONs`, `112 XMLs`, `13.030 <string>`, `0` erros), `verify_compile.ps1` `[OK]` (`0` erros), `deploy_mod.ps1` `[OK]` (`142` arquivos sincronizados); commit e push enviados para `origin/main`.
 
 - **2026-12-22 — Antigravity (Gemini):** **Bateria de testes completa da Etapa 5 (Rodadas 3–5, ~70 prints + `Player.log`), ~20 patches de motor/UI e PDF temático de apresentação (commit e push em `origin/main`).**
   - **Correções de motor C# (`Core/CSharp/`):**

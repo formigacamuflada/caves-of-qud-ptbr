@@ -1,0 +1,2172 @@
+{
+  "lang": "pt-BR",
+  "spice": {
+    "history": {
+      "gospels": {
+        "EarlySultanate": {
+          "adjective=": [
+            "estelar",
+            "espacial",
+            "do tempo",
+            "temporal",
+            "do espaço",
+            "do cosmos",
+            "celestial",
+            "do éter",
+            "da álgebra",
+            "astral",
+            "radiante",
+            "das estrelas",
+            "do alto"
+          ],
+          "location=": [
+            "=spice:3Dshapes.!random=",
+            "=spice:2Dshapes.!random=",
+            "=spice:instancesOf.specialPlace.!random="
+          ],
+          "vehicle=": [
+            "dirigível estelar",
+            "=spice:3Dshapes.!random= estelar",
+            "=spice:commonPhrases.ship.!random= de =spice:geometricPatterns.!random="
+          ],
+          "worshipObject=": [
+            "=^:location.!random=",
+            "=spice:nouns.!random="
+          ],
+          "objectNoun=": [
+            "=spice:objectNouns.!random=",
+            "=^:location.!random="
+          ]
+        },
+        "LateSultanate": {
+          "adjective=": [
+            "de areia",
+            "de sal",
+            "de poeira",
+            "terrestre",
+            "de peixe",
+            "de vidro",
+            "inferior",
+            "de escória",
+            "do mar",
+            "de cinzas"
+          ],
+          "location=": [
+            "=spice:placeNouns.!random="
+          ],
+          "vehicle=": [
+            "=spice:3Dshapes.!random= de =spice:instancesOf.sandOrSalt.!random=",
+            "=spice:commonPhrases.wagon.!random= de =spice:geometricPatterns.!random="
+          ],
+          "worshipObject=": [
+            "=spice:nouns.!random="
+          ],
+          "objectNoun=": [
+            "=spice:objectNouns.!random="
+          ]
+        },
+        "VehicularSabotage": {
+          "EarlySultanate=": [
+            "sabotaram =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+            "plantaram =spice:instancesOf.explosives.!random=",
+            "refizeram a fiação de =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random="
+          ],
+          "LateSultanate=": [
+            "sabotaram =spice:history.gospels.LateSultanate.location.!random= =spice:history.gospels.LateSultanate.adjective.!random=",
+            "plantaram =spice:instancesOf.explosives.!random=",
+            "refizeram a fiação de =spice:history.gospels.LateSultanate.location.!random= =spice:history.gospels.LateSultanate.adjective.!random="
+          ]
+        },
+        "VehicularSabotageResult": {
+          "EarlySultanate=": [
+            "implodir",
+            "explodir",
+            "desfasar para fora da existência",
+            "colidir com =spice:history.gospels.EarlySultanate.location.!random|article=",
+            "vaporizar-se",
+            "desintegrar-se"
+          ],
+          "LateSultanate=": [
+            "implodir",
+            "explodir",
+            "desfasar para fora da existência",
+            "colidir com =spice:history.gospels.LateSultanate.location.!random|article=",
+            "vaporizar-se",
+            "desintegrar-se"
+          ]
+        },
+        "CrashedVehicle": {
+          "EarlySultanate=": [
+            "lançaram o veículo contra =spice:history.gospels.EarlySultanate.location.!random|article="
+          ],
+          "LateSultanate=": [
+            "lançaram o veículo contra =spice:history.gospels.LateSultanate.location.!random|article="
+          ]
+        },
+        "MarriageAllianceResult": {
+          "EarlySultanate=": [
+            "permitiu a =group= =spice:instancesOf.build.!random= =hall= no interior de =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+            "desmantelou =spice:history.gospels.EnemyHostName.EarlySultanate.!random= e seu costume =spice:commonPhrases.despicable.!random= de =spice:history.gospels.ImmoralPractice.EarlySultanate.!random=",
+            "permitiu que =group= se ocupasse =spice:history.gospels.CivilizationActivity.EarlySultanate.!random="
+          ],
+          "LateSultanate=": [
+            "permitiu a =group= =spice:instancesOf.build.!random= =hall= no interior de =spice:history.gospels.LateSultanate.location.!random= =spice:history.gospels.LateSultanate.adjective.!random=",
+            "desmantelou =spice:history.gospels.EnemyHostName.LateSultanate.!random= e seu costume =spice:commonPhrases.despicable.!random= de =spice:history.gospels.ImmoralPractice.LateSultanate.!random=",
+            "permitiu que =group= se ocupasse =spice:history.gospels.CivilizationActivity.LateSultanate.!random="
+          ]
+        },
+        "CommittedWrongAgainstSultan": {
+          "EarlySultanate=": [
+            "=spice:commonPhrases.commandeered.!random= =spice.entity:possessivePronoun= =spice:history.gospels.EarlySultanate.vehicle.!random=",
+            "roubou =spice:elements.entity@elements[random].materials.!random= de =spice.entity:possessivePronoun= =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+            "=spice:instancesOf.seceded.!random= para formar =spice:placeNouns.!random|capitalize= de =spice:history.gospels.EarlySultanate.location.!random|capitalize="
+          ],
+          "LateSultanate=": [
+            "=spice:commonPhrases.commandeered.!random= =spice.entity:possessivePronoun= =spice:history.gospels.LateSultanate.vehicle.!random=",
+            "roubou =spice:elements.entity@elements[random].materials.!random= de =spice.entity:possessivePronoun= =spice:history.gospels.LateSultanate.location.!random= =spice:history.gospels.LateSultanate.adjective.!random=",
+            "=spice:instancesOf.seceded.!random= para formar a =spice:history.regions.government.city-states.name.!random= de =spice:placeNouns.!random|capitalize="
+          ]
+        },
+        "EnemyHostName": {
+          "EarlySultanate=": [
+            "=spice:commonPhrases.cult.!random|capitalize= =spice:history.gospels.EarlySultanate.adjective.!random|capitalize=",
+            "=spice:commonPhrases.cult.!random|capitalize= de =spice:history.gospels.EarlySultanate.worshipObject.!random|capitalize= =spice:history.gospels.EarlySultanate.adjective.!random|capitalize="
+          ],
+          "LateSultanate=": [
+            "=spice:commonPhrases.cult.!random|capitalize= =spice:history.gospels.LateSultanate.adjective.!random|capitalize=",
+            "=spice:commonPhrases.cult.!random|capitalize= de =spice:history.gospels.LateSultanate.worshipObject.!random|capitalize= =spice:history.gospels.LateSultanate.adjective.!random|capitalize="
+          ]
+        },
+        "LostItem": {
+          "EarlySultanate=": [
+            "sofreu o roubo de =spice.entity:possessivePronoun= inestimável =item= pelas mãos ladinas de =spice:history.gospels.EnemyHostName.EarlySultanate.!random=",
+            "perdeu =spice.entity:possessivePronoun= inestimável =item= quando ladrões =spice:history.gospels.CommittedWrongAgainstSultan.EarlySultanate.!random=",
+            "perdeu =spice.entity:possessivePronoun= inestimável =item= durante o ritual de =spice:history.gospels.RitualName.EarlySultanate.!random=",
+            "perdeu =spice.entity:possessivePronoun= inestimável =item= enquanto o povo da vila se ocupava =spice:history.gospels.CivilizationActivity.EarlySultanate.!random=",
+            "perdeu =spice.entity:possessivePronoun= inestimável =item= depois que =spice.entity:subjectPronoun= =spice:history.gospels.Celebration.EarlySultanate.!random="
+          ],
+          "LateSultanate=": [
+            "sofreu o roubo de =spice.entity:possessivePronoun= inestimável =item= pelas mãos ladinas de =spice:history.gospels.EnemyHostName.LateSultanate.!random=",
+            "perdeu =spice.entity:possessivePronoun= inestimável =item= quando ladrões =spice:history.gospels.CommittedWrongAgainstSultan.LateSultanate.!random=",
+            "perdeu =spice.entity:possessivePronoun= inestimável =item= durante o ritual de =spice:history.gospels.RitualName.LateSultanate.!random=",
+            "perdeu =spice.entity:possessivePronoun= inestimável =item= enquanto o povo da vila se ocupava =spice:history.gospels.CivilizationActivity.LateSultanate.!random=",
+            "perdeu =spice.entity:possessivePronoun= inestimável =item= depois que =spice.entity:subjectPronoun= =spice:history.gospels.Celebration.LateSultanate.!random="
+          ]
+        },
+        "ImmoralPractice": {
+          "EarlySultanate=": [
+            "=spice:commonPhrases.worship.!random= a =spice:history.gospels.EarlySultanate.worshipObject.!random="
+          ],
+          "LateSultanate=": [
+            "=spice:commonPhrases.worship.!random= a =spice:history.gospels.LateSultanate.worshipObject.!random="
+          ]
+        },
+        "HumblePractice": {
+          "EarlySultanate=": [
+            "=spice:instancesOf.careFor.!random= =spice:history.gospels.EarlySultanate.objectNoun.!random|pluralize="
+          ],
+          "LateSultanate=": [
+            "=spice:instancesOf.careFor.!random= =spice:history.gospels.LateSultanate.objectNoun.!random|pluralize="
+          ]
+        },
+        "RitualName": {
+          "EarlySultanate=": [
+            "=spice:history.gospels.EarlySultanate.worshipObject.!random|capitalize= =spice:history.gospels.EarlySultanate.adjective.!random|capitalize="
+          ],
+          "LateSultanate=": [
+            "=spice:history.gospels.LateSultanate.worshipObject.!random|capitalize= =spice:history.gospels.LateSultanate.adjective.!random|capitalize="
+          ]
+        },
+        "ObjectFoundBy": {
+          "EarlySultanate=": [
+            "=spice:commonPhrases.rescued.!random= de um alto-forno de cristaço",
+            "desprendido por tenazes de esmeralda",
+            "=spice:commonPhrases.found.!random= no interior de =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+            "=spice:commonPhrases.found.!random= no interior de =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+            "pescado no fluxo deslizante",
+            "resfriado nos picos vazios do universo primordial"
+          ],
+          "LateSultanate=": [
+            "=spice:commonPhrases.rescued.!random= por pescadores de minério no mar de lixo",
+            "=spice:commonPhrases.wrapped.!random= em uuflax",
+            "arrancado dos patamares liminares de um pináculo tombado pelo xisto",
+            "=spice:commonPhrases.rescued.!random= de um aquário de percas",
+            "polido em um torno municipal",
+            "=spice:commonPhrases.wrapped.!random= em ur-filamento",
+            "=spice:commonPhrases.rescued.!random= das fogueiras dos campanários"
+          ]
+        },
+        "Celebration": {
+          "EarlySultanate=": [
+            "escalou os altos-fornos de cristaço",
+            "tocou =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+            "escalou =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+            "nadou no fluxo deslizante"
+          ],
+          "LateSultanate=": [
+            "escalou os campanários em chamas",
+            "lançou =spice:objectNouns.!random= no mar de lixo",
+            "resgatou despojos dos patamares liminares de um pináculo tombado pelo xisto",
+            "estilhaçou os aquários de percas",
+            "envolveu-se em ur-filamento",
+            "acendeu as fogueiras dos campanários"
+          ]
+        },
+        "CivilizationActivity": {
+          "EarlySultanate=": [
+            "provando teoremas obscuros",
+            "=spice:randomGerund.!random= =spice:history.gospels.EarlySultanate.worshipObject.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+            "=spice:randomGerund.!random= =spice:history.gospels.EarlySultanate.worshipObject.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+            "invertendo o curso do fluxo deslizante"
+          ],
+          "LateSultanate=": [
+            "arrastando redes no mar de lixo",
+            "arrancando despojos de pináculos tombados pelo xisto",
+            "acendendo as fogueiras dos campanários",
+            "=spice:randomGerund.!random= =spice:history.gospels.LateSultanate.worshipObject.!random= =spice:history.gospels.LateSultanate.adjective.!random=",
+            "=spice:randomGerund.!random= =spice:history.gospels.LateSultanate.worshipObject.!random= =spice:history.gospels.LateSultanate.adjective.!random=",
+            "=spice:randomGerund.!random= =spice:history.gospels.LateSultanate.worshipObject.!random= =spice:history.gospels.LateSultanate.adjective.!random="
+          ]
+        }
+      },
+      "relics": {
+        "names=": [
+          "=spice:itemTypes.$itemType.!random|title= de =spice:elements.$element.nouns.!random|title= =spice:adjectives.!random|title=",
+          "=spice:itemTypes.$itemType.!random|title= de =spice:nouns.!random|title= =spice:elements.$element.adjectives.!random|title=",
+          "=spice:itemTypes.$itemType.!random|title= de =spice:elements.$element.@professions.!random|title= =spice:adjectives.!random|title=",
+          "=spice:itemTypes.$itemType.!random|title= =spice:elements.$element.adjectives.!random|title= de =person|title=",
+          "=spice:itemTypes.$itemType.!random|title= =spice:elements.$element.adjectives.!random|title= de =creature.a.name|strip=",
+          "=spice:itemTypes.$itemType.!random|title= de =creature.a.name|strip=",
+          "=spice:nouns.!random|title=-=spice:nouns.!random|title=",
+          "=spice:nouns.!random|title= =spice:adjectives.!random|title="
+        ]
+      },
+      "regions": {
+        "names=": [
+          "=name=",
+          "=^:namesWithFlair.!random="
+        ],
+        "namesWithFlair=": [
+          "Pináculo de =basename=",
+          "a Aldeia de =basename=",
+          "o Santuário de =basename=",
+          "Campanário de =basename=",
+          "Malha de =basename=",
+          "Nova =basename=",
+          "Velha =basename=",
+          "Gruta de =basename=",
+          "Caverna de =basename=",
+          "Covil de =basename=",
+          "Oco de =basename=",
+          "Duna de =basename=",
+          "Emaranhado de =basename=",
+          "Charco de =basename=",
+          "Nó de =basename="
+        ],
+        "terrain": {
+          "Saltdunes": {
+            "over=": [
+              "por sobre as planícies",
+              "sob rajadas de sal envenenado",
+              "sob o peso das dunas crescentes"
+            ]
+          },
+          "Tremblezone": {
+            "over=": [
+              "por sobre as planícies",
+              "sob rajadas de sal envenenado",
+              "sob o peso das dunas crescentes"
+            ]
+          },
+          "Saltmarsh": {
+            "over=": [
+              "sob um véu de centelhas de vaga-lumes",
+              "por entre o emaranhado de erva-salina",
+              "nas águas paradas do pântano"
+            ],
+            "creatureRegionAdjective=": [
+              "do pântano",
+              "de salmoura",
+              "de lírio",
+              "de clareira",
+              "de lama",
+              "de água salgada",
+              "de junco"
+            ],
+            "creatureRegionNoun=": [
+              "habitante do pântano",
+              "espreitador da salmoura",
+              "comedor de lírios",
+              "comedor de pântano",
+              "comedor de lama"
+            ],
+            "creatureAlteredLocale=": [
+              "o pântano"
+            ],
+            "creatureAlteredCast=": [
+              "um matiz salobre"
+            ],
+            "baseColor=": [
+              "y",
+              "w",
+              "g"
+            ],
+            "pluralRegionName=": [
+              "terras pantanosas"
+            ],
+            "regionCrop=": [
+              "vinha-d'água"
+            ]
+          },
+          "Watervine": {
+            "over=": [
+              "sob um véu de centelhas de vaga-lumes",
+              "por entre o emaranhado de erva-salina",
+              "nas águas paradas do pântano"
+            ]
+          },
+          "DesertCanyon": {
+            "over=": [
+              "no fundo de uma fenda da terra",
+              "sob a sombra labiríntica",
+              "no abrigo do xisto esfarelado"
+            ],
+            "creatureRegionAdjective=": [
+              "do cânion",
+              "da trincheira",
+              "do vale",
+              "do penhasco",
+              "da garganta"
+            ],
+            "creatureRegionNoun=": [
+              "habitante da garganta",
+              "comedor de xisto",
+              "cria do penhasco",
+              "morador da encosta",
+              "erosionista"
+            ],
+            "creatureAlteredLocale=": [
+              "os cânions"
+            ],
+            "creatureAlteredCast=": [
+              "um matiz de xisto"
+            ],
+            "baseColor=": [
+              "y",
+              "y",
+              "w",
+              "w",
+              "r"
+            ],
+            "pluralRegionName=": [
+              "cânions desérticos"
+            ],
+            "regionCrop=": [
+              "macieiras-estrela"
+            ]
+          },
+          "Hills": {
+            "over=": [
+              "no colo das colinas salpicadas de sal",
+              "num vale fendido",
+              "sob a luz do alto sol de sal"
+            ],
+            "creatureRegionAdjective=": [
+              "da colina",
+              "do outeiro",
+              "do sol",
+              "de pedra",
+              "de rocha",
+              "do cômoro"
+            ],
+            "creatureRegionNoun=": [
+              "comedor de cal",
+              "habitante da colina",
+              "tostado ao sol",
+              "comedor de pedra",
+              "filho da colina"
+            ],
+            "creatureAlteredLocale=": [
+              "as colinas"
+            ],
+            "creatureAlteredCast=": [
+              "um matiz pétreo"
+            ],
+            "baseColor=": [
+              "y",
+              "w",
+              "Y"
+            ],
+            "pluralRegionName=": [
+              "colinas"
+            ],
+            "regionCrop=": [
+              "macieiras-estrela"
+            ]
+          },
+          "Flowerfields": {
+            "over=": [
+              "sobre o húmus prismático",
+              "num prado de madressilvas",
+              "pela estepe juncada de pétalas"
+            ]
+          },
+          "Jungle": {
+            "over=": [
+              "sob o véu da copa sufocante",
+              "sob raízes que estrangulam a terra",
+              "onde os uivos dos símios ecoam contra muralhas de cromo"
+            ]
+          },
+          "DeepJungle": {
+            "over=": [
+              "sob o véu da copa sufocante",
+              "em torno do labirinto de raízes",
+              "dentro de uma viga de nimbo oca"
+            ]
+          },
+          "RiverSvy": {
+            "over=": [
+              "sob as cheias do Svy",
+              "em putrefação sob a água salgada",
+              "sob as carcaças de cromo dos gigantes"
+            ]
+          },
+          "Water": {
+            "over=": [
+              "sob as cheias do rio",
+              "em putrefação sob a água salgada",
+              "sob as carcaças de cromo dos gigantes"
+            ]
+          },
+          "Fungal": {
+            "over=": [
+              "no interior de uma nebulosa de esporos",
+              "por entre riachos de sopa primordial",
+              "sob um caleidoscópio de cogumelos"
+            ]
+          },
+          "BananaGrove": {
+            "over=": [
+              "sob as cheias do rio",
+              "em putrefação sob a água salgada",
+              "sob as carcaças de cromo dos gigantes"
+            ]
+          },
+          "LakeHinnom": {
+            "over=": [
+              "em floração de algas",
+              "por entre dedos de coral",
+              "sobre um leito poroso de esponja"
+            ]
+          },
+          "PalladiumReef": {
+            "over=": [
+              "sob a treliça juncada de pólipos",
+              "por entre dedos de coral",
+              "nas dobras do labirinto de coral"
+            ]
+          },
+          "MoonStair": {
+            "over=": [
+              "pelo labirinto de cristal",
+              "entre fossos de estática morna",
+              "numa clareira de mármore negro",
+              "em meio ao zumbido"
+            ]
+          },
+          "Ruins": {
+            "over=": [
+              "sob um arco de cromo",
+              "por entre nós de ferrugem trançada",
+              "no seio de um sarcófago de circuitos"
+            ]
+          },
+          "BaroqueRuins": {
+            "over=": [
+              "sob uma balaustrada de cristaço",
+              "no alto das cornijas de orquídea-estelar",
+              "atrás de um friso críptico",
+              "no seio de um sarcófago de circuitos"
+            ]
+          },
+          "Mountains": {
+            "over=": [
+              "no cume de uma alta fortaleza",
+              "a divisar a selva envenenada",
+              "em talha no calcário"
+            ]
+          },
+          "OpalDuskwaters": {
+            "over=": [
+              "sob as cheias do Opala",
+              "em putrefação sob a água salgada",
+              "sob as carcaças de cromo dos gigantes"
+            ]
+          },
+          "RiverOpal": {
+            "over=": [
+              "sob as cheias do Opala",
+              "em putrefação sob a água salgada",
+              "sob as carcaças de cromo dos gigantes"
+            ]
+          },
+          "RiverYonth": {
+            "over=": [
+              "sob as cheias do Yonth",
+              "em putrefação sob a água salgada",
+              "sob as carcaças de cromo dos gigantes"
+            ]
+          },
+          "MountainStream": {
+            "over=": [
+              "sob as cheias aluviais",
+              "em putrefação sob a água salgada",
+              "sob as carcaças de cromo dos gigantes"
+            ]
+          },
+          "RustWell": {
+            "over=": [
+              "sob um arco de cromo",
+              "por entre nós de ferrugem trançada",
+              "no seio de um sarcófago de circuitos"
+            ]
+          }
+        },
+        "government": {
+          "@types=": [
+            "city-states",
+            "precincts",
+            "districts",
+            "quarters",
+            "provinces",
+            "city-states",
+            "city-states"
+          ],
+          "city-states": {
+            "name=": [
+              "autarquia",
+              "república",
+              "cidade-estado",
+              "monarquia",
+              "aristocracia",
+              "oligarquia",
+              "democracia",
+              "teocracia"
+            ],
+            "nameArticle": "a",
+            "of": "de"
+          },
+          "precincts": {
+            "name=": [
+              "circunscrição"
+            ],
+            "nameArticle": "",
+            "of": ""
+          },
+          "districts": {
+            "name=": [
+              "distrito"
+            ],
+            "nameArticle": "",
+            "of": ""
+          },
+          "quarters": {
+            "name=": [
+              "bairro"
+            ],
+            "nameArticle": "",
+            "of": ""
+          },
+          "provinces": {
+            "name=": [
+              "província"
+            ],
+            "nameArticle": "",
+            "of": ""
+          }
+        },
+        "topology": {
+          "@types=": [
+            "random"
+          ],
+          "random": {}
+        },
+        "organizingPrinciple": {
+          "@types=": [
+            "function",
+            "wealth",
+            "profession",
+            "function",
+            "religion"
+          ],
+          "profession": {
+            "name": "profession",
+            "@types=": [
+              "=spice:professions.@random="
+            ],
+            "generic": {
+              "thingsTheyDid=": [
+                "=spice:professions.entity@organizingPrincipleType.plural= exerciam seu ofício em isolamento",
+                "=spice:professions.entity@organizingPrincipleType.plural= reuniam-se para exercer sua arte"
+              ]
+            },
+            "_staticfailureredirect": "spice.history.regions.organizingPrinciple.profession.generic.thingsTheyDid.!random"
+          },
+          "function": {
+            "@types=": [
+              "gardens",
+              "pools",
+              "museums",
+              "college",
+              "waste",
+              "consulate",
+              "market",
+              "forums",
+              "residential",
+              "theaters",
+              "food storage",
+              "pipe hub",
+              "prison",
+              "barracks",
+              "temple",
+              "tavern"
+            ],
+            "gardens": {
+              "titles=": [
+                "jardim",
+                "arboreto",
+                "pomar"
+              ],
+              "thingsTheyDid=": [
+                "os Devoradores admiravam sua flora estranha"
+              ]
+            },
+            "pools": {
+              "titles=": [
+                "lago",
+                "nascente",
+                "tanque"
+              ],
+              "thingsTheyDid=": [
+                "águas paradas serenavam o coração dos Devoradores"
+              ]
+            },
+            "museums": {
+              "titles=": [
+                "museu",
+                "biblioteca"
+              ],
+              "thingsTheyDid=": [
+                "obras de arte eram reunidas e estimadas"
+              ]
+            },
+            "college": {
+              "titles=": [
+                "colégio",
+                "liceu",
+                "seminário"
+              ],
+              "thingsTheyDid=": [
+                "os Devoradores conduziam seus estudos enigmáticos"
+              ]
+            },
+            "waste": {
+              "titles=": [
+                "dejetos",
+                "lixo",
+                "escória"
+              ],
+              "thingsTheyDid=": [
+                "o lixo era armazenado, compactado e atomizado"
+              ]
+            },
+            "consulate": {
+              "titles=": [
+                "consulado",
+                "embaixada"
+              ],
+              "thingsTheyDid=": [
+                "os Devoradores comungavam com culturas ainda mais estranhas que a sua"
+              ]
+            },
+            "market": {
+              "titles=": [
+                "mercado"
+              ],
+              "thingsTheyDid=": [
+                "curiosidades passavam de mão enluvada em mão enluvada"
+              ]
+            },
+            "forums": {
+              "titles=": [
+                "fórum"
+              ],
+              "thingsTheyDid=": [
+                "disputas e contendas verbais eram travadas"
+              ]
+            },
+            "residential": {
+              "titles=": [
+                "casa",
+                "morada"
+              ],
+              "thingsTheyDid=": [
+                "os Devoradores habitavam e sonhavam"
+              ]
+            },
+            "theaters": {
+              "titles=": [
+                "teatro",
+                "hipódromo",
+                "odeon",
+                "coliseu",
+                "ginásio"
+              ],
+              "thingsTheyDid=": [
+                "atores encenavam seus roteiros cósmicos"
+              ]
+            },
+            "food storage": {
+              "titles=": [
+                "celeiro",
+                "silo"
+              ],
+              "thingsTheyDid=": [
+                "o trigo murchava lentamente"
+              ]
+            },
+            "pipe hub": {
+              "titles=": [
+                "tubulação",
+                "aqueduto",
+                "canal"
+              ],
+              "thingsTheyDid=": [
+                "um labirinto de canos transportava o rebanho dos Devoradores"
+              ]
+            },
+            "prison": {
+              "titles=": [
+                "prisão"
+              ],
+              "thingsTheyDid=": [
+                "alguns desafortunados eram marginalizados e esquecidos"
+              ]
+            },
+            "barracks": {
+              "titles=": [
+                "quartel",
+                "guarnição"
+              ],
+              "thingsTheyDid=": [
+                "soldados marchavam ao som das endechas dos caídos"
+              ]
+            },
+            "temple": {
+              "titles=": [
+                "templo",
+                "santuário",
+                "tabernáculo"
+              ],
+              "thingsTheyDid=": [
+                "os Devoradores faziam oferendas a deuses estranhos"
+              ]
+            },
+            "tavern": {
+              "titles=": [
+                "salão",
+                "taverna",
+                "clube"
+              ],
+              "thingsTheyDid=": [
+                "dados rolavam e escárnios se trocavam"
+              ]
+            }
+          },
+          "wealth": {
+            "@types=": [
+              "poor",
+              "middle-class",
+              "rich"
+            ],
+            "poor": {
+              "titles=": [
+                "cortiço",
+                "gueto",
+                "arrabalde"
+              ],
+              "titleArticle": "o",
+              "thingsTheyDid=": [
+                "os pobres se encolhiam e sonhavam",
+                "chapas de metal eram erguidas sobre estacas para abrigar os pobres"
+              ]
+            },
+            "middle-class": {
+              "titles=": [
+                "casario",
+                "pouso",
+                "bairro"
+              ],
+              "titleArticle": "o",
+              "thingsTheyDid=": [
+                "as classes médias passeavam e zombavam",
+                "as ruas se cruzavam em ângulos retos"
+              ]
+            },
+            "rich": {
+              "titles=": [
+                "solar",
+                "salão",
+                "palácio",
+                "mansão",
+                "castelo"
+              ],
+              "titleArticle": "",
+              "thingsTheyDid=": [
+                "os ricos se trancavam em torres altas",
+                "os ricos erguiam monumentos opulentos a si mesmos"
+              ]
+            }
+          },
+          "religion": {
+            "@types=": [
+              "=spice:elements.@random=",
+              "=spice:elements.@random=",
+              "=spice:elements.@random=",
+              "=spice:elements.@random=",
+              "=spice:elements.@random=",
+              "=spice:elements.@random=",
+              "=spice:elements.@random=",
+              "=spice:elements.@random=",
+              "=spice:elements.@random=",
+              "sultans",
+              "godless",
+              "godless",
+              "godless"
+            ],
+            "sultans": {
+              "nouns=": [
+                "sultão"
+              ],
+              "thingsTheyDid=": [
+                "os Devoradores canonizavam sultões passados e entoavam seus louvores"
+              ]
+            },
+            "godless": {
+              "thingsTheyDid=": [
+                "os Devoradores cuspiam nos altares dos deuses"
+              ]
+            },
+            "generic": {
+              "thingsTheyDid=": [
+                "os Devoradores santificavam =spice.entity:orgPrincipleStash=",
+                "os Devoradores exaltavam a natureza divina de =spice.entity:orgPrincipleStash="
+              ]
+            },
+            "_staticfailureredirect": "spice.history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random"
+          }
+        }
+      }
+    },
+    "tombstones": {
+      "intro=": [
+        "Aqui Jaz",
+        "Descanse em Paz",
+        "Aqui Repousa",
+        "Aqui Jaz o Corpo de",
+        "Aqui Repousa o Corpo de",
+        "Em Memória de",
+        "Em Saudosa Memória de"
+      ],
+      "genericUrnIntro=": [
+        "Em Memória de",
+        "Em Saudosa Memória de",
+        "Sonhe em Paz",
+        "Aqui Jazem os Restos de"
+      ],
+      "barathrumiteUrnIntro=": [
+        "Em Memória de",
+        "Em Saudosa Memória de",
+        "Sonhe em Paz",
+        "Aqui Jazem os Restos de"
+      ],
+      "ydFreeholderUrnIntro=": [
+        "Aqui Repousa na Luz dos Amigos",
+        "Descanse entre Amigos",
+        "Sob Este Recife Jaz",
+        "Sonhe à Luz de Nossa Terra Franca",
+        "=^:genericUrnIntro.!random=",
+        "=^:genericUrnIntro.!random=",
+        "=^:genericUrnIntro.!random=",
+        "=^:genericUrnIntro.!random="
+      ],
+      "eaterUrnIntro=": [
+        "Aqui Repousa na Luz de Gjaus",
+        "Aqui, sob o Abrigo de Gjaus, Repousa",
+        "Em Memória de",
+        "Descanse na Luz de Gjaus",
+        "Em Saudosa Memória de",
+        "Sonhe em Paz",
+        "Sonhe na Luz de Gjaus"
+      ],
+      "urnIntroByFaction": {
+        "Eater": "=spice:tombstones.eaterUrnIntro.!random=",
+        "YdFreehold": "=spice:tombstones.ydFreeholderUrnIntro.!random=",
+        "Barathrumites": "=spice:tombstones.barathrumiteUrnIntro.!random=",
+        "generic": "=spice:tombstones.genericUrnIntro.!random=",
+        "_failureredirect": "spice.tombstones.urnIntroByFaction.generic"
+      },
+      "cryptIntroSingular=": [
+        "Aqui Repousa =maybeFamilyCognomen=",
+        "Aqui Jaz =maybeFamilyCognomen=",
+        "No Interior Jaz =maybeFamilyCognomen=",
+        "No Interior Repousa =maybeFamilyCognomen=",
+        "Aqui, sob o Abrigo de Gjaus, Jaz =maybeFamilyCognomen="
+      ],
+      "cryptIntroPlural=": [
+        "Aqui Repousam =maybeFamilyCognomen=",
+        "Aqui Jazem =maybeFamilyCognomen=",
+        "No Interior Jazem =maybeFamilyCognomen=",
+        "No Interior Repousam =maybeFamilyCognomen=",
+        "Aqui, sob o Abrigo de Gjaus, Jazem =maybeFamilyCognomen="
+      ],
+      "cryptPlaque": {
+        "familyTitleSingular=": [
+          "=familyName=",
+          "=spice:commonPhrases.familySingular.!random= de =familyName=",
+          "=spice:commonPhrases.familySingular.!random= =familyName=",
+          "A Família de =familyName=",
+          "A Família =familyName="
+        ],
+        "familyTitlePlural=": [
+          "=spice:commonPhrases.familyPlural.!random= de =familyName=",
+          "=spice:commonPhrases.familyPlural.!random= =familyName="
+        ],
+        "tutor": {
+          "cognomenNoun": "=spice:instancesOf.tutor.!random=",
+          "familyCognomen=": [
+            "os =^:cognomenNoun|pluralize= de",
+            "os =spice:instancesOf.tutorAdj.!random= =^:cognomenNoun|pluralize= de",
+            "os =spice:instancesOf.tutorAdj.!random= =spice:personNouns.!random|pluralize= de",
+            "os =spice:adjectives.!random= =^:cognomenNoun|pluralize= de"
+          ],
+          "familyWords=": [
+            "=spice:commonPhrases.wisdom.!random= =markovSeed:is=",
+            "Apenas quem é =spice:instancesOf.tutorAdj.!random= conhece =markovSeed:what=",
+            "=spice:commonPhrases.wisdom.!random=, =spice:elements.scholarship.nounsPlural.!random= e =markovSeed:a=",
+            "Questione =markovSeed:the="
+          ]
+        },
+        "warrior": {
+          "cognomenNoun": "=spice:instancesOf.warrior.!random=",
+          "familyCognomen=": [
+            "os =^:cognomenNoun|pluralize= de",
+            "os =spice:instancesOf.warriorAdj.!random= =^:cognomenNoun|pluralize= de",
+            "os =spice:instancesOf.warriorAdj.!random= =spice:personNouns.!random|pluralize= de",
+            "os =spice:adjectives.!random= =^:cognomenNoun|pluralize= de"
+          ],
+          "familyWords=": [
+            "=spice:instancesOf.warriorIdeal.!random= =markovSeed:is=",
+            "=spice:instancesOf.approach.!random= =spice:instancesOf.warriorFoe.!random= =markovSeed:with=",
+            "=spice:instancesOf.trembleBefore.!random= =markovSeed:the=",
+            "=spice:instancesOf.warriorIdeal.!random=, =spice:elements.might.nounsPlural.!random= e =markovSeed:a="
+          ]
+        },
+        "priest": {
+          "cognomenNoun": "=spice:instancesOf.priest.!random=",
+          "familyCognomen=": [
+            "os =^:cognomenNoun|pluralize= de",
+            "os =spice:instancesOf.priestAdj.!random= =^:cognomenNoun|pluralize= de",
+            "os =spice:instancesOf.priestAdj.!random= =spice:personNouns.!random|pluralize= de",
+            "os =spice:adjectives.!random= =^:cognomenNoun|pluralize= de"
+          ],
+          "familyWords=": [
+            "=spice:instancesOf.priestIdeal.!random= =markovSeed:is=",
+            "=spice:instancesOf.bless.!random= =markovSeed:the=",
+            "=spice:commonPhrases.love.!random= =spice:nouns.!random=, =markovSeed:for,so,because=",
+            "=spice:commonPhrases.voice.!random= uma =spice:commonPhrases.prayer.!random= =markovSeed:for="
+          ]
+        },
+        "royal": {
+          "cognomenNoun": "=spice:instancesOf.kindred.!random=",
+          "familyCognomen=": [
+            "os =^:cognomenNoun|pluralize= de",
+            "os =spice:instancesOf.royalAdj.!random= =^:cognomenNoun|pluralize= de",
+            "os =spice:instancesOf.royalAdj.!random= =spice:personNouns.!random|pluralize= de",
+            "os =spice:adjectives.!random= =^:cognomenNoun|pluralize= de"
+          ],
+          "familyWords=": [
+            "De nossa estirpe, =spice:nouns.!random= =markovSeed:is=",
+            "Nós =markovSeed:are,do,see,feel,know,have,say,go,take=",
+            "=spice:commonPhrases.hark.!random=! =shortMarkov="
+          ]
+        }
+      },
+      "aCreature=": [
+        "=aCreatureName=",
+        "=aCreatureName=",
+        "=aLegendaryCreatureName="
+      ],
+      "specialCausesDeath=": [
+        "pereceu de causas naturais",
+        "expirou de velhice",
+        "sucumbiu a um mal =spice:adjectives.!random=",
+        "expirou por desígnio =spice:adjectives.!random="
+      ],
+      "furnitureDeath=": [
+        "esmagado sob =furnitureName-an=",
+        "aprisionado dentro de =furnitureName-an=",
+        "teve =their= =bodyPartName= preso =spice:instancesOf.furnitureStuckPreposition.!random= =furnitureName-an="
+      ],
+      "martyrDeath=": [
+        "=spice:instancesOf.murdered.!random= por =spice:commonPhrases.honoring.!random= =sacredThing=",
+        "=spice:instancesOf.murdered.!random= em nome de =sacredThing=",
+        "=spice:instancesOf.groupMurdered_By.!random= por =spice:commonPhrases.honoring.!random= =sacredThing=",
+        "=spice:instancesOf.groupMurdered_By.!random= em nome de =sacredThing="
+      ],
+      "generallyMurdered=": [
+        "Esfaqueado até a morte por =dude.a.name:withTitles|strip=",
+        "Apunhalado por =dude.a.name:withTitles|strip=",
+        "Abatido a tiros por =dude.a.name:withTitles|strip=",
+        "Envenenado por =dude.a.name:withTitles|strip=",
+        "Empurrado de um penhasco por =dude.a.name:withTitles|strip=",
+        "Enganado para saltar numa poça de lava por =dude.a.name:withTitles|strip=",
+        "Afogado num lago por =dude.a.name:withTitles|strip=",
+        "Atirado numa poça de ácido por =dude.a.name:withTitles|strip="
+      ],
+      "itemDeath1=": [
+        "Tombado em duelo por =item.a.name|strip=",
+        "[x3]Tombado em duelo por =item.a.name:asIfKnown|strip=",
+        "Sucumbiu ao desespero após perder =item.a.name|strip=",
+        "[x3]Sucumbiu ao desespero após perder =item.a.name:asIfKnown|strip="
+      ],
+      "itemDeath2=": [
+        "Esmagado pela queda de =item.name:includeAdjunctNoun|strip=",
+        "[x3]Esmagado pela queda de =item.name:asIfKnown:includeAdjunctNoun|strip=",
+        "Despencou de um penhasco tentando reaver =item.name:includeAdjunctNoun|strip=",
+        "[x3]Despencou de um penhasco tentando reaver =item.name:asIfKnown:includeAdjunctNoun|strip="
+      ],
+      "factionDeath=": [
+        "Assassinado em circunstâncias misteriosas por =faction.the.name=",
+        "Devorado vivo por =faction.the.name=",
+        "Sacrificado por =faction.the.name=",
+        "Assassinado após difamar =faction.the.name=",
+        "Morto após preparar uma refeição rançosa para =faction.the.name=",
+        "Queimado na fogueira por =faction.the.name=",
+        "Lançado de um penhasco por =faction.the.name=",
+        "Sepultado vivo por =faction.the.name=",
+        "Espancado até a morte em retaliação por furtar =faction.the.name=",
+        "Apunhalado em retaliação por furtar =faction.the.name=",
+        "Fuzilado em retaliação por furtar =faction.the.name=",
+        "Cozido para sustento por =faction.the.name=",
+        "Mumificado por =faction.the.name=",
+        "Picado em pedacinhos por =faction.the.name=",
+        "Coberto de cera derretida por =faction.the.name=",
+        "Esquartejado por =faction.the.name="
+      ],
+      "foodDeath=": [
+        "Engasgou-se com =food.a.name|strip=",
+        "Comeu =food.shortname|strip= em demasia",
+        "Definhou de desnutrição após alimentar-se apenas de =food.shortname|strip="
+      ],
+      "tonicDeath1=": [
+        "Engoliu =tonic.a.name|strip=",
+        "[x3]Engoliu =tonic.a.name:asIfKnown|strip=",
+        "Sofreu overdose de =tonic.a.name|strip=",
+        "[x3]Sofreu overdose de =tonic.a.name:asIfKnown|strip=",
+        "Ingeriu por engano =tonic.a.name|strip=",
+        "[x3]Ingeriu por engano =tonic.a.name:asIfKnown|strip="
+      ],
+      "tonicDeath2=": [
+        "Injetou uma dose a mais de =tonic.name|strip=",
+        "[x3]Injetou uma dose a mais de =tonic.name:asIfKnown|strip="
+      ],
+      "gasDeath=": [
+        "Sufocou até a morte com =gas.a.name|strip=",
+        "[x3]Sufocou até a morte com =gas.a.name:asIfKnown|strip=",
+        "Asfixiou-se em =gas.name:includeAdjunctNoun|strip=",
+        "[x3]Asfixiou-se em =gas.name:includeAdjunctNoun:asIfKnown|strip=",
+        "Respirou em demasia =gas.name:includeAdjunctNoun|strip=",
+        "[x3]Respirou em demasia =gas.name:includeAdjunctNoun:asIfKnown|strip=",
+        "Rompeu um cilindro de =gas.name:includeAdjunctNoun|strip=",
+        "[x3]Rompeu um cilindro de =gas.name:includeAdjunctNoun:asIfKnown|strip="
+      ],
+      "grenadeDeath=": [
+        "Sentou-se sobre =grenade.a.name|strip=",
+        "[x3]Sentou-se sobre =grenade.a.name:asIfKnown|strip=",
+        "Engoliu =grenade.a.name|strip=",
+        "[x3]Engoliu =grenade.a.name:asIfKnown|strip=",
+        "Esqueceu-se de =grenade.a.name|strip=",
+        "[x3]Esqueceu-se de =grenade.a.name:asIfKnown|strip=",
+        "Derrubou =grenade.a.name|strip=",
+        "[x3]Derrubou =grenade.a.name:asIfKnown|strip="
+      ],
+      "bookDeath1=": [
+        "Golpeado na cabeça com um exemplar de =book.name:asIfKnown|strip=",
+        "Queimado na fogueira por propagar =book.name:asIfKnown|strip="
+      ],
+      "bookDeath2=": [
+        "Obsedado por =book.name:asIfKnown|strip=, esqueceu-se de comer"
+      ],
+      "lightDeath=": [
+        "Consumido pelo fogo de =light.a.name|strip=",
+        "[x3]Consumido pelo fogo de =light.a.name:asIfKnown|strip=",
+        "Imolado em =light.a.name|strip=",
+        "[x3]Imolado em =light.a.name:asIfKnown|strip=",
+        "Tragado pelas chamas de =light.a.name|strip=",
+        "[x3]Tragado pelas chamas de =light.a.name:asIfKnown|strip=",
+        "Adormeceu sobre =light.a.name|strip=",
+        "[x3]Adormeceu sobre =light.a.name:asIfKnown|strip="
+      ],
+      "liquidDeath=": [
+        "Bebeu de uma fonte envenenada de =liquid.name:includeAdjunctNoun|strip=",
+        "[x3]Bebeu de uma fonte envenenada de =liquid.name:asIfKnown:includeAdjunctNoun|strip="
+      ],
+      "apeDeath=": [
+        "Fez escárnio demais diante de =ape.a.name:withTitles|strip=",
+        "[x3]Fez escárnio demais diante de =ape.a.name:withTitles:asIfKnown|strip="
+      ],
+      "naturalDeath=": [
+        "Faleceu de velhice",
+        "Faleceu de causas naturais"
+      ],
+      "genericDeath=": [
+        "Faleceu de causas naturais",
+        "Faleceu de causas antinaturais",
+        "Faleceu de causas misteriosas",
+        "Faleceu de causas metafísicas",
+        "Faleceu de causas matemáticas",
+        "Faleceu de causas químicas",
+        "Faleceu de causas cerimoniais",
+        "Faleceu de causas ignotas",
+        "Faleceu de causas magmáticas"
+      ]
+    },
+    "villages": {
+      "description=": [
+        "=terrainFragment=, =spice:commonPhrases.people.!random= costumam =spice:commonPhrases.gather.!random= em =spice:commonPhrases.reverence.!random= a =spice.entity:sacredThing=",
+        "=spice:commonPhrases.people.!random= costumam =spice:commonPhrases.gather.!random= =terrainFragment= em =spice:commonPhrases.reverence.!random= a =spice.entity:sacredThing=",
+        "=terrainFragment=, =spice:commonPhrases.people.!random= costumam =spice:commonPhrases.gather.!random= para =spice:commonPhrases.profane.!random= =spice.entity:profaneThing=",
+        "=spice:commonPhrases.people.!random= costumam =spice:commonPhrases.gather.!random= =terrainFragment= para =spice:commonPhrases.profane.!random= =spice.entity:profaneThing=",
+        "=terrainFragment=, há =spice:commonPhrases.gathering.!random= de =faction.the.name= e =spice:commonPhrases.kin.!random=",
+        "há =spice:commonPhrases.gathering.!random= de =faction.the.name= e =spice:commonPhrases.kin.!random= =terrainFragment="
+      ],
+      "reasonForFounding": {
+        "farming": {
+          "defaultFoundingText=": [
+            "por causa de =arableLand= por perto"
+          ],
+          "sacredThing=": [
+            "encontrar =arableLand= para quem ama =sacredThing="
+          ],
+          "profaneThing=": [
+            "quem se opõe a =arableLand= e a =sacredThing="
+          ]
+        },
+        "escapePersecution": {
+          "defaultFoundingText=": [
+            "para fugir da perseguição daqueles que desprezam =sacredThing="
+          ],
+          "sacredThing=": [
+            "fugir da perseguição por amar =sacredThing="
+          ],
+          "profaneThing=": [
+            "os perseguidores de quem ama =sacredThing="
+          ]
+        },
+        "monastery": {
+          "defaultFoundingText=": [
+            "para a contemplação de =sacredThing="
+          ],
+          "sacredThing=": [
+            "a contemplação de =sacredThing="
+          ],
+          "profaneThing=": [
+            "profanar =sacredThing="
+          ]
+        },
+        "outpost": {
+          "defaultFoundingText=": [
+            "para defender =sacredThing= e a prática de =activity="
+          ],
+          "sacredThing=": [
+            "defender =sacredThing="
+          ],
+          "profaneThing=": [
+            "atacar =sacredThing="
+          ]
+        },
+        "prospecting": {
+          "defaultFoundingText=": [
+            "para procurar por =valuedOre="
+          ],
+          "sacredThing=": [
+            "encontrar o lugar ideal para =activity="
+          ],
+          "profaneThing=": [
+            "odiar =activity="
+          ]
+        },
+        "proselytization": {
+          "defaultFoundingText=": [
+            "para espalhar o evangelho de =sacredThing="
+          ],
+          "sacredThing=": [
+            "espalhar o evangelho de =sacredThing="
+          ],
+          "profaneThing=": [
+            "quem profana =sacredThing="
+          ]
+        }
+      },
+      "SignatureHistoricObject=": [
+        "a relíquia mais antiga de =var=",
+        "a forma mais pura de =var=",
+        "=var= de =legendaryFigure="
+      ],
+      "grewTiredOf=": [
+        "Cansei-me de =activity=",
+        "por anos dediquei meu tempo a =activity="
+      ],
+      "immigrants": {
+        "immigrantPopReason=": [
+          "Depois de anos dedicados a =activity=, chegamos a esta aldeia e nos integramos aos seus moradores."
+        ]
+      },
+      "government": {
+        "representativeDemocracy": {
+          "council": {
+            "name": "conselho",
+            "@mayorTemplate=": [
+              "Conselheiro"
+            ],
+            "governor=": [
+              "o conselho"
+            ]
+          },
+          "senate": {
+            "name": "senado",
+            "@mayorTemplate=": [
+              "Senador"
+            ],
+            "governor=": [
+              "o senado"
+            ]
+          },
+          "parliament": {
+            "name": "parlamento",
+            "@mayorTemplate=": [
+              "Parlamentar"
+            ],
+            "governor=": [
+              "o parlamento"
+            ]
+          }
+        }
+      },
+      "mayorTemplate": {
+        "Councilor": {
+          "name": "Conselheiro"
+        },
+        "Senator": {
+          "name": "Senador"
+        },
+        "Parliamentarian": {
+          "name": "Parlamentar"
+        }
+      },
+      "food": {
+        "specialDishNames=": [
+          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= =descriptor=",
+          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= de =descriptor=",
+          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= de =descriptor=",
+          "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= =descriptor="
+        ]
+      },
+      "festivalName=": [
+        "=spice:commonPhrases.festival.!random= de =spice:nouns.!random= =spice:adjectives.!random=",
+        "=spice:commonPhrases.festival.!random= de =spice:adjectives.!random= =spice:nouns.!random="
+      ],
+      "mayor": {
+        "reasonIBecame=": [
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+        ],
+        "settledHere=": [
+          "Deparei-me com esta aldeia e seus habitantes. Pediram-me para =^:villageTask.!random=."
+        ],
+        "villageTask=": [
+          "empregar minhas habilidades de magistratura e liderar a aldeia"
+        ],
+        "introDialog=": [
+          "=^:welcome.!random|capitalize=. =^:hereYoullFind.!random|capitalize=. =^:youMayDrink.!random|capitalize=."
+        ],
+        "welcome=": [
+          "boas-vindas à aldeia de =spice.entity:name=, =spice:commonPhrases.adventurer.!random=",
+          "=spice:commonPhrases.adventurer.!random=, boas-vindas à aldeia de =spice.entity:name="
+        ],
+        "hereYoullFind=": [
+          "aqui você encontrará sombra e mantimentos, além de outras provisões para vasculhar melhor as cavernas de ferrugem em busca de tesouros",
+          "fazemos parte de =spice:commonPhrases.clan.!random= que busca =spice:commonPhrases.love.!random= =spice.entity:sacredThing= e =spice:commonPhrases.abhor.!random= =spice.entity:profaneThing="
+        ],
+        "youMayDrink=": [
+          "=spice:instancesOf.aboveAllElse.!random=, você pode beber de nossa água fresca e matar sua sede"
+        ]
+      },
+      "warden": {
+        "reasonIBecame=": [
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+        ],
+        "settledHere=": [
+          "Deparei-me com esta aldeia e seus habitantes. Pediram-me para =^:villageTask.!random=."
+        ],
+        "villageTask=": [
+          "empregar minhas habilidades marciais e proteger a aldeia"
+        ],
+        "introDialog=": [
+          "Cuidado por onde anda, =spice:commonPhrases.adventurer.!random=.",
+          "Viva e beba, =spice:commonPhrases.adventurer.!random=.",
+          "Fique longe de encrenca, =spice:commonPhrases.adventurer.!random=.",
+          "Estou de olho em você, =spice:commonPhrases.adventurer.!random=."
+        ]
+      },
+      "merchant": {
+        "reasonIBecame=": [
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+        ],
+        "settledHere=": [
+          "Deparei-me com esta aldeia e seus habitantes, e =^:villageTask.!random=."
+        ],
+        "villageTask=": [
+          "abri uma loja para o meu ofício"
+        ]
+      },
+      "tinker": {
+        "reasonIBecame=": [
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+        ],
+        "settledHere=": [
+          "Deparei-me com esta aldeia e seus habitantes, e =^:villageTask.!random=."
+        ],
+        "villageTask=": [
+          "montei uma oficina para consertar as engenhocas da aldeia"
+        ]
+      },
+      "apothecary": {
+        "reasonIBecame=": [
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+        ],
+        "settledHere=": [
+          "Deparei-me com esta aldeia e seus habitantes, e =^:villageTask.!random=."
+        ],
+        "villageTask=": [
+          "abri uma loja para preparar elixires"
+        ]
+      },
+      "villager": {
+        "reasonIBecame=": [
+          "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+        ],
+        "settledHere=": [
+          "Deparei-me com esta aldeia e seus habitantes, e =^:villageTask.!random=."
+        ],
+        "villageTask=": [
+          "me estabeleci aqui"
+        ]
+      },
+      "pet": {
+        "originStorySingle=": [
+          "=petName|capitalize= simplesmente apareceu um dia e começou a =villageActivity=.",
+          "=sample.They= simplesmente apareceu um dia e começou a =villageActivity=.",
+          "=sample.They've= estado aqui desde que me lembro, =villageActivity=.",
+          "=petName|capitalize= =sample.verb:have= estado aqui desde que me lembro, =villageActivity=.",
+          "=petName|capitalize=? Quem sabe.",
+          "Pergunte diretamente a =sample.them=.",
+          "Talvez =sample.they= pensasse que =sample.they= poderia encontrar =valuedOre= aqui.",
+          "Ah, =petName|capitalize=? Suponho que por causa de =sample.their= amor por =spice.entity:sacredThing=."
+        ],
+        "originStoryMultiple=": [
+          "=petNames.andList|capitalize= simplesmente apareceram um dia e começaram a =villageActivity=.",
+          "Simplesmente apareceram um dia e começaram a =villageActivity=.",
+          "Estão aqui desde que me lembro, =villageActivity=.",
+          "=petNames.andList|capitalize= estão aqui desde que me lembro, =villageActivity=.",
+          "=petNames.andList|capitalize=? Quem sabe.",
+          "Pergunte diretamente a eles.",
+          "Talvez pensassem que poderiam encontrar =valuedOre= aqui.",
+          "Ah, =petNames.andList=? Suponho que pelo seu amor por =spice.entity:sacredThing=."
+        ]
+      }
+    },
+    "quests": {
+      "questContext": {
+        "itemNameMutation=": [
+          "=adj= =itemName=",
+          "=adj= =itemName=",
+          "=adj= =itemName=",
+          "=itemName|title= de =adj|title= =spice:nouns.!random|title="
+        ]
+      },
+      "intro=": [
+        "Estou procurando trabalho.",
+        "Você tem algum serviço que precise ser feito?",
+        "Meus serviços estão disponíveis se você tiver trabalho a oferecer.",
+        "Há algum trabalho por aqui?"
+      ],
+      "thanks=": [
+        "nossos agradecimentos, =spice:commonPhrases.adventurer.!random=",
+        "agradecemos por seus serviços, =spice:commonPhrases.adventurer.!random=",
+        "=spice:commonPhrases.adventurer.!random=, receba nossos agradecimentos"
+      ],
+      "FindaSpecificItem": {
+        "sacred": {
+          "intro=": [
+            "=spice:instancesOf.comeClose.!random= =^:weUsedTo.!random|capitalize=",
+            "=^:heyWeUsedTo.!random="
+          ],
+          "afterLearning=": [
+            "mas depois de =spice:commonPhrases.learning.!random= a =sanctityOfSacredThing=, =^:changedAndComposed.!random="
+          ],
+          "weUsedTo=": [
+            "minha =spice:commonPhrases.kin.!random= =^:spentOurDays.!random=",
+            "sabe, antigamente =spice:commonPhrases.kin.!random= =^:spentOurDays.!random=",
+            "houve um tempo em que =spice:commonPhrases.kin.!random= =^:spentOurDays.!random="
+          ],
+          "heyWeUsedTo=": [
+            "=spice:commonPhrases.greetingFriend.!random=, =^:weUsedTo.!random="
+          ],
+          "spentOurDays=": [
+            "passava os dias =sample.fragment:Activity:activity=",
+            "passava todo o tempo =sample.fragment:Activity:activity=",
+            "ficava =sample.fragment:Activity:activity= o dia inteiro",
+            "gastava os dias =sample.fragment:Activity:activity="
+          ],
+          "changedAndComposed=": [
+            "=^:changedWays.!random= e =^:composedRituals.!random="
+          ],
+          "changedWays=": [
+            "mudamos nossos =spice:commonPhrases.ways.!random="
+          ],
+          "composedRituals=": [
+            "nosso povo =spice:commonPhrases.composed.!random= novos =spice:commonPhrases.rituals.!random="
+          ],
+          "lostOur=": [
+            "=villager.basename|strip= perdeu =item.name= da aldeia",
+            "=item.name= =item.verb:were= levado de nós",
+            "=spice:instancesOf.fate.!random= nos separou de =item.name="
+          ],
+          "willingToRecover=": [
+            "você aceitaria recuperar =item.them= para nós?",
+            "você buscaria =item.them= e traria =item.them= de volta para nós?",
+            "precisamos que alguém recupere =item.them=, =spice:commonPhrases.greetingFriend.!random=. Você aceita?"
+          ],
+          "takenTo=": [
+            "=spice:commonPhrases.kin.!random= diz que =item.it.does:have= ido parar em =deliveryTarget|initLowerIfArticle=",
+            "ouvimos dizer que =item.it.does:have= levado para =deliveryTarget|initLowerIfArticle=",
+            "ouvi dizer que =item.it.does:have= levado para =deliveryTarget|initLowerIfArticle="
+          ],
+          "rewardYou=": [
+            "vamos =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random="
+          ]
+        },
+        "personal": {
+          "intro=": [
+            "=spice:instancesOf.comeClose.!random=",
+            "=spice:instancesOf.thank.!random= =spice:adjectives.!random= =spice:nouns.!random= por você estar aqui, =spice:commonPhrases.greetingFriend.!random=."
+          ],
+          "iHaveATask=": [
+            "preciso de ajuda com =spice:commonPhrases.task.!random=",
+            "há =spice:commonPhrases.task.!random= que precisa de atenção",
+            "você poderia me ajudar com =spice:commonPhrases.task.!random=",
+            "há =spice:commonPhrases.task.!random= que você poderia fazer por mim"
+          ],
+          "rumor=": [
+            "=spice:instancesOf.recently.!random= =^:someoneLearned.!random=",
+            "=spice:instancesOf.recently.!random= =^:iVisited.!random=",
+            "=spice:instancesOf.recently.!random= =^:iLost.!random="
+          ],
+          "someoneLearned=": [
+            "alguém =spice:commonPhrases.learned.!random= que =^:itemAtPlace.!random=",
+            "=villager.basename|strip= =spice:commonPhrases.learned.!random= que =^:itemAtPlace.!random=",
+            "chegou ao meu conhecimento que =^:itemAtPlace.!random="
+          ],
+          "itemAtPlace=": [
+            "há =item.a.name= por perto, em =deliveryTarget|initLowerIfArticle|colorSafe=",
+            "=deliveryTarget|initLowerIfArticle|colorSafe= abriga =item.a.name=",
+            "=item.a.name= =item.verb:have= chegado a =deliveryTarget|initLowerIfArticle|colorSafe="
+          ],
+          "iVisited=": [
+            "alguém =spice:commonPhrases.visited.!random= =deliveryTarget|initLowerIfArticle|colorSafe= e =spice:commonPhrases.saw.!random= =item.a.name="
+          ],
+          "iLost=": [
+            "uma pessoa conhecida =spice:commonPhrases.visited.!random= =deliveryTarget|initLowerIfArticle|colorSafe= e perdeu =item.a.name=",
+            "perdi =item.name= em =deliveryTarget|initLowerIfArticle|colorSafe="
+          ],
+          "loveToHave=": [
+            "=subject.fragment:NeedsItemFor=, =spice:instancesOf.desire.!random= =item.them=",
+            "=subject.fragment:NeedsItemFor=, =spice:instancesOf.wouldLikeTo.!random= =spice:instancesOf.have.!random= =item.them="
+          ],
+          "ifYouRetrieveIt=": [
+            "se você =spice:commonPhrases.retrieve.!random= =item.them= para mim, vou =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random=",
+            "basta =spice:commonPhrases.retrieve.!random= =item.them= e vou =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random=",
+            "posso =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random= se você =spice:commonPhrases.retrieve.!random= =item.them= para mim"
+          ],
+          "willYouDoIt=": [
+            "você aceita?",
+            "vai fazer isso?",
+            "o que me diz?",
+            "o que acha?"
+          ]
+        }
+      },
+      "FindaSite": {
+        "travelers": {
+          "intro=": [
+            "=spice:quests.FindaSpecificItem.personal.intro.!random="
+          ],
+          "cameToOurVillage=": [
+            "=spice:personNouns.!random|pluralize= que andavam =spice:commonPhrases.traveling.!random= chegaram à nossa aldeia outro dia"
+          ],
+          "spokeOfPlace=": [
+            "enquanto =sample.fragment:GuestActivity:breaking bread=, falaram de um lugar =spice:commonPhrases.interesting.!random=, =siteName="
+          ],
+          "wouldYouFindIt=": [
+            "você o encontra para nós?",
+            "você aceitaria localizá-lo?"
+          ],
+          "greatBoon=": [
+            "seria grande =spice:commonPhrases.gift.!random= para o futuro =spice:instancesOf.villageActivityAdj.!random= da nossa aldeia"
+          ],
+          "rewardYou=": [
+            "vamos =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random="
+          ]
+        },
+        "records": {
+          "intro=": [
+            "=spice:commonPhrases.adventurer.!random=, =^:poringOver.!random=, nosso povo =^:weHaveLearned.!random= um lugar próximo esquecido por nós, =siteName|initLowerIfArticle="
+          ],
+          "whatTreasures=": [
+            "que =spice:commonPhrases.treasures.!random= essas ruínas =spice:commonPhrases.hold.!random="
+          ],
+          "ifYouFindIt=": [
+            "se você =spice:commonPhrases.find.!random= esse lugar para nós, =spice:quests.FindaSpecificItem.sacred.rewardYou.!random="
+          ],
+          "poringOver=": [
+            "examinando nossos registros",
+            "trocando histórias entre nós",
+            "lendo os anais da aldeia",
+            "conversando com =spice:personNouns.!random|pluralize="
+          ],
+          "weHaveLearned=": [
+            "=spice:commonPhrases.learnedOf.!random="
+          ]
+        },
+        "typeOfDirections": {
+          "radius": {
+            "intro=": [
+              "ouvimos dizer que fica ao lado de =landmark.text="
+            ]
+          },
+          "direction": {
+            "intro=": [
+              "ouvimos dizer que fica em algum lugar entre =min= e =max= parasangas =direction.expandedDirection= de =landmark.text="
+            ]
+          },
+          "path": {
+            "intro=": [
+              "ouvimos dizer que você pode encontrá-lo seguindo =path= que passa por =landmark.text= =direction.expandedDirection="
+            ]
+          }
+        }
+      },
+      "InteractWithAnObject": {
+        "holyitem": {
+          "intro=": [
+            "=spice:commonPhrases.adventurer.!random=, =spice:instancesOf.haveYouHeardOf.!random= =item.the.name|strip= em =deliveryTarget|initLowerIfArticle|strip="
+          ],
+          "itIsHoly=": [
+            "=item.they= =item.is= algo =spice:commonPhrases.sacred.!random=, =spice:commonPhrases.shrine.!random= para nós"
+          ],
+          "itIsDespicable=": [
+            "=item.they= =item.is= algo =spice:commonPhrases.despicable.!random=, =spice:commonPhrases.horror.!random= para =sacredThing= e tudo o mais que os nossos =spice:instancesOf.holdDear.!random="
+          ],
+          "willInteract=": [
+            "com frequência fazemos peregrinações para =verb= =item.them= e contemplar =sacredThing="
+          ],
+          "honorUs=": [
+            "seria uma honra para nós =spice:instancesOf.ifYouWouldDoTheSame.!random=",
+            "seria grande =spice:commonPhrases.blessing.!random= =spice:instancesOf.ifYouWouldDoTheSame.!random="
+          ],
+          "honorUsDesecrate=": [
+            "nos honraria =spice:commonPhrases.greatly.!random= se você =verb= =item.them=",
+            "seria grande =spice:commonPhrases.blessing.!random= se você =verb= =item.them="
+          ],
+          "willYou=": [
+            "=spice:instancesOf.willYou.!random="
+          ],
+          "rewardYou=": [
+            "vamos =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random="
+          ]
+        },
+        "strangeplan": {
+          "intro=": [
+            "*olha ao redor =spice:commonPhrases.suspiciously.!random=*",
+            "*olha ao redor =spice:commonPhrases.suspiciously.!random= e =spice:instancesOf.leansIn.!random=*"
+          ],
+          "comeClose=": [
+            "=spice:instancesOf.comeClose.!random="
+          ],
+          "myPlan=": [
+            "=plan= está quase dando frutos. =^:oneMoreStep.!random|capitalize=",
+            "=plan= está quase completo. =^:oneMoreStep.!random|capitalize=",
+            "tenho um plano secreto — =plan= — que estou =spice:commonPhrases.enacting.!random="
+          ],
+          "oneMoreStep=": [
+            "resta apenas mais um passo",
+            "falta só um único passo",
+            "resta apenas uma última coisa a fazer"
+          ],
+          "goTo=": [
+            "preciso que alguém vá até =deliveryTarget|initLowerIfArticle= e =verb= =item.the.name|strip= lá"
+          ],
+          "IRewardYou=": [
+            "vou =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random="
+          ],
+          "byThe_TellNoOne=": [
+            "por =sacredThing=, =^:tellNoOne.!random=",
+            "=^:tellNoOne.!random="
+          ],
+          "tellNoOne=": [
+            "não conte isso a ninguém",
+            "não fale sobre isso com ninguém",
+            "esta conversa nunca aconteceu"
+          ]
+        }
+      }
+    },
+    "extradimensional": {
+      "cultSymbols=": [
+        "244",
+        "225",
+        "227",
+        "228",
+        "229",
+        "230",
+        "231",
+        "232",
+        "233",
+        "234",
+        "235",
+        "236",
+        "237",
+        "238",
+        "239",
+        "252",
+        "11",
+        "12",
+        "20",
+        "157",
+        "158",
+        "168"
+      ],
+      "cultForms=": [
+        "=spice:commonPhrases.cult.!random= de =cultSymbol="
+      ],
+      "dimensionNames=": [
+        "=^:realm.!random= de =spice:colors.!random=",
+        "=^:realm.!random= de =spice:metals.!random=",
+        "=^:void.!random= de =spice:colors.!random=",
+        "=^:void.!random= de =spice:metals.!random=",
+        "=^:realm.!random= de =dimensionSymbol=",
+        "=^:void.!random= de =dimensionSymbol=",
+        "=spice:geometricPatterns.!random= =^:vacuous.!random=",
+        "=spice:geometricPatterns.!random= =^:immense.!random=",
+        "=spice:2Dshapes.!random= =^:vacuous.!random=",
+        "=spice:3Dshapes.!random= =^:vacuous.!random=",
+        "=spice:2Dshapes.!random= =^:immense.!random=",
+        "=spice:3Dshapes.!random= =^:immense.!random=",
+        "=spice:geometricPatterns.!random= =^:vacuous.!random=",
+        "=spice:bigNumbers.!random=",
+        "=spice:bigNumbers.!random=",
+        "=spice:bigNumbers.!random="
+      ],
+      "realm=": [
+        "reino",
+        "esfera",
+        "zona",
+        "domínio",
+        "império",
+        "órbita",
+        "plano",
+        "extensão",
+        "unidade",
+        "quantidade",
+        "raio",
+        "espaço",
+        "grau",
+        "estrato"
+      ],
+      "void=": [
+        "vazio",
+        "inframundo",
+        "vácuo",
+        "niilidade",
+        "nulidade",
+        "abismo",
+        "voragem",
+        "fissura",
+        "sorvedouro",
+        "brecha",
+        "lacuna",
+        "ventre",
+        "nada",
+        "cisma"
+      ],
+      "vacuous=": [
+        "sem substância",
+        "vacante",
+        "sem conteúdo",
+        "estéril",
+        "de cor pálida",
+        "sem mancha",
+        "em branco",
+        "em vazio",
+        "banal",
+        "lúgubre",
+        "sem vida",
+        "sem relevo",
+        "inerte",
+        "em abandono"
+      ],
+      "immense=": [
+        "colossal",
+        "de vastidão",
+        "perene",
+        "sem limites",
+        "interminável"
+      ],
+      "Beguiling=": [
+        "=cult= do Encanto",
+        "=cult= e o Amor"
+      ],
+      "Burgeoning=": [
+        "=cult= Verdejante",
+        "=cult=, Aspecto das Plantas"
+      ],
+      "Clairvoyance=": [
+        "=cult= Onividente",
+        "=cult= e o Olho"
+      ],
+      "Confusion=": [
+        "=cult= da Entropia",
+        "=cult= e a Entropia"
+      ],
+      "Cryokinesis=": [
+        "=cult= Glacial",
+        "=cult=, Aspecto do Inverno"
+      ],
+      "Domination=": [
+        "=cult= da Tirania"
+      ],
+      "Disintegration=": [
+        "=cult=, Aspecto de =^:void.!random="
+      ],
+      "Ego Projection=": [
+        "=cult= Astral",
+        "=cult= e a Projeção Astral"
+      ],
+      "Force Bubble=": [
+        "=cult= em Ocultação",
+        "=cult= do Esquecimento"
+      ],
+      "Force Wall=": [
+        "=cult= da Cisão",
+        "=cult=, em Divisão"
+      ],
+      "Light Manipulation=": [
+        "=cult= Radiante",
+        "=cult= e a Luz"
+      ],
+      "Mass Mind=": [
+        "=cult= em Unidade",
+        "=cult=, Aspecto da Unidade"
+      ],
+      "Mental Mirror=": [
+        "=cult= de Duas Faces",
+        "=cult= e o Paralelo"
+      ],
+      "Precognition=": [
+        "=cult= e o Antes",
+        "=cult= Oracular"
+      ],
+      "Psychometry=": [
+        "=cult=, Cromo e Latão",
+        "=cult=, o Labirinto de Circuitos"
+      ],
+      "Pyrokinesis=": [
+        "=cult= Febril",
+        "=cult=, Aspecto do Fogo"
+      ],
+      "Spacetime Vortex=": [
+        "=cult= errante",
+        "=cult= do cosmos",
+        "=cult=, a Porta"
+      ],
+      "Stunning Force=": [
+        "=cult= da violência",
+        "=cult=, Aspecto da Inércia"
+      ],
+      "Sunder Mind=": [
+        "=cult= cerebral",
+        "=cult= e a Mente"
+      ],
+      "Syphon Vim=": [
+        "=cult= do vampiro",
+        "=cult=, a Súcubo"
+      ],
+      "Teleportation=": [
+        "=cult=, o Aqui e Lá",
+        "=cult= em entrelaçamento"
+      ],
+      "Teleport Other=": [
+        "=cult= volúvel",
+        "=cult= do capricho"
+      ],
+      "Time Dilation=": [
+        "=cult=, o Agora e o Então",
+        "=cult= Imortal"
+      ],
+      "Temporal Fugue=": [
+        "=cult=, a Multidão",
+        "=cult= popular"
+      ],
+      "_failureredirect": "spice.extradimensional.cultForms"
+    },
+    "friendOrFoe": {
+      "default": {
+        "hateReasons=": [
+          "insultar seus =spice:nouns.!random|pluralize=",
+          "roubar uma herança querida",
+          "abater um de seus líderes",
+          "devorar uma de suas crias",
+          "lançar dúvidas sobre suas crenças",
+          "enganá-los para que compartilhassem água fresca",
+          "algum motivo de que ninguém se lembra",
+          "semear seus campos com sal",
+          "refutar um teorema famoso",
+          "desenterrar os restos de seus ancestrais",
+          "incendiar uma de suas aldeias",
+          "vencê-los repetidamente nos dados",
+          "soltar cobras em um de seus acampamentos",
+          "menosprezar um poeta famoso",
+          "envenenar sua água fresca",
+          "se passar por um de seus líderes",
+          "liderar um saque contra um de seus acampamentos",
+          "preparar-lhes uma refeição rançosa",
+          "contar piadas obscenas",
+          "acender um facho de alerta para avisar seus inimigos",
+          "barrar sua entrada em uma biblioteca local",
+          "vender o mapa de seus cofres a aventureiros",
+          "comer todas as suas frutas",
+          "espiar suas cerimônias secretas",
+          "reprogramar seu robô favorito",
+          "estragar o festival de Ut yara Ux",
+          "queimar a efígie de um de seus líderes",
+          "ler um horóscopo desfavorável para um dos seus",
+          "questionar a origem da lua",
+          "cultuar um ser altamente entrópico"
+        ],
+        "likeReasons=": [
+          "elogiar seus =spice:nouns.!random|pluralize=",
+          "compartilhar água fresca com eles",
+          "acolhê-los bem em um banquete",
+          "salvar uma de suas crias do afogamento",
+          "se parecer com um de seus ídolos",
+          "respeitar a santidade de uma sepultura",
+          "cultuar as mesmas divindades",
+          "comparecer ao funeral de seu líder",
+          "desvendar uma trama contra eles",
+          "compor um poema comovente",
+          "contar piadas obscenas",
+          "preparar-lhes uma refeição esplêndida",
+          "ler um horóscopo favorável para um dos seus",
+          "adaptar com fidelidade uma de suas peças",
+          "despejar asfalto sobre um de seus inimigos",
+          "explicar o significado dos Cânticos Cromaicos",
+          "reprogramar o robô de que menos gostavam",
+          "celebrar o solstício com fervor",
+          "oferecer abrigo durante uma tempestade de vidro"
+        ]
+      },
+      "HEB": {
+        "hateReasons=": [
+          "inventar os números irracionais",
+          "destruir os números =spice:adjectives.!random=",
+          "sonhar =dimension= à existência",
+          "inventar o conceito de =spice:nouns.!random=",
+          "trocar a forma como =spice:objectNouns.!random= e =spice:objectNouns.!random= são percebidos",
+          "distorcer um bolsão de espaço-tempo em =spice:history.gospels.EarlySultanate.location.!random="
+        ],
+        "likeReasons=": [
+          "inventar os números irracionais",
+          "destruir os números =spice:adjectives.!random=",
+          "sonhar =dimension= à existência",
+          "inventar o conceito de =spice:nouns.!random=",
+          "trocar a forma como =spice:objectNouns.!random= e =spice:objectNouns.!random= são percebidos",
+          "distorcer um bolsão de espaço-tempo em =spice:history.gospels.EarlySultanate.location.!random="
+        ]
+      },
+      "_failureredirect": "spice.friendOrFoe.default"
+    },
+    "proverbs=": [
+      "=spice:instancesOf.bless.!random= =sacredThing=",
+      "=spice:instancesOf.curse.!random= =profaneThing=",
+      "só quem é =spice:personNouns.!random= pode conhecer =sacredThing=",
+      "em =spice:placeNouns.!random= jaz =spice:instancesOf.divineFeeling.!random=",
+      "em =spice:placeNouns.!random= jaz =spice:instancesOf.profaneFeeling.!random=",
+      "=valuedOre= de nada valem perante =sacredThing=",
+      "semeia em =arableLand= e colhe =sacredThing=",
+      "quem é =spice:personNouns.!random= e =spice:adjectives.!random= conhece a =spice:commonPhrases.sanctity.!random= de =sacredThing=",
+      "quem é =spice:personNouns.!random= e =spice:adjectives.!random= conhece a =spice:commonPhrases.profanity.!random= de =profaneThing=",
+      "=activity= conduz a =profaneThing=",
+      "=activity= não é modo de fazer com que se =spice:instancesOf.bless.!random= =sacredThing=",
+      "acolhe forasteiros =villageActivity=, mas ensina-lhes a =spice:commonPhrases.sanctity.!random= de =sacredThing=",
+      "acolhe forasteiros =villageActivity=, mas ensina-lhes a =spice:commonPhrases.profanity.!random= de =profaneThing=",
+      "evita =spice:commonPhrases.trek.!random= até =spice:placeNouns.!random=",
+      "mais vale hoje =spice:nouns.!random= do que amanhã =spice:nouns.!random=",
+      "conhecer =sacredThing= é conhecer =spice:nouns.!random=",
+      "=sacredThing= não se compara a =sacredThing=",
+      "assim como =spice:nouns.!random= é para quem é =spice:personNouns.!random=, assim é =sacredThing= para nós",
+      "=sacredThing= habita em =spice:commonPhrases.hearth.!random=",
+      "não peças a quem é =spice:personNouns.!random= que ensine =spice:commonPhrases.sanctity.!random=",
+      "não desvies os olhos de =spice:nouns.!random=",
+      "mais vale ser =spice:adjectives.!random= do que ser =spice:adjectives.!random=",
+      "busca =spice:commonPhrases.sanctity.!random= em cada =spice:nouns.!random="
+    ],
+    "proverbsCoda=": [
+      "=spice:instancesOf.bless.!random= =sacredThing=",
+      "=spice:instancesOf.curse.!random= =profaneThing=",
+      "só quem é =spice:personNouns.!random= pode conhecer =sacredThing=",
+      "=valuedOre= de nada valem perante =sacredThing=",
+      "semeia em =arableLand= e colhe =sacredThing=",
+      "quem é =spice:personNouns.!random= e =spice:adjectives.!random= conhece a =spice:commonPhrases.sanctity.!random= de =sacredThing=",
+      "quem é =spice:personNouns.!random= e =spice:adjectives.!random= conhece a =spice:commonPhrases.profanity.!random= de =profaneThing=",
+      "=activity= conduz a =profaneThing=",
+      "=activity= não é modo de fazer com que se =spice:instancesOf.bless.!random= =sacredThing=",
+      "acolhe forasteiros =villageActivity=, mas ensina-lhes a =spice:commonPhrases.sanctity.!random= de =sacredThing=",
+      "acolhe forasteiros =villageActivity=, mas ensina-lhes a =spice:commonPhrases.profanity.!random= de =profaneThing=",
+      "conhecer =sacredThing= é conhecer =spice:nouns.!random=",
+      "=sacredThing= não se compara a =sacredThing=",
+      "assim como =spice:nouns.!random= é para quem é =spice:personNouns.!random=, assim é =sacredThing= para nós",
+      "=sacredThing= habita em =spice:commonPhrases.hearth.!random="
+    ],
+    "textFilters": {
+      "angry=": [
+        "NÃO!",
+        "ARGH!"
+      ],
+      "corvid=": [
+        "{{emote|*CRÁÁ*}}",
+        "{{emote|*CRÁÁÁÁ*}}",
+        "{{emote|*CRÁÁÁÁ*}}",
+        "{{emote|*CRÁÁ*}}",
+        "{{emote|*CRÁÁÁÁÁÁÁÁ*}}"
+      ],
+      "fish=": [
+        "{{emote|*blub*}}",
+        "{{emote|*blub blub*}}",
+        "{{emote|*blub blub*}}",
+        "{{emote|*blub*}}",
+        "{{emote|*blub*}}",
+        "{{emote|*blub*}}"
+      ],
+      "frog=": [
+        "{{emote|*croac*}}",
+        "{{emote|*croaac*}}",
+        "{{emote|*croaac*}}",
+        "{{emote|*croaaaac*}}",
+        "{{emote|*croaaaaaaaac*}}",
+        "{{emote|*CROAC*}}",
+        "{{emote|*rib*}}",
+        "{{emote|*rib*}}",
+        "{{emote|*rib*}}",
+        "{{emote|*riiiib*}}",
+        "{{emote|*riiiiiiiiib*}}",
+        "{{emote|*bep*}}",
+        "{{emote|*rff*}}"
+      ],
+      "lallated=": [
+        "=noise= =text= =noise=",
+        "=noise= =noise= =text=",
+        "=text=",
+        "=text=",
+        "=text= =noise= =noise="
+      ],
+      "waterbird=": [
+        "{{emote|*QUÁÁ*}}",
+        "{{emote|*QUÁÁ*}}",
+        "{{emote|*QUÁÁ*}}",
+        "{{emote|*QUÁÁÁ*}}",
+        "{{emote|*QUÁÁÁÁ*}}",
+        "{{emote|*QUÁÁÁÁÁÁÁ*}}"
+      ]
+    },
+    "gossip": {
+      "twoFaction=": [
+        "=f1= roubou =item.a==item.name|strip= de =f2=.",
+        "=f1= vendeu =item.a==item.name|strip= para =f2= por dinheiro demais.",
+        "=f1= abateu um líder de =f2=.",
+        "=f1= lançou dúvida sobre a crença de =f2=.",
+        "=f1= insultou as mulheres de =f2=.",
+        "=f1= enganou =f2= para que compartilhassem água fresca.",
+        "=f1= semeou sal nos campos de =f2=.",
+        "=f1= refutou um teorema famoso de =f2=.",
+        "=f1= desenterrou alguns ancestrais de =f2=.",
+        "=f1= incendiou uma aldeia de =f2=.",
+        "=f1= venceu =f2= repetidamente nos dados.",
+        "=f1= soltou cobras em um acampamento de =f2=.",
+        "=f1= menosprezou um poeta famoso venerado por =f2=.",
+        "=f1= envenenou a água fresca de =f2=.",
+        "=f1= se passou por um líder de =f2=.",
+        "=f1= liderou um saque contra um acampamento de =f2=.",
+        "=f1= preparou uma refeição rançosa para =f2=.",
+        "=f1= contou piadas obscenas para =f2=.",
+        "=f1= acendeu um facho de alerta para avisar os inimigos de =f2=.",
+        "=f1= barrou a entrada de =f2= em uma biblioteca local.",
+        "=f1= vendeu a um aventureiro o mapa de um cofre de tesouros pertencente a =f2=.",
+        "=f1= comeu um monte de frutas pertencentes a =f2=.",
+        "=f1= reprogramou um robô pertencente a =f2=.",
+        "=f1= queimou a efígie de um líder de =f2=.",
+        "=f1= fez leituras desfavoráveis de horóscopo para =f2=.",
+        "=f1= questionou a origem da lua, insultando as crenças de =f2=.",
+        "=f1= exaltou um ser altamente entrópico, insultando =f2=."
+      ],
+      "leadIns=": [
+        "Você ficou sabendo?",
+        "Ouvi dizer que",
+        "Alguém me contou que",
+        "Corre o boato de que",
+        "A passarinhada diz que"
+      ]
+    },
+    "seekers": {
+      "title=": [
+        "=rank= =spice:colors.!random=",
+        "=rank=-em-=spice:colors.!random=",
+        "=rank= de =spice:metals.!random=",
+        "=spice:ordinal.!random= =rank=",
+        "=rank= =spice:anatomicalLocation.!random=",
+        "=rank= em =spice:2Dshapes.!random= de Psique",
+        "=rank= em =spice:3Dshapes.!random= de Psique",
+        "=rank= de =spice:geometricPatterns.!random=",
+        "=rank=-=spice:commonPhrases.scion.!random=",
+        "=rank=, =spice:commonPhrases.stamped.!random= em =spice:metals.!random=",
+        "=rank=-=spice:commonPhrases.ghost.!random=",
+        "=rank= e =spice:commonPhrases.spouse.!random=",
+        "=rank= de =spice:commonPhrases.bodyOfWater.!random=",
+        "=rank= e arauto de =spice:instancesOf.illness.!random=",
+        "=rank= de =spice:instancesOf.forestPlaces.!random="
+      ]
+    },
+    "myth": {
+      "mythicDays=": [
+        "primeiro dia de outono",
+        "primeiro dia de primavera",
+        "primeiro dia de verão",
+        "primeiro dia de inverno",
+        "solstício de verão",
+        "solstício de inverno"
+      ],
+      "mythicPrepPlaces=": [
+        "sobre um marco sagrado de pedra",
+        "à margem de um rio ancestral",
+        "na boca de uma loba",
+        "em um bosque de árvores sagradas",
+        "sobre uma plataforma flutuante de cromo polido"
+      ]
+    },
+    "egregorePrefix=": [
+      "=spice:3Dshapes.!random=",
+      "=spice:2Dshapes.!random=",
+      "=spice:geometricPatterns.!random=",
+      "=spice:3Dshapes.!random=",
+      "=spice:2Dshapes.!random=",
+      "=spice:geometricPatterns.!random=",
+      "=spice:colors.!random=",
+      "=spice:history.gospels.EarlySultanate.adjective.!random=",
+      "=spice:history.gospels.LateSultanate.adjective.!random="
+    ],
+    "randomGerund=": [
+      "construindo",
+      "erguendo",
+      "adorando",
+      "destruindo",
+      "venerando",
+      "descobrindo",
+      "restaurando",
+      "desmantelando"
+    ],
+    "pronouns": {
+      "subject=": [
+        "ele",
+        "ela",
+        "elu"
+      ],
+      "object=": [
+        "ele",
+        "ela",
+        "elu"
+      ],
+      "possessive=": [
+        "seu",
+        "sua",
+        "sue"
+      ]
+    },
+    "lovesick=": [
+      "=text|removeLastPeriod=, mas de que adiantava?",
+      "=text= Mas =lover.refname:withDefiniteArticle:long:withTitles= não amava você, então que importância tinha?",
+      "Enquanto seu coração fenecia, =text|initLower=",
+      "=text= Você fez isso por =lover.refname:withDefiniteArticle:long:withTitles=. Fez tudo por =lover.refname:withDefiniteArticle=.",
+      "=text.stutterize:{{emote|*soluço*}}=",
+      "=text|removeLastPeriod=, e o tempo todo você chorava."
+    ],
+    "construction": {
+      "adjectives=": [
+        "resistente",
+        "firme",
+        "estanque",
+        "frágil",
+        "de qualidade",
+        "colossal"
+      ]
+    },
+    "satellitePower": {
+      "occlusionReasons=": [
+        "detritos orbitais",
+        "uma tempestade de vidro",
+        "um bando de aves",
+        "chuva ácida",
+        "película de deriva",
+        "uma anomalia não identificada"
+      ]
+    },
+    "temperaments": {
+      "Angry": {
+        "synonym=": [
+          "raiva",
+          "fúria"
+        ],
+        "action=": [
+          "=spice:instancesOf.disparaged.!random="
+        ]
+      }
+    },
+    "advertisements": {
+      "merchants=": [
+        "Venha a =mapnote.text|initLower|colorSafe= para as mercadorias da mais alta qualidade.\n\nLocalização: =mapnote.location=.",
+        "Os melhores produtos em =mapnote.text|initLower|colorSafe=.\n\nViaje =mapnote.location=.",
+        "Venha!\n\n=mapnote.location=."
+      ]
+    }
+  }
+}

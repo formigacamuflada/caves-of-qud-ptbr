@@ -1,0 +1,4020 @@
+{
+  "lang": "pt-BR",
+  "spice": {
+    "elements": {
+      "glass": {
+        "materials=": [
+          "vidro",
+          "areia"
+        ],
+        "adjectives=": [
+          "vidrado",
+          "vitralado",
+          "límpido",
+          "prismático"
+        ],
+        "nouns=": [
+          "prisma",
+          "vidro",
+          "espelho"
+        ],
+        "nounsPlural=": [
+          "prismas",
+          "vidro",
+          "espelhos"
+        ],
+        "practices=": [
+          "olhando para espelhos",
+          "tingindo vidro",
+          "soprando vidro",
+          "enterrando prismas sob a terra"
+        ],
+        "murdermethods=": [
+          "prendendo =spice:pronouns.object.!random= em um prisma",
+          "com uma adaga feita de =^:materials.!random="
+        ],
+        "inspirationsVerbPhrase=": [
+          "viu =spice.entity:possessivePronoun= próprio reflexo em um rio",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "semblante transparente",
+          "cabelos de areia",
+          "olhos espelhados",
+          "reputação de ter assassinado alguém =^:murdermethods.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "estilhaçando todo o vidro das casas"
+        ],
+        "ruinReason": "devastado por tempestades torrenciais de vidro",
+        "ruinDescription": "colinas varridas por vidro",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "um =var= se estilhaçou em cada lar",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "em uma catedral de vitrais",
+          "em um salão de espelhos",
+          "dentro de um prisma colossal",
+          "durante uma tempestade torrencial de vidro"
+        ],
+        "mythicalBattleVista=": [
+          "sob a cortina de uma lúnula de brilho =var="
+        ]
+      },
+      "jewels": {
+        "materials=": [
+          "joias",
+          "cristal",
+          "rubi",
+          "safira",
+          "esmeralda",
+          "ágata",
+          "jaspe",
+          "gemas",
+          "peridoto"
+        ],
+        "adjectives=": [
+          "cravejado",
+          "brilhante",
+          "radiante",
+          "lustroso",
+          "lucente",
+          "cintilante"
+        ],
+        "nouns=": [
+          "joia",
+          "rubi",
+          "safira",
+          "esmeralda",
+          "ágata",
+          "pedra de jaspe",
+          "gema",
+          "ametista",
+          "peridoto"
+        ],
+        "nounsPlural=": [
+          "joias",
+          "rubis",
+          "safiras",
+          "esmeraldas",
+          "ágatas",
+          "pedras de jaspe",
+          "gemas",
+          "ametistas",
+          "peridotos"
+        ],
+        "practices=": [
+          "adornando a si mesmo com joias",
+          "cravando uma joia em =spice:jewelry.!random|article=",
+          "minerando =^:nounsPlural.!random=",
+          "acumulando =^:nounsPlural.!random="
+        ],
+        "murdermethods=": [
+          "prendendo =spice:pronouns.object.!random= em =^:nouns.!random|article=",
+          "com uma adaga feita de =^:materials.!random="
+        ],
+        "inspirationsVerbPhrase=": [
+          "encontrou um tesouro =^:adjectives.!random= de =^:nounsPlural.!random=",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "saqueando todas as joias das casas"
+        ],
+        "ruinReason": "repleto de geodos carnívoros",
+        "ruinDescription": "geodos devoradores de homens",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "=spice:commonPhrases.epic.!random|article= =var= foi descoberto",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "adornados com =^:nounsPlural.!random= e =^:nounsPlural.!random=",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "banhado em fulgor =var="
+        ]
+      },
+      "stars": {
+        "materials=": [
+          "poeira estelar",
+          "meteorito",
+          "grãos de luz",
+          "luz estelar"
+        ],
+        "adjectives=": [
+          "brilhante",
+          "radiante",
+          "luminoso",
+          "reluzente",
+          "incandescente"
+        ],
+        "nouns=": [
+          "meteorito",
+          "grão de luz",
+          "estrela engarrafada",
+          "telescópio"
+        ],
+        "nounsPlural=": [
+          "poeira estelar",
+          "meteoritos",
+          "grãos de luz",
+          "estrelas engarrafadas",
+          "telescópios"
+        ],
+        "practices=": [
+          "contemplando o céu noturno",
+          "adorando as estrelas",
+          "desenhando as constelações",
+          "acumulando =^:nounsPlural.!random="
+        ],
+        "murdermethods=": [
+          "prendendo =spice:pronouns.object.!random= em =^:nouns.!random|article=",
+          "com uma adaga feita de =^:materials.!random=",
+          "profetizando =spice:pronouns.possessive.!random= destino fatal"
+        ],
+        "inspirationsVerbPhrase=": [
+          "avistou um objeto não identificado no céu noturno",
+          "testemunhou uma estrela cadente",
+          "encontrou um tesouro =^:adjectives.!random= de =^:nounsPlural.!random=",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "fazendo chover meteoros do céu sobre os assentamentos"
+        ],
+        "ruinReason": "devastado por poeira estelar em brasa",
+        "ruinDescription": "orvalho estelar fumegante",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "as estrelas se alinharam para formar uma constelação em forma de =var=",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "enquanto recitava as propriedades de =spice.entity:possessivePronoun= astro favorito",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "banhado em fulgor =var="
+        ]
+      },
+      "time": {
+        "materials=": [
+          "engrenagens minúsculas",
+          "o próprio tempo",
+          "o tecido do tempo"
+        ],
+        "adjectives=": [
+          "perpétuo",
+          "infinito",
+          "periódico",
+          "rítmico",
+          "orbital"
+        ],
+        "nouns=": [
+          "relógio em miniatura",
+          "instante escolhido arbitrariamente",
+          "ampulheta",
+          "relógio atômico"
+        ],
+        "nounsPlural=": [
+          "relógios em miniatura",
+          "segundos esquecidos da própria vida",
+          "ampulhetas",
+          "relógios atômicos"
+        ],
+        "practices=": [
+          "observando a areia escorrer por uma ampulheta",
+          "adorando o passado, o presente e o futuro",
+          "parando o tempo",
+          "acumulando =^:nounsPlural.!random="
+        ],
+        "murdermethods=": [
+          "prendendo =spice:pronouns.object.!random= em =^:nouns.!random|article=",
+          "com uma adaga feita de =^:materials.!random=",
+          "deixando a entropia devorar =spice:pronouns.possessive.!random= corpo"
+        ],
+        "inspirationsVerbPhrase=": [
+          "caiu em um poço e viveu cem vidas",
+          "encontrou um rio que corria ao contrário",
+          "encontrou um tesouro =^:adjectives.!random= de =^:nounsPlural.!random=",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "realizando incursões à meia-noite contra as aldeias"
+        ],
+        "ruinReason": "infestado de portais errantes para outros lugares e tempos",
+        "ruinDescription": "bordas esgarçadas da realidade",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "um =var= parou de funcionar em cada lar",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "em uma cerimônia que durou um ano inteiro",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "com movimento gracioso e =var="
+        ]
+      },
+      "salt": {
+        "materials=": [
+          "sal",
+          "água salobra"
+        ],
+        "adjectives=": [
+          "salobro",
+          "salpicado de sal",
+          "ressecado"
+        ],
+        "nouns=": [
+          "pitada de sal",
+          "dracma de salmoura",
+          "raiz de especiaria",
+          "folha"
+        ],
+        "nounsPlural=": [
+          "sal",
+          "salmoura",
+          "especiarias",
+          "folhas"
+        ],
+        "practices=": [
+          "temperando a comida",
+          "fazendo jejum de água"
+        ],
+        "murdermethods=": [
+          "sorvendo toda a umidade de sua pele",
+          "jogando sal em seus olhos",
+          "envenenando =spice:pronouns.possessive.!random= suprimento de água"
+        ],
+        "inspirationsVerbPhrase=": [
+          "atravessou uma salina sem vida e deparou com um monólito misterioso",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "semeando sal nos campos"
+        ],
+        "ruinReason": "evaporado de toda umidade",
+        "ruinDescription": "deserto seco até os ossos",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "o gosto de =var= encheu a boca de todos",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "após abster-se de beber água por =spice:instancesOf.twoToTen.!random= dias",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "ao mascar a folha de sabor =var="
+        ]
+      },
+      "ice": {
+        "materials=": [
+          "gelo",
+          "neve",
+          "geada",
+          "escarcha"
+        ],
+        "adjectives=": [
+          "frígido",
+          "gélido",
+          "gelado",
+          "congelante",
+          "glacial",
+          "invernal"
+        ],
+        "nouns=": [
+          "bloco de gelo",
+          "geleira em miniatura",
+          "floco de neve",
+          "pingente de gelo"
+        ],
+        "nounsPlural=": [
+          "blocos de gelo",
+          "geleiras em miniatura",
+          "flocos de neve",
+          "pingentes de gelo"
+        ],
+        "practices=": [
+          "enterrando a si mesmo até o pescoço na neve",
+          "esculpindo gelo",
+          "encerrando coisas no gelo",
+          "fazendo uma peregrinação espiritual pela tundra",
+          "engrossando a pele por viver em meio à neve"
+        ],
+        "murdermethods=": [
+          "prendendo =spice:pronouns.object.!random= em =^:nouns.!random|article=",
+          "com uma adaga feita de =^:materials.!random=",
+          "permitindo que =spice:pronouns.object.!random= continuasse vivendo em um universo onde a morte térmica é inevitável"
+        ],
+        "inspirationsVerbPhrase=": [
+          "fez uma jornada solitária por uma tundra sem vida",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "roubando o óleo das lamparinas de calor nas aldeias"
+        ],
+        "ruinReason": "devastado por ventos gélidos",
+        "ruinDescription": "vendavais cortantes",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "a neve caiu por toda parte",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "completamente nu sob temperaturas congelantes",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "no ar fino e =var="
+        ]
+      },
+      "scholarship": {
+        "materials=": [
+          "tinta",
+          "ferramentas mecânicas",
+          "discos de dados"
+        ],
+        "adjectives=": [
+          "filosófico",
+          "perspicaz",
+          "inquisitivo"
+        ],
+        "nouns=": [
+          "pena",
+          "tinteiro",
+          "pergaminho"
+        ],
+        "nounsPlural=": [
+          "penas",
+          "tinteiros",
+          "pergaminhos"
+        ],
+        "practices=": [
+          "contemplando o sentido das coisas",
+          "tomando medidas"
+        ],
+        "murdermethods=": [
+          "enchendo-o de desespero existencial",
+          "inventando e soltando besouros mecânicos",
+          "apagando-o dos anais da história"
+        ],
+        "inspirationsVerbPhrase=": [
+          "contemplou a natureza das coisas em solidão",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "sequestrando as crianças mais inteligentes das casas"
+        ],
+        "ruinReason": "cheio de livros queimados e discos de dados corroídos",
+        "ruinDescription": "corrupção de dados",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "um colégio foi fundado",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "enquanto recitava =spice.entity:possessivePronoun= tratado favorito",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "com o olhar =var= atento"
+        ]
+      },
+      "might": {
+        "materials=": [
+          "zetacromo",
+          "cristaço",
+          "ferro",
+          "diamante",
+          "osso"
+        ],
+        "adjectives=": [
+          "poderoso",
+          "colossal",
+          "dominante",
+          "potente",
+          "imponente"
+        ],
+        "nouns=": [
+          "espada",
+          "maça",
+          "machado",
+          "manopla de ferro",
+          "crânio",
+          "martelo",
+          "pomo",
+          "capacete",
+          "peitoral",
+          "manopla",
+          "bota"
+        ],
+        "nounsPlural=": [
+          "espadas",
+          "armas de fogo",
+          "maças",
+          "machados",
+          "manoplas de ferro",
+          "crânios",
+          "martelos",
+          "pomos",
+          "ossos",
+          "capacetes",
+          "peitorais",
+          "manoplas",
+          "botas"
+        ],
+        "practices=": [
+          "esmagando coisas em pedaços",
+          "partindo crânios",
+          "fazendo exigências",
+          "impondo a própria vontade",
+          "ouvindo os lamentos de seus inimigos",
+          "pesando objetos em uma balança e depois quebrando a balança por não gostar do resultado"
+        ],
+        "murdermethods=": [
+          "com =^:nouns.!random|article= feito de =^:materials.!random=",
+          "sufocando a vida de =spice:pronouns.object.!random=",
+          "massacrando =spice:pronouns.possessive.!random= clã inteiro"
+        ],
+        "inspirationsVerbPhrase=": [
+          "meteu-se em uma briga de taverna",
+          "atravessou um campo de crânios e ossos",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "arrasando as casas até o chão",
+          "regozijando-se em especial com os lamentos"
+        ],
+        "ruinReason": "repleto de entulho esmagado",
+        "ruinDescription": "montes de lixo",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "uma grande batalha foi vencida",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "após assassinar um inimigo =^:murdermethods.!random=",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "pairando com porte =var="
+        ]
+      },
+      "chance": {
+        "materials=": [
+          "o próprio acaso",
+          "cobre",
+          "sorte",
+          "destino",
+          "prata",
+          "ouro",
+          "platina"
+        ],
+        "adjectives=": [
+          "sortudo",
+          "aleatório",
+          "arbitrário",
+          "fatídico",
+          "fortuito",
+          "encantado",
+          "viciado",
+          "amaldiçoado",
+          "abençoado"
+        ],
+        "nouns=": [
+          "dado de =spice:numbers.!random= lados",
+          "moeda",
+          "bom presságio",
+          "mau presságio",
+          "ficha",
+          "amuleto",
+          "receptáculo das Parcas"
+        ],
+        "nounsPlural=": [
+          "dados de =spice:numbers.!random= lados",
+          "moedas",
+          "bons presságios",
+          "maus presságios",
+          "fichas",
+          "amuletos",
+          "receptáculos das Parcas"
+        ],
+        "practices=": [
+          "rolando dados de =spice:numbers.!random= lados",
+          "jogando moedas para o alto",
+          "determinando resultados ao acaso",
+          "lançando ossos para pressagiar o futuro",
+          "interpretando presságios pelo voo observado das aves"
+        ],
+        "murdermethods=": [
+          "com =^:nouns.!random|article= feito de =^:materials.!random=",
+          "jogando uma moeda e concordando em matar =spice:pronouns.object.!random= ou =spice.entity:objectPronoun= mesmo conforme o resultado",
+          "com um revólver carregado com uma única bala"
+        ],
+        "inspirationsVerbPhrase=": [
+          "caiu em uma fenda e sobreviveu contra todas as probabilidades",
+          "viu uma moeda cair cara dez vezes seguidas",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "rolando dados para decidir o que destruir nas casas"
+        ],
+        "ruinReason": "repleto de maus presságios",
+        "ruinDescription": "má sorte",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "um =var= foi encontrado em cada lar",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "após escolher um cônjuge ao acaso",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "após augurar um presságio =var="
+        ]
+      },
+      "circuitry": {
+        "materials=": [
+          "fio",
+          "cobre",
+          "silício",
+          "circuitos",
+          "corrente elétrica",
+          "lógica",
+          "diodos",
+          "transistores",
+          "capacitores",
+          "bobinas",
+          "válvulas a vácuo"
+        ],
+        "adjectives=": [
+          "analógico",
+          "digital",
+          "lógico",
+          "voltaico",
+          "computadorizado",
+          "elétrico",
+          "cabeado",
+          "revestido de cobre",
+          "espiralado"
+        ],
+        "nouns=": [
+          "placa de circuito",
+          "circuito",
+          "porta lógica",
+          "lâmpada",
+          "bateria",
+          "válvula a vácuo",
+          "osciloscópio"
+        ],
+        "nounsPlural=": [
+          "placas de circuito",
+          "circuitos",
+          "portas lógicas",
+          "lâmpadas",
+          "baterias",
+          "válvulas a vácuo",
+          "osciloscópios"
+        ],
+        "practices=": [
+          "ligando =spice:elements.!random.nounsPlural.!random= a =spice:elements.!random.nounsPlural.!random="
+        ],
+        "murdermethods=": [
+          "com =^:nouns.!random|article= feito de =^:materials.!random=",
+          "com soldagem maliciosa",
+          "ligando =spice:pronouns.object.!random= a centenas de =^:nounsPlural.!random=",
+          "dividindo por zero"
+        ],
+        "inspirationsVerbPhrase=": [
+          "encontrou uma versão computadorizada de =spice.entity:objectPronoun= mesmo",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "soldando as crianças umas às outras"
+        ],
+        "ruinReason": "cheio de arcos elétricos",
+        "ruinDescription": "lúnulas voltaicas",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "um =var= se acendeu em cada lar",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "trabalhando remotamente",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "dentro de um mecanismo =var="
+        ]
+      },
+      "travel": {
+        "materials=": [
+          "água",
+          "despedidas",
+          "tijolo",
+          "couro",
+          "madeira",
+          "seda",
+          "papel",
+          "corda",
+          "vento",
+          "lona",
+          "cinzas de fogueira"
+        ],
+        "adjectives=": [
+          "estrangeiro",
+          "desconhecido",
+          "estranho",
+          "gasto pelo tempo",
+          "mundano",
+          "viajante",
+          "errante",
+          "de outro mundo"
+        ],
+        "nouns=": [
+          "bússola",
+          "altímetro",
+          "astrolábio",
+          "mapa",
+          "sextante",
+          "saco de dormir",
+          "diário",
+          "barco",
+          "par de sandálias"
+        ],
+        "nounsPlural=": [
+          "bússolas",
+          "altímetros",
+          "astrolábios",
+          "mapas",
+          "sextantes",
+          "sacos de dormir",
+          "diários",
+          "barcos",
+          "pares de sandálias"
+        ],
+        "practices=": [
+          "vagando sem rumo",
+          "fazendo uma peregrinação",
+          "escalando uma montanha",
+          "singrando as estrelas",
+          "abandonando =spice.entity:possessivePronoun= lar para sempre",
+          "partindo em uma aventura para encontrar =spice:elements.!random.nouns.!random= de renome"
+        ],
+        "murdermethods=": [
+          "com =^:nouns.!random|article= feito de =^:materials.!random=",
+          "perseguindo =spice:pronouns.object.!random= até a exaustão",
+          "cozinhando =spice:pronouns.object.!random= para se alimentar"
+        ],
+        "inspirationsVerbPhrase=": [
+          "partiu o pão com um peregrino",
+          "viajou até um santuário sagrado",
+          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+        ],
+        "quality=": [
+          "olhar =^:adjectives.!random=",
+          "reputação de ter assassinado alguém =^:murdermethods.!random=",
+          "semblante =^:adjectives.!random="
+        ],
+        "babeTrait=": [
+          "com a boca cheia de =^:materials.!random=",
+          "com =^:nounsPlural.!random= sobre os olhos",
+          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+        ],
+        "ravaging=": [
+          "realocando as famílias à força"
+        ],
+        "ruinReason": "desprovido de sinais de vida",
+        "ruinDescription": "vazio",
+        "thingsTheyDid=": [
+          "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+        ],
+        "mythicalEvent=": [
+          "um novo planeta foi descoberto",
+          "um célebre =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= trabalho em um =var= lendário"
+        ],
+        "weddingConditions=": [
+          "ao concluir uma grande peregrinação",
+          "dentro de um =^:nouns.!random= colossal",
+          "em uma catedral ornamentada com =^:nounsPlural.!random=",
+          "imersos até a cintura em um lago de =^:materials.!random="
+        ],
+        "mythicalBattleVista=": [
+          "à vista de um areal estranho e =var="
+        ]
+      }
+    },
+    "professions": {
+      "glassblower": {
+        "singular": "soprador de vidro",
+        "plural": "sopradores de vidro",
+        "training": "aprendiz",
+        "actions=": [
+          "construiu um coreto de vidro"
+        ],
+        "guildhall": "oficina",
+        "forged": "soprou",
+        "forge": "soprar",
+        "items=": [
+          "adaga"
+        ],
+        "studying": "soprar vidro",
+        "foundingVerbTombInscription=": [
+          "sopram vidro =var= para =activity="
+        ]
+      },
+      "window maker": {
+        "singular": "vidraceiro",
+        "plural": "vidraceiros",
+        "training": "aprendiz",
+        "actions=": [
+          "coloriu um vitral"
+        ],
+        "guildhall": "oficina",
+        "forged": "soprou",
+        "forge": "soprar",
+        "items=": [
+          "escudo"
+        ],
+        "studying": "soprar vidro",
+        "foundingVerbTombInscription=": [
+          "sopram vidro =var= para =activity="
+        ]
+      },
+      "scholar": {
+        "singular": "erudito",
+        "plural": "eruditos",
+        "training": "estudante",
+        "actions=": [
+          "escreveu um tratado"
+        ],
+        "guildhall": "academia",
+        "forged": "redigiu",
+        "forge": "redigir",
+        "items=": [
+          "tratado"
+        ],
+        "studying": "estudar",
+        "foundingVerbTombInscription=": [
+          "estudam como =var= poderiam ser usados para =activity="
+        ]
+      },
+      "scribe": {
+        "singular": "escriba",
+        "plural": "escribas",
+        "training": "subescriba",
+        "actions=": [
+          "registrou os eventos do último ano de =spice.entity:possessivePronoun= vida"
+        ],
+        "guildhall": "scriptorium",
+        "forged": "registrou",
+        "forge": "registrar",
+        "items=": [
+          "crônica"
+        ],
+        "studying": "escrever crônicas sobre",
+        "foundingVerbTombInscription=": [
+          "escrevem crônicas sobre como =var= são usados para =activity="
+        ]
+      },
+      "philosopher": {
+        "singular": "filósofo",
+        "plural": "filósofos",
+        "training": "estudante",
+        "actions=": [
+          "refletiu sobre o significado da experiência"
+        ],
+        "guildhall": "colégio",
+        "forged": "formulou",
+        "forge": "formular",
+        "items=": [
+          "filosofia"
+        ],
+        "studying": "decifrar o significado de",
+        "foundingVerbTombInscription=": [
+          "decifram o vínculo semântico entre =var= e =activity="
+        ]
+      },
+      "scientist": {
+        "singular": "cientista",
+        "plural": "cientistas",
+        "training": "estudante",
+        "actions=": [
+          "formulou uma hipótese sobre o evento"
+        ],
+        "guildhall": "laboratório",
+        "forged": "formulou",
+        "forge": "formular",
+        "items=": [
+          "hipótese"
+        ],
+        "studying": "fazer medições de",
+        "foundingVerbTombInscription=": [
+          "experimentam como =var= poderiam ser usados para =activity="
+        ]
+      },
+      "historian": {
+        "singular": "historiador",
+        "plural": "historiadores",
+        "training": "estudante",
+        "actions=": [
+          "redigiu um relato histórico"
+        ],
+        "guildhall": "colégio",
+        "forged": "redigiu",
+        "forge": "redigir",
+        "items=": [
+          "relato"
+        ],
+        "studying": "interpretar a história de",
+        "foundingVerbTombInscription=": [
+          "interpretam a história de =var= e =activity="
+        ]
+      },
+      "cook": {
+        "singular": "cozinheiro",
+        "plural": "cozinheiros",
+        "training": "ajudante de cozinha",
+        "actions=": [
+          "preparou uma refeição satisfatória"
+        ],
+        "guildhall": "taverna",
+        "forged": "cozinhou",
+        "forge": "cozinhar",
+        "items=": [
+          "banquete",
+          "refeição"
+        ],
+        "studying": "cozinhar refeições inspiradas em",
+        "foundingVerbTombInscription=": [
+          "cozinham refeições inspiradas em =var= e =activity="
+        ]
+      },
+      "geologist": {
+        "singular": "geólogo",
+        "plural": "geólogos",
+        "training": "estudante",
+        "actions=": [
+          "escavou os estratos da terra"
+        ],
+        "guildhall": "sítio de escavação",
+        "forged": "desenterrou",
+        "forge": "desenterrar",
+        "items=": [
+          "artefato"
+        ],
+        "studying": "escavar antigos",
+        "foundingVerbTombInscription=": [
+          "escavam antigos =var= que eram usados para =activity="
+        ]
+      },
+      "jeweler": {
+        "singular": "joalheiro",
+        "plural": "joalheiros",
+        "training": "aprendiz",
+        "actions=": [
+          "cravejou =spice:elements.jewels.adjectives.!random|article= =spice:elements.jewels.nouns.!random= em =spice:jewelry.!random= recém-forjado"
+        ],
+        "guildhall": "oficina",
+        "forged": "forjou",
+        "forge": "forjar",
+        "items=": [
+          "bracelete"
+        ],
+        "studying": "fazer joias inspiradas em",
+        "foundingVerbTombInscription=": [
+          "fazem joias inspiradas em =var= e =activity="
+        ]
+      },
+      "astrologist": {
+        "singular": "astrólogo",
+        "plural": "astrólogos",
+        "training": "estudante",
+        "actions=": [
+          "fez uma leitura de horóscopo"
+        ],
+        "guildhall": "observatório",
+        "forged": "fabricou",
+        "forge": "fabricar",
+        "items=": [
+          "leitura de horóscopo"
+        ],
+        "studying": "mapear estrelas nas formas de",
+        "foundingVerbTombInscription=": [
+          "usam =var= para adivinhar como poderíamos realizar =activity="
+        ]
+      },
+      "astronomer": {
+        "singular": "astrônomo",
+        "plural": "astrônomos",
+        "training": "estudante",
+        "actions=": [
+          "calculou a distância até uma estrela próxima"
+        ],
+        "guildhall": "observatório",
+        "forged": "inventou",
+        "forge": "inventar",
+        "items=": [
+          "instrumento estelar"
+        ],
+        "studying": "mapear estrelas nas formas de",
+        "foundingVerbTombInscription=": [
+          "usam =var= para descobrir como poderíamos realizar =activity= do espaço"
+        ]
+      },
+      "stargazer": {
+        "singular": "contemplador de estrelas",
+        "plural": "contempladores de estrelas",
+        "training": "noviço",
+        "actions=": [
+          "pintou quadros de feras e monstros com sóis flamejantes"
+        ],
+        "guildhall": "iurta de oração",
+        "forged": "despertou",
+        "forge": "despertar",
+        "items=": [
+          "alegoria"
+        ],
+        "studying": "contemplar como extraterrestres poderiam usar",
+        "foundingVerbTombInscription=": [
+          "usam =var= para descobrir como poderíamos realizar =activity= do espaço"
+        ]
+      },
+      "winter eremite": {
+        "singular": "eremita do inverno",
+        "plural": "eremitas do inverno",
+        "training": "recluso",
+        "actions=": [
+          "dispensou sabedoria a um alto custo"
+        ],
+        "guildhall": "eremitério",
+        "forged": "revelou",
+        "forge": "revelar",
+        "items=": [
+          "verdade invernal"
+        ],
+        "studying": "entoar cânticos em devoção a",
+        "foundingVerbTombInscription=": [
+          "entoam cânticos em devoção ao uso de =var= para =activity="
+        ]
+      },
+      "soldier": {
+        "singular": "soldado",
+        "plural": "soldados",
+        "training": "recruta",
+        "actions=": [
+          "ajudou a saquear uma aldeia e reduzir suas casas a cinzas"
+        ],
+        "guildhall": "posto avançado",
+        "forged": "saqueou",
+        "forge": "saquear",
+        "items=": [
+          "=spice:elements.might.nouns.!random="
+        ],
+        "studying": "acumular os espólios de",
+        "foundingVerbTombInscription=": [
+          "estocam =var= recuperados para =activity="
+        ]
+      },
+      "gladiator": {
+        "singular": "gladiador",
+        "plural": "gladiadores",
+        "training": "escravo",
+        "actions=": [
+          "lutou pela glória eterna"
+        ],
+        "guildhall": "arena",
+        "forged": "recebeu de presente",
+        "forge": "roubar",
+        "items=": [
+          "=spice:elements.might.nouns.!random="
+        ],
+        "studying": "travar combate cerimonial pela recompensa de",
+        "foundingVerbTombInscription=": [
+          "travam combate cerimonial em torno de =var= e =activity="
+        ]
+      },
+      "gambler": {
+        "singular": "apostador",
+        "plural": "apostadores",
+        "training": "otário",
+        "actions=": [
+          "jogou jogos de azar noite adentro"
+        ],
+        "guildhall": "casa de apostas",
+        "forged": "ganhou em uma aposta",
+        "forge": "apostar",
+        "items=": [
+          "moeda",
+          "dado de =spice:numbers.!random= lados"
+        ],
+        "studying": "tomar decisões escolhendo arbitrariamente",
+        "foundingVerbTombInscription=": [
+          "usam =var= ao acaso com o propósito de =activity="
+        ]
+      },
+      "tinker": {
+        "singular": "artífice",
+        "plural": "artífices",
+        "training": "aprendiz",
+        "actions=": [
+          "montou uma nova engenhoca"
+        ],
+        "guildhall": "oficina",
+        "forged": "engendrou",
+        "forge": "engendrar",
+        "items=": [
+          "artefato"
+        ],
+        "studying": "montar engenhocas baseadas em",
+        "foundingVerbTombInscription=": [
+          "montam =var= em engenhocas para =activity="
+        ]
+      },
+      "electrician": {
+        "singular": "eletricista",
+        "plural": "eletricistas",
+        "training": "aprendiz",
+        "actions=": [
+          "soldou =spice:elements.circuitry.nounsPlural.!random= juntos"
+        ],
+        "guildhall": "oficina",
+        "forged": "soldou",
+        "forge": "soldar",
+        "items=": [
+          "artefato"
+        ],
+        "studying": "soldar fios para alimentar",
+        "foundingVerbTombInscription=": [
+          "soldam =var= juntos para =activity="
+        ]
+      },
+      "explorer": {
+        "singular": "explorador",
+        "plural": "exploradores",
+        "training": "errante",
+        "actions=": [
+          "partiu em uma aventura para encontrar =spice:elements.!random.nouns.!random= sagrado"
+        ],
+        "guildhall": "taverna",
+        "forged": "encontrou",
+        "forge": "encontrar",
+        "items=": [
+          "artefato"
+        ],
+        "studying": "vagar em busca de",
+        "foundingVerbTombInscription=": [
+          "vagam em busca de =var= para =activity="
+        ]
+      },
+      "nomad": {
+        "singular": "nômade",
+        "plural": "nômades",
+        "training": "andarilho",
+        "actions=": [
+          "encontrou um novo lar"
+        ],
+        "guildhall": "iurta",
+        "forged": "encontrou",
+        "forge": "encontrar",
+        "items=": [
+          "artefato"
+        ],
+        "studying": "procurar",
+        "foundingVerbTombInscription=": [
+          "vagam em busca de =var= para =activity="
+        ]
+      }
+    },
+    "adjectives=": [
+      "=spice:commonPhrases.astral.!random=",
+      "=spice:commonPhrases.odious.!random=",
+      "=spice:commonPhrases.intrepid.!random=",
+      "=spice:anatomicalLocation.!random=",
+      "=spice:colors.!random=",
+      "=spice:metals.!random=",
+      "=spice:elements.!random.adjectives.!random=",
+      "=spice:elements.!random.adjectives.!random=",
+      "=spice:commonPhrases.strange.!random=",
+      "=spice:commonPhrases.liberated.!random=",
+      "=spice:commonPhrases.rescued.!random=",
+      "=spice:commonPhrases.wrapped.!random=",
+      "=spice:commonPhrases.crowned.!random=",
+      "=spice:commonPhrases.bygone.!random=",
+      "=spice:commonPhrases.stamped.!random=",
+      "=spice:commonPhrases.eminent.!random=",
+      "=spice:commonPhrases.reputable.!random=",
+      "=spice:commonPhrases.traveling.!random=",
+      "=spice:commonPhrases.despicable.!random=",
+      "=spice:commonPhrases.kind.!random=",
+      "=spice:commonPhrases.artful.!random=",
+      "=spice:commonPhrases.humble.!random=",
+      "=spice:commonPhrases.embraced.!random=",
+      "=spice:commonPhrases.abandoned.!random=",
+      "=spice:commonPhrases.noble.!random=",
+      "=spice:instancesOf.bodyPartMaimed.!random=",
+      "=spice:commonPhrases.blessed.!random=",
+      "=spice:commonPhrases.betrothed.!random=",
+      "=spice:history.gospels.EarlySultanate.adjective.!random=",
+      "=spice:history.gospels.LateSultanate.adjective.!random="
+    ],
+    "adjectivesJudgement=": [
+      "=spice:commonPhrases.strange.!random=",
+      "=spice:commonPhrases.despicable.!random=",
+      "=spice:elements.!random.adjectives.!random=",
+      "=spice:commonPhrases.artful.!random="
+    ],
+    "nouns=": [
+      "=spice:time.partsOfDay.!random=",
+      "=spice:geometricPatterns.!random=",
+      "=spice:itemTypes.!random.!random=",
+      "=spice:commonPhrases.scion.!random=",
+      "=spice:commonPhrases.pretender.!random=",
+      "=spice:commonPhrases.bane.!random=",
+      "=spice:commonPhrases.boon.!random=",
+      "=spice:commonPhrases.hearth.!random=",
+      "=spice:commonPhrases.cult.!random=",
+      "=spice:commonPhrases.band.!random=",
+      "=spice:commonPhrases.ghost.!random=",
+      "=spice:commonPhrases.shire.!random=",
+      "=spice:commonPhrases.wagon.!random=",
+      "=spice:commonPhrases.spouse.!random=",
+      "=spice:commonPhrases.occasion.!random=",
+      "=spice:commonPhrases.bodyOfWater.!random=",
+      "=spice:commonPhrases.adventurer.!random=",
+      "=spice:instancesOf.tinyBodyPart.!random=",
+      "=spice:instancesOf.divineFeeling.!random=",
+      "=spice:instancesOf.profaneFeeling.!random=",
+      "=spice:instancesOf.sandOrSalt.!random=",
+      "=spice:history.regions.government.city-states.name.!random=",
+      "=spice:elements.!random.nouns.!random=",
+      "=spice:elements.!random.nouns.!random=",
+      "=spice:professions.!random.singular=",
+      "=spice:history.regions.government.city-states.name.!random=",
+      "=spice:professions.!random.guildhall=",
+      "=spice:commonPhrases.farm.!random=",
+      "=spice:commonPhrases.kin.!random=",
+      "=spice:commonPhrases.shrine.!random=",
+      "=spice:commonPhrases.plan.!random=",
+      "=spice:commonPhrases.mug.!random=",
+      "=spice:commonPhrases.festival.!random=",
+      "=spice:commonPhrases.savior.!random=",
+      "=spice:commonPhrases.prayer.!random=",
+      "=spice:instancesOf.warrior.!random=",
+      "=spice:instancesOf.tutor.!random=",
+      "=spice:instancesOf.priest.!random=",
+      "=spice:history.gospels.EarlySultanate.vehicle.!random=",
+      "=spice:history.gospels.LateSultanate.vehicle.!random="
+    ],
+    "objectNouns=": [
+      "=spice:geometricPatterns.!random=",
+      "=spice:itemTypes.!random.!random=",
+      "=spice:commonPhrases.hearth.!random=",
+      "=spice:commonPhrases.ghost.!random=",
+      "=spice:commonPhrases.shire.!random=",
+      "=spice:commonPhrases.wagon.!random=",
+      "=spice:instancesOf.tinyBodyPart.!random=",
+      "=spice:instancesOf.sandOrSalt.!random=",
+      "=spice:elements.!random.nouns.!random=",
+      "=spice:elements.!random.nouns.!random=",
+      "=spice:professions.!random.singular=",
+      "=spice:professions.!random.guildhall=",
+      "=spice:commonPhrases.farm.!random=",
+      "=spice:commonPhrases.kin.!random=",
+      "=spice:commonPhrases.shrine.!random=",
+      "=spice:commonPhrases.mug.!random="
+    ],
+    "personNouns=": [
+      "=spice:commonPhrases.scion.!random=",
+      "=spice:commonPhrases.pretender.!random=",
+      "=spice:commonPhrases.ghost.!random=",
+      "=spice:commonPhrases.spouse.!random=",
+      "=spice:commonPhrases.adventurer.!random=",
+      "=spice:commonPhrases.savior.!random=",
+      "=spice:professions.!random.singular=",
+      "=spice:instancesOf.warrior.!random=",
+      "=spice:instancesOf.tutor.!random=",
+      "=spice:instancesOf.priest.!random="
+    ],
+    "placeNouns=": [
+      "=spice:commonPhrases.hearth.!random=",
+      "=spice:commonPhrases.shire.!random=",
+      "=spice:commonPhrases.bodyOfWater.!random=",
+      "=spice:history.regions.government.city-states.name.!random=",
+      "=spice:professions.!random.guildhall=",
+      "=spice:commonPhrases.farm.!random=",
+      "=spice:commonPhrases.shrine.!random="
+    ],
+    "jewelry=": [
+      "amuleto",
+      "bracelete",
+      "talismã",
+      "anel",
+      "tiara",
+      "tornozeleira"
+    ],
+    "actornouns=": [
+      "dançarino",
+      "fiandeiro",
+      "corretor",
+      "saltador",
+      "gritador",
+      "invocador",
+      "despertador"
+    ],
+    "time": {
+      "partsOfDay=": [
+        "anoitecer",
+        "alvorada",
+        "meio-dia",
+        "meia-noite",
+        "primeira luz",
+        "crepúsculo"
+      ]
+    },
+    "basicColors=": [
+      "vermelho",
+      "azul",
+      "verde",
+      "marfim",
+      "prata",
+      "ébano",
+      "âmbar",
+      "ciano",
+      "amarelo",
+      "roxo",
+      "preto",
+      "branco",
+      "marrom"
+    ],
+    "colors=": [
+      "carmesim",
+      "escarlate",
+      "seda-de-milho",
+      "magnólia",
+      "marfim",
+      "prata",
+      "platina",
+      "ébano",
+      "ônix",
+      "amaranto",
+      "magenta",
+      "telemagenta",
+      "bordô",
+      "fúcsia",
+      "vermelhão",
+      "âmbar",
+      "citrino",
+      "mogno",
+      "grená",
+      "coral",
+      "calêndula",
+      "aurélio",
+      "chartreuse",
+      "ciano",
+      "verde-musgo",
+      "pistache",
+      "turquesa",
+      "viridiano",
+      "água-marinha",
+      "cerúleo",
+      "azul-celeste",
+      "cobalto",
+      "anil",
+      "ultramarino"
+    ],
+    "ordinal=": [
+      "-1º",
+      "0º",
+      "1º",
+      "2º",
+      "3º",
+      "4º",
+      "5º",
+      "6º",
+      "7º",
+      "8º",
+      "9º",
+      "10º",
+      "11º",
+      "12º",
+      "13º",
+      "14º",
+      "15º",
+      "16º",
+      "17º",
+      "18º",
+      "19º",
+      "20º",
+      "21º",
+      "22º",
+      "23º",
+      "24º",
+      "25º",
+      "26º",
+      "27º",
+      "28º",
+      "29º",
+      "30º"
+    ],
+    "anatomicalLocation=": [
+      "sagital",
+      "mediano",
+      "frontal",
+      "coronal",
+      "transversal",
+      "anterior",
+      "posterior",
+      "dorsal",
+      "ventral",
+      "medial",
+      "lateral",
+      "proximal",
+      "distal",
+      "superior",
+      "inferior",
+      "contralateral",
+      "ipsilateral",
+      "bilateral",
+      "unilateral",
+      "rostral",
+      "cranial",
+      "anteversão",
+      "retroversão",
+      "axial",
+      "parietal",
+      "terminal"
+    ],
+    "2Dshapes=": [
+      "círculo",
+      "anel",
+      "quadrado",
+      "polígono",
+      "balbis",
+      "ladrilho",
+      "poliforme",
+      "monógono",
+      "henágono",
+      "dígono",
+      "triângulo",
+      "quadrilátero",
+      "losango",
+      "retângulo",
+      "romboide",
+      "quadrágono",
+      "trapézio",
+      "trapezoide",
+      "pentágono",
+      "hexágono",
+      "apeirógono",
+      "heptágono",
+      "octógono",
+      "decágono",
+      "eneágono",
+      "icoságono",
+      "estrela",
+      "hexagrama",
+      "octagrama",
+      "ânulo",
+      "arbelo",
+      "crescente",
+      "lúnula",
+      "salinon",
+      "triquetra",
+      "semicírculo",
+      "espiral",
+      "astroide",
+      "cardioide",
+      "elipse",
+      "deltoide",
+      "coraçágono",
+      "oval",
+      "ovoide"
+    ],
+    "3Dshapes=": [
+      "prisma",
+      "toro",
+      "elipsoide",
+      "esfera",
+      "cubo",
+      "tetraedro",
+      "pirâmide",
+      "cilindro",
+      "cone",
+      "polígono",
+      "octaedro",
+      "icosaedro",
+      "dodecaedro",
+      "esferoide",
+      "hiperboloide",
+      "paraboloide",
+      "hosoedro",
+      "diedro"
+    ],
+    "typeOfVillage=": [
+      "esconderijo",
+      "toca",
+      "abrigo",
+      "santuário",
+      "refúgio",
+      "burgo",
+      "distrito",
+      "recinto",
+      "vila",
+      "aldeia",
+      "vilarejo",
+      "morada",
+      "sede",
+      "região",
+      "bairro",
+      "recanto",
+      "nicho",
+      "pouso",
+      "campo",
+      "zona",
+      "ponto",
+      "salão",
+      "sítio",
+      "lugar",
+      "orla",
+      "arredores",
+      "central",
+      "opidano",
+      "habitação"
+    ],
+    "metals=": [
+      "alumínio",
+      "bismuto",
+      "latão",
+      "bronze",
+      "cádmio",
+      "cromo",
+      "cobalto",
+      "cobre",
+      "ouro",
+      "ferro",
+      "chumbo",
+      "magnésio",
+      "mercúrio",
+      "níquel",
+      "platina",
+      "paládio",
+      "prata",
+      "aço",
+      "tântalo",
+      "estanho",
+      "titânio",
+      "tungstênio",
+      "zinco"
+    ],
+    "geometricPatterns=": [
+      "cruz",
+      "nó",
+      "quincôncio",
+      "estrela",
+      "foice",
+      "árvore",
+      "vara",
+      "flor",
+      "tríade",
+      "selo",
+      "rosa",
+      "anel",
+      "pentagrama",
+      "olho",
+      "ankh",
+      "pentáculo",
+      "roda",
+      "tetractys",
+      "coração",
+      "trevo",
+      "espada",
+      "diamante",
+      "chevron",
+      "crescente"
+    ],
+    "anatomicalPrefixes=": [
+      "sub-",
+      "hipo-",
+      "infra-",
+      "inter-",
+      "super-",
+      "supra-",
+      "retro",
+      "pro"
+    ],
+    "siteNameForms=": [
+      "=top1= de =nameRoot="
+    ],
+    "numbers=": [
+      "um",
+      "dois",
+      "três",
+      "quatro",
+      "cinco",
+      "seis",
+      "sete",
+      "oito",
+      "nove",
+      "dez",
+      "vinte",
+      "doze"
+    ],
+    "bigNumbers=": [
+      "=^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random=",
+      "=^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random=",
+      "=^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random=",
+      "=^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random=",
+      "=^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random==^:digits.!random="
+    ],
+    "itemTypes": {
+      "Axe=": [
+        "lâmina",
+        "machadinha",
+        "machado",
+        "talhador"
+      ],
+      "ShortBlade=": [
+        "adaga",
+        "ponta",
+        "estilete",
+        "faca",
+        "kris"
+      ],
+      "LongBlade=": [
+        "gume",
+        "espada",
+        "gládio"
+      ],
+      "Cudgel=": [
+        "maça",
+        "bastão",
+        "cajado",
+        "porrete"
+      ],
+      "Rifle=": [
+        "fuzil",
+        "canhão",
+        "escopeta",
+        "arma longa"
+      ],
+      "Pistol=": [
+        "pistola",
+        "arma",
+        "arma curta"
+      ],
+      "Head=": [
+        "elmo",
+        "gorro",
+        "capacete",
+        "capuz"
+      ],
+      "Face=": [
+        "véu",
+        "semblante",
+        "máscara"
+      ],
+      "Body=": [
+        "couraça",
+        "colete",
+        "cota"
+      ],
+      "Arm=": [
+        "corrente",
+        "elo",
+        "braçadeira"
+      ],
+      "Feet=": [
+        "tamancos",
+        "coturnos",
+        "botas"
+      ],
+      "Hands=": [
+        "mitenes",
+        "luvas grossas",
+        "luvas"
+      ],
+      "Floating=": [
+        "orbe",
+        "esfera"
+      ],
+      "Artifact=": [
+        "adorno",
+        "brinquedo",
+        "quinquilharia"
+      ],
+      "Curio=": [
+        "adorno",
+        "brinquedo",
+        "quinquilharia"
+      ],
+      "Shield=": [
+        "resguardo",
+        "égide",
+        "amparo",
+        "escudo"
+      ],
+      "Food=": [
+        "pão",
+        "ração",
+        "carne",
+        "gororoba"
+      ],
+      "Book=": [
+        "códice",
+        "tomo",
+        "volume",
+        "atlas",
+        "léxico",
+        "fólio",
+        "compêndio",
+        "opus"
+      ],
+      "Implant=": [
+        "órgão",
+        "cromo",
+        "engrenagem",
+        "implante",
+        "fio",
+        "ascensão",
+        "aprimoramento"
+      ]
+    },
+    "items": {
+      "suffixes=": [
+        "icus",
+        "ica",
+        "acus",
+        "ucus",
+        "ocus",
+        "ecus",
+        "aca",
+        "eca",
+        "oca",
+        "uca",
+        "yca",
+        "ycus"
+      ],
+      "types=": [
+        "=^:weapons.!random=",
+        "=^:armor.!random=",
+        "=^:misc.!random="
+      ],
+      "weapons=": [
+        "espada",
+        "machado",
+        "martelo",
+        "adaga",
+        "fuzil",
+        "pistola"
+      ],
+      "armor=": [
+        "elmo",
+        "colete",
+        "peitoral",
+        "par de botas",
+        "máscara",
+        "par de luvas"
+      ],
+      "misc=": [
+        "bracelete",
+        "orbe flutuante"
+      ],
+      "blessing=": [
+        "bênção",
+        "presente",
+        "alegria",
+        "vitória",
+        "arrebatamento",
+        "encanto",
+        "bem-aventurança",
+        "orgulho",
+        "maravilha",
+        "êxtase",
+        "joia",
+        "prêmio",
+        "júbilo",
+        "consolo",
+        "triunfo",
+        "beleza",
+        "graça",
+        "glamour",
+        "primor",
+        "sonho",
+        "chamariz",
+        "promessa",
+        "dádiva",
+        "cria",
+        "migalha",
+        "broto",
+        "moleque",
+        "menino",
+        "menina",
+        "amigo",
+        "companheiro",
+        "primo",
+        "irmão",
+        "irmã",
+        "mãe",
+        "pai",
+        "camarada",
+        "amante",
+        "paixão",
+        "pretendente",
+        "inimigo",
+        "rival",
+        "estrela",
+        "sol",
+        "lua",
+        "filho",
+        "filha",
+        "querido",
+        "amado",
+        "mascote",
+        "flor"
+      ]
+    },
+    "commonPhrases": {
+      "astral=": [
+        "astral",
+        "sombrio",
+        "espectral",
+        "ilusório",
+        "sublime",
+        "abstrato",
+        "eterno",
+        "primordial"
+      ],
+      "intrepid=": [
+        "intrépido",
+        "ousado",
+        "corajoso",
+        "galante",
+        "destemido",
+        "valoroso"
+      ],
+      "odious=": [
+        "odioso",
+        "perverso",
+        "diabólico",
+        "vil",
+        "abominável",
+        "degenerado",
+        "infernal",
+        "imundo",
+        "nefasto"
+      ],
+      "lovers=": [
+        "amantes",
+        "=^:betrothed.!random="
+      ],
+      "eternally=": [
+        "eternamente",
+        "para sempre",
+        "sempre"
+      ],
+      "entwined=": [
+        "entrelaçados",
+        "trançados",
+        "enlaçados"
+      ],
+      "blessed=": [
+        "abençoados",
+        "exaltados",
+        "sagrados"
+      ],
+      "betrothed=": [
+        "desposados",
+        "esposados",
+        "unidos",
+        "enlaçados"
+      ],
+      "voice=": [
+        "profira",
+        "diga",
+        "entoe",
+        "pronuncie"
+      ],
+      "prayer=": [
+        "prece",
+        "bênção"
+      ],
+      "historic=": [
+        "histórico",
+        "célebre",
+        "influente",
+        "ilustre",
+        "imperial"
+      ],
+      "onlooker=": [
+        "observador",
+        "contemplador",
+        "espectador",
+        "testemunha"
+      ],
+      "noble=": [
+        "nobre",
+        "virtuoso",
+        "honrado"
+      ],
+      "corrupt=": [
+        "corrupto",
+        "fraudulento",
+        "venal",
+        "devasso",
+        "torpe",
+        "pérfido",
+        "velhaco",
+        "traiçoeiro"
+      ],
+      "despots=": [
+        "déspotas",
+        "senhores",
+        "aristocratas",
+        "líderes",
+        "magistrados",
+        "pastores"
+      ],
+      "found=": [
+        "encontrado",
+        "descoberto"
+      ],
+      "inspired=": [
+        "inspirado",
+        "despertado",
+        "inflamado"
+      ],
+      "prized=": [
+        "apreciado",
+        "precioso",
+        "estimado",
+        "atesourado"
+      ],
+      "demonstrate=": [
+        "demonstrar",
+        "exibir",
+        "provar",
+        "ostentar",
+        "evidenciar"
+      ],
+      "conquered=": [
+        "conquistou",
+        "anexou",
+        "descobriu",
+        "subjugou"
+      ],
+      "tamed=": [
+        "domado",
+        "pacificado",
+        "subjugado",
+        "amansado",
+        "posto sob rédea"
+      ],
+      "wild=": [
+        "selvagem",
+        "indomado",
+        "feral",
+        "bravio",
+        "bárbaro"
+      ],
+      "humble=": [
+        "humilde",
+        "pacato",
+        "modesto",
+        "brando"
+      ],
+      "settled=": [
+        "estabeleceu-se",
+        "aninhou-se",
+        "alojou-se",
+        "residiu",
+        "fixou morada"
+      ],
+      "worship=": [
+        "culto",
+        "idolatria",
+        "rituais",
+        "amor"
+      ],
+      "morality=": [
+        "moralidade",
+        "decência",
+        "virtude",
+        "castidade",
+        "piedade",
+        "princípios",
+        "o código moral"
+      ],
+      "restore=": [
+        "restaurar",
+        "reabilitar",
+        "resgatar",
+        "reviver",
+        "redimir",
+        "rejuvenescer",
+        "reconquistar"
+      ],
+      "rife=": [
+        "disseminado",
+        "desenfreado",
+        "prevalente",
+        "reinante",
+        "alastrado"
+      ],
+      "depravity=": [
+        "depravação",
+        "degeneração",
+        "decadência",
+        "perversidade",
+        "perversão"
+      ],
+      "commandeered=": [
+        "apoderou-se de",
+        "sequestrou",
+        "anexou",
+        "usurpou"
+      ],
+      "chastisement=": [
+        "castigo",
+        "repreensão",
+        "admoestação",
+        "=^:curse.!random="
+      ],
+      "remember=": [
+        "lembrar",
+        "recordar"
+      ],
+      "fromThenOn=": [
+        "daí em diante",
+        "daquele dia em diante",
+        "pelo resto da vida de =spice.entity:name="
+      ],
+      "oneStarryNight=": [
+        "numa noite estrelada",
+        "na noite de lua cheia",
+        "ao alvorecer de =spice:myth.mythicDays.!random=",
+        "numa noite sob a Lua-Besouro",
+        "num dia auspicioso",
+        "no aniversário de uma grande batalha"
+      ],
+      "scion=": [
+        "cria",
+        "cordeiro",
+        "herdeiro",
+        "rebento",
+        "semente",
+        "parente",
+        "infante",
+        "herdeira",
+        "progênie",
+        "broto"
+      ],
+      "ascended=": [
+        "ascendeu ao trono",
+        "tomou a coroa",
+        "ascendeu à coroa",
+        "proclamou =spice.entity:objectPronoun= sultão",
+        "assumiu as rédeas do poder",
+        "apoderou-se da coroa",
+        "empunhou o cetro dourado"
+      ],
+      "killed=": [
+        "morto",
+        "assassinado",
+        "esquartejado",
+        "exilado",
+        "aprisionado",
+        "lançado em órbita",
+        "enterrado nas profundezas da terra",
+        "aprisionado em =spice:elements.entity@elements[random].nouns.!random|article=",
+        "julgado, mas perdoado"
+      ],
+      "pretender=": [
+        "pretendente",
+        "postulante",
+        "aspirante"
+      ],
+      "strange=": [
+        "estranho",
+        "esquisito",
+        "curioso",
+        "raro",
+        "maravilhoso",
+        "insólito"
+      ],
+      "slaughtered=": [
+        "chacinou",
+        "perseguiu"
+      ],
+      "liberated=": [
+        "libertou",
+        "livrou",
+        "resgatou"
+      ],
+      "rescued=": [
+        "resgatado",
+        "recuperado",
+        "reavido",
+        "retirado"
+      ],
+      "wrapped=": [
+        "envolvido",
+        "embainhado",
+        "enfaixado",
+        "agasalhado"
+      ],
+      "crowned=": [
+        "coroou",
+        "declarou",
+        "proclamou"
+      ],
+      "ravaged=": [
+        "assolou",
+        "varreu em fúria",
+        "pilhou",
+        "saqueou",
+        "semeou o caos em",
+        "devastou"
+      ],
+      "allThroughout=": [
+        "em",
+        "por todo",
+        "em toda a extensão de"
+      ],
+      "scourge=": [
+        "flagelo",
+        "terror",
+        "ruína",
+        "praga",
+        "desgraça",
+        "pesar"
+      ],
+      "treating=": [
+        "tratando",
+        "firmando acordo",
+        "conferenciando"
+      ],
+      "bane=": [
+        "ruína",
+        "desgraça",
+        "praga",
+        "infortúnio"
+      ],
+      "boon=": [
+        "dádiva",
+        "amizade",
+        "presente"
+      ],
+      "finesse=": [
+        "fineza",
+        "agilidade",
+        "habilidade",
+        "engenhosidade",
+        "maestria",
+        "destreza",
+        "proeza",
+        "ligeireza"
+      ],
+      "lostInTavern=": [
+        "num jogo de dados",
+        "para um ladrão local",
+        "para um batedor de carteiras local",
+        "numa aposta insensata"
+      ],
+      "ruins=": [
+        "ermos",
+        "ruína",
+        "decadência",
+        "devastação",
+        "desolação",
+        "planícies",
+        "terra árida",
+        "dunas",
+        "escombros",
+        "brejo",
+        "pântano",
+        "charneca",
+        "vazio",
+        "atoleiro"
+      ],
+      "bygone=": [
+        "outrora",
+        "antigo",
+        "passado",
+        "velho"
+      ],
+      "hearth=": [
+        "lareira",
+        "lar",
+        "morada",
+        "refúgio",
+        "sede",
+        "pouso"
+      ],
+      "shortHearth=": [
+        "lar",
+        "retiro"
+      ],
+      "yard=": [
+        "pátio",
+        "aprisco",
+        "quadrângulo",
+        "praça",
+        "quadra"
+      ],
+      "stretches=": [
+        "trechos"
+      ],
+      "lost=": [
+        "perdido",
+        "desaparecido",
+        "carcomido",
+        "desolado",
+        "extinto"
+      ],
+      "stamped=": [
+        "gravado",
+        "pintado",
+        "entalhado",
+        "em relevo",
+        "cinzelado",
+        "adornado",
+        "esculpido"
+      ],
+      "cult=": [
+        "culto",
+        "ordem",
+        "sociedade",
+        "igreja",
+        "povo",
+        "ninhada",
+        "família",
+        "parentela",
+        "gente",
+        "clã",
+        "rebanho",
+        "seita",
+        "linhagem",
+        "cabala",
+        "hoste"
+      ],
+      "family=": [
+        "família",
+        "laços",
+        "clã",
+        "ninhada",
+        "linhagem",
+        "filhos",
+        "povo",
+        "tribo",
+        "progênie"
+      ],
+      "familySingular=": [
+        "família",
+        "clã",
+        "ninhada",
+        "tribo"
+      ],
+      "familyPlural=": [
+        "parentes",
+        "familiares",
+        "filhos",
+        "gente",
+        "descendentes"
+      ],
+      "epic=": [
+        "bela",
+        "insuperável",
+        "enfeitiçante",
+        "sublime"
+      ],
+      "celebrated=": [
+        "gritaram de alegria",
+        "beberam até cair em estupor",
+        "contaram histórias e renovaram amizades"
+      ],
+      "eminent=": [
+        "grande",
+        "terrível",
+        "ordenado",
+        "predestinado",
+        "profetizado",
+        "eminente",
+        "glorioso",
+        "afamado",
+        "honrado",
+        "venerável"
+      ],
+      "whileTraveling=": [
+        "durante uma viagem",
+        "enquanto =spice.entity:subjectPronoun= cavalgava",
+        "durante uma jornada",
+        "durante uma expedição",
+        "em meio a uma expedição",
+        "em meio a uma travessia"
+      ],
+      "luckily=": [
+        "por sorte",
+        "pela graça do destino",
+        "fortuitamente",
+        "por acaso"
+      ],
+      "band=": [
+        "bando",
+        "grupo",
+        "companhia",
+        "trupe",
+        "panelinha",
+        "gangue"
+      ],
+      "rogue=": [
+        "ladino",
+        "nefasto",
+        "bandoleiro",
+        "trapaceiro",
+        "criminoso"
+      ],
+      "in=": [
+        "por",
+        "em volta de",
+        "em"
+      ],
+      "itWasDiscovered=": [
+        "descobriu-se",
+        "o povo soube",
+        "o povo de Qud descobriu"
+      ],
+      "sultanClone=": [
+        "um clone de =spice.entity:name=",
+        "um simulacro de =spice.entity:name=",
+        "o gêmeo de =spice.entity:name="
+      ],
+      "ghost=": [
+        "fantasma",
+        "sombra",
+        "espectro",
+        "demônio",
+        "aparição"
+      ],
+      "calmly=": [
+        "calmamente",
+        "suavemente",
+        "serenamente"
+      ],
+      "someone=": [
+        "alguém",
+        "uma pessoa",
+        "uma pessoa misteriosa",
+        "uma criança",
+        "uma mulher",
+        "um homem",
+        "um bebê",
+        "alguém",
+        "alguém",
+        "uma pessoa",
+        "alguém",
+        "uma pessoa",
+        "uma pessoa misteriosa",
+        "uma criança",
+        "uma mulher",
+        "um homem",
+        "alguém",
+        "alguém",
+        "uma pessoa"
+      ],
+      "group=": [
+        "grupo",
+        "seita",
+        "organização",
+        "bando",
+        "cabala",
+        "grupo de amigos",
+        "grupo de amantes"
+      ],
+      "farm=": [
+        "fazenda",
+        "quinta",
+        "propriedade",
+        "roça",
+        "lavoura",
+        "gleba"
+      ],
+      "starapplefarm=": [
+        "=^:farm.!random=",
+        "pomar",
+        "bosque"
+      ],
+      "pigfarm=": [
+        "=^:farm.!random=",
+        "rancho",
+        "pastagem"
+      ],
+      "shire=": [
+        "condado",
+        "confim",
+        "sebe",
+        "sulco",
+        "lar",
+        "bastião",
+        "recanto"
+      ],
+      "secluded=": [
+        "recluso",
+        "pacato",
+        "pequeno",
+        "remoto"
+      ],
+      "spouse=": [
+        "cônjuge",
+        "parceiro",
+        "companheiro",
+        "consorte"
+      ],
+      "spouseByGender": {
+        "male=": [
+          "marido"
+        ],
+        "female=": [
+          "esposa"
+        ],
+        "default=": [
+          "=spice:commonPhrases.spouse.!random="
+        ],
+        "_failureredirect": "spice.commonPhrases.spouseByGender.default"
+      },
+      "marriage=": [
+        "casamento",
+        "união",
+        "laço",
+        "bodas",
+        "matrimônio",
+        "núpcias",
+        "esponsais",
+        "noivado",
+        "amor",
+        "deleite",
+        "devoção"
+      ],
+      "gift=": [
+        "presente",
+        "favor",
+        "concessão",
+        "dote",
+        "dádiva"
+      ],
+      "inHonorOf=": [
+        "em honra de =^:occasion.!random=",
+        "para honrar =^:occasion.!random=",
+        "para demonstrar sua gratidão",
+        "em celebração de =^:occasion.!random=",
+        "para celebrar =^:occasion.!random="
+      ],
+      "occasion=": [
+        "ocasião",
+        "cerimônia",
+        "evento",
+        "união"
+      ],
+      "picks=": [
+        "colhe",
+        "escolhe",
+        "seleciona",
+        "apanha"
+      ],
+      "bodyOfWater=": [
+        "mar",
+        "oceano",
+        "lago",
+        "lagoa",
+        "açude",
+        "cisterna",
+        "aguada",
+        "salmoura",
+        "rebentação"
+      ],
+      "larvae=": [
+        "alevinos",
+        "larvas",
+        "vermes",
+        "bichos",
+        "minhocas"
+      ],
+      "adventurer=": [
+        "aventureiro",
+        "andarilho",
+        "viajante",
+        "errante",
+        "nômade",
+        "amigo"
+      ],
+      "hunter=": [
+        "espreitador",
+        "assassino"
+      ],
+      "entropist=": [
+        "entropista"
+      ],
+      "puff=": [
+        "baforada",
+        "fio de fumaça",
+        "cheirada",
+        "fungada"
+      ],
+      "cooking=": [
+        "cozinhar",
+        "assar",
+        "preparar",
+        "tostar",
+        "guisar",
+        "selar",
+        "brasear",
+        "ferver",
+        "conservar",
+        "fermentar",
+        "fritar",
+        "grelhar",
+        "cozer no vapor",
+        "churrasquear"
+      ],
+      "recipes=": [
+        "receitas",
+        "pratos",
+        "refeições",
+        "comida",
+        "mantimentos",
+        "petiscos",
+        "culinária",
+        "cozinha",
+        "rango",
+        "boia",
+        "rancho",
+        "víveres",
+        "iguarias",
+        "pratos servidos",
+        "quitutes",
+        "porções"
+      ],
+      "door=": [
+        "porta",
+        "portal",
+        "entrada",
+        "saída",
+        "portão",
+        "escotilha"
+      ],
+      "object=": [
+        "objeto"
+      ],
+      "trekked=": [
+        "peregrinou",
+        "jornadeou",
+        "viajou",
+        "singrou"
+      ],
+      "yearsAgo=": [
+        "anos atrás",
+        "além do abismo do tempo",
+        "quando a musa estava perpetuamente madura",
+        "antes que o primeiro =spice:personNouns.!random= vagasse por Qud",
+        "nos primeiros dias após o reinado de Resheph",
+        "há muito tempo",
+        "quando =^:larvae.!random= rastejaram pela primeira vez de =spice:placeNouns.!random="
+      ],
+      "practice=": [
+        "prática",
+        "arte"
+      ],
+      "people=": [
+        "povo",
+        "gente",
+        "comunidades",
+        "parentela",
+        "famílias",
+        "parentes"
+      ],
+      "grave=": [
+        "profundo",
+        "grave",
+        "jubiloso",
+        "sincero"
+      ],
+      "reverence=": [
+        "reverência",
+        "assombro",
+        "culto",
+        "adoração",
+        "devoção",
+        "piedade",
+        "deificação",
+        "amor",
+        "honra"
+      ],
+      "sacred=": [
+        "sagrado",
+        "santo",
+        "divino",
+        "consagrado",
+        "angelical",
+        "ungido",
+        "piedoso",
+        "puro",
+        "santificado",
+        "venerável"
+      ],
+      "wisdom=": [
+        "sabedoria",
+        "conhecimento",
+        "iluminação"
+      ],
+      "curse=": [
+        "maldição",
+        "flagelo",
+        "castigo",
+        "tormento"
+      ],
+      "plague=": [
+        "praga",
+        "maldição",
+        "flagelo"
+      ],
+      "woe=": [
+        "pesar",
+        "miséria",
+        "melancolia",
+        "angústia",
+        "agonia",
+        "tristeza",
+        "vergonha",
+        "tormento"
+      ],
+      "supports=": [
+        "apoia",
+        "protege",
+        "promove",
+        "defende",
+        "aclama"
+      ],
+      "profane=": [
+        "profanar",
+        "zombar de",
+        "desprezar",
+        "violar",
+        "blasfemar contra"
+      ],
+      "misuse=": [
+        "mau uso",
+        "abuso",
+        "perversão"
+      ],
+      "profanity=": [
+        "profanação",
+        "obscenidade",
+        "blasfêmia",
+        "impiedade",
+        "irreverência"
+      ],
+      "harm=": [
+        "ferir",
+        "abusar de",
+        "minar",
+        "prejudicar"
+      ],
+      "sanctity=": [
+        "santidade",
+        "divindade",
+        "pureza",
+        "bondade",
+        "=^:wisdom.!random=",
+        "virtude"
+      ],
+      "greetingFriend=": [
+        "amigo",
+        "=^:adventurer.!random="
+      ],
+      "listen=": [
+        "escute",
+        "ouça",
+        "atente",
+        "preste atenção ao que digo"
+      ],
+      "learning=": [
+        "aprendendo sobre",
+        "descobrindo",
+        "ouvindo falar de",
+        "conhecendo"
+      ],
+      "kin=": [
+        "parentela",
+        "povo",
+        "espécie",
+        "gente",
+        "linhagem",
+        "tribo",
+        "clã"
+      ],
+      "clan=": [
+        "povo",
+        "clã",
+        "tribo",
+        "sociedade"
+      ],
+      "ways=": [
+        "modos",
+        "costumes",
+        "cultura",
+        "hábitos",
+        "prioridades",
+        "maneira"
+      ],
+      "composed=": [
+        "compôs",
+        "inventou",
+        "modelou",
+        "imaginou",
+        "consagrou"
+      ],
+      "rituals=": [
+        "rituais",
+        "ritos",
+        "ritos de passagem",
+        "costumes",
+        "práticas",
+        "cerimônias"
+      ],
+      "services=": [
+        "serviços",
+        "serviço",
+        "assistência",
+        "trabalho",
+        "labor"
+      ],
+      "helping=": [
+        "ajudando",
+        "assistindo",
+        "auxiliando"
+      ],
+      "task=": [
+        "tarefa",
+        "incumbência",
+        "serviço",
+        "projeto",
+        "encargo",
+        "empreitada"
+      ],
+      "learned=": [
+        "descobriu",
+        "determinou",
+        "apurou",
+        "averiguou",
+        "deduziu"
+      ],
+      "learnedOf=": [
+        "soube de",
+        "tomou conhecimento de",
+        "descobriu",
+        "ficou sabendo de",
+        "deparou-se com"
+      ],
+      "visited=": [
+        "visitou",
+        "=^:trekked.!random= até"
+      ],
+      "saw=": [
+        "viu",
+        "encontrou",
+        "descobriu"
+      ],
+      "retrieve=": [
+        "recuperar",
+        "encontrar",
+        "reaver",
+        "buscar",
+        "resgatar",
+        "adquirir",
+        "obter",
+        "conseguir",
+        "apanhar"
+      ],
+      "traveling=": [
+        "viajando",
+        "visitando",
+        "vagando"
+      ],
+      "interesting=": [
+        "interessante",
+        "intrigante",
+        "delicioso",
+        "fascinante"
+      ],
+      "shrine=": [
+        "relíquia",
+        "santuário",
+        "altar"
+      ],
+      "blessing=": [
+        "bênção",
+        "honra",
+        "favor",
+        "dádiva",
+        "conforto",
+        "presente"
+      ],
+      "despicable=": [
+        "desprezível",
+        "vergonhoso",
+        "vil",
+        "miserável",
+        "repugnante",
+        "imundo",
+        "maldito",
+        "horrendo"
+      ],
+      "horror=": [
+        "horror",
+        "abominação",
+        "vergonha",
+        "anátema",
+        "atrocidade"
+      ],
+      "greatly=": [
+        "grandemente",
+        "sobremaneira",
+        "muito",
+        "imensamente"
+      ],
+      "find=": [
+        "encontrar",
+        "localizar",
+        "apontar"
+      ],
+      "treasures=": [
+        "tesouros",
+        "segredos",
+        "riquezas",
+        "pérolas",
+        "mistérios"
+      ],
+      "hold=": [
+        "guardam",
+        "escondem",
+        "contêm"
+      ],
+      "suspiciously=": [
+        "desconfiadamente",
+        "hesitantemente",
+        "cautelosamente",
+        "cuidadosamente",
+        "ansiosamente"
+      ],
+      "plan=": [
+        "plano",
+        "esquema",
+        "ideia",
+        "estratagema",
+        "artifício",
+        "ardil"
+      ],
+      "enacting=": [
+        "pondo em prática",
+        "pondo em movimento",
+        "executando"
+      ],
+      "trek=": [
+        "peregrinar",
+        "jornadear",
+        "viajar",
+        "ir",
+        "caminhar",
+        "vagar"
+      ],
+      "gather=": [
+        "se reunir",
+        "se juntar",
+        "habitar juntos",
+        "se agrupar",
+        "se congregar",
+        "viver juntos"
+      ],
+      "gathering=": [
+        "encontro",
+        "conclave",
+        "congregação",
+        "assentamento",
+        "bando",
+        "rebanho",
+        "sociedade"
+      ],
+      "love=": [
+        "amar",
+        "reverenciar",
+        "honrar",
+        "adorar",
+        "estimar",
+        "venerar",
+        "prezar",
+        "atesourar",
+        "prestar homenagem a"
+      ],
+      "abhor=": [
+        "abominar",
+        "detestar",
+        "denunciar",
+        "desprezar",
+        "desonrar"
+      ],
+      "congregated=": [
+        "congregaram-se",
+        "reuniram-se",
+        "acorreram juntos",
+        "aglomeraram-se"
+      ],
+      "forever=": [
+        "para sempre",
+        "por todo o tempo",
+        "agora e sempre",
+        "em perpetuidade"
+      ],
+      "hark=": [
+        "ouça",
+        "atente",
+        "atenção",
+        "preste ouvido",
+        "=^:adventurer.!random="
+      ],
+      "kind=": [
+        "bondoso",
+        "generoso",
+        "gracioso",
+        "compassivo",
+        "gentil",
+        "cortês",
+        "indulgente",
+        "cordial"
+      ],
+      "folks=": [
+        "gente",
+        "pessoas",
+        "seres"
+      ],
+      "protect=": [
+        "proteger",
+        "defender",
+        "salvaguardar",
+        "manter a salvo",
+        "preservar"
+      ],
+      "society=": [
+        "sociedade",
+        "cultura",
+        "vida cívica",
+        "ordem social"
+      ],
+      "bequeathed=": [
+        "legou",
+        "deu",
+        "concedeu",
+        "conferiu",
+        "confiou",
+        "outorgou"
+      ],
+      "laws=": [
+        "leis",
+        "doutrina",
+        "estatutos",
+        "éditos",
+        "ordenanças",
+        "preceitos"
+      ],
+      "protection=": [
+        "proteção",
+        "apoio",
+        "encorajamento",
+        "fomento",
+        "patrocínio"
+      ],
+      "prohibited=": [
+        "banido",
+        "proibido",
+        "vedado"
+      ],
+      "honored=": [
+        "honrado",
+        "celebrado",
+        "louvado",
+        "exaltado",
+        "consagrado",
+        "elogiado",
+        "reverenciado",
+        "engrandecido"
+      ],
+      "mug=": [
+        "caneca",
+        "caneco",
+        "odre",
+        "bexiga",
+        "jarra",
+        "jarro",
+        "cantil",
+        "copo",
+        "taça"
+      ],
+      "festival=": [
+        "festival",
+        "festa",
+        "carnaval",
+        "jubileu",
+        "feriado"
+      ],
+      "merrily=": [
+        "alegremente",
+        "jocosamente",
+        "animadamente",
+        "jubilosamente"
+      ],
+      "artful=": [
+        "artístico",
+        "magistral",
+        "astuto",
+        "sagaz",
+        "criativo",
+        "dramático",
+        "primoroso",
+        "gracioso",
+        "poético",
+        "elegante"
+      ],
+      "bludgeoned=": [
+        "espancado",
+        "esmagado",
+        "golpeado",
+        "marretado",
+        "surrado",
+        "agredido",
+        "descalabrado"
+      ],
+      "stabbed=": [
+        "esfaqueado",
+        "apunhalado",
+        "chifrado",
+        "empalado"
+      ],
+      "honoring=": [
+        "honrar",
+        "defender",
+        "amar"
+      ],
+      "sacked=": [
+        "saqueou",
+        "destruiu",
+        "pilhou",
+        "assolou",
+        "incendiou"
+      ],
+      "importance=": [
+        "importância",
+        "valor",
+        "significado",
+        "=^:sanctity.!random=",
+        "=^:sanctity.!random="
+      ],
+      "abandoned=": [
+        "abandonado",
+        "deserto",
+        "desocupado",
+        "abandonado"
+      ],
+      "embraced=": [
+        "abraçado",
+        "aceito",
+        "adotado",
+        "esquecido"
+      ],
+      "settle=": [
+        "se estabelecer",
+        "visitar",
+        "habitar",
+        "se alojar",
+        "lançar raízes",
+        "fixar morada"
+      ],
+      "ship=": [
+        "nau",
+        "embarcação",
+        "arca",
+        "barca",
+        "barcaça",
+        "dirigível"
+      ],
+      "wagon=": [
+        "carroça",
+        "carruagem",
+        "charrete",
+        "carreta"
+      ],
+      "coalition=": [
+        "coalizão",
+        "aliança",
+        "confederação",
+        "liga",
+        "conspiração",
+        "federação",
+        "união",
+        "fração"
+      ],
+      "fate=": [
+        "destino",
+        "sorte"
+      ],
+      "foes=": [
+        "inimigos",
+        "adversários"
+      ],
+      "thankful=": [
+        "grato",
+        "agradecido",
+        "muito obrigado"
+      ],
+      "reputable=": [
+        "conceituado",
+        "eminente",
+        "estimado",
+        "célebre",
+        "proeminente",
+        "renomado",
+        "notável"
+      ],
+      "savior=": [
+        "salvador",
+        "libertador",
+        "defensor"
+      ],
+      "celebration=": [
+        "celebração",
+        "alegria",
+        "jubileu",
+        "júbilo",
+        "exultação"
+      ],
+      "inauguration=": [
+        "inauguração",
+        "abertura",
+        "fundação"
+      ],
+      "vanquished=": [
+        "venceu",
+        "conquistou",
+        "derrotou",
+        "subjugou",
+        "triunfou sobre"
+      ],
+      "might=": [
+        "força",
+        "poder",
+        "proeza"
+      ],
+      "warning=": [
+        "aviso",
+        "lição",
+        "admoestação",
+        "exemplo",
+        "advertência"
+      ],
+      "challenge=": [
+        "desafiar",
+        "provocar",
+        "agravar"
+      ],
+      "observe=": [
+        "observe",
+        "marque",
+        "contemple",
+        "veja",
+        "leia"
+      ],
+      "wonder=": [
+        "assombro",
+        "espanto",
+        "maravilhamento",
+        "reverência"
+      ],
+      "marvel=": [
+        "maravilhe-se",
+        "fique boquiaberto",
+        "espante-se",
+        "fique absorto"
+      ],
+      "defied=": [
+        "desafiou",
+        "descumpriu",
+        "zombou de",
+        "repeliu",
+        "frustrou",
+        "desprezou",
+        "escapou de"
+      ],
+      "emerged=": [
+        "emergiu",
+        "materializou-se",
+        "irrompeu"
+      ],
+      "celebrate=": [
+        "celebrar",
+        "lembrar",
+        "observar",
+        "exaltar",
+        "regozijar-se em"
+      ],
+      "whileExploringRegion=": [
+        "nas profundezas de =region=",
+        "enquanto vagava por =region=",
+        "nas entranhas selvagens de =region="
+      ]
+    },
+    "instancesOf": {
+      "approach=": [
+        "aproximar-se de",
+        "encontrar",
+        "iniciar",
+        "enfrentar",
+        "investir contra",
+        "cercar",
+        "ameaçar",
+        "abordar"
+      ],
+      "build=": [
+        "construir",
+        "realocar",
+        "manifestar"
+      ],
+      "observeInWonder=": [
+        "=spice:commonPhrases.observe.!random= em =spice:commonPhrases.wonder.!random=",
+        "=spice:commonPhrases.marvel.!random= diante de"
+      ],
+      "explosives=": [
+        "explosivos",
+        "implosivos",
+        "munições",
+        "fluxo de nêutrons"
+      ],
+      "justice=": [
+        "justiça",
+        "amor",
+        "verdade",
+        "igualdade",
+        "paridade",
+        "fé",
+        "graça",
+        "virtude",
+        "honra",
+        "beneficência"
+      ],
+      "criedOut=": [
+        "bradou",
+        "berrou",
+        "gritou"
+      ],
+      "dearOnes=": [
+        "amigos",
+        "amantes",
+        "filhos",
+        "companheiros",
+        "camaradas"
+      ],
+      "rejoicedAt=": [
+        "celebraram",
+        "regozijaram-se com",
+        "exultaram com",
+        "celebraram"
+      ],
+      "unseated=": [
+        "destituiu",
+        "afastou",
+        "depôs",
+        "destronou",
+        "=^:murderedVerb.!random="
+      ],
+      "ofCourse=": [
+        "claro",
+        "naturalmente",
+        "sem dúvida",
+        "obviamente",
+        "certamente"
+      ],
+      "careFor=": [
+        "cuidar de",
+        "zelar por",
+        "lavar",
+        "manter",
+        "tomar conta de",
+        "proteger",
+        "limpar",
+        "esfregar",
+        "consertar",
+        "reparar",
+        "restaurar"
+      ],
+      "reemerged=": [
+        "reemergiu",
+        "reapareceu novamente",
+        "surgiu de novo",
+        "reapareceu"
+      ],
+      "commonFolk=": [
+        "plebeus",
+        "gente comum",
+        "plebe",
+        "ralé",
+        "rebanho",
+        "massas"
+      ],
+      "dwellOrWork=": [
+        "habitar",
+        "viver",
+        "trabalhar",
+        "mourejar",
+        "labutar"
+      ],
+      "seceded=": [
+        "separaram-se",
+        "apartaram-se",
+        "segregaram-se",
+        "isolaram-se",
+        "recolheram-se",
+        "partiram"
+      ],
+      "specialPlace=": [
+        "cofre",
+        "cripta",
+        "templo",
+        "santuário",
+        "sacrário",
+        "reator",
+        "núcleo"
+      ],
+      "brokeFaithWith=": [
+        "quebrou a fé com",
+        "traiu",
+        "cometeu traição contra",
+        "quebrou a confiança de",
+        "enganou"
+      ],
+      "yeGodless=": [
+        "ó Ímpios",
+        "ó Pagãos",
+        "ó Céticos",
+        "ó Incrédulos"
+      ],
+      "venerated=": [
+        "erguido nos ombros em cadeiras",
+        "lançado ao alto com júbilo",
+        "venerado como ídolo",
+        "homenageado com um banquete primoroso"
+      ],
+      "disparaged=": [
+        "atirado de um penhasco",
+        "humilhado num banquete",
+        "lançado em órbita",
+        "aprisionado em =spice:elements.!random.nounsPlural.!random="
+      ],
+      "stamped_VAR=": [
+        "=spice:commonPhrases.stamped.!random= com diminutas imagens de =var=",
+        "=spice:commonPhrases.stamped.!random= com fantásticas representações de =var=",
+        "=spice:commonPhrases.stamped.!random= com belas imagens de =var="
+      ],
+      "backToLife=": [
+        "=spice.entity:name= forjara =spice.entity:possessivePronoun= própria morte =^:fakedDeath.!random=",
+        "=spice:commonPhrases.sultanClone.!random= é quem morrera",
+        "a vida de =spice.entity:name= fora secretamente salva =^:lifeSaveReasons.!random="
+      ],
+      "fakedDeath=": [
+        "forçando um camponês a se passar por =spice.entity:objectPronoun=",
+        "trocando de lugar com =spice.entity:possessivePronoun= gêmeo",
+        "com o uso astuto de um holograma realista"
+      ],
+      "lifeSaveReasons=": [
+        "por meio de cirurgia cibernética",
+        "por projeção astral",
+        "por um pacto com seres altamente entrópicos"
+      ],
+      "inYear=": [
+        "em",
+        "no início de",
+        "no fim de",
+        "em algum ponto de"
+      ],
+      "afterTumultuousYears=": [
+        "após vários anos tumultuosos",
+        "após uma crise de =^:illness.!random=",
+        "após inimizar-se com um coletivo de =spice:professions.!random.plural=",
+        "após assassinar um rival popular =spice:elements.!random.murdermethods.!random="
+      ],
+      "illness=": [
+        "depressão",
+        "gota",
+        "consumpção",
+        "ferrugem cerebral",
+        "perna-de-ferro",
+        "escorbuto",
+        "ácaros cerebrais",
+        "lepra",
+        "desespero existencial"
+      ],
+      "abdicated=": [
+        "abdicou do trono",
+        "morreu em circunstâncias misteriosas",
+        "desapareceu",
+        "foi assassinado"
+      ],
+      "abdicate=": [
+        "abdicar do trono",
+        "deixar um regente governar em =spice.entity:possessivePronoun= lugar",
+        "tirar um longo período sabático",
+        "renunciar"
+      ],
+      "ascensionReasons_VAR=": [
+        "de =var= =var2=",
+        "=spice.entity:name= assim exigiu",
+        "de =var= =var2="
+      ],
+      "sultanKnownFor=": [
+        "=spice:elements.entity@elements[random].quality.!random=",
+        "reputação por =spice:elements.entity@elements[random].practices.!random="
+      ],
+      "countered=": [
+        "assassinou cada um =spice:elements.entity@elements[random].murdermethods.!random=",
+        "passou o dia =spice:elements.entity@elements[random].practices.!random= e então prosseguiu =spice.entity:possessivePronoun= reinado como se nada tivesse acontecido",
+        "tranquilizou =spice.entity:possessivePronoun= conselheiros explicando =spice:commonPhrases.calmly.!random= por que =spice.entity:subjectPronoun= discordava"
+      ],
+      "forestPlaces=": [
+        "garganta",
+        "clareira",
+        "grota",
+        "vale",
+        "várzea",
+        "desfiladeiro",
+        "prado",
+        "bosque",
+        "alameda",
+        "mata",
+        "lágrima",
+        "floresta",
+        "raiz"
+      ],
+      "farmyPrefixes=": [
+        "sal",
+        "longe",
+        "sob",
+        "estreito"
+      ],
+      "starapplefarmyPrefixes=": [
+        "fruto",
+        "maçã",
+        "rubro",
+        "doce",
+        "=^:farmyPrefixes.!random=",
+        "=^:farmyPrefixes.!random=",
+        "=^:farmyPrefixes.!random="
+      ],
+      "pigfarmyPrefixes=": [
+        "lama",
+        "porco",
+        "focinho",
+        "=^:farmyPrefixes.!random=",
+        "=^:farmyPrefixes.!random=",
+        "=^:farmyPrefixes.!random="
+      ],
+      "twoToTen=": [
+        "dois",
+        "três",
+        "quatro",
+        "cinco",
+        "seis",
+        "sete",
+        "oito",
+        "nove",
+        "dez"
+      ],
+      "tinyBodyPart=": [
+        "cabelo",
+        "unha",
+        "dedo",
+        "pele"
+      ],
+      "openingTime=": [
+        "=^:inYear.!random= =year=",
+        "=spice:commonPhrases.oneStarryNight.!random="
+      ],
+      "divineFeeling=": [
+        "sabedoria",
+        "prudência",
+        "juízo",
+        "amor",
+        "santidade",
+        "divindade"
+      ],
+      "profaneFeeling=": [
+        "profanação",
+        "crueldade",
+        "blasfêmia",
+        "imundície",
+        "torpeza",
+        "vulgaridade"
+      ],
+      "aCurseUpon=": [
+        "uma =spice:commonPhrases.curse.!random= sobre",
+        "=spice:commonPhrases.curse.!random=",
+        "=spice:commonPhrases.woe.!random= a",
+        "=spice:commonPhrases.woe.!random= a"
+      ],
+      "comeClose=": [
+        "aproxime-se!",
+        "=spice:commonPhrases.greetingFriend.!random=!",
+        "viva e beba, =spice:commonPhrases.greetingFriend.!random=.",
+        "=spice:commonPhrases.listen.!random=, =spice:commonPhrases.greetingFriend.!random=.",
+        "por =spice:adjectives.!random= =spice:nouns.!random=, =spice:commonPhrases.greetingFriend.!random=, =spice:commonPhrases.listen.!random=."
+      ],
+      "unfortunately=": [
+        "infelizmente",
+        "para nosso grande =spice:commonPhrases.woe.!random=",
+        "lamentavelmente",
+        "que =^:illness.!random= nos leve"
+      ],
+      "fate=": [
+        "o destino",
+        "o acaso",
+        "o modo como a musa se descasca",
+        "o infortúnio",
+        "o =spice:commonPhrases.ghost.!random= de =^:fate.!random="
+      ],
+      "reward=": [
+        "recompensar",
+        "pagar por",
+        "compensar por"
+      ],
+      "thank=": [
+        "agradeço a",
+        "bendigo",
+        "louvo",
+        "sou grato a",
+        "curvo-me diante de",
+        "sorrio para",
+        "beijo"
+      ],
+      "recently=": [
+        "recentemente",
+        "agora há pouco",
+        "há pouco tempo",
+        "outro dia"
+      ],
+      "desire=": [
+        "desejo",
+        "quero",
+        "preciso de",
+        "cobiço",
+        "requeiro",
+        "anseio por",
+        "necessito de",
+        "tenho uso para",
+        "devo ter",
+        "preciso pôr as mãos em"
+      ],
+      "wouldLikeTo=": [
+        "gostaria de",
+        "adoraria",
+        "preciso",
+        "devo"
+      ],
+      "have=": [
+        "ter",
+        "adquirir",
+        "pôr as mãos em",
+        "obter",
+        "conseguir",
+        "arranjar"
+      ],
+      "villageActivityAdj=": [
+        "comercial",
+        "artístico",
+        "monetário",
+        "espiritual",
+        "devocional",
+        "festivo",
+        "de segurança",
+        "musical",
+        "arquitetônico",
+        "tecnológico"
+      ],
+      "haveYouHeardOf=": [
+        "você já ouviu falar de",
+        "você tem ciência de",
+        "você conhece",
+        "já lhe apresentaram"
+      ],
+      "ifYouWouldDoTheSame=": [
+        "se você faria o mesmo",
+        "se você faria isso também",
+        "se você mesmo faria isso"
+      ],
+      "willYou=": [
+        "você vai",
+        "você poderia",
+        "o que me diz de"
+      ],
+      "holdDear=": [
+        "prezam",
+        "estimam",
+        "valorizam tanto"
+      ],
+      "leansIn=": [
+        "inclina-se",
+        "aproxima-se",
+        "inclina-se para frente",
+        "sussurra"
+      ],
+      "bless=": [
+        "abençoe",
+        "agradeça",
+        "exalte",
+        "dê graças por",
+        "louve",
+        "honre"
+      ],
+      "curse=": [
+        "amaldiçoe",
+        "uma praga sobre",
+        "uma maldição sobre"
+      ],
+      "speakTo=": [
+        "fale com",
+        "converse com",
+        "encontre"
+      ],
+      "aboveAllElse=": [
+        "acima de tudo",
+        "aconteça o que acontecer",
+        "contanto que seja respeitoso",
+        "segundo nosso costume"
+      ],
+      "letItAlwaysBeSo=": [
+        "que sempre seja assim",
+        "que isso nunca mude",
+        "assim seja =spice:commonPhrases.forever.!random="
+      ],
+      "flockedTo=": [
+        "acorreram a",
+        "reuniram-se em bandos em",
+        "aglomeraram-se em",
+        "marcharam em levas para"
+      ],
+      "stepDown=": [
+        "renunciar",
+        "abdicar",
+        "entregar o poder"
+      ],
+      "murderedVerb=": [
+        "esfaqueou até a morte",
+        "apunhalou",
+        "fuzilou",
+        "envenenou",
+        "empurrou de um penhasco",
+        "enganou para pular numa poça de =^:deadlyLiquids.!random=",
+        "afogou num lago de =^:deadlyLiquids.!random=",
+        "jogou numa poça de =^:deadlyLiquids.!random=",
+        "devorou vivo",
+        "assassinou",
+        "cozinhou para sustento",
+        "picou em pedacinhos",
+        "cobriu de =^:deadlyLiquids.!random="
+      ],
+      "murdered=": [
+        "esfaqueado até a morte",
+        "apunhalado",
+        "fuzilado",
+        "envenenado",
+        "empurrado de um penhasco",
+        "enganado para pular numa poça de =^:deadlyLiquids.!random=",
+        "afogado num lago de =liquid=",
+        "jogado numa poça de =^:deadlyLiquids.!random=",
+        "assassinado em circunstâncias misteriosas",
+        "devorado vivo",
+        "assassinado após difamar",
+        "cozinhado para sustento",
+        "picado em pedacinhos",
+        "coberto de =^:deadlyLiquids.!random="
+      ],
+      "groupMurdered=": [
+        "=^:groupMurdered_By.!random= por",
+        "=^:groupMurdered_By.!random= por",
+        "=^:groupMurdered_NotBy.!random="
+      ],
+      "groupMurdered_By=": [
+        "sacrificado",
+        "queimado na fogueira",
+        "enterrado vivo",
+        "esquartejado",
+        "mumificado",
+        "decapitado"
+      ],
+      "groupMurdered_NotBy=": [
+        "morto após cozinhar uma refeição rançosa para",
+        "=^:murderedSimple.!random= em retaliação por roubar de"
+      ],
+      "deadlyLiquids=": [
+        "lava",
+        "ácido",
+        "fluxo de nêutrons",
+        "lava",
+        "ácido",
+        "gosma negra",
+        "meleca verde",
+        "lodo marrom",
+        "asfalto",
+        "lava",
+        "ácido",
+        "cera derretida"
+      ],
+      "murderedSimple=": [
+        "=spice:commonPhrases.bludgeoned.!random=",
+        "=spice:commonPhrases.stabbed.!random=",
+        "baleado"
+      ],
+      "overTime=": [
+        "com o tempo",
+        "ao longo dos anos",
+        "com o passar dos anos",
+        "por fim",
+        "no devido tempo"
+      ],
+      "lostInterestIn=": [
+        "perdeu interesse em",
+        "esqueceu =spice:commonPhrases.importance.!random= de",
+        "renunciou a",
+        "rejeitou"
+      ],
+      "lostFaithIn=": [
+        "perdeu a fé em",
+        "passou a =spice:commonPhrases.abhor.!random="
+      ],
+      "forAllTime=": [
+        "por todo o tempo",
+        "por toda a eternidade",
+        "novamente",
+        "nunca mais"
+      ],
+      "furnitureStuckPreposition=": [
+        "em",
+        "sob",
+        "dentro de",
+        "atrás de"
+      ],
+      "bodyPartMaimed=": [
+        "mutilado",
+        "desmembrado",
+        "esmagado",
+        "achatado",
+        "decepado",
+        "perfurado"
+      ],
+      "sandOrSalt=": [
+        "areia",
+        "sal",
+        "relva",
+        "húmus",
+        "chão",
+        "solo"
+      ],
+      "chantedOrSang=": [
+        "entoaram",
+        "cantaram",
+        "bradaram",
+        "cantarolaram",
+        "vocalizaram",
+        "rugiram"
+      ],
+      "marriageBlessing=": [
+        "=spice:commonPhrases.blessed.!random= são os =spice:commonPhrases.betrothed.!random=",
+        "=spice:commonPhrases.voice.!random= uma =spice:commonPhrases.prayer.!random= pelos =spice:commonPhrases.lovers.!random="
+      ],
+      "warrior=": [
+        "guerreiro",
+        "gladiador",
+        "campeão",
+        "mercenário",
+        "duelista",
+        "espadachim",
+        "machadeiro",
+        "adagueiro",
+        "pistoleiro",
+        "maceiro",
+        "=spice:personNouns.!random="
+      ],
+      "tutor=": [
+        "tutor",
+        "sofista",
+        "mentor",
+        "preletor",
+        "erudito",
+        "áugure",
+        "cientista",
+        "filósofo",
+        "sábio",
+        "iconoclasta",
+        "historiador",
+        "escriba"
+      ],
+      "priest=": [
+        "sacerdote",
+        "herege",
+        "pontífice",
+        "monge",
+        "clérigo",
+        "pagão",
+        "anacoreta",
+        "sacerdotisa",
+        "apóstata"
+      ],
+      "kindred=": [
+        "parentela",
+        "irmane",
+        "primo",
+        "parentes",
+        "parentas",
+        "linhagem",
+        "consanguíneo",
+        "irmão",
+        "irmã"
+      ],
+      "warriorAdj=": [
+        "nobre",
+        "honrado",
+        "temível",
+        "militante",
+        "cavalheiresco",
+        "impiedoso",
+        "feroz",
+        "brutal"
+      ],
+      "tutorAdj=": [
+        "sábio",
+        "astuto",
+        "erudito",
+        "letrado",
+        "controverso",
+        "cerebral",
+        "profundo",
+        "metódico"
+      ],
+      "priestAdj=": [
+        "piedoso",
+        "devoto",
+        "herético",
+        "temente a deus",
+        "moral",
+        "santo",
+        "cismático",
+        "dissidente"
+      ],
+      "royalAdj=": [
+        "divino",
+        "imperial",
+        "soberano",
+        "santo",
+        "deífico",
+        "régio",
+        "majestático",
+        "adotado"
+      ],
+      "warriorIdeal=": [
+        "bravura",
+        "ferocidade",
+        "honra",
+        "coragem",
+        "valor",
+        "violência",
+        "vigilância",
+        "proteção",
+        "derramamento de sangue",
+        "guerra",
+        "combate",
+        "poderio"
+      ],
+      "priestIdeal=": [
+        "piedade",
+        "deus",
+        "divindade",
+        "virtude",
+        "devoção",
+        "Gjaus",
+        "fé",
+        "santidade"
+      ],
+      "warriorFoe=": [
+        "morte",
+        "morrer",
+        "o vazio",
+        "mortalidade",
+        "infortúnio",
+        "batalha",
+        "inimigos",
+        "adversários",
+        "rivais"
+      ],
+      "trembleBefore=": [
+        "temer",
+        "tremer diante de",
+        "estremecer ante",
+        "recear",
+        "evitar",
+        "reverenciar com assombro"
+      ],
+      "tar=": [
+        "piche",
+        "asfalto",
+        "gosma",
+        "resina",
+        "cola",
+        "piche",
+        "piche"
+      ]
+    }
+  }
+}

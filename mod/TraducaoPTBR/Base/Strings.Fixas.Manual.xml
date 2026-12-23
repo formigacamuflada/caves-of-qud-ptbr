@@ -49,7 +49,14 @@
   <string Context="Mensagem Fixa" ID="Some * sprout from your *!">Novos membros brotam em você: {1} ({2})!</string>
 
   <!-- Diário (JournalSultanNote/VillageNote/Observation.cs) -->
+  <string Context="Mensagem Fixa" ID="You note this piece of information in the {{W|Sultan Histories &gt; *}} section of your journal.">Você anota esta informação na seção {{W|Histórias de Sultões &gt; {1}}} do seu diário.</string>
+  <string Context="Mensagem Fixa" ID="*&#10;&#10;You note this piece of information in the {{W|Sultan Histories &gt; *}} section of your journal.">{1}&#10;&#10;Você anota esta informação na seção {{W|Histórias de Sultões &gt; {2}}} do seu diário.</string>
+  <string Context="Mensagem Fixa" ID="You note this piece of information in the {{W|Village Histories &gt; *}} section of your journal.">Você anota esta informação na seção {{W|Histórias de Vilas &gt; {1}}} do seu diário.</string>
+  <string Context="Mensagem Fixa" ID="*&#10;&#10;You note this piece of information in the {{W|Village Histories &gt; *}} section of your journal.">{1}&#10;&#10;Você anota esta informação na seção {{W|Histórias de Vilas &gt; {2}}} do seu diário.</string>
+  <string Context="Mensagem Fixa" ID="You note this piece of information in the {{W|Locations &gt; *}} section of your journal.">Você anota esta informação na seção {{W|Locais &gt; {1}}} do seu diário.</string>
+  <string Context="Mensagem Fixa" ID="*&#10;&#10;You note this piece of information in the {{W|Locations &gt; *}} section of your journal.">{1}&#10;&#10;Você anota esta informação na seção {{W|Locais &gt; {2}}} do seu diário.</string>
   <string Context="Mensagem Fixa" ID="You note this piece of information in the {{W|*}} section of your journal.">Você anota esta informação na seção {{W|{1}}} do seu diário.</string>
+  <string Context="Mensagem Fixa" ID="You learn to cook *!">Você aprende a preparar {1}!</string>
   <string Context="Mensagem Fixa" ID="*&#10;&#10;You note this piece of information in the {{W|*}} section of your journal.">{1}&#10;&#10;Você anota esta informação na seção {{W|{2}}} do seu diário.</string>
 
   <!-- Disparo que se perde (MissileWeapon.cs) -->

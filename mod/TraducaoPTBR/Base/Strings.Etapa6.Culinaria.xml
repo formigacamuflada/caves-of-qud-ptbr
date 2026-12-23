@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Etapa 6 — Lote 5: Culinária Procedural, Livros de Receitas e Transformações -->
+
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Journal Accomplishment" ID="You rejoiced in a drop of nectar.">Você se regozijou com uma gota de néctar.</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Journal muralText" ID="=name= the Eater supped on royal nectar and metamorphosed into Godhead.">=name=, o Devorador, sorveu o néctar real e se metamorfoseou em Divindade.</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Journal gospelText" ID="While traveling through =terrain.t=, =name= stopped at a tavern near =landmark.nearest=. There =subject.they= wisely declined to play a game of dice and instead supped on a nourishing serving of Eaters' nectar.">Enquanto viajava por =terrain.t=, =name= parou numa taverna perto de =landmark.nearest=. Lá, =subject.they= sabiamente recusou uma partida de dados e em vez disso saboreou uma porção nutritiva de néctar dos Devoradores.</string>
+
+  <string Context="CookingDomainSpecial_UnitSlogTransform muralText" ID="Slugform! Slugform! On the =day= of =month= in the year =year=, =subject.name= underwent the divine transformation and assumed the Slugform.">Forma de Lesma! Forma de Lesma! No dia =day= de =month= do ano =year=, =subject.name= passou pela transformação divina e assumiu a Forma de Lesma.</string>
+  <string Context="CookingDomainSpecial_UnitSlogTransform gospelText" ID="Deep in the bowels of Golgotha, =subject.name= came upon a giant slug performing a secret ritual. Because of =subject.name's|strip= =spice:elements.$element.quality.!random=, the slug taught =subject.name= the secret to being a slug.">Nas profundezas das entranhas de Golgotha, =subject.name= encontrou uma lesma gigante realizando um ritual secreto. Por causa da =spice:elements.$element.quality.!random= de =subject.name|strip=, a lesma ensinou a =subject.name= o segredo de ser uma lesma.</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform muralText" ID="Crystalform! Crystalform! On the =day= of =month=, in the year =year=, =subject.name= underwent the divine transformation and became a crystal being.">Forma de Cristal! Forma de Cristal! No dia =day= de =month= do ano =year=, =subject.name= passou pela transformação divina e tornou-se um ser de cristal.</string>
+  <string Context="CookingDomainSpecial_UnitCrystalTransform muralText" ID="=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name's|strip= counselors suggested =subject.subjective= =spice:instancesOf.abdicate.!random= as sultan. Instead, =subject.subjective= ate a meal and underwent a transformation into a crystalline being.">=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, os conselheiros de =subject.name|strip= sugeriram que =subject.subjective= =spice:instancesOf.abdicate.!random= do cargo de sultão. Em vez disso, =subject.subjective= fez uma refeição e passou por uma transformação em um ser cristalino.</string>
+
+  <string Context="Campfire CookFromIngredients Inspired Recipe MuralText" ID="In a moment of divine inspiration, the Carbide Chef =player.name= invented the mouthwatering dish called {{|=recipe.name=}}.">Num momento de inspiração divina, Chef de Carboneto =player.name= inventou o prato de dar água na boca chamado {{|=recipe.name=}}.</string>
+  <string Context="Campfire CookFromIngredients Inspired Recipe GospelText" ID="At a remote tavern near =landmark.nearest=, =player.name= met with a group of kippers and, divinely inspired by =spice:elements.$domain.practices.!random=, invented the dish called =recipe.name=.">Numa taverna remota perto de =landmark.nearest=, =player.name= encontrou-se com um grupo de merceeiros e, com inspiração divina vinda de =spice:elements.$domain.practices.!random=, inventou o prato chamado =recipe.name=.</string>
+
+  <string Context="Cookbook Chef Name" ID="=subject.a.name|strip=">=subject.a.name|strip=</string>
+  <string Context="Cookbook Accomplishment" ID="You read =object.refname=.">Você leu =object.refname=.</string>
+  <string Context="Cookbook Mural Text" ID="In the month of =month= of =year=, =subject.name= penned the influential cookbook, =object.refname=.">No mês de =month= do ano =year=, =subject.name= escreveu o influente livro de receitas =object.refname=.</string>
+  <string Context="Cookbook Gospel Text" ID="At a remote library near =landmark.nearest=, =subject.name= met with a group of tongueless kippers and together they penned the beloved cookbook =object.refname=.">Numa biblioteca remota perto de =landmark.nearest=, =subject.name= encontrou-se com um grupo de merceeiros sem língua e escreveram juntos o querido livro de receitas =object.refname=.</string>
+  <string Context="Cookbook DisplayName" ID="Chef =chefName|'s= =spice:cooking.cookbooks.genericName.!random=">=spice:cooking.cookbooks.genericName.!random= de Chef =chefName=</string>
+  <string Context="Cookbook Focus Name, not preserve or liquid" ID="=spice:cooking.cookbooks.focalName.!random|plural=">=spice:cooking.cookbooks.focalName.!random|plural=</string>
+  <string Context="Cookbook Focus Name" ID="=spice:cooking.cookbooks.focalName.!random=">=spice:cooking.cookbooks.focalName.!random=</string>
+  <string Context="Cookbook Finalize Name" ID="{{g|=name|title=}}">{{g|=name|title=}}</string>
+  <string Context="Cookbook ChefName for Recipe" ID="Chef =chefName=">Chef =chefName=</string>
+
+  <string Context="CookingRecipe GetDisplayName" ID="=chefName|'s= =displayName=">=displayName= de =chefName=</string>
+  <string Context="CookingRecipe GetDisplayName no ChefName" ID="=displayName=">=displayName=</string>
+  <string Context="CookingRecipe - multi-ingredient join string" ID=", " Value=", " />
+  <string Context="CookingRecipe GetAnnotatedDisplayName (component fragment, show quantity)" ID="=component.name={{K|(=component.quantity=)}}">=component.name={{K|(=component.quantity=)}}</string>
+  <string Context="CookingRecipe GetAnnotatedDisplayName (component fragment)" ID="=component.name=">=component.name=</string>
+  <string Context="CookingRecipe GetAnnotatedDisplayName missing ingredients, multi-line" ID="{{K|=displayName|strip=}}&#10;=components.commaList=" Value="{{K|=displayName|strip=}}&#xA;=components.commaList=" />
+  <string Context="CookingRecipe GetAnnotatedDisplayName missing ingredients, multi-line, favorite" ID="=glyph:Favorite= {{W|{{K|=displayName|strip=}}}}&#10;=components.commaList=" Value="=glyph:Favorite= {{W|{{K|=displayName|strip=}}}}&#xA;=components.commaList=" />
+  <string Context="CookingRecipe GetAnnotatedDisplayName missing ingredients, single-line" ID="{{K|=displayName|strip=}} [=components.commaList=]">{{K|=displayName|strip=}} [=components.commaList=]</string>
+  <string Context="CookingRecipe GetAnnotatedDisplayName missing ingredients, single-line, favorite" ID="=glyph:Favorite= {{W|{{K|=displayName|strip=}}}} [=components.commaList=]">=glyph:Favorite= {{W|{{K|=displayName|strip=}}}} [=components.commaList=]</string>
+  <string Context="CookingRecipe GetAnnotatedDisplayName has ingredients, multi-line" ID="=displayName=&#10;=components.commaList=" Value="=displayName=&#xA;=components.commaList=" />
+  <string Context="CookingRecipe GetAnnotatedDisplayName has ingredients, multi-line, favorite" ID="=glyph:Favorite= {{W|=displayName=}}&#10;=components.commaList=" Value="=glyph:Favorite= {{W|=displayName=}}&#xA;=components.commaList=" />
+  <string Context="CookingRecipe GetAnnotatedDisplayName has ingredients, single-line" ID="=displayName= [=components.commaList=]">=displayName= [=components.commaList=]</string>
+  <string Context="CookingRecipe GetAnnotatedDisplayName has ingredients, single-line, favorite" ID="=glyph:Favorite= {{W|=displayName=}} [=components.commaList=]">=glyph:Favorite= {{W|=displayName=}} [=components.commaList=]</string>
+  <string Context="CookingRecipe Name Generator" ID="=spice:cooking.recipeNames.$ingredientCount.!random|title=">=spice:cooking.recipeNames.$ingredientCount.!random|title=</string>
+</strings>

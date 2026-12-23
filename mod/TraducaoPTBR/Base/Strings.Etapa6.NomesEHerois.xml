@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Etapa 6 — Lote 2: Nomes, Títulos de Heróis, Caçadores Psíquicos e Dimensões -->
+  <!-- Todos os termos de * Hero Naming batem exatamente com Base/Naming.xml -->
+
+  <string Context="Naming Expand Property Spice" ID="=spice#query|title=">=spice#query|title=</string>
+  <string Context="NameStyle Naming.xml Format" ID="=name|nameStyle#format=">=name|nameStyle#format=</string>
+
+  <!-- === Caçadores Psíquicos & Dimensões === -->
+  <string Context="PsychicHunterSystem Hunter Naming Position" ID="Ptoh's =spice:seekers.title.!random=">=spice:seekers.title.!random= de Ptoh</string>
+  <string Context="PsychicHunterSystem Extradimensional Naming Title" ID="=title=">=title=</string>
+  <string Context="PsychicHunterSystem Extradimensional Naming Title" ID="extradimensional =subject.creatureType=">=subject.creatureType= extradimensional</string>
+  <string Context="PsychicHunterSystem Extradimensional Naming Title" ID="esper =spice:commonPhrases.hunter.!random=">esper =spice:commonPhrases.hunter.!random=</string>
+  <string Context="PsychicHunterSystem Extradimensional Deviant Naming Title" ID="=title=">=title=</string>
+  <string Context="PsychicHunterSystem Extradimensional Deviant Naming Title" ID="=subject.creatureType=">=subject.creatureType=</string>
+  <string Context="PsychicHunterSystem Extradimensional Deviant Naming Title" ID="transdimensional =spice:commonPhrases.entropist.!random=">=spice:commonPhrases.entropist.!random= transdimensional</string>
+  <string Context="PsychicHunterSystem Extradimensional Cult Naming Title" ID="=title=">=title=</string>
+  <string Context="PsychicHunterSystem Extradimensional Cult Naming Title" ID="extradimensional =subject.creatureType=">=subject.creatureType= extradimensional</string>
+  <string Context="PsychicHunterSystem Extradimensional Cult Naming Title" ID="esper from the =cultName=">esper de =cultName=</string>
+
+  <string Context="DimensionManager faction.cultForm no mutation" ID="=spice:extradimensional.cultForms.!random|title=">=spice:extradimensional.cultForms.!random|title=</string>
+  <string Context="DimensionManager faction.CultForm pre-select" ID="=spice:extradimensional.cultForms.!random=">=spice:extradimensional.cultForms.!random=</string>
+  <string Context="DimensionManager faction.cultForm" ID="=spice:extradimensional.$mutation.!random=">=spice:extradimensional.$mutation.!random=</string>
+  <string Context="DimensionManager faction.dimensionName" ID="the =spice:extradimensional.dimensionNames.!random|title=">=spice:extradimensional.dimensionNames.!random|title=</string>
+  <string Context="DimensionManager Journal Observation" ID="There exists a dimension known as {{O|=dimensionName=}}.">Existe uma dimensão conhecida como {{O|=dimensionName=}}.</string>
+  <string Context="DimensionManager Journal Observation" ID="There exists a pocket dimension known as {{O|Tzimtzlum}}.">Existe uma dimensão de bolso conhecida como {{O|Tzimtzlum}}.</string>
+
+  <!-- === Baboon Hero === -->
+  <string Context="Baboon Hero Naming.xml Context" ID="=rings.toString=-ringed">de =rings.toString= anéis</string>
+  <string Context="Baboon Hero Naming.xml Context" ID="King">Rei</string>
+  <string Context="Baboon Hero Naming.xml Context" ID="Queen">Rainha</string>
+  <string Context="Baboon Hero Naming.xml Context" ID="Philanderer">Galanteador</string>
+  <string Context="Baboon Hero Naming.xml Context" ID="Riddler">Enigmista</string>
+  <string Context="Baboon Hero Naming.xml Context" ID="Hermit">Eremita</string>
+  <string Context="Baboon Hero Naming.xml Context" ID="Sophisticate">Sofisticado</string>
+
+  <!-- === Eyeless King Crab Hero === -->
+  <string Context="Eyeless King Crab Naming.xml Context" ID="many-legged">de muitas patas</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="one-clawed">de uma pinça</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="massive">colossal</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="echoing">ecoante</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="frenetic">frenético</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="shell-cracked">de casca rachada</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="Skuttler">Correria</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="Ancient">Ancião</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="Deepcrawler">Rastejador das Profundezas</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="Goliath">Golias</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="Lord">Senhor</string>
+  <string Context="Eyeless King Crab Naming.xml Context" ID="Patriarch">Patriarca</string>
+
+  <!-- === Goatfolk Hero === -->
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Stargazer">Contempla-Estrelas</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Heartbiter">Morde-Corações</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Twicetalker">Dupla-Fala</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Souldrinker">Bebe-Almas</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Whitefinger">Dedo-Branco</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Clovenhorn">Chifre-Fendido</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Clan Hotur">Clã Hotur</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Clan Ibex">Clã Íbex</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Clan Sol">Clã Sol</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Clan Whitetongue">Clã Língua-Branca</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Clan Yr">Clã Yr</string>
+  <string Context="Goatfolk Hero Naming.xml Context" ID="Clan Mnim">Clã Mnim</string>
+
+  <!-- === Snapjaw Hero === -->
+  <string Context="Snapjaw Hero Naming.xml Context" ID="fleet-footed">de pés ligeiros</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="learned">erudito</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="stalwart">destemido</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="fearsome">temível</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="nimble">ágil</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="hulking">corpulento</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="calloused">calejado</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="Skullsplitter">Parte-Crânios</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="Firesnarler">Rosna-Fogo</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="Bear-baiter">Atiça-Ursos</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="Tot-eater">Papa-Crias</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="Gutspiller">Entorna-Tripas</string>
+  <string Context="Snapjaw Hero Naming.xml Context" ID="King">Rei</string>
+
+  <!-- === Troll Hero === -->
+  <string Context="Troll Hero Naming.xml Context" ID="frenetic">frenético</string>
+  <string Context="Troll Hero Naming.xml Context" ID="learned">erudito</string>
+  <string Context="Troll Hero Naming.xml Context" ID="everlasting">eterno</string>
+  <string Context="Troll Hero Naming.xml Context" ID="bestial">bestial</string>
+  <string Context="Troll Hero Naming.xml Context" ID="bloodthirsty">sanguinário</string>
+  <string Context="Troll Hero Naming.xml Context" ID="hulking">corpulento</string>
+  <string Context="Troll Hero Naming.xml Context" ID="rubberhide">couro-de-borracha</string>
+  <string Context="Troll Hero Naming.xml Context" ID="Skull-collector">Coleciona-Crânios</string>
+  <string Context="Troll Hero Naming.xml Context" ID="Heart-eater">Come-Corações</string>
+  <string Context="Troll Hero Naming.xml Context" ID="Hunt-master">Mestre de Caça</string>
+  <string Context="Troll Hero Naming.xml Context" ID="Man-eater">Devorador de Homens</string>
+  <string Context="Troll Hero Naming.xml Context" ID="two-headed">de duas cabeças</string>
+  <string Context="Troll Hero Naming.xml Context" ID="Caveking">Rei das Cavernas</string>
+
+  <!-- === ItemNaming & CookingRecipe Naming === -->
+  <string Context="ItemNaming RelicStyleName with Zone" ID="The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =zone.relic.name|titleCaseWithArticle=">=spice:itemTypes.$itemType.!random|title= =spice:elements.$element.adjectives.!random|title= de =zone.relic.name|titleCaseWithArticle=</string>
+  <string Context="ItemNaming RelicStyleName" ID="=spice:history.relics.names.!random=">=spice:history.relics.names.!random=</string>
+  <string Context="CookingRecipe Naming Ingredient" ID="=item.short|strip=">=item.short|strip=</string>
+  <string Context="CookingRecipe Naming Ingredient" ID="=liquid=">=liquid=</string>
+</strings>

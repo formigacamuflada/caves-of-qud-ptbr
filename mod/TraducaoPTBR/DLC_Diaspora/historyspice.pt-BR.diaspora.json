@@ -1,0 +1,23 @@
+{
+  "lang": "pt-BR",
+  "spice": {
+    "cooking": {
+      "ingredients": {
+        "PlantStarch": {
+          "adj=": [ "=^:adj1.!random=", "=^:adj2.!random=" ],
+          "adj1=": [ "amido" ],
+          "adj2=": [ "amiláceo", "fibroso", "=^:noun.!random=-=spice:cooking.recipeNames.suffix.!random=" ],
+          "nounPlural=": [ "amido" ],
+          "noun=": [ "amido" ]
+        },
+        "PlantLignin": {
+          "adj=": [ "=^:adj1.!random=", "=^:adj2.!random=" ],
+          "adj1=": [ "lignina" ],
+          "adj2=": [ "lignina", "fresca", "revitalizante" ],
+          "nounPlural=": [ "lignina" ],
+          "noun=": [ "lignina" ]
+        }
+      }
+    }
+  }
+}

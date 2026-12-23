@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Etapa 6 — Lote 1: Facções, Segredos da Reputação, Ritual da Água e Bétilos Cintilantes -->
+
+  <!-- === FactionInterest === -->
+  <string Context="FactionInterest" ID="all sorts of gossip">todo tipo de fofoca</string>
+  <string Context="FactionInterest" ID="all sultans">todos os sultões</string>
+  <string Context="FactionInterest" ID="technology">tecnologia</string>
+  <string Context="FactionInterest" ID="the locations of becoming nooks">as localizações de nichos da ascensão</string>
+  <string Context="FactionInterest" ID="the locations of all settlements">as localizações de todos os assentamentos</string>
+  <string Context="FactionInterest" ID="the locations of Consortium merchants">as localizações de mercadores do Consórcio</string>
+  <string Context="FactionInterest" ID="all underground locations">todas as localizações subterrâneas</string>
+  <string Context="FactionInterest" ID="locations in the mountains">localizações nas montanhas</string>
+  <string Context="FactionInterest" ID="locations in the jungle">localizações na selva</string>
+  <string Context="FactionInterest" ID="locations in the banana grove">localizações no bananal</string>
+  <string Context="FactionInterest" ID="locations in the salt dunes">localizações nas dunas de sal</string>
+  <string Context="FactionInterest" ID="locations in the salt marsh">localizações no pântano salgado</string>
+  <string Context="FactionInterest" ID="locations in the desert canyons">localizações nos cânions desérticos</string>
+  <string Context="FactionInterest" ID="locations in the flower fields">localizações nos campos floridos</string>
+  <string Context="FactionInterest" ID="the locations of fungus forests">as localizações de florestas de fungos</string>
+  <string Context="FactionInterest" ID="locations around Lake Hinnom">localizações ao redor do Lago Hinnom</string>
+  <string Context="FactionInterest" ID="locations in the Palladium Reef">localizações no Recife de Paládio</string>
+  <string Context="FactionInterest" ID="locations in the Moon Stair">localizações na Escadaria da Lua</string>
+  <string Context="FactionInterest" ID="the locations of Girsh lairs">as localizações de covis dos Girsh</string>
+  <string Context="FactionInterest" ID="books">livros</string>
+  <string Context="FactionInterest" ID="the locations of ruins">as localizações de ruínas</string>
+  <string Context="FactionInterest" ID="the locations of historic sites">as localizações de sítios históricos</string>
+  <string Context="FactionInterest" ID="the locations of other dromad merchants">as localizações de outros mercadores dromad</string>
+  <string Context="FactionInterest" ID="the locations of dromad merchants">as localizações de mercadores dromad</string>
+  <string Context="FactionInterest" ID="the locations of other merchants">as localizações de outros mercadores</string>
+  <string Context="FactionInterest" ID="the locations of merchants">as localizações de mercadores</string>
+  <string Context="FactionInterest" ID="the locations of slime bogs">as localizações de pântanos de gosma</string>
+  <string Context="FactionInterest" ID="the locations of rust bogs">as localizações de pântanos de ferrugem</string>
+  <string Context="FactionInterest" ID="the locations of oddities">as localizações de curiosidades</string>
+  <string Context="FactionInterest" ID="all weep locations">todas as localizações de lágrimas</string>
+  <string Context="FactionInterest" ID="cooking recipes">receitas culinárias</string>
+  <string Context="FactionInterest" ID="the location of Stopsvalinn">a localização de Stopsvalinn</string>
+  <string Context="FactionInterest" ID="the locations of storied items">as localizações de itens lendários</string>
+  <string Context="FactionInterest" ID="locations along mountain streams">localizações ao longo de riachos das montanhas</string>
+  <string Context="FactionInterest" ID="the darkling star">a estrela sombria</string>
+  <string Context="FactionInterest" ID="Resheph's healer Rebekah">Rebekah, a curandeira de Resheph</string>
+  <string Context="FactionInterest" ID="sultan tomb inscriptions">inscrições tumulares dos sultões</string>
+  <string Context="FactionInterest" ID="the location of the ancestral bracelet Kindrish">a localização do bracelete ancestral Kindrish</string>
+  <string Context="FactionInterest" ID="the location of ichor merchants">a localização de mercadores de icor</string>
+  <string Context="FactionInterest" ID="the location of girsh nephilim">a localização dos Nephilim Girsh</string>
+  <string Context="FactionInterest" ID="everything">tudo</string>
+  <string Context="FactionInterest (should never be used except mods, and river is untranslated)" ID="locations along the River =@river|capitalize=">localizações ao longo do Rio =@river|capitalize=</string>
+  <string Context="FactionInterest (should never be used except mods, and river is untranslated)" ID="locations in the River =@river|capitalize='s duskwaters">localizações nas águas crepusculares do Rio =@river|capitalize=</string>
+  <string Context="FactionInterest" ID="the locations of =subject.name|plural|possessive= =subject.lair|plural=">as localizações de =subject.lair|plural= de =subject.name|plural=</string>
+  <string Context="FactionInterest" ID="gossip that's about them">fofocas a respeito do próprio grupo</string>
+  <string Context="FactionInterest" ID="gossip that's about =faction.formattedName=">fofocas a respeito de =faction.formattedName=</string>
+  <string Context="FactionInterest" ID="gossip that's about =faction=">fofocas a respeito de =faction=</string>
+  <string Context="FactionInterest" ID="the locations of Putus Templar enclaves">as localizações de enclaves dos Templários de Putus</string>
+  <string Context="FactionInterest" ID="Oboroqoru's lair">o covil de Oboroqoru</string>
+  <string Context="FactionInterest" ID="the locations of cat lairs">as localizações de covis de gatos</string>
+  <string Context="FactionInterest" ID="the locations of insect lairs">as localizações de covis de insetos</string>
+  <string Context="FactionInterest" ID="the locations of ape lairs">as localizações de covis de símios</string>
+  <string Context="FactionInterest" ID="the locations of baboon lairs">as localizações de covis de babuínos</string>
+  <string Context="FactionInterest" ID="the locations of humanoid lairs">as localizações de covis de humanoides</string>
+  <string Context="FactionInterest" ID="the locations of robot lairs">as localizações de covis de robôs</string>
+  <string Context="FactionInterest" ID="the locations of flower lairs">as localizações de covis de flores</string>
+  <string Context="FactionInterest" ID="the locations of bird lairs">as localizações de covis de aves</string>
+  <string Context="FactionInterest" ID="the locations of fish lairs">as localizações de covis de peixes</string>
+  <string Context="FactionInterest" ID="the locations of frog lairs">as localizações de covis de rãs</string>
+  <string Context="FactionInterest" ID="the locations of winged mammal lairs">as localizações de covis de mamíferos alados</string>
+  <string Context="FactionInterest" ID="the locations of other ape lairs">as localizações de outros covis de símios</string>
+  <string Context="FactionInterest" ID="the locations of other baboon lairs">as localizações de outros covis de babuínos</string>
+  <string Context="FactionInterest (should never be used except mods, and tagList is untranslated)" ID="the locations of other =@tagList.join: |pluralize=">as localizações de outros =@tagList.join: |pluralize=</string>
+  <string Context="FactionInterest" ID="the locations of their forts">as localizações de seus fortes</string>
+  <string Context="FactionInterest" ID="the locations of snapjaw forts">as localizações de fortes de snapjaws</string>
+  <string Context="FactionInterest" ID="the locations of pig farms">as localizações de fazendas de porcos</string>
+  <string Context="FactionInterest" ID="the locations of apple farms">as localizações de pomares</string>
+  <string Context="FactionInterest" ID="the locations of humanoid settlements">as localizações de assentamentos de humanoides</string>
+  <string Context="FactionInterest" ID="the locations of goatfolk settlements">as localizações de assentamentos de goatfolk</string>
+  <string Context="FactionInterest" ID="the locations of =liquid.name|strip= weeps">as localizações de lágrimas de =liquid.name|strip=</string>
+  <string Context="FactionInterest" ID="the locations of humanoid merchants">as localizações de mercadores humanoides</string>
+  <string Context="FactionInterest (should never be used except mods, and tagList is untranslated)" ID="the locations of =@tagList.join: |pluralize=">as localizações de =@tagList.join: |pluralize=</string>
+
+  <!-- === Faction metadata & secrets === -->
+  <string Context="Faction GetFormattedName *" ID="everyone">todos</string>
+  <string Context="Faction Rank Text" ID="You hold the =faction.rankTerm= of =faction.rank#rank= among them.">Você ocupa o =faction.rankTerm= de =faction.rank#rank= entre seus membros.</string>
+  <!-- Faction FormattedName e Faction Delegate faction.the.name#color são tratados em PortugueseFactionPatches.cs -->
+  <string Context="Faction Heirloom Article" ID="the"></string>
+  <string Context="Faction Heirloom Name" ID="=spice:elements.$element.adjectives.!random= =spice:itemTypes.$type.!random= of =namedRuin=">=spice:itemTypes.$type.!random= =spice:elements.$element.adjectives.!random= de =namedRuin=</string>
+  <string Context="Faction Heirloom Name" ID="=spice:history.relics.names.!random=">=spice:history.relics.names.!random=</string>
+  <string Context="Faction Worshippable Name" ID="=subject.worshippedAs=">=subject.worshippedAs=</string>
+  <string Context="Faction Memorial Name" ID="=subject.refname:Memorial:long|strip=">=subject.refname:Memorial:long|strip=</string>
+
+  <string Context="Faction Secret Description (fragment)" ID="the =sultanTerm= they worship">o =sultanTerm= que adoram</string>
+  <string Context="Faction Secret Description (fragment)" ID="=sultanTerm|plural= they admire or despise">=sultanTerm|plural= que admiram ou desprezam</string>
+  <string Context="Faction Secret Description (fragment)" ID="gossip that's about them">fofocas a respeito do próprio grupo</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =interestsBlurb=.">=faction.FormattedName|rules= =interestsBlurb=.</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =both.andList=.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em trocar segredos sobre =both.andList=.</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= =bothDescription= =both.andList=.">=faction.FormattedName|rules= =faction.ifPlural:estão:está= =bothDescription= =both.andList=.</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sell.andList=.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em compartilhar segredos sobre =sell.andList=.</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= =sellDescription= =sell.andList=.">=faction.FormattedName|rules= =faction.ifPlural:estão:está= =sellDescription= =sell.andList=.</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =buy.andList=.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em saber mais sobre =buy.andList=.</string>
+  <string Context="Faction Secret Description (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= =buyDescription= =buy.andList=.">=faction.FormattedName|rules= =faction.ifPlural:estão:está= =buyDescription= =buy.andList=.</string>
+  <string Context="Faction Secret Description (pre-extra)" ID="=fragments.join:&#10;&#10;=" Value="=fragments.join:&#xA;&#xA;=" />
+  <string Context="Faction Secret Description (extras)" ID="=fragments.join: =">=fragments.join: =</string>
+
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em trocar segredos sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas a respeito do próprio grupo.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Também =faction.ifPlural:têm:tem= interesse em trocar segredos sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas a respeito do próprio grupo.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em saber mais sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas a respeito do próprio grupo.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Também =faction.ifPlural:têm:tem= interesse em saber mais sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas a respeito do próprio grupo.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em compartilhar segredos sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas a respeito do próprio grupo.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Também =faction.ifPlural:têm:tem= interesse em compartilhar segredos sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas a respeito do próprio grupo.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em ouvir fofocas a respeito do próprio grupo.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in hearing gossip that's about them.">Também =faction.ifPlural:têm:tem= interesse em ouvir fofocas a respeito do próprio grupo.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em trocar segredos sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in trading secrets about =sultanTerm|plural= they admire or despise.">Também =faction.ifPlural:têm:tem= interesse em trocar segredos sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em saber mais sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in learning about =sultanTerm|plural= they admire or despise.">Também =faction.ifPlural:têm:tem= interesse em saber mais sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:têm:tem= interesse em compartilhar segredos sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise.">Também =faction.ifPlural:têm:tem= interesse em compartilhar segredos sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+
+  <string Context="Faction Gossip Second Faction (fragment)" ID="some =spice:commonPhrases.group.!random=">um grupo de =spice:commonPhrases.group.!random=</string>
+  <string Context="Faction Gossip Second Faction (fragment)" ID="=spice:commonPhrases.someone.!random=">=spice:commonPhrases.someone.!random=</string>
+  <string Context="Faction Gossip Two Faction" ID="=spice:gossip.twoFaction.!random=">=spice:gossip.twoFaction.!random=</string>
+
+  <!-- === WaterRitual BecauseVerb === -->
+  <string Context="WaterRitual BecauseVerb fragment" ID="love">ama</string>
+  <string Context="WaterRitual BecauseVerb fragment" ID="regard">respeita</string>
+  <string Context="WaterRitual BecauseVerb fragment" ID="admire">admira</string>
+  <string Context="WaterRitual BecauseVerb fragment" ID="dislike">desgosta de</string>
+  <string Context="WaterRitual BecauseVerb fragment" ID="despise">despreza</string>
+
+  <!-- === RandomAltarBaetyl (sem marcação de gênero para bétilo ou jogador) === -->
+  <string Context="RandomAltarBaetyl Mod Demand Prefix Name" ID="=number.cardinal= =mod.name= =number.pluralize:item=">=number.cardinal= =number.pluralize:item= =mod.name=</string>
+  <string Context="RandomAltarBaetyl Mod Demand Suffix Name" ID="=number.cardinal= =number.pluralize:item= =mod.name=">=number.cardinal= =number.pluralize:item= =mod.name=</string>
+  <string Context="RandomAltarBaetyl Object Demand (more than 1)" ID="=number.cardinal= =object.countable.name:onlyDirect:stripped:plural=">=number.cardinal= =object.countable.name:onlyDirect:stripped:plural=</string>
+  <string Context="RandomAltarBaetyl Object Demand (only 1)" ID="=object.countable.name:onlyDirect:stripped|article=">=object.countable.name:onlyDirect:stripped|article=</string>
+  <string Context="RandomAltarBaetyl Bestowal Item Name (namedRuin)" ID="The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =ruins.text=">=spice:itemTypes.$itemType.!random|title= =spice:elements.$element.adjectives.!random|title= de =ruins.text=</string>
+  <string Context="RandomAltarBaetyl Bestowal Item Name (creature/person)" ID="=spice:history.relics.names.!random=">=spice:history.relics.names.!random=</string>
+  <string Context="RandomAltarBaetyl" ID="I AM SATED, MORTAL. BEGONE.">MINHA FOME ESTÁ SACIADA, MORTAL. RETIRE-SE.</string>
+  <string Context="RandomAltarBaetyl" ID="PETTY MORTAL! BRING ME =demand|upper=, AND I SHALL REWARD YOU WITH =reward|upper=.">MORTAL INSIGNIFICANTE! TRAGA-ME =demand|upper=, E EU LHE CONCEDEREI =reward|upper=.</string>
+  <string Context="RandomAltarBaetyl Offer Message" ID="Offer =subject.the.name= =needed= out of =nearby.andList:definiteArticles= nearby and =inventory.andList:asPossessed=?">Oferecer a =subject.the.name= =needed= dentre =nearby.andList:definiteArticles= por perto e =inventory.andList:asPossessed=?</string>
+  <string Context="RandomAltarBaetyl Offer Message" ID="Offer =subject.the.name= =needed= out of =nearby.andList:definiteArticles= nearby?">Oferecer a =subject.the.name= =needed= dentre =nearby.andList:definiteArticles= por perto?</string>
+  <string Context="RandomAltarBaetyl Offer Message" ID="Offer =subject.the.name= =needed= out of =inventory.andList:asPossessed=?">Oferecer a =subject.the.name= =needed= dentre =inventory.andList:asPossessed=?</string>
+  <string Context="RandomAltarBaetyl Offer Message" ID="Offer =subject.the.name= =nearby.andList:definiteArticles= nearby and =inventory.andList:asPossessed=?">Oferecer a =subject.the.name= =nearby.andList:definiteArticles= por perto e =inventory.andList:asPossessed=?</string>
+  <string Context="RandomAltarBaetyl Offer Message" ID="Offer =subject.the.name= =nearby.andList:definiteArticles= nearby?">Oferecer a =subject.the.name= =nearby.andList:definiteArticles= por perto?</string>
+  <string Context="RandomAltarBaetyl Offer Message" ID="Offer =subject.the.name= =inventory.andList:asPossessed=?">Oferecer a =subject.the.name= =inventory.andList:asPossessed=?</string>
+  <string Context="RandomAltarBaetyl Journal Accomplishment Gospel/Mural" ID="While leading a small army through =zone.prosaic=, =name= demanded that a local baetyl use its powers to transmute =demand= into =reward|lower=.">Enquanto conduzia um pequeno exército por =zone.prosaic=, =name= exigiu que um bétilo local usasse seus poderes para transmutar =demand= em =reward|lower=.</string>
+  <string Context="RandomAltarBaetyl Journal Accomplishment" ID="You appeased a baetyl with =demand= and in return received =reward=.">Você apaziguou um bétilo com =demand= e em troca recebeu =reward=.</string>
+  <string Context="RandomAltarBaetyl" ID="I ACCEPT YOUR OFFERING!&#10;&#10;=subject.Does:give:withTitles= you =reward=!" Value="ACEITO SUA OFERENDA!&#xA;&#xA;=subject.Does:dá:withTitles= a você =reward=!" />
+  <string Context="RandomAltarBaetyl Reward List" ID="=item.a.name:long=">=item.a.name:long=</string>
+  <string Context="RandomAltarBaetyl Reward List" ID="=points= attribute =points.pluralize:point=">=points= =points.pluralize:ponto= de atributo</string>
+  <string Context="RandomAltarBaetyl Reward List" ID="=points= mutation =points.pluralize:point=">=points= =points.pluralize:ponto= de mutação</string>
+  <string Context="RandomAltarBaetyl Reward List" ID="=points= skill =points.pluralize:point=">=points= =points.pluralize:ponto= de perícia</string>
+  <string Context="RandomAltarBaetyl Reward List" ID="=points= experience =points.pluralize:point=">=points= =points.pluralize:ponto= de experiência</string>
+  <string Context="RandomAltarBaetyl Reward List" ID="=points= cybernetics license =points.pluralize:point=">=points= =points.pluralize:ponto= de licença cibernética</string>
+  <string Context="RandomAltarBaetyl Reward List" ID="=points= reputation with =faction.factionName=">=points= de reputação com =faction.factionName=</string>
+  <string Context="RandomAltarBaetyl Reward List" ID="=list.andList=">=list.andList=</string>
+  <string Context="RandomAltarBaetyl Journal Entry" ID="A &quot;SATED&quot; baetyl">Um bétilo "SACIADO"</string>
+  <string Context="RandomAltarBaetyl Journal Entry" ID="A baetyl demanding &quot;=demand=&quot; and promising &quot;=reward=&quot;.">Um bétilo exigindo "=demand=" e prometendo "=reward=".</string>
+</strings>

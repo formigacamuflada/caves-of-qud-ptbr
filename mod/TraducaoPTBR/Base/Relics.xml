@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Caves of Qud PT-BR — Relics.xml (Etapa 6, Lote 4)
+  Inclui os 57 mapeamentos de Relics.example.xml traduzidos + todos os nomes
+  gerados por spice.itemTypes em Base/historyspice.pt-BR.base.json (Lote 3),
+  garantindo reconhecimento completo no RelicGenerator (com "compêndio" para omnibus).
+-->
+<relics Lang="pt-BR" Encoding="utf-8">
+  <relictypemappings>
+    <!-- Mapeamentos equivalentes a Relics.example.xml -->
+    <relictypemapping Name="machado" Type="Axe" />
+    <relictypemapping Name="adaga" Type="ShortBlade" />
+    <relictypemapping Name="estilete" Type="ShortBlade" />
+    <relictypemapping Name="espada" Type="LongBlade" />
+    <relictypemapping Name="martelo" Type="Cudgel" />
+    <relictypemapping Name="maça" Type="Cudgel" />
+    <relictypemapping Name="martelos" Type="Cudgel" />
+    <relictypemapping Name="porrete" Type="Cudgel" />
+    <relictypemapping Name="elmo" Type="Head" />
+    <relictypemapping Name="capacete" Type="Head" />
+    <relictypemapping Name="armadura" Type="Body" />
+    <relictypemapping Name="colete" Type="Body" />
+    <relictypemapping Name="peitoral" Type="Body" />
+    <relictypemapping Name="máscara" Type="Face" />
+    <relictypemapping Name="bracelete" Type="Arm" />
+    <relictypemapping Name="par de botas" Type="Feet" />
+    <relictypemapping Name="bota" Type="Feet" />
+    <relictypemapping Name="botas" Type="Feet" />
+    <relictypemapping Name="manopla de ferro" Type="Hands" />
+    <relictypemapping Name="par de luvas" Type="Hands" />
+    <relictypemapping Name="luva" Type="Hands" />
+    <relictypemapping Name="luvas" Type="Hands" />
+    <relictypemapping Name="manopla" Type="Hands" />
+    <relictypemapping Name="manoplas" Type="Hands" />
+    <relictypemapping Name="orbe flutuante" Type="Floating" />
+    <relictypemapping Name="artefato" Type="Artifact" />
+    <relictypemapping Name="ferramenta estelar" Type="Artifact" />
+    <relictypemapping Name="fuzil" Type="Rifle" />
+    <relictypemapping Name="arma longa" Type="Rifle" />
+    <relictypemapping Name="pistola" Type="Pistol" />
+    <relictypemapping Name="arma" Type="Pistol" />
+    <relictypemapping Name="arma curta" Type="Pistol" />
+    <relictypemapping Name="tratado" Type="Book" />
+    <relictypemapping Name="cronologia" Type="Book" />
+    <relictypemapping Name="filosofia" Type="Book" />
+    <relictypemapping Name="hipótese" Type="Book" />
+    <relictypemapping Name="relato" Type="Book" />
+    <relictypemapping Name="horóscopo" Type="Book" />
+    <relictypemapping Name="alegoria" Type="Book" />
+    <relictypemapping Name="verdade invernal" Type="Book" />
+    <relictypemapping Name="refeição" Type="Food" />
+    <relictypemapping Name="banquete" Type="Food" />
+    <relictypemapping Name="crânio" Type="Curio" />
+    <relictypemapping Name="dado de um lado" Type="Curio" />
+    <relictypemapping Name="dado de dois lados" Type="Curio" />
+    <relictypemapping Name="dado de três lados" Type="Curio" />
+    <relictypemapping Name="dado de quatro lados" Type="Curio" />
+    <relictypemapping Name="dado de cinco lados" Type="Curio" />
+    <relictypemapping Name="dado de seis lados" Type="Curio" />
+    <relictypemapping Name="dado de sete lados" Type="Curio" />
+    <relictypemapping Name="dado de oito lados" Type="Curio" />
+    <relictypemapping Name="dado de nove lados" Type="Curio" />
+    <relictypemapping Name="dado de dez lados" Type="Curio" />
+    <relictypemapping Name="dado de doze lados" Type="Curio" />
+    <relictypemapping Name="dado de vinte lados" Type="Curio" />
+    <relictypemapping Name="moeda" Type="Curio" />
+    <relictypemapping Name="escudo" Type="Shield" />
+
+    <!-- Termos extras gerados por spice.itemTypes (Lote 3) -->
+    <relictypemapping Name="lâmina" Type="Axe" />
+    <relictypemapping Name="machadinha" Type="Axe" />
+    <relictypemapping Name="talhador" Type="Axe" />
+    <relictypemapping Name="ponta" Type="ShortBlade" />
+    <relictypemapping Name="faca" Type="ShortBlade" />
+    <relictypemapping Name="kris" Type="ShortBlade" />
+    <relictypemapping Name="gume" Type="LongBlade" />
+    <relictypemapping Name="gládio" Type="LongBlade" />
+    <relictypemapping Name="bastão" Type="Cudgel" />
+    <relictypemapping Name="cajado" Type="Cudgel" />
+    <relictypemapping Name="canhão" Type="Rifle" />
+    <relictypemapping Name="escopeta" Type="Rifle" />
+    <relictypemapping Name="gorro" Type="Head" />
+    <relictypemapping Name="capuz" Type="Head" />
+    <relictypemapping Name="véu" Type="Face" />
+    <relictypemapping Name="semblante" Type="Face" />
+    <relictypemapping Name="couraça" Type="Body" />
+    <relictypemapping Name="cota" Type="Body" />
+    <relictypemapping Name="corrente" Type="Arm" />
+    <relictypemapping Name="elo" Type="Arm" />
+    <relictypemapping Name="braçadeira" Type="Arm" />
+    <relictypemapping Name="tamancos" Type="Feet" />
+    <relictypemapping Name="coturnos" Type="Feet" />
+    <relictypemapping Name="mitenes" Type="Hands" />
+    <relictypemapping Name="luvas grossas" Type="Hands" />
+    <relictypemapping Name="orbe" Type="Floating" />
+    <relictypemapping Name="esfera" Type="Floating" />
+    <relictypemapping Name="adorno" Type="Curio" />
+    <relictypemapping Name="brinquedo" Type="Curio" />
+    <relictypemapping Name="quinquilharia" Type="Curio" />
+    <relictypemapping Name="resguardo" Type="Shield" />
+    <relictypemapping Name="égide" Type="Shield" />
+    <relictypemapping Name="amparo" Type="Shield" />
+    <relictypemapping Name="pão" Type="Food" />
+    <relictypemapping Name="ração" Type="Food" />
+    <relictypemapping Name="carne" Type="Food" />
+    <relictypemapping Name="gororoba" Type="Food" />
+    <relictypemapping Name="códice" Type="Book" />
+    <relictypemapping Name="tomo" Type="Book" />
+    <relictypemapping Name="volume" Type="Book" />
+    <relictypemapping Name="atlas" Type="Book" />
+    <relictypemapping Name="léxico" Type="Book" />
+    <relictypemapping Name="fólio" Type="Book" />
+    <relictypemapping Name="compêndio" Type="Book" />
+    <relictypemapping Name="opus" Type="Book" />
+  </relictypemappings>
+</relics>

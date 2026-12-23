@@ -1,0 +1,929 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Caves of Qud PT-BR — Naming.xml (Etapa 6, Lote 2)
+  Sílabas fonéticas alienígenas (prefixes/infixes/postfixes) foram omitidas
+  propositalmente para herdar do arquivo original do jogo (decisão do usuário, 2026-12-22).
+  Todos os termos de * Hero Naming estão sincronizados com Base/Strings.Etapa6.NomesEHerois.xml.
+-->
+<naming Lang="pt-BR" Encoding="utf-8">
+  <namestyles HyphenSeparator="-" NameSeparator=" ">
+    <namestyle Name="Qudish Banana Grove Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Bananal =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Baroque Ruins Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Ruínas Barrocas =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Deep Jungle Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Selva Fechada =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Desert Canyon Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Cânion Desértico =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Flower Fields Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Campos Floridos =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Fungal Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Fungos =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Hills Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Colinas =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Jungle Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Selva =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Lake Hinnom Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Água =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Moon Stair Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Escadaria da Lua =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Mountains Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Montanhas =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Palladium Reef Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Recife de Paládio =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Ruins Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Ruínas =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Salt Dunes Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Dunas de Sal =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Salt Marsh Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Pântano Salgado =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Spindle Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Fuso =name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qudish Water Site" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Água =name=" />
+      </templates>
+    </namestyle>
+
+    <namestyle Name="Baboon Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="o Babuíno =position= =rings=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="rings">
+          <value Name="de 7 anéis" />
+        </templatevar>
+        <templatevar Name="position">
+          <value Name="Galanteador" />
+          <value Name="Enigmista" />
+          <value Name="Eremita" />
+          <value Name="Sofisticado" />
+          <value Name="Demagogo" />
+          <value Name="Rei" />
+          <value Name="Rainha" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+
+    <namestyle Name="Crab Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="o =creatureTypeCap= =position= =adjective=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="adjective">
+          <value Name="ecoante" />
+          <value Name="frenético" />
+          <value Name="de muitas patas" />
+          <value Name="colossal" />
+          <value Name="de uma pinça" />
+          <value Name="de casca rachada" />
+        </templatevar>
+        <templatevar Name="position">
+          <value Name="Ancião" />
+          <value Name="Rastejador das Profundezas" />
+          <value Name="Golias" />
+          <value Name="Senhor" />
+          <value Name="Patriarca" />
+          <value Name="Correria" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+
+    <namestyle Name="Goatfolk Hero" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Goatfolk Hero Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=epithet=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="epithet">
+          <value Name="Contempla-Estrelas" />
+          <value Name="Morde-Corações" />
+          <value Name="Dupla-Fala" />
+          <value Name="Bebe-Almas" />
+          <value Name="Dedo-Branco" />
+          <value Name="Chifre-Fendido" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Goatfolk Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="o Xamã Goatfolk do Clã =clan=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="clan">
+          <value Name="Hotur" />
+          <value Name="Íbex" />
+          <value Name="Sol" />
+          <value Name="Língua-Branca" />
+          <value Name="Yr" />
+          <value Name="Mnim" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+
+    <namestyle Name="Goatfolk Site" Format="TitleCase" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=name==suffix=" Weight="1800" />
+        <template Name="=prefix==suffix=" Weight="1800" />
+        <template Name="=sultan==suffix=" Weight="450" />
+        <template Name="=name==location=" Weight="1125" />
+        <template Name="=prefix==location=" Weight="1125" />
+        <template Name="=sultan==location=" Weight="250" />
+        <template Name="=name==forest=" Weight="1575" />
+        <template Name="=prefix==forest=" Weight="1575" />
+        <template Name="=sultan==forest=" Weight="350" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="prefix">
+          <value Name="Cinza" />
+          <value Name="Negro" />
+          <value Name="Sangue" />
+          <value Name="Osso" />
+          <value Name="Fendido" />
+          <value Name="Samambaia" />
+          <value Name="Coração" />
+          <value Name="Lua" />
+          <value Name="Musgo" />
+          <value Name="Chuva" />
+          <value Name="Seiva" />
+          <value Name="Crânio" />
+          <value Name="Estrela" />
+          <value Name="Alvo" />
+        </templatevar>
+        <templatevar Name="sultan">
+          <value Name="Resheph" />
+        </templatevar>
+        <templatevar Name="suffix">
+          <value Name="baa" Weight="2" />
+          <value Name="baaaaaah" />
+          <value Name="baaaaah" Weight="3" />
+          <value Name="baaaah" Weight="3" />
+          <value Name="baaah" Weight="3" />
+          <value Name="baah" Weight="2" />
+          <value Name="naaa" />
+          <value Name="naaaaaah" />
+          <value Name="naaaaah" />
+          <value Name="naaaah" />
+          <value Name="naaah" />
+          <value Name="raa" Weight="2" />
+          <value Name="raaaaaah" />
+          <value Name="raaaaah" Weight="3" />
+          <value Name="raaaah" Weight="3" />
+          <value Name="raaah" Weight="3" />
+          <value Name="raah" Weight="2" />
+        </templatevar>
+        <templatevar Name="forest">
+          <value Name="capão" />
+          <value Name="vale" />
+          <value Name="grota" />
+          <value Name="clareira" />
+          <value Name="garganta" />
+          <value Name="desfiladeiro" />
+          <value Name="bosque" />
+          <value Name="prado" />
+          <value Name="raiz" />
+          <value Name="baixada" />
+          <value Name="floresta" />
+          <value Name="lágrima" />
+          <value Name="mata" />
+        </templatevar>
+        <templatevar Name="location">
+          <value Name="curva" />
+          <value Name="mordida" />
+          <value Name="arco" />
+          <value Name="fenda" />
+          <value Name="crescente" />
+          <value Name="abismo" />
+          <value Name="poça" />
+          <value Name="estrela" />
+          <value Name="vazio" />
+          <value Name="poço" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+
+    <namestyle Name="Qlippoth Site" Format="TitleCase" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=prefix==suffix=" Weight="1800" />
+        <template Name="=name==location=" Weight="1125" />
+        <template Name="=prefix==location=" Weight="1125" />
+        <template Name="=sultan==location=" Weight="250" />
+        <template Name="=prefix==forest=" Weight="1575" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="prefix">
+          <value Name="Cinza" />
+          <value Name="Negro" />
+          <value Name="Espectro" />
+          <value Name="Poeira" />
+          <value Name="Assombro" />
+          <value Name="Lua" />
+          <value Name="Sonho" />
+          <value Name="Estrela" />
+          <value Name="Alvo" />
+          <value Name="Gris" />
+          <value Name="Breu" />
+          <value Name="Penumbra" />
+          <value Name="Crepúsculo" />
+          <value Name="Eterno" />
+          <value Name="Nulo" />
+        </templatevar>
+        <templatevar Name="sultan">
+          <value Name="Resheph" />
+        </templatevar>
+        <templatevar Name="suffix">
+          <value Name="baa" Weight="2" />
+          <value Name="baaaaaah" />
+          <value Name="baaaaah" Weight="3" />
+          <value Name="baaaah" Weight="3" />
+          <value Name="baaah" Weight="3" />
+          <value Name="baah" Weight="2" />
+          <value Name="naaa" />
+          <value Name="naaaaaah" />
+          <value Name="naaaaah" />
+          <value Name="naaaah" />
+          <value Name="naaah" />
+          <value Name="raa" Weight="2" />
+          <value Name="raaaaaah" />
+          <value Name="raaaaah" Weight="3" />
+          <value Name="raaaah" Weight="3" />
+          <value Name="raaah" Weight="3" />
+          <value Name="raah" Weight="2" />
+        </templatevar>
+        <templatevar Name="forest">
+          <value Name="capão" />
+          <value Name="vale" />
+          <value Name="grota" />
+          <value Name="clareira" />
+          <value Name="garganta" />
+          <value Name="desfiladeiro" />
+          <value Name="bosque" />
+          <value Name="prado" />
+          <value Name="raiz" />
+          <value Name="baixada" />
+          <value Name="floresta" />
+          <value Name="lágrima" />
+          <value Name="mata" />
+          <value Name="covil" />
+        </templatevar>
+        <templatevar Name="location">
+          <value Name="crescente" />
+          <value Name="abismo" />
+          <value Name="poça" />
+          <value Name="estrela" />
+          <value Name="vazio" />
+          <value Name="poço" />
+          <value Name="sonho" />
+          <value Name="mito" />
+          <value Name="calma" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+
+    <namestyle Name="Godhed Hero Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Deidade =honorific=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="honorific">
+          <value Name="spice.adjectives.!random" />
+          <value Name="spice.nouns.!random" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Godhed Hero Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Deidade-=adjective=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="adjective">
+          <value Name="spice.adjectives.!random" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Godhed Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Deidade de =noun1=" />
+        <template Name="Deidade de =noun1=-=noun2=" Weight="2" />
+        <template Name="Deidade de =noun1= =adj=" Weight="2" />
+        <template Name="Deidade de =noun1|pluralize=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="noun1">
+          <value Name="spice.nouns.!random" />
+        </templatevar>
+        <templatevar Name="noun2">
+          <value Name="spice.nouns.!random" />
+        </templatevar>
+        <templatevar Name="adj">
+          <value Name="spice.adjectives.!random" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Godhed Hero Title Empty" Load="Merge">
+      <templates Load="Replace">
+        <template Name="" />
+      </templates>
+    </namestyle>
+
+    <namestyle Name="Snapjaw Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="o Snapjaw =occupation= =adjective=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="adjective">
+          <value Name="calejado" />
+          <value Name="temível" />
+          <value Name="de pés ligeiros" />
+          <value Name="corpulento" />
+          <value Name="erudito" />
+          <value Name="ágil" />
+          <value Name="destemido" />
+        </templatevar>
+        <templatevar Name="occupation">
+          <value Name="Atiça-Ursos" />
+          <value Name="Rosna-Fogo" />
+          <value Name="Entorna-Tripas" />
+          <value Name="Rei" />
+          <value Name="Parte-Crânios" />
+          <value Name="Papa-Crias" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+
+    <namestyle Name="Troll Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="o Troll =occupation= =adjective=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="adjective">
+          <value Name="retorcido" />
+          <value Name="eterno" />
+          <value Name="corpulento" />
+          <value Name="bestial" />
+          <value Name="frenético" />
+          <value Name="couro-de-borracha" />
+          <value Name="sanguinário" />
+          <value Name="de duas cabeças" />
+        </templatevar>
+        <templatevar Name="occupation">
+          <value Name="Coleciona-Crânios" />
+          <value Name="Come-Corações" />
+          <value Name="Mestre de Caça" />
+          <value Name="Devorador de Homens" />
+          <value Name="Rei das Cavernas" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+
+    <namestyle Name="Mechanimist Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=cognomen=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="cognomen">
+          <value Name="escolhido por Shekhinah" />
+          <value Name="Cromo-Tenso" />
+          <value Name="Favorito dos Pais Argênteos" />
+          <value Name="Menino do Bétilo" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+
+    <namestyle Name="Bear Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= renomado e amante de mel" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Ape Hero Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="o =adjective=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="adjective">
+          <value Name="Colorido" />
+          <value Name="Elegante" />
+          <value Name="Estiloso" />
+          <value Name="Prismático" />
+          <value Name="Alinhado" />
+          <value Name="Suave" />
+          <value Name="Bem-Vestido" />
+          <value Name="Bem-Trajado" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Ape Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= lendário" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Tortoise Hero Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="o =disposition=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="disposition">
+          <value Name="Ranzinza" />
+          <value Name="Colérico" />
+          <value Name="Rabugento" />
+          <value Name="Mal-Humorado" />
+          <value Name="Queixoso" />
+          <value Name="Azedo" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Tortoise Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= lendário" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Arachnid Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= lendário e tecelão virtuoso" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Bird Hero Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=singer=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="singer">
+          <value Name="o Bardo" />
+          <value Name="o Menestrel" />
+          <value Name="o Cantor" />
+          <value Name="a Cantora" />
+          <value Name="o Trovador" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Bird Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= =disposition=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="disposition">
+          <value Name="taciturno" />
+          <value Name="jovial" />
+          <value Name="sombrio" />
+          <value Name="alegre" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Antelope Hero" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=name= =adjective=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="adjective">
+          <value Name="Casco-Veloz" />
+          <value Name="Pulo-Ligeiro" />
+          <value Name="Folião" />
+          <value Name="Trote-Leve" />
+          <value Name="Salto-Alegre" />
+          <value Name="Dança-Vento" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Antelope Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= lendário" />
+      </templates>
+    </namestyle>
+
+    <namestyle Name="Templar Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Belicista entre os Puros" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Templar Commander Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Cavaleiro-Comendador do Templo Sagrado" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Templar Wraith Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Cavaleiro-Fantasma Templário do Honorum Binário" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Templar Grand Newfather Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Templar Grand Newfather" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=name=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Templar Grand Newfather Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Grão-Novopai" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Templar Mecha Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Alto Mecha" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Templar Mecha Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="" />
+      </templates>
+    </namestyle>
+
+    <namestyle Name="Barathrumite Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=role= barathrumita =adjective=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="adjective">
+          <value Name="aclamado" />
+          <value Name="ilustre" />
+          <value Name="estimado" />
+        </templatevar>
+        <templatevar Name="role">
+          <value Name="arconauta" />
+          <value Name="preletor" />
+          <value Name="artífice" />
+          <value Name="tutor" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+
+    <namestyle Name="Two-Headed" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=name=/=altName=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Seeker" Format="SpacesToHyphens" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=name=-Não-Mais" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Seeker Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=position=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="position">
+          <value Name="servo de Ptoh" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Seeker Dervish Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= lendário" />
+      </templates>
+    </namestyle>
+
+    <namestyle Name="Pariah Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureTypeCap= Pária" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Barathrumite Pariah Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureTypeCap= Iconoclasta" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Mechanimist Pariah Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureTypeCap= Herege" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Hindren Pariah Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureTypeCap=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="General Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= lendário" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Lair Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= lendário" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Newly Sentient Being Hero Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=descriptor=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Newly Sentient Being Hero Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="o =descriptor=" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Newly Sentient Being Hero Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=creatureType= lendário" Weight="6" />
+        <template Name="=creatureType= renomado" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Newly Sentient Being Hero Extra Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="amigo =clientele=" />
+      </templates>
+    </namestyle>
+
+    <namestyle Name="Mayor Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=mayorSyn|capitalize=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="mayorSyn">
+          <value Name="prefeito" />
+          <value Name="ancião" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Mayor Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=mayorSyn= da vila" />
+        <template Name="o =mayorSyn= da vila" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="mayorSyn">
+          <value Name="prefeito" />
+          <value Name="ancião" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="King Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=monarchSynCap=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="monarchSyn">
+          <value Name="rei" />
+        </templatevar>
+        <templatevar Name="monarchSynCap">
+          <value Name="Rei" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Queen Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=monarchSynCap=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="monarchSyn">
+          <value Name="rainha" />
+        </templatevar>
+        <templatevar Name="monarchSynCap">
+          <value Name="Rainha" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Councilor Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=councilorSynCap=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="councilorSyn">
+          <value Name="conselheiro" />
+        </templatevar>
+        <templatevar Name="councilorSynCap">
+          <value Name="Conselheiro" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Senator Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=councilorSynCap=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="councilorSyn">
+          <value Name="senador" />
+        </templatevar>
+        <templatevar Name="councilorSynCap">
+          <value Name="Senador" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Parliamentarian Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=councilorSynCap=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="councilorSyn">
+          <value Name="parlamentar" />
+        </templatevar>
+        <templatevar Name="councilorSynCap">
+          <value Name="Parlamentar" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Viceroy Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=viceroySynCap=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="viceroySyn">
+          <value Name="vice-rei" />
+        </templatevar>
+        <templatevar Name="viceroySynCap">
+          <value Name="Vice-Rei" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Governor Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="=viceroySynCap=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="viceroySyn">
+          <value Name="governador" />
+        </templatevar>
+        <templatevar Name="viceroySynCap">
+          <value Name="Governador" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Administrator Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="o =wiseAdjective=" />
+      </templates>
+      <templatevars Load="Replace">
+        <templatevar Name="wiseAdjective">
+          <value Name="Erudito" />
+          <value Name="Criterioso" />
+          <value Name="Sábio" />
+          <value Name="Sensato" />
+          <value Name="Astuto" />
+          <value Name="Sófico" />
+          <value Name="Cauteloso" />
+          <value Name="Prudente" />
+        </templatevar>
+      </templatevars>
+    </namestyle>
+    <namestyle Name="Warden Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Guardião" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Warden Two-Headed Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Guardiões" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Warden Plural Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Guardiões" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Merchant Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="mercador da vila" Weight="2" />
+        <template Name="o mercador da vila" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Dromad Merchant Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="mercador dromad" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Tinker Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="artífice da vila" Weight="2" />
+        <template Name="o artífice da vila" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Apothecary Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="boticário da vila" Weight="2" />
+        <template Name="o boticário da vila" />
+      </templates>
+    </namestyle>
+
+    <namestyle Name="Gyre Wight Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Agolgot Gyre Wight Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Ordenhador de Cano" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Agolgot Gyre Wight Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="de Agolgot" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Agolgot Gyre Wight Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Bethsaida Gyre Wight Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Gêmeo do Giro" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Bethsaida Gyre Wight Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="de Bethsaida" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Bethsaida Gyre Wight Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Shug'ruith Gyre Wight Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Profundo" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Shug'ruith Gyre Wight Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="de Shug'ruith" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Shug'ruith Gyre Wight Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Rermadon Gyre Wight Honorific" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Brilho-de-Gás" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Rermadon Gyre Wight Epithet" Load="Merge">
+      <templates Load="Replace">
+        <template Name="-Rermadon" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Rermadon Gyre Wight Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qas Gyre Wight Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Aia de Qas" />
+      </templates>
+    </namestyle>
+    <namestyle Name="Qon Gyre Wight Title" Load="Merge">
+      <templates Load="Replace">
+        <template Name="Aia de Qon" />
+      </templates>
+    </namestyle>
+  </namestyles>
+</naming>

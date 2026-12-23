@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- Etapa 6 — Lote 1: Remanescentes UI e strings novas da 2.0.213.26 -->
+
+  <!-- === Equipment Sets (InventoryAndEquipmentStatusScreen) === -->
+  <string Context="InventoryAndEquipmentStatusScreen equipment sets setting" ID="Equipment Sets: =modes.textSelector:W#selected=">Conjuntos de Equipamento: =modes.textSelector:W#selected=</string>
+  <string Context="InventoryAndEquipmentStatusScreen UpdateLoadoutsTooltip Title" ID="Current Equipment Set">Conjunto de Equipamento Atual</string>
+  <string Context="InventoryAndEquipmentStatusScreen UpdateLoadoutsTooltip Main Description" ID="Equipment sets let you switch between multiple pieces of gear rapidly, for example swapping out multiple weapons or pieces of armor all at the same time.&#10;&#10;Shift+Click equipped slots to add/remove from a set.&#10;Alt+Click an equipped slot to start a new set.&#10;" Value="Os conjuntos de equipamento permitem alternar rapidamente entre várias peças, por exemplo trocando diversas armas ou peças de armadura ao mesmo tempo.&#xA;&#xA;Shift+Clique em espaços equipados para adicionar/remover de um conjunto.&#xA;Alt+Clique em um espaço equipado para iniciar um novo conjunto.&#xA;" />
+  <string Context="InventoryAndEquipmentStatusScreen equipment sets setting disabled" ID="Disabled">Desativado</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment sets setting enabled" ID="Enabled">Ativado</string>
+
+  <!-- === LibrarianGiveBook === -->
+  <string Context="LibrarianGiveBook Event Tag" ID="{{g|[Give Books]}}">{{g|[Doar Livros]}}</string>
+  <string Context="LibrarianGiveBook XP Text" ID=" [=xpAmount|color:C= XP]"> [=xpAmount|color:C= XP]</string>
+  <string Context="LibrarianGiveBook Only Important Books" ID="You only have books you've marked important. Unmark any you wish to donate.">Você só possui livros marcados como importantes. Desmarque os que desejar doar.</string>
+  <string Context="LibrarianGiveBook No Books" ID="You have no books to give.">Você não tem livros para doar.</string>
+  <string Context="LibrarianGiveBook Popup" ID="Choose books to give.">Escolha livros para doar.</string>
+  <string Context="LibrarianGiveBook Text" ID="=subject.A.name:noConfusion:baseOnly|strip= provided you with insightful commentary on =object.name:single:withTitles|strip=.">=subject.A.name:noConfusion:baseOnly|strip= ofereceu comentários perspicazes sobre =object.name:single:withTitles|strip=.</string>
+  <string Context="LibrarianGiveBook Mural" ID="Remember the kindness of =name=, who patiently taught =object.name:single:withTitles|strip= to =subject.their= simple pupil, =pupil.a.name:noConfusion:baseOnly|strip=.">Lembrai a bondade de =name=, que pacientemente ensinou =object.name:single:withTitles|strip= a =pupil.a.name:noConfusion:baseOnly|strip=.</string>
+  <string Context="LibrarianGiveBook Gospel" ID="At a remote library near the Six Day Stilt, =name= met with the =pupil.creatureType= librarian Sheba Hagadias and together they wrote an exegesis on the book =object.name:single:withTitles|strip=.">Numa biblioteca remota perto da Palafita dos Seis Dias, =name= encontrou-se com Sheba Hagadias (=pupil.creatureType= bibliotecária) e escreveram juntos uma exegese sobre o livro =object.name:single:withTitles|strip=.</string>
+  <string Context="LibrarianGiveBook Popup" ID="=subject.The.name:noConfusion:baseOnly|strip= =subject.verb:provide= some insightful commentary on =listed.makeAndList=.">=subject.The.name:noConfusion:baseOnly|strip= =subject.verb:oferece= comentários perspicazes sobre =listed.makeAndList=.</string>
+
+  <!-- === MultiHorns (2.0.213.26) === -->
+  <string Context="MultiHorns PickTarget Label" ID="Wrecking Charge">Investida Demolidora</string>
+  <string Context="MultiHorns Charge" ID="=subject.Does:charge=!">=subject.Does:investe=!</string>
+  <string Context="MultiHorns Charge Stopped (by robot stopper)" ID="=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!">=subject.Does:é= =subject.gen:parado:parada:parade= abruptamente por =object.the.name=!</string>
+  <string Context="MultiHorns Charge Stopped (by wall)" ID="=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!">=subject.Does:é= =subject.gen:parado:parada:parade= abruptamente por =object.the.name=!</string>
+  <string Context="MultiHorns Charge Stopped (by combatant)" ID="=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!">=subject.Does:é= =subject.gen:parado:parada:parade= abruptamente por =object.the.name=!</string>
+  <string Context="MultiHorns Charge Stopped (by physics object)" ID="=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!">=subject.Does:é= =subject.gen:parado:parada:parade= abruptamente por =object.the.name=!</string>
+  <string Context="MultiHorns Charge Shove" ID="=subject.Does:are= shoved by =object.the.name's= charge!">=subject.Does:é= =subject.gen:empurrado:empurrada:empurrade= pela investida de =object.the.name=!</string>
+  <string Context="MultiHorns Charge Fail Invalid" ID="You can't do that here.">Você não pode fazer isso aqui.</string>
+  <string Context="MultiHorns Charge Warmup" ID="=subject.Does:stomp= with bestial fury!">=subject.Does:pateia= com fúria bestial!</string>
+
+  <!-- === SlogGlands (2.0.213.26) === -->
+  <string Context="SlogGlands Spew Fail missing" ID="Your bilge sphincter is missing.">Seu esfíncter de sentina está ausente.</string>
+  <string Context="SlogGlands Spew Fail no liquid" ID="There is no liquid here for you to spew.">Não há líquido aqui para expelir.</string>
+  <string Context="SlogGlands PickTarget Label" ID="Spew">Expelir</string>
+  <string Context="SlogGlands Spew" ID="=subject.Does:spew= a pool of stinking liquid!">=subject.Does:expele= uma poça de líquido fétido!</string>
+  <string Context="SlogGlands Ability Name" ID="Spew">Expelir</string>
+
+  <!-- === Fangs / Envenom (2.0.213.26) === -->
+  <string Context="Fangs Failure no fangs found" ID="You don't have fangs.">Você não tem presas.</string>
+  <string Context="Fangs Target Picker Label" ID="Envenom">Envenenar</string>
+  <string Context="Fangs Failure, no combat target" ID="There is no one there to bite.">Não há ninguém ali para morder.</string>
+  <string Context="Fangs envenom message log" ID="=subject.Does:sink= =subject.their= =fangs.name= into =object.aForNPCSubject.name=!">=subject.Does:crava= suas =fangs.name= em =object.aForNPCSubject.name=!</string>
+  <string Context="Fangs Activated Ability Name" ID="Envenom">Envenenar</string>
+
+  <!-- === MenacingStare (2.0.213.26) === -->
+  <string Context="MenacingStare Message with reflexive" ID="=subject.Does:stare= at =targets.andList:withTitles:definiteArticles:reflexive= menacingly.">=subject.Does:encara= =targets.andList:withTitles:definiteArticles:reflexive= de forma ameaçadora.</string>
+  <string Context="MenacingStare Message" ID="=subject.Does:stare= at =targets.andList:withTitles:definiteArticles= menacingly.">=subject.Does:encara= =targets.andList:withTitles:definiteArticles= de forma ameaçadora.</string>
+
+  <!-- === ThrownWeapon PerformanceTag (2.0.213.26) === -->
+  <string Context="ThrownWeapon PerformanceTag Vorpal, Penetrating" ID="=glyph:PV=≈=penetration.signed= =glyph:Damage==damage=">=glyph:PV=≈=penetration.signed= =glyph:Damage==damage=</string>
+  <string Context="ThrownWeapon PerformanceTag Vorpal" ID="=glyph:PV=≈ =glyph:Damage==damage=">=glyph:PV=≈ =glyph:Damage==damage=</string>
+  <string Context="ThrownWeapon PerformanceTag Not Vorpal" ID="=glyph:PV==value= =glyph:Damage==damage=">=glyph:PV==value= =glyph:Damage==damage=</string>
+
+  <!-- === PopTableZoneBuilder faction swap === -->
+  <string Context="PopTableZoneBuilder - Apply Zone Faction - DisplayName Adjective for faction swap" ID="domesticated">domesticad{g:o:a:e}</string>
+</strings>
