@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<pronounsets Lang="pt-BR" Encoding="utf-8">
+<pronounsets Lang="pt-BR" EnableSelection="true" Encoding="utf-8">
   <pronounset Name="player" Subjective="você" Objective="você" PossessiveAdjective="seu" SubstantivePossessive="seu" Reflexive="si mesmo" />
   <pronounset Name="plural/player" Subjective="vocês" Objective="vocês" PossessiveAdjective="seus" SubstantivePossessive="seus" Reflexive="si mesmos" />
   <pronounset Name="sie/hir/hir/hirs/hirself/human/child/friend/child/sib/progenitor" Subjective="elu" Objective="elu" PossessiveAdjective="delu" SubstantivePossessive="delu" Reflexive="si mesme" PersonTerm="pessoa" ImmaturePersonTerm="criança" FormalAddressTerm="amigue" OffspringTerm="filhe" SiblingTerm="irmane" ParentTerm="progenitore" />

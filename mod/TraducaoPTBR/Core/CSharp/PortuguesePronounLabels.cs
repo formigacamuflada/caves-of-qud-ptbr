@@ -133,4 +133,44 @@ namespace TraducaoPTBR.Language
             if (PortugueseGrammarHelper.IsPortugueseActive) __result = PortuguesePronounLabels.Rotulo(__result);
         }
     }
+
+    /// Habilita escolha de gênero e conjunto de pronomes automaticamente quando pt-BR está ativo
+    /// (necessário em português porque adjetivos, HUD e tratamento flexionam pelo gênero do jogador).
+    [HarmonyPatch]
+    public static class PortugueseEnablePronounSelectionPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            var m1 = AccessTools.Method(typeof(XRL.World.Gender), "Init");
+            if (m1 != null) yield return m1;
+            var m2 = AccessTools.Method(typeof(XRL.World.PronounSet), "Init");
+            if (m2 != null) yield return m2;
+        }
+
+        public static void Postfix()
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive) return;
+            XRL.World.Gender.EnableSelection = true;
+            XRL.World.PronounSet.EnableSelection = true;
+        }
+    }
+
+    /// Garante Gender/PronounSet.EnableSelection = true também ao abrir Personalizar na criação de personagem.
+    [HarmonyPatch]
+    public static class CustomizeEnablePronounSelectionPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(AccessTools.TypeByName("XRL.CharacterBuilds.Qud.UI.QudCustomizeCharacterModuleWindow"), "GetSelections");
+
+        public static void Prefix()
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive) return;
+            XRL.World.Gender.EnableSelection = true;
+            XRL.World.PronounSet.EnableSelection = true;
+        }
+    }
 }

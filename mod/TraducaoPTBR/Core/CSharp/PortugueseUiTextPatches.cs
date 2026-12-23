@@ -200,4 +200,63 @@ namespace TraducaoPTBR.Language
             if (PortugueseScreenLabelPatch.Tabela.TentarTraduzir(Label, null, out string pt)) Label = pt;
         }
     }
+
+    /// Botões inferiores fixos do prefab da tela de Mods ("[Esc] Back", "[r] Save and Reload", "[u] Undo").
+    [HarmonyPatch]
+    public static class ModManagerBottomButtonsPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(AccessTools.TypeByName("Qud.UI.ModManagerUI"), "Show");
+
+        private static string TraduzirBotao(string t)
+        {
+            if (string.IsNullOrEmpty(t)) return t;
+            t = t.Replace("Save and Reload", "Salvar e Recarregar");
+            t = t.Replace("|Back}}", "|Voltar}}");
+            t = t.Replace("] Back", "] Voltar");
+            t = t.Replace("|Undo}}", "|Desfazer}}");
+            t = t.Replace("] Undo", "] Desfazer");
+            return t;
+        }
+
+        public static void Postfix(object __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null) return;
+            try
+            {
+                var ms1 = Traverse.Create(__instance).Field("ms1").GetValue();
+                if (ms1 == null) return;
+                var opts = Traverse.Create(ms1).Field("bottomContextOptions").GetValue<List<Qud.UI.QudMenuItem>>();
+                if (opts == null) return;
+                for (int i = 0; i < opts.Count; i++)
+                {
+                    var item = opts[i];
+                    string novo = TraduzirBotao(item.text);
+                    if (novo != item.text)
+                    {
+                        item.text = novo;
+                        opts[i] = item;
+                    }
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class ModManagerBackButtonTextPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(AccessTools.TypeByName("Qud.UI.ModManagerUI"), "SetBackButtonText", new[] { typeof(string) });
+
+        public static void Prefix(ref string text)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive) return;
+            if (text == "Back") text = "Voltar";
+        }
+    }
 }

@@ -283,4 +283,8 @@
   <string Context="Rótulo de Tela" ID="CONTROL MAPPING">MAPEAMENTO DE CONTROLES</string>
   <string Context="Rótulo de Tela" ID="This Item">Este Item</string>
   <string Context="Rótulo de Tela" ID="Equipped Item">Item Equipado</string>
+  <!-- Tela de Mods (InfoChip.cs) -->
+  <string Context="Rótulo de Tela" ID="Version:">Versão:</string>
+  <string Context="Rótulo de Tela" ID="Size:">Tamanho:</string>
+  <string Context="Rótulo de Tela" ID="Location:">Local:</string>
 </strings>
