@@ -48,6 +48,7 @@
   <string Context="Campfire AskFavorite" ID="Would you like to add this recipe to your favorites?">Deseja adicionar esta receita às suas favoritas?</string>
   <string Context="Campfire CookFromIngredients Inspired Recipe Accomplishment" ID="You invented a mouthwatering dish called {{|=recipe.name=}}!">Você inventou um prato de dar água na boca chamado {{|=recipe.name=}}!</string>
   <string Context="Campfire CookFromIngredients final message" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#xA;&#xA;{{W|=effect=}}" Value="Você começa a metabolizar a refeição e ganha o seguinte efeito pelo resto do dia:&#xA;&#xA;{{W|=effect=}}" />
+  <string Context="CookingRecipe ApplyEffects Popup" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#xA;&#xA;{{W|=messages.join:&#xA;=}}" Value="Você começa a metabolizar a refeição e ganha o seguinte efeito pelo resto do dia:&#xA;&#xA;{{W|=messages.join:&#xA;=}}" />
 
   <!-- Fogueira: cozinhar a partir de receitas -->
   <string Context="Campfire CookFromRecipe Error" ID="You don't have the Cooking and Gathering skill.">Você não tem a perícia Culinária e Coleta.</string>

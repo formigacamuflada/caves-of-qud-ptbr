@@ -68,8 +68,8 @@
   <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} will usually let you pet them.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:costumam:costuma= deixar você fazer carinho.</string>
   <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} won't usually let you pet them.">{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:não costumam:não costuma= deixar você fazer carinho.</string>
   <string Context="Faction Rank Text" ID="You hold the =faction.rankTerm= of =rank= among them.">Você tem =faction.rankTerm= de =rank= entre seus membros.</string>
-  <string Context="Faction Holy Place Text" ID="You are welcome in their holy places.">Você é bem-vind=subject.gen:o:a:e= nos lugares sagrados da facção.</string>
-  <string Context="Faction Holy Place Text" ID="You aren't welcome in their holy places.">Você não é bem-vind=subject.gen:o:a:e= nos lugares sagrados da facção.</string>
+  <string Context="Faction Holy Place Text" ID="You are welcome in their holy places.">Você é bem-vind=player.gen:o:a:e= nos lugares sagrados da facção.</string>
+  <string Context="Faction Holy Place Text" ID="You aren't welcome in their holy places.">Você não é bem-vind=player.gen:o:a:e= nos lugares sagrados da facção.</string>
   <string Context="Faction Feeling Description" ID="=feelingText=&#xA;&#xA;=fragments.join: =" Value="=feelingText=&#xA;&#xA;=fragments.join: =" />
   <string Context="Faction Default Rank Term" ID="rank">posto</string>
 
@@ -140,4 +140,26 @@
   <string Context="MakersMark - Description message" ID="=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.">=subject.verb:Traz= a =names.pluralize:marca= de =names.andList=.</string>
   <string Context="MakersMark: Unknown CrafterName" ID="a crafter">um artesão</string>
   <string Context="MakersMark - Get Crafter Name" ID="=subject.refname:MakersMark:long:withTitles|strip=">=subject.refname:MakersMark:long:withTitles|strip=</string>
+
+  <!-- Reputação (mensagens de mudança e promoção) e criação de personagem (Castas/Vocações) -->
+  <string Context="Chargen Subtype Class" ID="Castes">Castas</string>
+  <string Context="Chargen Subtype Class" ID="Callings">Vocações</string>
+  <string Context="Reputation SetFactionRank Promoted capitalize" ID="You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=.">Você alcançou o =faction.rankTerm= de =faction.rank#rank|capitalize.if#capitalize=.</string>
+  <string Context="Reputation Modify NoBecauseTarget" ID="Your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.">Sua reputação com =faction.the.name|color:C= =amount.sign:caiu:aumentou= em =amount.abs|color.sign#amount=, para =newRep|color#repColor=.</string>
+  <string Context="Reputation Modify BecameLoved" ID="You are now {{=repColor=|loved}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|amad=player.gen:o:a:e=}} por =faction.the.name|color:C=.</string>
+  <string Context="Reputation Modify BecameLiked" ID="You are now {{=repColor=|favored}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|benquist=player.gen:o:a:e=}} por =faction.the.name|color:C=.</string>
+  <string Context="Reputation Modify BecameIndifferent" ID="=faction.The.name= =faction.ifPlural:are:is= now {{=repColor=|indifferent}} to you.">=faction.The.name= agora =faction.ifPlural:são:é= {{=repColor=|indiferente=faction.ifPlural:s:=}} a você.</string>
+  <string Context="Reputation Modify BecameDisliked" ID="You are now {{=repColor=|disliked}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|malvist=player.gen:o:a:e=}} por =faction.the.name|color:C=.</string>
+  <string Context="Reputation Modify BecameHated" ID="You are now {{=repColor=|despised}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|desprezad=player.gen:o:a:e=}} por =faction.the.name|color:C=.</string>
+  <string Context="Reputation Modify BecameLoved Accomplishment Basic Text" ID="You became loved among =faction.the.name= and were treated as one of their own.">Você passou a ser amad=player.gen:o:a:e= entre =faction.the.name= e recebeu acolhida como parte do grupo.</string>
+
+  <!-- Habilidades de criatura (Crungle, Olhar Petrificante, Arroto de Ouriços) -->
+  <string Context="UrchinBelcher Ability Name" ID="Belch Urchins">Arrotar Ouriços</string>
+  <string Context="CrungleGaze PickTarget Label" ID="Crungling Gaze">Olhar de Crungle</string>
+  <string Context="CrungleGaze Ability Name" ID="Crungling Gaze">Olhar de Crungle</string>
+  <string Context="CrungleGaze Crungles Player" ID="You feel drowsy.">Você sente sonolência.</string>
+  <string Context="StoneGaze PickTarget Label" ID="Lithifying Gaze">Olhar Petrificante</string>
+  <string Context="StoneGaze Ability Name" ID="Lithifying Gaze">Olhar Petrificante</string>
+  <string Context="StoneGaze CreateStatueOf result QuestVerb" ID="pray at">orar diante de</string>
+  <string Context="StoneGaze CreateStatueOf result QuestVerb" ID="desecrate">profanar</string>
 </strings>

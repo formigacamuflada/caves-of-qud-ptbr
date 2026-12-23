@@ -38,7 +38,7 @@
   <string Context="Mensagem Fixa" ID="Your laser beam doesn't penetrate your armor.">Seu feixe de laser não penetra sua armadura.</string>
   <string Context="Mensagem Fixa" ID="* doesn't penetrate your armor.">{1} não penetra sua armadura.</string>
   <string Context="Mensagem Fixa" ID="You can't do that here.">Você não pode fazer isso aqui.</string>
-  <string Context="Mensagem Fixa" ID="&amp;RYou must collect more junk! (minimum: * lbs.)">&amp;RVocê precisa juntar mais tralha! (mínimo: {1} lbs.)</string>
+  <string Context="Mensagem Fixa" ID="&amp;RYou must collect more junk! (minimum: * lbs.)">&amp;RVocê precisa juntar mais tralha! (mínimo: {1} lb)</string>
   <string Context="Mensagem Fixa" ID="That wouldn't leave you with NEARLY enough junk! You can't drop that!">Assim não sobraria tralha NEM DE LONGE suficiente! Você não pode largar isso!</string>
   <string Context="Mensagem Fixa" ID="You must wait * to work up the willpower to drop something!">Você precisa esperar {1} para reunir força de vontade e largar alguma coisa!</string>
   <string Context="Mensagem Fixa" ID="You are startled!">Você se sobressalta!</string>

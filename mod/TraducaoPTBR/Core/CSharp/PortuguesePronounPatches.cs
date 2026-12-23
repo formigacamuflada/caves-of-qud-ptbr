@@ -51,7 +51,7 @@ namespace TraducaoPTBR.Language
                     return GeneroPT.NeutroIle;
                 case "plural":
                 case "collective":
-                    return GeneroPT.PluralNeutro;
+                    return obj.Brain == null ? FromWord(obj) : GeneroPT.PluralNeutro;
                 case "males":
                     return GeneroPT.PluralMasculino;
                 case "females":
@@ -59,7 +59,7 @@ namespace TraducaoPTBR.Language
                 case "neuter":
                     return FromWord(obj);
                 case "neuterperson":
-                    return GeneroPT.NeutroIlo;
+                    return NeutroPessoalNaoHumanoide(obj) ? FromWord(obj) : GeneroPT.NeutroIlo;
             }
 
             // Conjuntos de pronomes (PronounSets.xml, neopronomes, gerados pelo jogo, divinos).
@@ -221,10 +221,44 @@ namespace TraducaoPTBR.Language
             catch (Exception) { return false; }
         }
 
+        private static readonly HashSet<string> ConversasGenericasAnimais = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "Animals", "Antelopes", "Apes", "Birds", "Clams", "Crabs", "Fish", "Frogs",
+            "Fungi", "Goats", "Insects", "Oozes", "Plants", "Reptiles", "Robots", "Spiders",
+            "Tortoises", "WaterBirds", "Worms"
+        };
+
+        /// <summary>
+        /// Em Creatures.xml, a Freehold atribui Gender="neuterperson" a todas as bases de monstros/plantas/robôs
+        /// não mamíferos (BasePlant, BaseOoze, BaseInsect, BaseSpider, BaseCrab, BaseFish, BaseWorm, BaseClam,
+        /// BaseUrchin, TinkerTurret, Galgal, Mimic...) para que usem "it/its" em inglês.
+        /// Em PT-BR, apenas pessoas/entidades nomeadas, o jogador, clones, humanoides e NPCs com diálogo próprio
+        /// (ex.: Tikva, Dreamer, Euclid, jogador/mascote com i/ilo/i) usam o conjunto i/ilo/i; criaturas genéricas
+        /// sem nome próprio seguem o gênero gramatical da palavra ("um marfim jovem", "uma cunha gelatinosa").
+        /// </summary>
+        public static bool NeutroPessoalNaoHumanoide(GameObject obj)
+        {
+            try
+            {
+                if (obj == null || obj.IsPlayer() || obj.IsOriginalPlayerBody() || obj.HasProperName) return false;
+                if (obj.HasProperty("IsClone") || obj.HasProperty("CloneOf") || obj.HasProperty("NamedVillager")) return false;
+                var conv = obj.GetPart<XRL.World.Parts.ConversationScript>();
+                if (conv != null && !string.IsNullOrEmpty(conv.ConversationID)
+                    && !ConversasGenericasAnimais.Contains(conv.ConversationID))
+                    return false;
+                var bp = obj.GetBlueprint();
+                if (bp != null && (bp.DescendsFrom("BaseHumanoid") || bp.DescendsFrom("Humanoid")))
+                    return false;
+                return true;
+            }
+            catch (Exception) { return false; }
+        }
+
         /// <summary>
         /// Animais não humanoides com sexo sorteado funcionam como epicenos em PT-BR (decisão 3a do Lote D,
         /// GLOSSARIO.md seção 7): artigo, adjetivos e pronomes seguem o gênero da palavra ("a salamandra... ela",
-        /// "o urso... ele"). Exclui o jogador, criaturas nomeadas, clones, humanoides, goatfolk e NPCs com diálogo.
+        /// "o urso... ele"). Exclui o jogador, criaturas nomeadas, clones, humanoides, goatfolk e NPCs com diálogo
+        /// próprio (ignorando conversas genéricas de sons de animais herdadas de BaseAnimal).
         /// </summary>
         public static bool AnimalEpiceno(GameObject obj)
         {
@@ -232,7 +266,10 @@ namespace TraducaoPTBR.Language
             {
                 if (obj == null || obj.IsPlayer() || obj.IsOriginalPlayerBody() || obj.HasProperName) return false;
                 if (obj.HasProperty("IsClone") || obj.HasProperty("CloneOf") || obj.HasProperty("NamedVillager")) return false;
-                if (obj.HasPart("ConversationScript")) return false;
+                var conv = obj.GetPart<XRL.World.Parts.ConversationScript>();
+                if (conv != null && !string.IsNullOrEmpty(conv.ConversationID)
+                    && !ConversasGenericasAnimais.Contains(conv.ConversationID))
+                    return false;
                 var bp = obj.GetBlueprint();
                 if (bp == null) return false;
                 if (!bp.DescendsFrom("BaseAnimal") && !bp.DescendsFrom("Animal")) return false;

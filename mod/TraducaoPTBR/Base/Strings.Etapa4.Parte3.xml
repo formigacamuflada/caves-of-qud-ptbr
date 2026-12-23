@@ -271,7 +271,7 @@
 
   <!-- Janela de inventário e habilidades de inventário -->
   <string Context="Inventory Window - Left side item name" ID="=item.long=">=item.long=</string>
-  <string Context="Inventory Window - Right side item info" ID="[=item.weight= lbs.]">[=item.weight= lbs.]</string>
+  <string Context="Inventory Window - Right side item info" ID="[=item.weight= lbs.]">[=item.weight= lb]</string>
   <string Context="InventoryAbilitySystem =originalname= snapshot" ID="=subject.name:single=">=subject.name:single=</string>
   <string Context="InventoryAbilitySystem ability description" ID="Directly access inventory item">Acessar diretamente um item do inventário</string>
   <string Context="InventoryAbilitySystem Access your item" ID="Access your =subject.name:single=">Acessar =subject.name:single=</string>
@@ -280,10 +280,10 @@
   <string Context="InventoryAbilitySystem Name your custom ability" ID="Name your custom ability">Dê um nome à sua habilidade personalizada</string>
   <string Context="InventoryAbilitySystem Removed custom inventory ability" ID="Removed custom inventory ability: =abilityname=">Habilidade de inventário personalizada removida: =abilityname=</string>
   <string Context="InventoryAbilitySystem Rename custom ability" ID="Rename custom ability">Renomear habilidade personalizada</string>
-  <string Context="InventoryAndEquipmentScreen weighttext summary" ID="{{C|=carried={{K|/=max=}} lbs. }}">{{C|=carried={{K|/=max=}} lbs. }}</string>
+  <string Context="InventoryAndEquipmentScreen weighttext summary" ID="{{C|=carried={{K|/=max=}} lbs. }}">{{C|=carried={{K|/=max=}} lb }}</string>
   <string Context="InventoryLine category expander" ID="=expand.expanded=">=expand.expanded=</string>
-  <string Context="InventoryLine category title items and weight" ID="|=amount= items|=weight= lbs.|">|=amount= itens|=weight= lbs.|</string>
-  <string Context="InventoryLine category title weight" ID="|=weight= lbs.|">|=weight= lbs.|</string>
+  <string Context="InventoryLine category title items and weight" ID="|=amount= items|=weight= lbs.|">|=amount= itens|=weight= lb|</string>
+  <string Context="InventoryLine category title weight" ID="|=weight= lbs.|">|=weight= lb|</string>
 
   <!-- Invulnerável, placas e retornador programável -->
   <string Context="Invulnerable Effect DisplayName" ID="{{O|invulnerable}}">{{O|invulnerável}}</string>

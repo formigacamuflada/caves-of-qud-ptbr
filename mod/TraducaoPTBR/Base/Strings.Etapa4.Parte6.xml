@@ -317,7 +317,7 @@
   <string Context="Torch Light Fail (submerged)" ID="You cannot light =object.the.name= because of the liquid =object.it.is= submerged in.">Você não pode acender =object.the.name= enquanto =object.verb:estiver= mergulhad=object.gen:o:a:e= em líquido.</string>
 
   <!-- Tela de troca -->
-  <string Context="Total weight panel" ID="=current= / =max= lbs.">=current= / =max= lbs.</string>
+  <string Context="Total weight panel" ID="=current= / =max= lbs.">=current= / =max= lb</string>
   <string Context="TradeLine Category and Collapse" ID="=collapsed.collapsed= =category=">=collapsed.collapsed= =category=</string>
   <string Context="TradeScreen add one command desc" ID="Add One">Adicionar Um</string>
   <string Context="TradeScreen choose sort mode" ID="Choose Sort Mode">Escolher Modo de Ordenação</string>

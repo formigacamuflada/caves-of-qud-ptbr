@@ -190,10 +190,11 @@
   <string Context="Motivo da Morte" ID="bitten to death">mordid{g:o:a:e} até a morte</string>
   <string Context="Motivo da Morte" ID="obliterated">obliterad{g:o:a:e}</string>
   <string Context="Motivo da Morte" ID="destroyed">destruíd{g:o:a:e}</string>
+  <string Context="Motivo da Morte" ID="died in the explosion of *">morreu na explosão de {1}</string>
   <string Context="Motivo da Morte" ID="Your mind winked out of existence.">Sua mente se apagou da existência.</string>
 
   <!-- Balões de fala do zelote dos Mecanimistas (SixDayZealot.cs, ParticleText "{{W|...}}"); mesmas falas de Strings.Fixas.Manual.xml -->
-  <string Context="Texto Flutuante" ID="Make an offering at the Argent Well! Pay homage to your Fathers!">Faça uma oferenda no Argent Well! Preste homenagem aos seus Pais!</string>
+  <string Context="Texto Flutuante" ID="Make an offering at the Argent Well! Pay homage to your Fathers!">Faça uma oferenda no Poço Argênteo! Preste homenagem aos seus Pais!</string>
   <string Context="Texto Flutuante" ID="Cast down your artifacts! You are not worthy of their make!">Abandone seus artefatos! Você não merece obra tão sagrada!</string>
   <string Context="Texto Flutuante" ID="Piety compels you to deliver your sacred relics to the priests in the cathedral! Cleanse them of your filth!">A piedade exige que você entregue suas relíquias sagradas aos sacerdotes da catedral! Purifique-as da sua imundície!</string>
   <string Context="Texto Flutuante" ID="The Machine commands that you exorcise robots and bring their sacred husks here!">A Máquina ordena que você exorcize os robôs e traga para cá suas carcaças sagradas!</string>
@@ -277,4 +278,9 @@
   <string Context="Rótulo de Tela" ID="Make Stranger">Tornar Estranho</string>
   <string Context="Rótulo de Tela" ID="Attack in what direction?">Atacar em que direção?</string>
   <string Context="Rótulo de Tela" ID="Move in what direction?">Mover em que direção?</string>
+  <string Context="Rótulo de Tela" ID="delete">apagar</string>
+  <string Context="Rótulo de Tela" ID="HELP">AJUDA</string>
+  <string Context="Rótulo de Tela" ID="CONTROL MAPPING">MAPEAMENTO DE CONTROLES</string>
+  <string Context="Rótulo de Tela" ID="This Item">Este Item</string>
+  <string Context="Rótulo de Tela" ID="Equipped Item">Item Equipado</string>
 </strings>

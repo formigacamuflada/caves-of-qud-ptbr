@@ -67,6 +67,66 @@ namespace TraducaoPTBR.Language
                 return msg;
             }
         }
+        private static readonly Regex FraseTerceiraPessoa = new Regex(
+            @"^(?<pron>He|She|They|It|Elu|Ilu|Ile|Ilo|Ele|Ela|Elus|Eles|Elas)\s+(?<aux>was |were )?" +
+            @"(?<acid>accidentally )?(?<cat>.+?)(?<refl> via reflected damage)?" +
+            @"(?: (?<prep>by colliding with|because of|by|from) (?<quem>.+?))?\.?$",
+            RegexOptions.Singleline | RegexOptions.Compiled);
+
+        private static string TraduzirPronome3a(string pron, out GeneroPT g)
+        {
+            switch (pron)
+            {
+                case "She": case "Ela": g = GeneroPT.Feminino; return "Ela";
+                case "He": case "Ele": g = GeneroPT.Masculino; return "Ele";
+                case "They": case "Elu": g = GeneroPT.Neutro; return "Elu";
+                case "Ilu": g = GeneroPT.Neutro; return "Ilu";
+                case "Ile": g = GeneroPT.NeutroIle; return "Ile";
+                case "Ilo": g = GeneroPT.NeutroIlo; return "Ilo";
+                case "Elus": g = GeneroPT.PluralNeutro; return "Elus";
+                case "Eles": g = GeneroPT.PluralMasculino; return "Eles";
+                case "Elas": g = GeneroPT.PluralFeminino; return "Elas";
+                default: g = GeneroPT.Masculino; return "Ele";
+            }
+        }
+
+        public static string TraduzirTerceiraPessoa(string msg)
+        {
+            if (string.IsNullOrEmpty(msg) || !PortugueseGrammarHelper.IsPortugueseActive) return msg;
+            try
+            {
+                Match m = FraseTerceiraPessoa.Match(msg.Trim());
+                if (!m.Success) return msg;
+                string pronPt = TraduzirPronome3a(m.Groups["pron"].Value, out GeneroPT g);
+                string catRaw = m.Groups["cat"].Value;
+                string cat;
+                if (TabelaDePadroes.TentarSilencioso(Contexto, catRaw, out string bruto))
+                    cat = TabelaDePadroes.GeneroPorTipo(bruto, g);
+                else if (!Tabela.TentarTraduzir(catRaw, null, out cat))
+                    return msg;
+                bool plural = PortugueseGender.IsPlural(g);
+                bool temAux = m.Groups["aux"].Success;
+                bool morreu = cat.StartsWith("morreu", StringComparison.Ordinal) || cat.StartsWith("sangrou", StringComparison.Ordinal);
+                string inicio = pronPt + " " + (temAux && !morreu ? (plural ? "foram " : "foi ") : "");
+                string r = inicio + (m.Groups["acid"].Success ? "acidentalmente " : "") + cat;
+                if (m.Groups["refl"].Success) r += " por dano refletido";
+                if (m.Groups["prep"].Success)
+                {
+                    string prep;
+                    switch (m.Groups["prep"].Value)
+                    {
+                        case "by colliding with": prep = "ao colidir com"; break;
+                        case "because of": prep = "por causa de"; break;
+                        default: prep = "por"; break;
+                    }
+                    string quem = m.Groups["quem"].Value;
+                    if (quem == "you") quem = "você";
+                    r += " " + prep + " " + quem;
+                }
+                return PortugueseGrammarHelper.ApplyContractions(r + ".");
+            }
+            catch (Exception) { return msg; }
+        }
     }
 
     [HarmonyPatch]

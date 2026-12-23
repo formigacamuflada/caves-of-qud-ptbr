@@ -4,26 +4,18 @@
 > Este arquivo é a fonte única do estado do projeto: substitui o antigo plano/varredura do Antigravity (no histórico do Git).
 > Mantenha este arquivo atualizado ao terminar cada sessão de trabalho.
 
-## 0. ▶ Próxima sessão — por onde começar (atualizado 2026-12-21)
+## 0. ▶ Próxima sessão — por onde começar (atualizado 2026-12-22)
 
-1. **Etapas 1, 2, 3, 4, Partes do Corpo e ETAPA 5 (CAMPANHA — 10/10 lotes + DLC *Pets of Harvest Dawn*) CONCLUÍDAS, VALIDADAS (0 erros), COMPILADAS (0 erros) E INSTALADAS (125 arquivos sincronizados)!**
-   - **Etapa 5 completa (Lotes 1–10, 2026-12-15 a 2026-12-21):** 100% de cobertura verificada por script contra a versão `2.0.213.26` do jogo:
-     - **4.572 / 4.572** falas de `Strings.Conversations.example.xml` (7 arquivos temáticos: Joppa, Palafita e Ermos, Portão do Pedrisco, Bey Lah, Regiões Leste, Tumba e Chavvah, Fim de Jogo);
-     - **53 / 53** livros de `Books.example.xml` (`Books.Quotes.xml`, `Books.Joppa.xml`, `Books.Parte1.xml`, `Books.Parte2.xml`);
-     - **28 / 28** missões (`Base/Quests.xml` + `Core/CSharp/PortugueseQuestLoaderPatch.cs` corrigindo bug do motor original que zerava `StepsByID`/XP);
-     - **12 / 12** tópicos do Manual (`Base/Manual.xml`, raiz `<help>`);
-     - **1 / 1** objeto de `TutorialStaging.xml` + **148 / 148** strings do Tutorial (`Base/Strings.Tutorial.xml`);
-     - **Strings de contexto da Etapa 5:** `Strings.Etapa5.UIeDiario.xml`, `Strings.Etapa5.GolemECallToArms.xml`, `Strings.Etapa5.KithAndKin.xml`, `Strings.Etapa5.ReshephERetomada.xml` + `Core/CSharp/PortugueseConversationPatches.cs` (tags de escolha, bloco do Ritual da Água, espécies);
-     - **DLC *Pets of Harvest Dawn*:** **21 / 21** livros (`DLC_PetsPack1/Books.xml`, 58 páginas) + **16 / 16** conversas únicas (`DLC_PetsPack1/Strings.Conversations.xml`, 358 strings);
-     - **Atualização *Diaspora* `2.0.213.26`:** `Mutated Spider` (**Aranha Mutante**), `Fangs` (**Presas**), `Envenom` (**Envenenar**), `Digging Maw/Claw` e 6 personagens prontos (`DLC_Diaspora/EmbarkModules.xml`).
-   - **Revisão Sistema Elu (2026-12-17):** artigo neutro `ê/ês` (`ume/umes`, `de/des`, `ne/nes`, `ae/aes`), `ze/zir` → `ê/ile/e`, `neuterperson` → `i/ilo/i`, plural coletivo `ês/elus/es`, `água-irmão/irmã/irmane`, parecer em PDF + Google Forms em `docs/`.
+1. **Etapas 1, 2, 3, 4, Partes do Corpo e ETAPA 5 (CAMPANHA — 10/10 lotes + DLC *Pets of Harvest Dawn*) CONCLUÍDAS, TESTADAS EM JOGO (Rodadas 1–5), VALIDADAS (0 erros), COMPILADAS (0 erros) E INSTALADAS (125 arquivos sincronizados)!**
+   - **Alterações das Rodadas 3–5 + PDF de apresentação:** commitadas e enviadas para `origin/main` (2026-12-22), cobrindo 20 arquivos de código/XML/docs (`Core/CSharp/*`, `Base/Strings.*.xml`, `tools/validate_mod.py`, `docs/BATERIA_DE_TESTES.md`, `docs/HANDOFF.md`) + `docs/APRESENTACAO_CAVES_OF_QUD_PTBR.pdf` (12 páginas A4), já validadas (`12.288` `<string>`, 0 erros), compiladas (0 erros) e instaladas (`125 arquivos sincronizados`).
+   - **Etapa 5 completa (Lotes 1–10, 2026-12-15 a 2026-12-22):** 100% de cobertura em `2.0.213.26` (**4.572/4.572** falas, **53/53** livros, **28/28** missões, **12/12** tópicos do Manual com índice lateral em PT-BR, **148/148** Tutorial, **21/21** livros + **16/16** conversas do *Pets of Harvest Dawn*, *Diaspora* `2.0.213.26` e Sistema Elu), com **`Player.log` limpo** (0 `patch ... ignorado`, 0 exceções C#/XML).
 2. **Próximos passos (em ordem sugerida):**
-   - **Rodar a Bateria de Testes da Etapa 5 no jogo** (`docs/BATERIA_DE_TESTES.md` §8 — Manual, Joppa/missões, mascotes, livros, hubs tardios via `wish` e `Player.log`) e aplicar eventuais ajustes finos.
-   - **Iniciar a Etapa 6 (Procedural e Lore):** `Factions.xml`, `ChiliadFactions.xml`, `Naming.xml`, `HistorySpice.jsonc` (Base + *Diaspora*), `Relics.xml`, `SparkingBaetyls`, receitas/culinária procedural, coluna de segredos da Reputação, `Genders.xml` e `Corpus/` (Markov).
-3. **Outras pendências menores:**
+   - **Etapa 6 (Procedural e Lore):** levantamento e divisão em lotes em andamento (mesmo fluxo: propor termos/estilo → aprovação → `docs/GLOSSARIO.md` → traduzir → validar/instalar) cobrindo `Factions.xml`, `ChiliadFactions.xml`, `Naming.xml`, `HistorySpice.jsonc` (Base + *Diaspora*), `Relics.xml`, `SparkingBaetyls`, receitas/culinária procedural, coluna de segredos da Reputação (`Faction Secret Description*` / `FactionInterest`), `HistoricEvent*`, `Genders.xml`, `Names.FlaunaGenotypes.xml` (*Diaspora*) e `Corpus/` / `LibraryCorpus.json` (Markov).
+3. **Outras pendências menores / decisões registradas:**
+   - **Unidade de peso (`lb` vs `kg`):** o usuário decidiu **deixar em `lb` por enquanto** (2026-12-22).
    - Aguardando confirmação de crédito da 1ª pessoa consultada no parecer de linguagem neutra (`README.md`).
-   - Conferir de passagem no jogo: `saliência escarpada`, membro decepado novo em combate e implante cibernético.
-   - Avaliar `GetVerb` obsoleto (3 avisos CS0618 inofensivos em `PortugueseTokenPatches.cs`) se houver limpeza futura de C#.
+   - Conferir de passagem no jogo: `saliência escarpada`, membro decepado novo em combate e implante cibernético (e reteste opcional de `reshephgospel` sem `"an"`, `nenhum bit`, `chip de perícia` e placa `Nela se lê:`).
+   - 4 avisos inofensivos `CS0618` (3 `GetVerb` em `PortugueseTokenPatches.cs` + 1 `GameObject.an` em `PortugueseConversationPatches.cs:909`) para limpeza futura de C#.
 4. Fluxo de trabalho: o usuário testa e manda prints/`Player.log` → classificar etapa + corrigir → `python -I -X utf8 tools\validate_mod.py` (+ `tools\verify_compile.ps1` se mexer em C#) → `tools\deploy_mod.ps1` → registrar em `docs/BATERIA_DE_TESTES.md` → commit + push **só quando o usuário pedir**. O jogo só carrega o mod ao ABRIR.
 
 ## 1. Estado atual
@@ -34,7 +26,7 @@
 | 2 — Mutações, perícias, habilidades, cibernética e interface | Concluída e **testada no jogo** (+ `Fangs`/`Envenom` da `2.0.213.26`) |
 | 3 — Mundo material (itens, criaturas, terreno) | Concluída e **testada no jogo** (+ Partes do Corpo `Bodies.xml` + `PortugueseBodyPartPatches.cs` aprovadas) |
 | 4 — Conjugação verbal e logs de combate | Concluída e **testada no jogo** + motores de mensagens fixas, efeitos, textos flutuantes, morte |
-| 5 — Diálogos, missões, livros, manual e DLC *PetsPack1* | **Concluída (10/10 lotes, 100% cobertura), validada, compilada e instalada — aguardando bateria de testes final** |
+| 5 — Diálogos, missões, livros, manual e DLC *PetsPack1* | **Concluída (10/10 lotes, 100% cobertura) e testada no jogo (Rodadas 1–5 + `Player.log` limpo); correções pós-testes instaladas (aguardando commit/push)** |
 | 6 — História procedural, nomes, facções, Markov | Próxima etapa (não iniciada) |
 
 ### Escopo de cada etapa (arquivos do jogo e volume)
@@ -267,12 +259,23 @@ nos prints são a principal fonte de correções.
     (`PortugueseNumberWithArticlePatch`, em `PortugueseTokenPatches.cs`). O que ficou de
     fora de propósito (Etapas 5/6): HistoricEvent, Sultan*, Village*, Relic*, RandomAltarBaetyl, Faction Secret/Gossip,
     Hero Naming, Golem Quest, Journal*, GameSummary, Resheph Gospel, CookingRecipe (nomes procedurais), Cookbook.
-- **Etapa 5:** concluída (10/10 lotes, 100% cobertura em `2.0.213.26`); pendente apenas a bateria final de testes no jogo (`docs/BATERIA_DE_TESTES.md` §8).
+- **Etapa 5:** concluída (10/10 lotes, 100% cobertura em `2.0.213.26`) e testada em jogo (Rodadas 1–5 + `Player.log` em `docs/BATERIA_DE_TESTES.md` §8); alterações das Rodadas 3–5 + PDF enviadas ao remoto em 2026-12-22.
 - **Etapa 6:** nomes de facções ("antelopes", "goatfolk", "vines"), `HistorySpice.jsonc` (Base + *Diaspora*), `Naming.xml`, `Relics.xml`, receitas procedurais, `Corpus/` (Markov).
   Coluna de segredos da tela de Reputação ("X are interested in trading secrets about the locations of...": contextos
   `Faction Secret Description*` e `FactionInterest`, ~100 strings) fica para a Etapa 6 (decisão do usuário, 2026-12-11).
 
 ## 5. Registro de sessões
+
+- **2026-12-22 — Antigravity (Gemini):** **Bateria de testes completa da Etapa 5 (Rodadas 3–5, ~70 prints + `Player.log`), ~20 patches de motor/UI e PDF temático de apresentação (commit e push em `origin/main`).**
+  - **Correções de motor C# (`Core/CSharp/`):**
+    - `PortuguesePronounPatches.cs` + `TranslatorPortuguese.cs`: corrigido `AnimalEpiceno` (ignorando 19 `ConversationID` genéricas de animais/robôs), criado `NeutroPessoalNaoHumanoide` (monstros/plantas/robôs `neuterperson` seguem `FromWord`, preservando `i/ilo/i` para jogador/humanoides/NPCs nomeados como Tikva) e corrigidos objetos inanimados no plural (`obj.Brain == null` usa `FromWord`, `umas dunas de sal`).
+    - `PortugueseDidXPatches.cs`: corrigido `=object.a=`/`=subject.A=` → `=object.an=`/`=subject.An=` (restaurava o nome em `"Você é engolfada por ..."`).
+    - `PortugueseDeathReasonPatches.cs` + `PortugueseMessagePatches.cs`: `TraduzirTerceiraPessoa` para morte de companheiros (`died in the explosion of *`), remoção do `"\nYou are now {{|}} and {{|}}."` vazio do jogo base (`Food.cs:209`), tradução do **Menu de Pausa** (`PauseMenuOptionsPatch`) e do **menu de ações de comércio** (`TradeUI`: `selecione uma ação`, `Olhar`, `Adicionar à troca`, `Identificar`, `Reparar`, `Recarregar`, `Ler`).
+    - `PortugueseStage3Patches.cs`: `You read X.` → `Você leu X.` e desestabilização de genoma em `JournalAccomplishmentPatch`.
+    - `PortugueseConversationPatches.cs`: adicionados `LandmarkDirectionsPatch` (parasangas/cardeais/10 marcos no Diário), `HeirloomsBookTitlePatch`/`ContentsPatch` (*Heranças de Qud*), `SocialRolesDisplayPatch` + `ConversationAppendPatch`, **`ManualDisplayTopicPatch` + `HelpSidebarTopicPatch`** (corrigindo 2 bugs do jogo base no Manual e índice lateral!), `LayMineDisplayNamePatch`, `SkillOrPowerDisplayNamePatch` + `CyberneticsChip*` (bug de `SkillFactory.GetSkillOrPowerName` + `chip de perícia/esquemas`), `RandomStatuePatch`, **`PowerTransmissionBehaviorPatch`/`ReadoutPatch`** (4 redes: elétrica, hidráulica, mecânica, biomecânica), **`CyberneticsTerminalFooterPatch`/`ContentPatch`** (todas as 13 telas do Nicho da Ascensão), `ChatShortDescriptionPatch` (`Nela se lê:`), `DromadCaravanMapNotePatch`, **`DisableConvertAtoAnPatch`** (impede `Grammar.ConvertAtoAn` de virar `"a"` português em `"an"` nos Evangelhos de Resheph), **`CorpusCholiysCureLiquidPatch`** (traduz `=GR1..3=`, `=IS1=`, `=MC1=` via nome localizado do líquido) e `BitLockerNoBitsPatch` (`nenhum bit`).
+  - **Correções XML (`Base/`):** `Strings.Efeitos.xml` (`apagar`, `AJUDA`, `MAPEAMENTO DE CONTROLES`, `Este Item`, `Item Equipado`, `Poço Argênteo`), `Strings.Etapa4.Parte10.xml` (corrigido `=subject.gen=` → `=player.gen=` em `Faction Holy Place Text`, eliminando 36 `KeyNotFoundException: =Faction.gen=` do `Player.log`, + 16 strings de `Reputation Modify*`/`SetFactionRank`, `Castas`/`Vocações` e `CrungleGaze`/`StoneGaze`/`UrchinBelcher`), unificação de `lbs.` → `lb` (usuário optou por manter `lb`), `Strings.Fixas.Manual.xml` (refeição, possessivos `*'`, `strikes`, `dromad caravan`, críticos à distância `critically [hit]`), `Strings.Etapa5.UIeDiario.xml` (`algumas ruínas esquecidas`), `tools/validate_mod.py` (`possessiveTerm`).
+  - **Apresentação em PDF:** gerado `docs/APRESENTACAO_CAVES_OF_QUD_PTBR.pdf` (12 páginas A4, tema escuro terminal/códice de Qud, arte oficial Steam + 15 prints reais PT-BR em largura cheia ~185 mm, revisado página a página).
+  - **Validação & status:** `validate_mod.py` `[SUCESSO]` (0 erros, 1 JSON, 102 XMLs, 12.288 `<string>`), `verify_compile.ps1` `[OK]` (0 erros), `deploy_mod.ps1` `[OK]` (125 arquivos sincronizados), `Player.log` com 0 `patch ... ignorado` e 0 exceções C#/XML. Alterações commitadas e enviadas para `origin/main`; levantamento da Etapa 6 iniciado nesta sessão.
 
 - **2026-12-15 a 2026-12-21 — Antigravity (Gemini):** **Etapa 5 (Campanha) 100% concluída (Lotes 1–10) + atualização *Diaspora* `2.0.213.26`!**
   Planejamento aprovado em `docs/ETAPA5_PLANO_LOTES.md` e todas as decisões de terminologia, títulos e direção de voz aprovadas pelo usuário lote a lote e registradas em `docs/GLOSSARIO.md` §9:

@@ -250,4 +250,5 @@
   <string Context="Conversation ChavvahAttune Accomplishment" ID="You touched the chiming rock and attuned to Chavvah, the Tree of Life.">Você tocou a rocha ressonante e sintonizou-se com Chavvah, a Árvore da Vida.</string>
   <string Context="IfThenElseQuestWidget Tau and Companion Disappearing" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:disappear=.">=subject.The.name= =subject.directionIfAny= =subject.verb:desaparece=.</string>
   <string Context="Children of the Tomb Accomplishment - gospel text" ID="In a moss-caked tomb under the light of the Spindle, =name= cemented their relationship with enigmatic beings by marrying the entity =entityName=.">Numa tumba tomada de musgo sob a luz do Fuso, =name= selou seu vínculo com seres enigmáticos ao desposar a entidade =entityName=.</string>
+  <string Context="QudHistoryFactory Name Chance" ID="some forgotten ruins">algumas ruínas esquecidas</string>
 </strings>

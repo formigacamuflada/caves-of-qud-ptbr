@@ -28,7 +28,7 @@ VERB_TOKEN_RE = re.compile(r"^(?:(.*?)\.)?(is|are|has|have|it\.does|it\.is|itis|
 # e o sujeito costuma ser omitido, então a tradução pode dispensar esses tokens.
 OPTIONAL_TOKEN_RE = re.compile(
     r"(^|\.)(its|his|her|their|it|they|he|she|them|him|itself|themselves|himself|herself|"
-    r"possessive|possessiveAdjective|subjective|objective|reflexive|theirs|substantivePossessive|poss|"
+    r"possessive|possessiveAdjective|possessiveTerm|subjective|objective|reflexive|theirs|substantivePossessive|poss|"
     r"indicativeDistal|indicativeProximal|that|this|one\.of\.those|"
     r"descriptiveCategory|thisCreature|this\.category|pluralize\.word)$",
     re.IGNORECASE,

@@ -158,7 +158,7 @@ namespace TraducaoPTBR.Language
                 donoUsado = dono;
                 return "=" + alias + ".t= de =" + donoAlias + ".t=";
             }
-            return indefinido ? "=" + alias + ".a=" : "=" + alias + ".t=";
+            return indefinido ? "=" + alias + ".an=" : "=" + alias + ".t=";
         }
 
         /// Monta a mensagem final (ainda com tokens) e processa os tokens.
@@ -181,7 +181,7 @@ namespace TraducaoPTBR.Language
                     if (EhJogador(dono)) { sujeito = Possessivo(actor, true); direcao = null; }
                     else { sujeito = "=subject.T= de =dono.t="; donoSujeito = dono; }
                 }
-                else sujeito = indefSujeito ? "=subject.A=" : "=subject.T=";
+                else sujeito = indefSujeito ? "=subject.An=" : "=subject.T=";
                 if (!string.IsNullOrEmpty(direcao) && !direcaoTarde) sujeito += " " + direcao;
             }
 

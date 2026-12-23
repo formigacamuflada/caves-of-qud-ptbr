@@ -160,7 +160,7 @@
   <string Context="Description Recall Menu" ID="[=buttons.orList=]">[=buttons.orList=]</string>
   <string Context="Description Recall Menu Console UI" ID="press {{W|space}}">pressione {{W|espaço}}</string>
   <string Context="Description Recall Menu Console UI (hardcoded key of S)" ID="recall {{W|s}}tory">relembrar hi{{W|s}}tória</string>
-  <string Context="Description Weight Text" ID="Weight: =weight= lbs.">Peso: =weight= lbs.</string>
+  <string Context="Description Weight Text" ID="Weight: =weight= lbs.">Peso: =weight= lb</string>
   <string Context="DescriptionBuilder Epithets Join" ID="=epithets.commaList=">=epithets.commaList=</string>
   <string Context="DescriptionBuilder Multiple Titles Clause" ID=", =titles.andList:noSerial=">, =titles.andList:noSerial=</string>
   <string Context="DescriptionBuilder Multiple With Clause" ID="with =withClauses.andList=">com =withClauses.andList=</string>

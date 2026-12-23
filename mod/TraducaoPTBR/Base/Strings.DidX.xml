@@ -322,6 +322,7 @@
   <string Context="DidX" ID="spew a pool of stinking liquid">=verb:expele= uma poça de líquido fétido</string>
   <string Context="DidX" ID="spit a stream of corrosive acid">=verb:cospe= um jato de ácido corrosivo</string>
   <string Context="DidX" ID="spit a stream of digestive acid">=verb:cospe= um jato de ácido digestivo</string>
+  <string Context="DidX" ID="strike">=verb:ataca=</string>
   <string Context="DidX" ID="spit a pool of slime">=verb:cospe= uma poça de gosma</string>
   <string Context="DidX" ID="spit a puddle of *">=verb:cospe= uma poça de {1}</string>
   <string Context="DidX" ID="shake the spores off">=verb:sacode= os esporos</string>

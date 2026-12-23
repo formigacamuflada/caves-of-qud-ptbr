@@ -31,8 +31,15 @@
 
   <!-- Golpes de arma à distância (MissileWeapon.cs: ordem "alvo (xN) with projétil") -->
   <string Context="Mensagem Fixa" ID="You hit * (x*) with * for * damage!">Você acerta {1} (x{2}) com {3}, causando {4} de dano!</string>
+  <string Context="Mensagem Fixa" ID="You critically hit * (x*) with * for * damage!">Você acerta {1} em cheio (x{2}) com {3}, causando {4} de dano!</string>
+  <string Context="Mensagem Fixa" ID="* critically [hit] you (x*) with * for * damage!">{1} {v:acerta} você em cheio (x{2}) com {3}, causando {4} de dano!</string>
+  <string Context="Mensagem Fixa" ID="* critically [hit] * (x*) with * for * damage!">{1} {v:acerta} {2} em cheio (x{3}) com {4}, causando {5} de dano!</string>
+  <string Context="Mensagem Fixa" ID="* [hit] you (x*) with * for * damage!">{1} {v:acerta} você (x{2}) com {3}, causando {4} de dano!</string>
   <string Context="Mensagem Fixa" ID="* [hit] * (x*) with * for * damage!">{1} {v:acerta} {2} (x{3}) com {4}, causando {5} de dano!</string>
   <string Context="Mensagem Fixa" ID="Something hits * (x*) with * for * damage!">Algo acerta {1} (x{2}) com {3}, causando {4} de dano!</string>
+  <string Context="Mensagem Fixa" ID="You critically hit * with *.">Você acerta {1} em cheio com {2}.</string>
+  <string Context="Mensagem Fixa" ID="* critically [hit] you with *.">{1} {v:acerta} você em cheio com {2}.</string>
+  <string Context="Mensagem Fixa" ID="* critically [hit] * with *.">{1} {v:acerta} {2} em cheio com {3}.</string>
   <string Context="Mensagem Fixa" ID="* [hit] something *!">{1} {v:acerta} algo {2}!</string>
 
   <!-- Planta Mutante: membro novo (MutatedPlant.cs; nome da parte do corpo ainda em inglês) -->
@@ -48,6 +55,9 @@
   <!-- Disparo que se perde (MissileWeapon.cs) -->
   <string Context="Mensagem Fixa" ID="Your shot goes wild!">Seu disparo sai sem rumo!</string>
   <string Context="Mensagem Fixa" ID="*'s shot goes wild!">{1} dispara a esmo!</string>
+  <string Context="Mensagem Fixa" ID="*' shot goes wild!">{1} dispara a esmo!</string>
+  <string Context="Mensagem Fixa" ID="* strikes *!">{1} ataca {2}!</string>
+  <string Context="Mensagem Fixa" ID="* strikes!">{1} ataca!</string>
 
   <!-- Morte de companheiro (GameObject.cs: "Your companion, " + nome + ", " + verbo + "." + motivo) -->
   <string Context="Mensagem Fixa" ID="Your companion, *, died. * was accidentally killed by *.">Membro do seu grupo, {1}, morreu, vítima acidental de {3}.</string>
@@ -91,6 +101,9 @@
   <string Context="Mensagem Fixa" ID="It will cost {{C|1}} mutation point to increase *'s rank by 1.">Aumentar o nível de {1} em 1 custa {{C|1}} ponto de mutação.</string>
   <string Context="Mensagem Fixa" ID="Do you wish to increase this *'s rank?">Deseja aumentar o nível?</string>
   <string Context="Mensagem Fixa" ID="You have increased *'s base rank to {{C|*}}!">Você aumentou o nível base de {1} para {{C|{2}}}!</string>
+  <string Context="Mensagem Fixa" ID="You have increased *' base rank to {{C|*}}!">Você aumentou o nível base de {1} para {{C|{2}}}!</string>
+  <string Context="Mensagem Fixa" ID="You have increased *'s base rank to *!">Você aumentou o nível base de {1} para {2}!</string>
+  <string Context="Mensagem Fixa" ID="You have increased *' base rank to *!">Você aumentou o nível base de {1} para {2}!</string>
   <string Context="Mensagem Fixa" ID="You do not have enough mutation points to increase that *'s rank.">Você não tem pontos de mutação suficientes para aumentar esse nível.</string>
   <string Context="Mensagem Fixa" ID="You may not advance this *'s rank yet.">Você ainda não pode avançar esse nível.</string>
   <string Context="Mensagem Fixa" ID="It will cost {{C|1}} attribute point to increase * by 1.">Aumentar {1} em 1 custa {{C|1}} ponto de atributo.</string>
@@ -220,6 +233,10 @@
   <string Context="Mensagem Fixa" ID="* [take] * damage por *!">{1} {v:sofre} {2} de dano por {3}!</string>
   <string Context="Mensagem Fixa" ID="* [take] * damage pelo *!">{1} {v:sofre} {2} de dano pelo {3}!</string>
   <string Context="Mensagem Fixa" ID="* [take] * damage pela *!">{1} {v:sofre} {2} de dano pela {3}!</string>
+  <string Context="Mensagem Fixa" ID="You take * damage from *'s digestive enzymes!">Você sofre {1} de dano das enzimas digestivas de {2}!</string>
+  <string Context="Mensagem Fixa" ID="You take * damage from *' digestive enzymes!">Você sofre {1} de dano das enzimas digestivas de {2}!</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage from *'s digestive enzymes!">{1} {v:sofre} {2} de dano das enzimas digestivas de {3}!</string>
+  <string Context="Mensagem Fixa" ID="* [take] * damage from *' digestive enzymes!">{1} {v:sofre} {2} de dano das enzimas digestivas de {3}!</string>
 
   <!-- Comprar atributo (StatusScreen.BuyStat): o nome do atributo vem cru ("Strength") e é traduzido pela tabela "Termo" -->
   <string Context="Mensagem Fixa" ID="Your * is {{C|*}}.">{1} atual: {{C|{2}}}.</string>
@@ -227,6 +244,7 @@
   <string Context="Mensagem Fixa" ID="You may not raise an attribute above 100.">Você não pode elevar um atributo acima de 100.</string>
 
   <!-- Comer alimento (Food.cs:209), entrega de artefato e conclusão de etapa de missão -->
+  <string Context="Mensagem Fixa" ID="You eat the meal.">Você come a refeição.</string>
   <string Context="Mensagem Fixa" ID="You eat *.">Você come {1}.</string>
   <string Context="Mensagem Fixa" ID="That hits the spot!">Caiu muito bem!</string>
   <string Context="Mensagem Fixa" ID="You are now {{|}} and {{|}}."> </string>
@@ -234,6 +252,14 @@
   <string Context="Mensagem Fixa" ID="You are now * and *.">Agora você está {1} e {2}.</string>
   <string Context="Mensagem Fixa" ID="You have no artifacts to give.">Você não tem artefatos para entregar.</string>
   <string Context="Mensagem Fixa" ID="You have finished the step, {{G|*}}, of the quest {{W|*}}!">Você concluiu a etapa {{G|{1}}} da missão {{W|{2}}}!</string>
+
+  <!-- Placas e objetos com parte Chat (Chat.cs: PerformChat) -->
+  <string Context="Mensagem Fixa" ID="* [say], '{{|*}}'.">{1} {v:diz}: '{{|{2}}}'.</string>
+  <string Context="Mensagem Fixa" ID="* [say], '*'.">{1} {v:diz}: '{2}'.</string>
+
+  <!-- Caravana de dromad (DromadCaravan.cs:104,110) -->
+  <string Context="Mensagem Fixa" ID="You spot a {{w|dromad}} caravan.">Você avista uma caravana de {{w|dromad}}.</string>
+  <string Context="Mensagem Fixa" ID="You spot a dromad caravan.">Você avista uma caravana de dromad.</string>
 
   <string Context="Termo" ID="Strength">Força</string>
   <string Context="Termo" ID="Agility">Agilidade</string>

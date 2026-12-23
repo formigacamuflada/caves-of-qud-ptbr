@@ -288,4 +288,1285 @@ namespace TraducaoPTBR.Language
             }
         }
     }
+
+    /// <summary>
+    /// Traduz as direções relativas em parasangas exibidas no Diário ("2 parasangs east and 2 parasangs north
+    /// of Red Rock", "near Joppa, 2 strata deep"), montadas hardcoded em XRL.LoreGenerator.GenerateLandmarkDirectionsTo.
+    /// </summary>
+    [HarmonyPatch]
+    public static class LandmarkDirectionsPatch
+    {
+        private static readonly KeyValuePair<string, string>[] MarcosDe =
+        {
+            new KeyValuePair<string, string>("the ruins of Joppa", "das ruínas de Joppa"),
+            new KeyValuePair<string, string>("the Six Day Stilt", "da Palafita dos Seis Dias"),
+            new KeyValuePair<string, string>("the Yd Freehold", "da Terra Franca de Yd"),
+            new KeyValuePair<string, string>("Bethesda Susa", "de Bethesda Susa"),
+            new KeyValuePair<string, string>("Red Rock", "da Rocha Vermelha"),
+            new KeyValuePair<string, string>("Grit Gate", "do Portão do Pedrisco"),
+            new KeyValuePair<string, string>("Golgotha", "de Gólgota"),
+            new KeyValuePair<string, string>("Kyakukya", "de Kyakukya"),
+            new KeyValuePair<string, string>("Omonporch", "de Omonporch"),
+            new KeyValuePair<string, string>("Joppa", "de Joppa"),
+        };
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.LoreGenerator");
+            return type == null ? null : AccessTools.Method(type, "GenerateLandmarkDirectionsTo", new[] { typeof(string), typeof(bool) });
+        }
+
+        private static string TraduzirMarcoDe(string marco)
+        {
+            foreach (var kv in MarcosDe)
+                if (string.Equals(marco, kv.Key, StringComparison.Ordinal))
+                    return kv.Value;
+            return "de " + marco;
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+
+            try
+            {
+                string s = __result;
+
+                // Profundidade opcional no final: ", 1 strata deep" / ", 3 strata deep"
+                string sufixo = "";
+                int idxStrata = s.IndexOf(", ", StringComparison.Ordinal);
+                if (idxStrata >= 0 && s.EndsWith(" strata deep", StringComparison.Ordinal))
+                {
+                    string numStr = s.Substring(idxStrata + 2, s.Length - idxStrata - 2 - " strata deep".Length);
+                    sufixo = numStr == "1" ? ", 1 estrato abaixo" : ", " + numStr + " estratos abaixo";
+                    s = s.Substring(0, idxStrata);
+                }
+
+                if (s.StartsWith("near ", StringComparison.Ordinal))
+                {
+                    __result = "perto " + TraduzirMarcoDe(s.Substring(5)) + sufixo;
+                    return;
+                }
+
+                int idxOf = s.LastIndexOf(" of ", StringComparison.Ordinal);
+                if (idxOf > 0)
+                {
+                    string dirPart = s.Substring(0, idxOf);
+                    string marco = s.Substring(idxOf + 4);
+                    dirPart = dirPart
+                        .Replace(" parasangs west", " parasangas a oeste")
+                        .Replace(" parasang west", " parasanga a oeste")
+                        .Replace(" parasangs east", " parasangas a leste")
+                        .Replace(" parasang east", " parasanga a leste")
+                        .Replace(" parasangs north", " parasangas ao norte")
+                        .Replace(" parasang north", " parasanga ao norte")
+                        .Replace(" parasangs south", " parasangas ao sul")
+                        .Replace(" parasang south", " parasanga ao sul")
+                        .Replace(" and ", " e ");
+                    __result = dirPart + " " + TraduzirMarcoDe(marco) + sufixo;
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz o livro dinâmico "Heirlooms of Qud" (XRL.World.Parts.HeirloomsBook), cujo título, prefácio de
+    /// Sheba Hagadias e categorias de relíquias de família (ItemCategoryDisplayNames) são hardcoded em C#.
+    /// </summary>
+    [HarmonyPatch]
+    public static class HeirloomsBookTitlePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.HeirloomsBook");
+            return type == null ? null : AccessTools.Method(type, "GetTitle");
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (PortugueseGrammarHelper.IsPortugueseActive && __result == "Heirlooms of Qud")
+                __result = "Heranças de Qud";
+        }
+    }
+
+    [HarmonyPatch]
+    public static class HeirloomsBookContentsPatch
+    {
+        private static readonly KeyValuePair<string, string>[] Categorias =
+        {
+            new KeyValuePair<string, string>("long blades", "lâminas longas"),
+            new KeyValuePair<string, string>("short blades", "lâminas curtas"),
+            new KeyValuePair<string, string>("chest pieces", "peitorais"),
+            new KeyValuePair<string, string>("bracelets", "braceletes"),
+            new KeyValuePair<string, string>("cudgels", "porretes"),
+            new KeyValuePair<string, string>("pistols", "pistolas"),
+            new KeyValuePair<string, string>("shields", "escudos"),
+            new KeyValuePair<string, string>("rifles", "fuzis"),
+            new KeyValuePair<string, string>("gloves", "luvas"),
+            new KeyValuePair<string, string>("cloaks", "capas"),
+            new KeyValuePair<string, string>("helms", "elmos"),
+            new KeyValuePair<string, string>("shoes", "calçados"),
+            new KeyValuePair<string, string>("axes", "machados"),
+        };
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.HeirloomsBook");
+            return type == null ? null : AccessTools.Method(type, "GetContents");
+        }
+
+        public static void Postfix(ref List<XRL.World.Parts.IBookContents.BookPageInfo> __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __result == null || __result.Count == 0)
+                return;
+
+            try
+            {
+                var p0 = __result[0];
+                if (p0 != null && p0.Text != null && p0.Text.Contains("Attachment to physical objects"))
+                {
+                    p0.Text =
+                        "O apego a objetos físicos é um fenômeno peculiar. Muitas vezes, os laços que formamos transcendem valores fiscais. Estão embebidos em história e envoltos em tradição, e escapam a qualquer explicação racional.\n\n" +
+                        "Não surpreende, portanto, que minhas pesquisas indiquem certas preferências mantidas pela miríade de facções de Qud por determinados tipos de itens. Tais preferências, certamente esculpidas cada qual por algum evento histórico perdido na memória, persistem na veneração de certas heranças estimadas.\n\n" +
+                        "Reuni um catálogo dessas preferências para a posteridade.\n\n" +
+                        "[{{c|compilado das anotações de Sheba Hagadias}}]\n";
+                }
+
+                for (int i = 1; i < __result.Count; i++)
+                {
+                    var page = __result[i];
+                    if (page == null || string.IsNullOrEmpty(page.Text)) continue;
+                    string text = page.Text;
+                    foreach (var kv in Categorias)
+                    {
+                        int diff = kv.Key.Length - kv.Value.Length;
+                        if (diff < 0)
+                        {
+                            string alvoLongo = new string('.', -diff + 1) + kv.Key + "          ";
+                            if (text.IndexOf(alvoLongo, StringComparison.Ordinal) >= 0)
+                            {
+                                text = text.Replace(alvoLongo, "." + kv.Value + "          ");
+                                continue;
+                            }
+                        }
+                        string alvo = "." + kv.Key + "          ";
+                        if (text.IndexOf(alvo, StringComparison.Ordinal) >= 0)
+                        {
+                            string repl = diff >= 0
+                                ? new string('.', diff + 1) + kv.Value + "          "
+                                : "." + kv.Value + "          ";
+                            text = text.Replace(alvo, repl);
+                        }
+                    }
+                    page.Text = text;
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz papéis sociais hardcoded em C# (ConvertSpawner, Pariah, HindrenQuestOutcome, JollyWalkerSystem)
+    /// na hora de montar o nome da criatura em SocialRoles.HandleEvent(GetDisplayNameEvent) — funciona inclusive
+    /// em saves já existentes, com concordância de gênero pela criatura.
+    /// </summary>
+    [HarmonyPatch]
+    public static class SocialRolesDisplayPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.SocialRoles");
+            var ev = AccessTools.TypeByName("XRL.World.GetDisplayNameEvent");
+            return type == null || ev == null ? null : AccessTools.Method(type, "HandleEvent", new[] { ev });
+        }
+
+        private static string TraduzirPapel(string papel, GameObject obj)
+        {
+            if (string.IsNullOrEmpty(papel)) return papel;
+            GeneroPT g = PortugueseGender.Classify(obj);
+
+            if (string.Equals(papel, "Mechanimist convert", StringComparison.OrdinalIgnoreCase))
+                return PortugueseGender.Pick(g, "convertido mecanimista", "convertida mecanimista", "convertide mecanimista", "convertide mecanimista", "convertidi mecanimista", "convertidos mecanimistas", "convertidas mecanimistas", "convertides mecanimistas");
+            if (string.Equals(papel, "worshipper of Oboroqoru", StringComparison.OrdinalIgnoreCase))
+                return PortugueseGender.Pick(g, "adorador de Oboroqoru", "adoradora de Oboroqoru", "adoradore de Oboroqoru", "adoradore de Oboroqoru", "adoradori de Oboroqoru", "adoradores de Oboroqoru", "adoradoras de Oboroqoru", "adoradores de Oboroqoru");
+            if (string.Equals(papel, "denizen of the Yd Freehold", StringComparison.OrdinalIgnoreCase))
+                return PortugueseGender.Pick(g, "morador da Terra Franca de Yd", "moradora da Terra Franca de Yd", "moradore da Terra Franca de Yd", "moradore da Terra Franca de Yd", "moradori da Terra Franca de Yd", "moradores da Terra Franca de Yd", "moradoras da Terra Franca de Yd", "moradores da Terra Franca de Yd");
+            if (string.Equals(papel, "pariah to =pronouns.possessive= people", StringComparison.OrdinalIgnoreCase))
+                return "pária de seu povo";
+            if (string.Equals(papel, "Hindren Pariah", StringComparison.OrdinalIgnoreCase))
+                return "Pária Hindren";
+            if (string.Equals(papel, "jollyfriend", StringComparison.OrdinalIgnoreCase))
+                return PortugueseGender.Pick(g, "amigo-alegre", "amiga-alegre", "amigue-alegre", "amigue-alegre", "amigui-alegre", "amigos-alegres", "amigas-alegres", "amigues-alegres");
+            if (papel.EndsWith(" Pariah", StringComparison.Ordinal))
+                return "Pária " + papel.Substring(0, papel.Length - " Pariah".Length);
+
+            return papel;
+        }
+
+        public static bool Prefix(XRL.World.Parts.SocialRoles __instance, XRL.World.GetDisplayNameEvent E, ref bool __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null || E == null)
+                return true;
+
+            try
+            {
+                if (!E.WithoutTitles)
+                {
+                    var list = __instance.RoleList;
+                    for (int i = 0; i < list.Count; i++)
+                    {
+                        string text = TraduzirPapel(list[i], __instance.ParentObject);
+                        if (text.Contains("="))
+                        {
+                            text = XRL.GameText.VariableReplace(text, __instance.ParentObject, (GameObject)null, E.NoColor);
+                        }
+                        E.AddTitle(text);
+                    }
+                }
+                __result = true;
+                return false;
+            }
+            catch (Exception)
+            {
+                return true;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Traduz falas anexadas hardcoded em ConversationScript.Append (ConvertSpawner: convertidos mecanimistas,
+    /// peregrinos e adoradores de Oboroqoru em Kyakukya) antes de iniciar a conversa — funciona em saves antigos.
+    /// </summary>
+    [HarmonyPatch]
+    public static class ConversationAppendPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.ConversationScript");
+            var ev = AccessTools.TypeByName("XRL.World.BeginConversationEvent");
+            return type == null || ev == null ? null : AccessTools.Method(type, "HandleEvent", new[] { ev });
+        }
+
+        public static void Prefix(XRL.World.Parts.ConversationScript __instance, XRL.World.BeginConversationEvent E)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null || E == null)
+                return;
+            if (E.SpeakingWith != __instance.ParentObject || string.IsNullOrEmpty(__instance.Append))
+                return;
+
+            try
+            {
+                string ap = __instance.Append;
+                if (ap.Contains("Humble before my Fathers, I walk."))
+                {
+                    GeneroPT g = PortugueseGender.Classify(__instance.ParentObject);
+                    string peregrino = PortugueseGender.Pick(
+                        g,
+                        "um peregrino fatigado",
+                        "uma peregrina fatigada",
+                        "ume peregrine fatigade",
+                        "ume peregrine fatigade",
+                        "umi peregrini fatigadi",
+                        "peregrinos fatigados",
+                        "peregrinas fatigadas",
+                        "peregrines fatigades");
+                    __instance.Append =
+                        "\n\nGlória a Shekhinah.~\n\nHumilde perante meus Pais, eu caminho.~\n\nMostre misericórdia a " +
+                        peregrino +
+                        ".~\n\nLouvado seja Nisroch, que abriga a nós, buscadores da Palafita.";
+                }
+                else if (ap.Contains("May the ground shake but the Six Day Stilt never tumble!"))
+                {
+                    __instance.Append =
+                        "\n\nGlória a Shekhinah.~\n\nQue a terra trema, mas a Palafita dos Seis Dias jamais tombe!~\n\nLouvados sejam nossos Pais argênteos! Os mais sábios de todos os seres.";
+                }
+                else if (ap.Contains("Six fingers to the earthen lips."))
+                {
+                    __instance.Append =
+                        "\n\nSeis dedos aos lábios de terra.~\n\nQue vos apraza buscá-Lo.~\n\nVinde reunir-vos! — e tecer para a passagem.~\n\nNossas raízes soltam joias do solo.~\n\nFicai imóveis como símios e meditai.~\n\nO que dedilhareis e polvilhareis para Saad?";
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Corrige bug do jogo base em XRLManual.HandleTopicNode: o código chama xml.ReadString() ANTES de ler o
+    /// atributo DisplayName, avançando o leitor para &lt;/topic&gt; e perdendo o título traduzido dos 12 tópicos.
+    /// Capturamos name e DisplayName no Prefix (enquanto o leitor ainda está na tag &lt;topic&gt;) e aplicamos no Postfix.
+    /// </summary>
+    [HarmonyPatch]
+    public static class ManualDisplayTopicPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.Help.XRLManual");
+            return type == null ? null : AccessTools.Method(type, "HandleTopicNode", new[] { typeof(XRL.XmlDataHelper) });
+        }
+
+        public static void Prefix(XRL.XmlDataHelper xml, out string[] __state)
+        {
+            __state = null;
+            if (xml == null) return;
+            try
+            {
+                string name = xml.GetAttribute("name");
+                string disp = xml.GetAttribute("DisplayName");
+                if (!string.IsNullOrEmpty(name) && !string.IsNullOrEmpty(disp))
+                    __state = new[] { name, disp };
+            }
+            catch (Exception) { }
+        }
+
+        public static void Postfix(XRL.Help.XRLManual __instance, string[] __state)
+        {
+            if (__instance == null || __state == null) return;
+            try
+            {
+                if (__instance.Pages != null && __instance.Pages.TryGetValue(__state[0], out var page) && page != null)
+                    page.DisplayTopic = __state[1];
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Corrige o nome de minas e bombas criadas por Tinkering_LayMine.CreateBomb: o código base procura "grenade"
+    /// no DisplayName (que em PT-BR é "granada") e, por não achar, anexa " mine"/" bomb" no fim
+    /// ("granada de alto explosivo mk I mine"). Trocamos "granada" por "mina"/"bomba" e marcamos gênero F.
+    /// </summary>
+    [HarmonyPatch]
+    public static class LayMineDisplayNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.Skill.Tinkering_LayMine");
+            return type == null ? null : AccessTools.Method(type, "CreateBomb", new[] { typeof(GameObject), typeof(GameObject), typeof(int) });
+        }
+
+        public static void Postfix(ref GameObject __result, int Countdown)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __result?.Render == null) return;
+            try
+            {
+                string dn = __result.Render.DisplayName;
+                if (string.IsNullOrEmpty(dn)) return;
+                string sufixoEn = Countdown > 0 ? " bomb" : " mine";
+                string palavraPt = Countdown > 0 ? "bomba" : "mina";
+                if (dn.EndsWith(sufixoEn, StringComparison.Ordinal))
+                {
+                    string sem = dn.Substring(0, dn.Length - sufixoEn.Length);
+                    if (sem.IndexOf("granada", StringComparison.OrdinalIgnoreCase) >= 0)
+                        dn = System.Text.RegularExpressions.Regex.Replace(sem, "granada", palavraPt, System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+                    else
+                        dn = palavraPt + " de " + sem;
+                    __result.Render.DisplayName = dn;
+                    __result.SetStringProperty("PTBR_Gender", "F");
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Corrige SkillFactory.GetSkillOrPowerName: no jogo base (2.0.213.26), o método devolve entry.Name (chave em inglês)
+    /// em vez de entry.GetDisplayName() (DisplayName localizado do Skills.xml). Corrige Skillsofts, SkillOnEquip e
+    /// o desfibrilador externo automático.
+    /// </summary>
+    [HarmonyPatch]
+    public static class SkillOrPowerDisplayNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Skills.SkillFactory");
+            return type == null ? null : AccessTools.Method(type, "GetSkillOrPowerName", new[] { typeof(string) });
+        }
+
+        public static void Postfix(string ClassName, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(ClassName))
+                return;
+            try
+            {
+                var factory = XRL.World.Skills.SkillFactory.Factory;
+                if (factory == null) return;
+                if (factory.SkillByClass != null && factory.SkillByClass.TryGetValue(ClassName, out var skill) && skill != null)
+                {
+                    string dn = skill.GetDisplayName();
+                    if (!string.IsNullOrEmpty(dn)) { __result = dn; return; }
+                }
+                if (factory.PowersByClass != null && factory.PowersByClass.TryGetValue(ClassName, out var power) && power != null)
+                {
+                    string dn = power.GetDisplayName();
+                    if (!string.IsNullOrEmpty(dn)) { __result = dn; return; }
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz nomes e descrições de comportamento hardcoded dos chips cibernéticos Skillsoft, Skillsoft Plus e Schemasoft
+    /// (CyberneticsSingleSkillsoft, CyberneticsTreeSkillsoft, CyberneticsSchemasoft), funcionando inclusive em saves existentes.
+    /// </summary>
+    internal static class CyberneticsChipTranslator
+    {
+        private static readonly Dictionary<string, string> CategoriasSchemasoft = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            { "ammo and energy cells", "munição e células de energia" },
+            { "pistols", "pistolas" },
+            { "rifles", "rifles" },
+            { "melee weapons", "armas corpo a corpo" },
+            { "grenades", "granadas" },
+            { "tonics", "tônicos" },
+            { "utility", "utilitários" },
+            { "armor", "armaduras" },
+            { "heavy weapons", "armas pesadas" },
+        };
+
+        internal static string TraduzirCategoria(string cat, bool maiuscula)
+        {
+            if (string.IsNullOrEmpty(cat)) return cat;
+            string pt = CategoriasSchemasoft.TryGetValue(cat, out string mapped) ? mapped : cat;
+            return maiuscula && pt.Length > 0 ? char.ToUpper(pt[0]) + pt.Substring(1) : pt;
+        }
+
+        internal static string TraduzirNivel(int maxTier, bool maiuscula)
+        {
+            if (maxTier >= 6) return maiuscula ? "Nível Alto" : "nível alto";
+            if (maxTier >= 4) return maiuscula ? "Nível Médio" : "nível médio";
+            return maiuscula ? "Nível Baixo" : "nível baixo";
+        }
+
+        internal static string TraduzirNivelTexto(string tierEn)
+        {
+            if (string.Equals(tierEn, "high tier", StringComparison.OrdinalIgnoreCase)) return "nível alto";
+            if (string.Equals(tierEn, "mid tier", StringComparison.OrdinalIgnoreCase)) return "nível médio";
+            return "nível baixo";
+        }
+    }
+
+    [HarmonyPatch]
+    public static class CyberneticsChipBehaviorPatch
+    {
+        private static readonly System.Text.RegularExpressions.Regex RxArvore =
+            new System.Text.RegularExpressions.Regex(@"You gain access to the ([^.\r\n]+) skill tree\.", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        private static readonly System.Text.RegularExpressions.Regex RxEsquema =
+            new System.Text.RegularExpressions.Regex(@"You gain access to every schematic of (low tier|mid tier|high tier) ([^.\r\n]+)\.", System.Text.RegularExpressions.RegexOptions.Compiled | System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.GetCyberneticsBehaviorDescriptionEvent");
+            return type == null ? null : AccessTools.Method(type, "GetFor", new[] { typeof(GameObject), typeof(string) });
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+            try
+            {
+                if (__result.IndexOf("You gain the skill ", StringComparison.Ordinal) >= 0)
+                    __result = __result.Replace("You gain the skill ", "Você adquire a perícia ");
+                if (__result.IndexOf(" skill tree.", StringComparison.Ordinal) >= 0)
+                    __result = RxArvore.Replace(__result, "Você obtém acesso à árvore de perícias $1.");
+                if (__result.IndexOf("You gain access to every schematic of ", StringComparison.Ordinal) >= 0)
+                    __result = RxEsquema.Replace(__result, m =>
+                        "Você obtém acesso a todos os esquemas de " +
+                        CyberneticsChipTranslator.TraduzirCategoria(m.Groups[2].Value, false) +
+                        " de " + CyberneticsChipTranslator.TraduzirNivelTexto(m.Groups[1].Value) + ".");
+            }
+            catch (Exception) { }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class CyberneticsChipDisplayNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.CyberneticsBaseItem");
+            var ev = AccessTools.TypeByName("XRL.World.GetDisplayNameEvent");
+            return type == null || ev == null ? null : AccessTools.Method(type, "HandleEvent", new[] { ev });
+        }
+
+        public static void Postfix(XRL.World.Parts.CyberneticsBaseItem __instance, XRL.World.GetDisplayNameEvent E)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance?.ParentObject == null || E == null)
+                return;
+            if (!E.Understood() || __instance.ParentObject.HasProperName)
+                return;
+            try
+            {
+                string baseName = E.GetPrimaryBase();
+                if (string.IsNullOrEmpty(baseName)) return;
+                if (baseName.IndexOf("Skillsoft [", StringComparison.Ordinal) < 0
+                    && baseName.IndexOf("Skillsoft Plus [", StringComparison.Ordinal) < 0
+                    && baseName.IndexOf("Schemasoft [", StringComparison.Ordinal) < 0)
+                    return;
+
+                GameObject obj = __instance.ParentObject;
+                string novo = null;
+                if (obj.TryGetPart<XRL.World.Parts.CyberneticsSingleSkillsoft>(out var single) && !string.IsNullOrEmpty(single.Skill))
+                {
+                    novo = "{{Y|chip de perícia [{{W|" + XRL.World.Skills.SkillFactory.GetSkillOrPowerName(single.Skill) + "}}]}}";
+                }
+                else if (obj.TryGetPart<XRL.World.Parts.CyberneticsTreeSkillsoft>(out var tree) && !string.IsNullOrEmpty(tree.Skill))
+                {
+                    novo = "{{Y|chip de perícia plus [{{W|" + XRL.World.Skills.SkillFactory.GetSkillOrPowerName(tree.Skill) + "}}]}}";
+                }
+                else if (obj.TryGetPart<XRL.World.Parts.CyberneticsSchemasoft>(out var schema) && !string.IsNullOrEmpty(schema.Category))
+                {
+                    novo = "{{Y|chip de esquemas [{{C|" +
+                        CyberneticsChipTranslator.TraduzirCategoria(schema.Category, true) + ", " +
+                        CyberneticsChipTranslator.TraduzirNivel(schema.MaxTier, true) + "}}]}}";
+                }
+
+                if (!string.IsNullOrEmpty(novo))
+                {
+                    E.ReplacePrimaryBase(novo);
+                    if (obj.Render != null) obj.Render.DisplayName = novo;
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz estátuas e entalhes gerados hardcoded por RandomStatue.SetCreature ("stone statue of X" e
+    /// "This statue worked from stone intricately depicts X:").
+    /// </summary>
+    [HarmonyPatch]
+    public static class RandomStatuePatch
+    {
+        private static readonly Dictionary<string, string> Materiais = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            { "stone", "pedra" },
+            { "marble", "mármore" },
+            { "wood", "madeira" },
+            { "gold", "ouro" },
+            { "silver", "prata" },
+            { "bronze", "bronze" },
+            { "iron", "ferro" },
+            { "steel", "aço" },
+            { "crystal", "cristal" },
+            { "salt", "sal" },
+            { "glass", "vidro" },
+            { "bone", "osso" },
+            { "obsidian", "obsidiana" },
+            { "jade", "jade" },
+        };
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.RandomStatue");
+            return type == null ? null : AccessTools.Method(type, "SetCreature", new[] { typeof(GameObject) });
+        }
+
+        public static void Postfix(XRL.World.Parts.RandomStatue __instance, GameObject creatureObject)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance?.ParentObject == null || creatureObject == null)
+                return;
+            try
+            {
+                string matKey = string.IsNullOrEmpty(__instance.Material) ? "stone" : __instance.Material;
+                string matPt = Materiais.TryGetValue(matKey, out string mapped) ? mapped : matKey.ToLowerInvariant();
+                string st = __instance.StatueType ?? string.Empty;
+
+                string tipoPt = "estátua";
+                bool masc = false;
+                if (string.Equals(st, "carving", StringComparison.OrdinalIgnoreCase)) { tipoPt = "entalhe"; masc = true; }
+                else if (string.Equals(st, "bust", StringComparison.OrdinalIgnoreCase)) { tipoPt = "busto"; masc = true; }
+                else if (string.Equals(st, "figurine", StringComparison.OrdinalIgnoreCase)) { tipoPt = "estatueta"; masc = false; }
+                else if (string.Equals(st, "sculpture", StringComparison.OrdinalIgnoreCase)) { tipoPt = "escultura"; masc = false; }
+                else if (!string.IsNullOrEmpty(st) && !string.Equals(st, "statue", StringComparison.OrdinalIgnoreCase)) { tipoPt = st.ToLowerInvariant(); }
+
+                string criatura = creatureObject.an(int.MaxValue, null, null, AsIfKnown: false, Single: false, NoConfusion: false, NoColor: false, Stripped: true, WithoutTitles: false, Short: true, BaseOnly: true);
+
+                if (__instance.ParentObject.Render != null)
+                {
+                    __instance.ParentObject.Render.DisplayName = PortugueseGrammarHelper.ApplyContractions(
+                        tipoPt + " de " + matPt + " de " + criatura);
+                }
+                __instance.ParentObject.SetStringProperty("PTBR_Gender", masc ? "M" : "F");
+
+                var descCriatura = creatureObject.GetPart<XRL.World.Parts.Description>();
+                var descEstatua = __instance.ParentObject.GetPart<XRL.World.Parts.Description>();
+                if (descEstatua != null && descCriatura != null)
+                {
+                    string demo = masc ? "Este " : "Esta ";
+                    string esc = masc ? " esculpido em " : " esculpida em ";
+                    descEstatua._Short = demo + tipoPt + esc + matPt + " retrata em minúcias " + criatura + ":\n\n" +
+                        XRL.GameText.VariableReplace(descCriatura._Short, creatureObject);
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz as regras e leituras técnicas hardcoded de IPowerTransmission (elétrica, hidráulica, mecânica e biomecânica):
+    /// GetBehaviorDescription() e os 5 campos de Readout (scanner técnico) em HandleEvent(GetShortDescriptionEvent).
+    /// </summary>
+    internal static class PowerTransmissionTranslator
+    {
+        internal static string Constituinte(string c)
+        {
+            switch (c?.ToLowerInvariant())
+            {
+                case "plumbing": return "encanamento";
+                case "wiring": return "fiação";
+                case "machinery": return "maquinário";
+                case "biomachinery": return "biomaquinário";
+                default: return string.IsNullOrEmpty(c) ? "componentes" : c;
+            }
+        }
+
+        internal static string ConjuntoComArtigo(string a)
+        {
+            switch (a?.ToLowerInvariant())
+            {
+                case "power grid": return "uma rede elétrica";
+                case "hydraulic transmission system": return "um sistema de transmissão hidráulica";
+                case "mechanical transmission system": return "um sistema de transmissão mecânica";
+                case "biomechanical transmission system": return "um sistema de transmissão biomecânica";
+                default: return "um sistema de transmissão";
+            }
+        }
+
+        internal static string ConjuntoDe(string a)
+        {
+            switch (a?.ToLowerInvariant())
+            {
+                case "power grid": return "da rede elétrica";
+                case "hydraulic transmission system": return "do sistema de transmissão hidráulica";
+                case "mechanical transmission system": return "do sistema de transmissão mecânica";
+                case "biomechanical transmission system": return "do sistema de transmissão biomecânica";
+                default: return "do sistema de transmissão";
+            }
+        }
+
+        internal static string Atividade(string act)
+        {
+            switch (act?.ToLowerInvariant())
+            {
+                case "conducting": return "conduzindo";
+                case "carrying": return "transportando";
+                default: return "transmitindo";
+            }
+        }
+
+        internal static string Substancia(string tipo, string subst)
+        {
+            bool carga = string.Equals(subst, "charge", StringComparison.OrdinalIgnoreCase);
+            switch (tipo?.ToLowerInvariant())
+            {
+                case "electrical": return carga ? "carga elétrica" : "energia elétrica";
+                case "hydraulic": return carga ? "carga hidráulica" : "energia hidráulica";
+                case "mechanical": return carga ? "carga mecânica" : "energia mecânica";
+                case "biomechanical": return carga ? "carga biomecânica" : "energia biomecânica";
+                default: return carga ? "carga" : "energia";
+            }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class PowerTransmissionBehaviorPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.IPowerTransmission");
+            return type == null ? null : AccessTools.Method(type, "GetBehaviorDescription", Type.EmptyTypes);
+        }
+
+        public static void Postfix(XRL.World.Parts.IPowerTransmission __instance, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null)
+                return;
+            try
+            {
+                string assembly = PowerTransmissionTranslator.ConjuntoComArtigo(__instance.Assembly);
+                string subst = PowerTransmissionTranslator.Substancia(__instance.GetPowerTransmissionType(), __instance.Substance);
+                if (__instance.IsConduit)
+                {
+                    __result = "Funciona como parte de " + assembly + ", " +
+                        PowerTransmissionTranslator.Atividade(__instance.Activity) + " " + subst + " entre locais.";
+                    return;
+                }
+                string constPt = PowerTransmissionTranslator.Constituinte(__instance.Constituent);
+                if (__instance.IsProducer)
+                {
+                    __result = "Contém " + constPt + " que permite seu funcionamento como parte de " + assembly + ", produzindo " + subst + ".";
+                    return;
+                }
+                if (__instance.IsConsumer)
+                {
+                    __result = "Contém " + constPt + " que permite seu funcionamento como parte de " + assembly + ", consumindo " + subst + ".";
+                    return;
+                }
+                __result = "Contém " + constPt + " que permite seu funcionamento como parte de " + assembly + ", " +
+                    PowerTransmissionTranslator.Atividade(__instance.Activity) + " " + subst + " entre locais.";
+            }
+            catch (Exception) { }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class PowerTransmissionReadoutPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.IPowerTransmission");
+            var ev = AccessTools.TypeByName("XRL.World.GetShortDescriptionEvent");
+            return type == null || ev == null ? null : AccessTools.Method(type, "HandleEvent", new[] { ev });
+        }
+
+        public static void Postfix(XRL.World.Parts.IPowerTransmission __instance, XRL.World.GetShortDescriptionEvent E)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null || E?.Postfix == null)
+                return;
+            try
+            {
+                string s = E.Postfix.ToString();
+                if (s.IndexOf("Power available: ", StringComparison.Ordinal) < 0)
+                    return;
+                string asm = __instance.Assembly ?? string.Empty;
+                string asmDe = PowerTransmissionTranslator.ConjuntoDe(asm);
+                s = s.Replace("Power available: ", "Energia disponível: ")
+                     .Replace("Total " + asm + " production: ", "Produção total " + asmDe + ": ")
+                     .Replace("Total " + asm + " availability: ", "Disponibilidade total " + asmDe + ": ")
+                     .Replace("Total " + asm + " draw: ", "Consumo total " + asmDe + ": ")
+                     .Replace("Local " + asm + " capacity: ", "Capacidade local " + asmDe + ": ")
+                     .Replace(" amps", " amperes")
+                     .Replace(" amp", " ampere");
+                E.Postfix.Clear();
+                E.Postfix.Append(s);
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz integralmente o terminal do Nicho da Ascensão (todas as subclasses de XRL.UI.CyberneticsScreen:
+    /// boas-vindas, despedida, instalar, desinstalar, escolher parte do corpo, aprender, aprimorar licença,
+    /// resultados de instalação/desinstalação e rodapé de Créditos / Nível de Licença / Pontos Usados).
+    /// </summary>
+    [HarmonyPatch]
+    public static class CyberneticsTerminalFooterPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.UI.CyberneticsScreen");
+            return type == null ? null : AccessTools.Method(type, "BeforeRender");
+        }
+
+        public static bool Prefix(XRL.UI.CyberneticsScreen __instance, ConsoleLib.Console.ScreenBuffer buffer, ref string footerText)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance?.Terminal == null)
+                return true;
+            try
+            {
+                var t = __instance.Terminal;
+                footerText = $" Créditos: {t.Credits}  Nível de Licença: {t.Licenses}  Pontos Usados: {t.LicensesUsed}";
+                if (buffer != null)
+                {
+                    int num = 3;
+                    buffer.Goto(num + 3, 24);
+                    buffer.Write(" Créditos: " + t.Credits + " ");
+                    buffer.Goto(num + 30, 24);
+                    buffer.Write(" Nível de Licença: " + t.Licenses + " ");
+                    buffer.Write(" Pontos Usados: " + t.LicensesUsed + " ");
+                }
+                return false;
+            }
+            catch (Exception) { return true; }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class CyberneticsTerminalContentPatch
+    {
+        private static readonly System.Text.RegularExpressions.Regex RxMainMenu =
+            new System.Text.RegularExpressions.Regex(@"^Welcome, Aristocrat, to a becoming nook\. (.+?) one step closer to the Grand Unification\. Please choose from the following options\.$", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        private static readonly System.Text.RegularExpressions.Regex RxLicencaPts =
+            new System.Text.RegularExpressions.Regex(@"\[(\d+) license points?\]", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        private static readonly System.Text.RegularExpressions.Regex RxUpgradeOpt =
+            new System.Text.RegularExpressions.Regex(@"^Upgrade Your License \[\{\{C\|(\d+)\}\} credits?\]", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        private static readonly System.Text.RegularExpressions.Regex RxReplace =
+            new System.Text.RegularExpressions.Regex(@" \[will replace ([^\]]+)\]", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.UI.TerminalScreen");
+            return type == null ? null : AccessTools.Method(type, "Update", Type.EmptyTypes);
+        }
+
+        private static string TraduzirMainText(string s, XRL.UI.CyberneticsTerminal term)
+        {
+            if (string.IsNullOrEmpty(s)) return s;
+
+            if (s == "You are no aristocrat. Goodbye.")
+                return "Você não é aristocrata. Adeus.";
+            if (s == "Please choose a target body part.")
+                return "Por favor, escolha uma parte do corpo-alvo.";
+            if (s == "Whimsy must yield to necessity, Aristocrat.")
+                return "O capricho há de ceder à necessidade, Aristocrata.";
+            if (s == "You are Becoming, Aristocrat.")
+                return "Você está em Ascensão, Aristocrata.";
+            if (s == "{{R|Insufficient credits to upgrade}}")
+                return "{{R|Créditos insuficientes para aprimorar}}";
+            if (s == "!Error: cannot unequip that limb")
+                return "!Erro: não é possível desequipar esse membro";
+
+            if (s.StartsWith("Welcome, Aristocrat, to a becoming nook.", StringComparison.Ordinal))
+            {
+                string sujeito = (term?.Subject == null || term.Subject.IsPlayer())
+                    ? "Você está"
+                    : term.Subject.GetDisplayName(int.MaxValue, null, null, AsIfKnown: false, Single: false, NoConfusion: false, NoColor: false, Stripped: false, ColorOnly: false, Visible: true, WithoutTitles: true, ForSort: false, Short: true) + " está";
+                return "Boas-vindas a um nicho da ascensão, Aristocrata. " + sujeito + " um passo mais perto da Grande Unificação. Por favor, escolha entre as opções a seguir.";
+            }
+
+            if (s.StartsWith("Your curiosity is admirable, aristocrat.", StringComparison.Ordinal))
+                return "Sua curiosidade é admirável, aristocrata.\n\nCibernéticos são aprimoramentos biônicos implantados no seu corpo para auxiliar em sua autorrealização. Você pode instalar implantes em nichos da ascensão como este. Basta colocá-los no suporte ou carregá-los consigo.";
+
+            if (s.StartsWith("Insightful question, Aristocrat.", StringComparison.Ordinal))
+                return "Pergunta perspicaz, Aristocrata.\n\nCada implante tem um custo em pontos, e o custo total dos seus implantes instalados não pode exceder seu nível de licença (exibido na parte inferior desta tela). Você pode aprimorar sua licença em um nicho gastando créditos cibernéticos.";
+
+            if (s.StartsWith("Aristocrat, your question was most finely uttered.", StringComparison.Ordinal))
+                return "Aristocrata, sua pergunta foi formulada com primor.\n\nVocê pode instalar e desinstalar implantes livremente em um nicho, embora alguns implantes sejam destruídos ao serem desinstalados ou não possam ser desinstalados de modo algum.";
+
+            if (s.StartsWith("You are becoming, aristocrat. Choose an implant to install.", StringComparison.Ordinal))
+                return s.Replace("You are becoming, aristocrat. Choose an implant to install.", "Você está ascendendo, aristocrata. Escolha um implante para instalar.")
+                        .Replace("{{R|<No implants available>}}", "{{R|<Nenhum implante disponível>}}");
+
+            if (s.StartsWith("You are given to whimsy, Aristocrat. Choose an implant to uninstall.", StringComparison.Ordinal))
+                return s.Replace("You are given to whimsy, Aristocrat. Choose an implant to uninstall.", "Você cede a caprichos, Aristocrata. Escolha um implante para desinstalar.")
+                        .Replace("{{R|<no implants installed>}}", "{{R|<nenhum implante instalado>}}");
+
+            if (s.StartsWith("Become a finer Aristocrat.", StringComparison.Ordinal))
+                return s.Replace("Become a finer Aristocrat. Upgrade your license tier with cybernetics credits.", "Ascenda ainda mais, Aristocrata. Aprimore seu nível de licença com créditos cibernéticos.")
+                        .Replace(" credit for license tiers ", " crédito para níveis de licença ")
+                        .Replace(" credits for license tiers ", " créditos para níveis de licença ")
+                        .Replace("Remember, Aristocrat, your base license tier is ", "Lembre-se, Aristocrata: seu nível de licença base é ");
+
+            if (s.StartsWith("Cybernetics already present:", StringComparison.Ordinal))
+                return s.Replace("Cybernetics already present:", "Cibernético já presente:")
+                        .Replace("Please uninstall existing implant.", "Por favor, desinstale o implante existente.");
+
+            if (s.StartsWith("Insufficent license points to install:", StringComparison.Ordinal) || s.StartsWith("Insufficient license points to install:", StringComparison.Ordinal))
+                return s.Replace("Insufficent license points to install:", "Pontos de licença insuficientes para instalar:")
+                        .Replace("Insufficient license points to install:", "Pontos de licença insuficientes para instalar:")
+                        .Replace("Please uninstall an implant or upgrade your license.", "Por favor, desinstale um implante ou aprimore sua licença.");
+
+            if (s.StartsWith("Error: Condition inadequate for installation", StringComparison.Ordinal))
+                return s.Replace("Error: Condition inadequate for installation", "Erro: Condição inadequada para instalação")
+                        .Replace("Please supply a replacement.", "Por favor, forneça um substituto.");
+
+            if (s.Contains("Interfacing with nervous system"))
+                return s.Replace("Installing ", "Instalando ")
+                        .Replace("Uninstalling ", "Desinstalando ")
+                        .Replace("Interfacing with nervous system...................", "Conectando-se ao sistema nervoso..................")
+                        .Replace(".....Complete!", ".....Concluído!")
+                        .Replace("Congratulations! Your cybernetic implant was successfully installed.\nYou are becoming.", "Parabéns! Seu implante cibernético foi instalado com sucesso.\nVocê está ascendendo.")
+                        .Replace("Congratulations! Your cybernetic implant was successfully uninstalled.", "Parabéns! Seu implante cibernético foi desinstalado com sucesso.");
+
+            return s;
+        }
+
+        private static string TraduzirOpcao(string opt)
+        {
+            if (string.IsNullOrEmpty(opt)) return opt;
+            switch (opt)
+            {
+                case "Learn About Cybernetics": return "Aprender sobre Cibernética";
+                case "Install Cybernetics": return "Instalar Cibernéticos";
+                case "Uninstall Cybernetics": return "Desinstalar Cibernéticos";
+                case "Upgrade Your License": return "Aprimorar Sua Licença";
+                case "How many implants can I install?": return "Quantos implantes posso instalar?";
+                case "Can I uninstall implants?": return "Posso desinstalar implantes?";
+                case "Return To Main Menu":
+                case "Return to main menu": return "Voltar ao menu principal";
+                case "<back>": return "<voltar>";
+                case "<cancel operation, return to main menu>": return "<cancelar operação, voltar ao menu principal>";
+            }
+
+            string r = opt;
+            if (r.StartsWith("Upgrade Your License [", StringComparison.Ordinal))
+            {
+                r = RxUpgradeOpt.Replace(r, m =>
+                {
+                    string n = m.Groups[1].Value;
+                    return "Aprimorar Sua Licença [{{C|" + n + "}} " + (n == "1" ? "crédito" : "créditos") + "]";
+                });
+                r = r.Replace("{{R|insufficent credits}}", "{{R|créditos insuficientes}}")
+                     .Replace("{{R|insufficient credits}}", "{{R|créditos insuficientes}}");
+                return r;
+            }
+
+            if (r.Contains("license point"))
+                r = RxLicencaPts.Replace(r, m => "[" + m.Groups[1].Value + (m.Groups[1].Value == "1" ? " ponto de licença]" : " pontos de licença]"));
+            if (r.Contains("[already installed]"))
+                r = r.Replace("[already installed]", "[já instalado]");
+            if (r.Contains("[cannot be uninstalled]"))
+                r = r.Replace("[cannot be uninstalled]", "[não pode ser desinstalado]");
+            if (r.Contains("[destroyed on uninstall]"))
+                r = r.Replace("[destroyed on uninstall]", "[destruído ao desinstalar]");
+            if (r.Contains(" [will replace "))
+                r = RxReplace.Replace(r, " [substituirá $1]");
+
+            return r;
+        }
+
+        public static void Postfix(XRL.UI.TerminalScreen __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || !(__instance is XRL.UI.CyberneticsScreen))
+                return;
+            try
+            {
+                bool mudou = false;
+                string novoMain = TraduzirMainText(__instance.MainText, __instance.Terminal);
+                if (!string.Equals(novoMain, __instance.MainText, StringComparison.Ordinal))
+                {
+                    __instance.MainText = novoMain;
+                    mudou = true;
+                }
+                if (__instance.Options != null)
+                {
+                    for (int i = 0; i < __instance.Options.Count; i++)
+                    {
+                        string novoOpt = TraduzirOpcao(__instance.Options[i]);
+                        if (!string.Equals(novoOpt, __instance.Options[i], StringComparison.Ordinal))
+                        {
+                            __instance.Options[i] = novoOpt;
+                            mudou = true;
+                        }
+                    }
+                }
+                if (mudou && __instance.Terminal != null)
+                {
+                    var sb = new System.Text.StringBuilder();
+                    sb.Append(XRL.UI.StringFormat.ClipText(__instance.MainText, 67, KeepNewlines: true)).Append("\n\n");
+                    int linha = sb.ToString().Split('\n').Length;
+                    var sbOpt = new System.Text.StringBuilder();
+                    __instance.OptionLines?.Clear();
+                    int letra = 65;
+                    for (int i = 0; i < __instance.Options.Count; i++)
+                    {
+                        sb.Append(__instance.Terminal.Selected == i ? '>' : ' ');
+                        sbOpt.Clear();
+                        sbOpt.Append((char)letra++).Append(". ").Append(XRL.UI.StringFormat.ClipText("{{|" + __instance.Options[i] + "}}", 60, KeepNewlines: true)).Append('\n');
+                        sb.Append(sbOpt);
+                        __instance.OptionLines?.Add(linha);
+                        foreach (char ch in sbOpt.ToString())
+                            if (ch == '\n') linha++;
+                    }
+                    __instance.RenderedText = sb.ToString();
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz a moldura hardcoded de Chat.HandleEvent(GetShortDescriptionEvent) em placas, tábuas e monumentos
+    /// ("It reads, 'X'." -> "Nela se lê: 'X'.", "It bears ..." -> "Ela traz ...", "It says, 'X'." -> "Ela diz: 'X'.").
+    /// </summary>
+    [HarmonyPatch]
+    public static class ChatShortDescriptionPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.Chat");
+            var ev = AccessTools.TypeByName("XRL.World.GetShortDescriptionEvent");
+            return type == null || ev == null ? null : AccessTools.Method(type, "HandleEvent", new[] { ev });
+        }
+
+        public static bool Prefix(XRL.World.Parts.Chat __instance, XRL.World.GetShortDescriptionEvent E, ref bool __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null || !__instance.ShowInShortDescription || E == null || __instance.ParentObject == null)
+                return true;
+            try
+            {
+                string text = XRL.GameText.VariableReplace(__instance.Says, __instance.ParentObject);
+                if (string.IsNullOrEmpty(text))
+                {
+                    __result = true;
+                    return false;
+                }
+
+                GeneroPT g = PortugueseGender.Classify(__instance.ParentObject);
+                bool pl = PortugueseGender.IsPlural(g);
+                string ele = PortugueseGender.Pick(g, "Ele", "Ela", "Elu", "Ile", "Ilo", "Eles", "Elas", "Elus");
+                string nele = PortugueseGender.Pick(g, "Nele", "Nela", "Nelu", "Nile", "Nilo", "Neles", "Nelas", "Nelus");
+                string traz = pl ? "trazem" : "traz";
+                string diz = pl ? "dizem" : "diz";
+
+                var sb = new System.Text.StringBuilder();
+                sb.Append(E.Infix);
+                int inicio = sb.Length;
+
+                if (text[0] == '*')
+                {
+                    sb.Append('\n').Append(text.Substring(1));
+                }
+                else if (text[0] == '@')
+                {
+                    string[] partes = text.Substring(1).Split('~');
+                    foreach (string parte in partes)
+                    {
+                        if (string.IsNullOrEmpty(parte)) continue;
+                        if (parte[0] == '[')
+                        {
+                            sb.Append('\n').Append(ele).Append(' ').Append(traz).Append(' ')
+                              .Append(parte.Replace("[", "").Replace("]", ""));
+                        }
+                        else
+                        {
+                            sb.Append('\n').Append(ele).Append(' ').Append(diz).Append(": '").Append(parte).Append('\'');
+                            if (!parte.EndsWith(".") && !parte.EndsWith("!") && !parte.EndsWith("?"))
+                                sb.Append('.');
+                        }
+                    }
+                }
+                else
+                {
+                    string trecho = text.Contains("~") ? text.Split('~').GetRandomElement() : text;
+                    if (!string.IsNullOrEmpty(trecho))
+                    {
+                        if (trecho[0] == '[')
+                        {
+                            sb.Append('\n').Append(ele).Append(' ').Append(traz).Append(' ')
+                              .Append(trecho.Replace("[", "").Replace("]", ""));
+                        }
+                        else
+                        {
+                            sb.Append('\n').Append(nele).Append(" se lê: '").Append(trecho).Append('\'');
+                            if (!trecho.EndsWith(".") && !trecho.EndsWith("!") && !trecho.EndsWith("?"))
+                                sb.Append('.');
+                        }
+                        sb.Append('\n');
+                    }
+                }
+
+                if (sb.Length != inicio)
+                {
+                    E.Infix.Clear().Append(sb);
+                }
+                __result = true;
+                return false;
+            }
+            catch (Exception)
+            {
+                return true;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Corrige bug do jogo base em Qud.UI.LeftSideCategory.setData (linha 65): para tópicos do Manual
+    /// (HelpDataRow), o código exibe helpDataRow.CategoryId (chave em inglês: "Quickstart", "Attributes"...)
+    /// em vez de helpDataRow.Description (DisplayTopic traduzido do Manual.xml).
+    /// </summary>
+    [HarmonyPatch]
+    public static class HelpSidebarTopicPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("Qud.UI.LeftSideCategory");
+            var arg = AccessTools.TypeByName("XRL.UI.Framework.FrameworkDataElement");
+            return type == null || arg == null ? null : AccessTools.Method(type, "setData", new[] { arg });
+        }
+
+        public static void Postfix(Qud.UI.LeftSideCategory __instance, XRL.UI.Framework.FrameworkDataElement data)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance?.text == null)
+                return;
+            try
+            {
+                if (data is Qud.UI.HelpDataRow row && !string.IsNullOrEmpty(row.Description))
+                    __instance.text.SetText("{{C|" + row.Description + "}}");
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz notas de mapa hardcoded em C# (DromadCaravan.cs: "A {{w|dromad}} caravan") e normaliza notas
+    /// legadas de saves antigos ("a {{w|dromad}} caravan", "some forgotten ruins") ao adicionar ou revelar no Diário.
+    /// </summary>
+    [HarmonyPatch]
+    public static class DromadCaravanMapNotePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            var api = AccessTools.TypeByName("Qud.API.JournalAPI");
+            var note = AccessTools.TypeByName("Qud.API.JournalMapNote");
+            if (api != null && note != null)
+            {
+                var m1 = AccessTools.Method(api, "AddMapNote", new[] { note });
+                if (m1 != null) yield return m1;
+            }
+            if (note != null)
+            {
+                var m2 = AccessTools.Method(note, "Reveal", new[] { typeof(string), typeof(bool) });
+                if (m2 != null) yield return m2;
+            }
+        }
+
+        private static void TraduzirNota(Qud.API.JournalMapNote note)
+        {
+            if (note == null || string.IsNullOrEmpty(note.Text)) return;
+            if (note.Text == "A {{w|dromad}} caravan") note.Text = "Uma caravana de {{w|dromad}}";
+            else if (note.Text == "a {{w|dromad}} caravan") note.Text = "uma caravana de {{w|dromad}}";
+            else if (note.Text == "some forgotten ruins") note.Text = "algumas ruínas esquecidas";
+        }
+
+        public static void Prefix(object __instance, object[] __args)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive) return;
+            try
+            {
+                if (__instance is Qud.API.JournalMapNote self)
+                    TraduzirNota(self);
+                else if (__args != null && __args.Length > 0 && __args[0] is Qud.API.JournalMapNote arg)
+                    TraduzirNota(arg);
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Desativa Grammar.ConvertAtoAn quando o idioma ativo é PT-BR: no inglês, o método troca qualquer "a"/"A"
+    /// seguido de vogal por "an"/"An", corrompendo preposições e pronomes em português nos Evangelhos de Resheph
+    /// e na história dos sultões (ex.: "convenceu a ajudá-lo" -> "convenceu an ajudá-lo", "a excomungou" -> "an excomungou").
+    /// </summary>
+    [HarmonyPatch]
+    public static class DisableConvertAtoAnPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.Language.Grammar");
+            return type == null ? null : AccessTools.Method(type, "ConvertAtoAn", new[] { typeof(string) });
+        }
+
+        public static bool Prefix(string sentence, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive) return true;
+            __result = sentence;
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Localiza os nomes dos líquidos sorteados para as curas do Corpus Choliys (=GR1=, =GR2=, =GR3=, =IS1=, =MC1=):
+    /// no jogo base, GameStateReplacers devolve o ID interno em inglês ("ink", "blood", "honey"...) em vez de
+    /// LiquidVolume.GetLiquid(id).GetName(null) sem tags de cor ("tinta", "sangue", "mel"...).
+    /// </summary>
+    [HarmonyPatch]
+    public static class CorpusCholiysCureLiquidPatch
+    {
+        private static readonly string[] Metodos = new[]
+        {
+            "GameStateGlotrotCure1",
+            "GameStateGlotrotCure2",
+            "GameStateGlotrotCure3",
+            "GameStateIronshankCure",
+            "GameStateMonochromeCure",
+        };
+
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Text.Delegates.GameStateReplacers");
+            if (type == null) yield break;
+            foreach (string nome in Metodos)
+            {
+                var m = AccessTools.Method(type, nome);
+                if (m != null) yield return m;
+            }
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+            try
+            {
+                var liq = XRL.World.Parts.LiquidVolume.GetLiquid(__result);
+                if (liq != null)
+                {
+                    string nome = liq.GetName(null);
+                    if (!string.IsNullOrEmpty(nome))
+                        __result = ConsoleLib.Console.ColorUtility.StripFormatting(nome);
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz "no bits" hardcoded em BitLocker.GetBitsString() (linha 42) para "nenhum bit".
+    /// </summary>
+    [HarmonyPatch]
+    public static class BitLockerNoBitsPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.BitLocker");
+            return type == null ? null : AccessTools.Method(type, "GetBitsString", Type.EmptyTypes);
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (PortugueseGrammarHelper.IsPortugueseActive && __result == "no bits")
+                __result = "nenhum bit";
+        }
+    }
 }

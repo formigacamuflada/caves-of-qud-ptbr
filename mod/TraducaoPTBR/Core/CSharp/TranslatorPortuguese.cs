@@ -239,7 +239,7 @@ namespace TraducaoPTBR.Language
         /// </summary>
         private static int GeneroPorPronomes(GameObject obj)
         {
-            if (obj == null) return -1;
+            if (obj == null || obj.Brain == null) return -1;
             try
             {
                 GeneroPT g = PortugueseGender.Classify(obj);

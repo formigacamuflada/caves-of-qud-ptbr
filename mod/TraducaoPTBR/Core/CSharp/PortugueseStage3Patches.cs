@@ -210,6 +210,23 @@ namespace TraducaoPTBR.Language
                     text = PortugueseGrammarHelper.ApplyContractions($"Você comeu {comida}.");
                     return;
                 }
+                if (text.StartsWith("You read ", StringComparison.Ordinal) && text.EndsWith(".", StringComparison.Ordinal))
+                {
+                    string livro = text.Substring(9, text.Length - 10);
+                    text = PortugueseGrammarHelper.ApplyContractions($"Você leu {livro}.");
+                    return;
+                }
+                const string prefGenoma = "Your genome destabilized and you gained the ";
+                if (text.StartsWith(prefGenoma, StringComparison.Ordinal) && text.EndsWith(".", StringComparison.Ordinal))
+                {
+                    string resto = text.Substring(prefGenoma.Length, text.Length - prefGenoma.Length - 1);
+                    if (resto.EndsWith(" mutação", StringComparison.OrdinalIgnoreCase))
+                        resto = resto.Substring(0, resto.Length - " mutação".Length);
+                    else if (resto.EndsWith(" mutation", StringComparison.OrdinalIgnoreCase))
+                        resto = resto.Substring(0, resto.Length - " mutation".Length);
+                    text = $"Seu genoma se desestabilizou e você ganhou a mutação {resto}.";
+                    return;
+                }
                 if (text.StartsWith("On the ", StringComparison.Ordinal))
                 {
                     int idxOf = text.IndexOf(" of ", 7, StringComparison.Ordinal);

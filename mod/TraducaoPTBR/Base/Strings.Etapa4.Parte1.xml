@@ -254,7 +254,7 @@
   <string Context="Base Liquid - drams of liquid template no color" ID="=amount= =amount.pluralize:dram= of =liquid.name=">=amount= =amount.pluralize:dracma= de =liquid.name=</string>
   <string Context="Base Liquid - drams of liquid template with color" ID="=amount|color#amountColor= =amount.pluralize:dram= of =liquid.name=">=amount|color#amountColor= =amount.pluralize:dracma= de =liquid.name=</string>
   <string Context="BaseMutation DefectMarker" ID="({{r|D}})">({{r|D}})</string>
-  <string Context="BaseMutation rank advancement bonus" ID="+ This =possessiveTerm= rank is increased by =bonus= through advancement.">+ O nível de =possessiveTerm= aumenta em =bonus= devido ao avanço.</string>
+  <string Context="BaseMutation rank advancement bonus" ID="+ This =possessiveTerm= rank is increased by =bonus= through advancement.">+ O nível aumenta em =bonus= devido ao avanço.</string>
   <string Context="BaseMutation trait rank advancement bonus" ID="+ This trait's rank is increased by =bonus= through advancement.">+ O nível desta característica aumenta em =bonus= devido ao avanço.</string>
 
   <!-- Telas, Encantamento, Repreender e efeitos diversos -->
@@ -456,7 +456,7 @@
   <string Context="CarbideChef Inspired applied" ID="You swell with inspiration to cook a mouthwatering meal.">Você se enche de inspiração para preparar uma refeição de dar água na boca.</string>
   <string Context="CarbideChef Inspired Effect DisplayName" ID="{{M|inspired}}">{{M|inspirado}}</string>
   <string Context="Carnivorous NonMeat Sick" ID="Ugh, you feel sick.">Argh, você se sente mal.</string>
-  <string Context="CarryBonus Flat" ID="=bonus.signed= lbs. carry capacity">=bonus.signed= lbs. de capacidade de carga</string>
+  <string Context="CarryBonus Flat" ID="=bonus.signed= lbs. carry capacity">=bonus.signed= lb de capacidade de carga</string>
   <string Context="CarryBonus Percent" ID="=bonus.signed=% carry capacity">=bonus.signed=% de capacidade de carga</string>
   <string Context="CatacombsExitTeleporter teleported" ID="You are teleported to an exit.">Você se teletransporta para uma saída.</string>
   <string Context="CellTeleport default arriveVerb" ID="appear">aparece</string>
