@@ -65,8 +65,13 @@ caves-of-qud-ptbr/
 
 ## 🚀 Como Instalar
 
+### Via Oficina da Steam (Recomendado — 1 clique)
+1. Inscreva-se no mod oficial na Oficina da Steam: **[Tradução Português (Brasil) — PT-BR (100% + DLCs)](https://steamcommunity.com/sharedfiles/filedetails/?id=3861474014)**.
+2. Abra o **Caves of Qud**, acesse **Mods**, habilite **Tradução Português (Brasil)** e confirme para reiniciar.
+3. No Menu Principal (coluna da direita), clique em **Language (en)** → **Português (Brasil)** e reinicie o jogo.
+
 ### Via Pacote de Release (`.zip`)
-1. Baixe `TraducaoPTBR-v1.0.0.zip` na aba **Releases** (ou em `dist/`).
+1. Baixe `TraducaoPTBR-v1.0.0.zip` na página de **[Releases do GitHub](https://github.com/formigacamuflada/caves-of-qud-ptbr/releases/tag/v1.0.0)**.
 2. Extraia a pasta `TraducaoPTBR` dentro da pasta de mods do jogo:
    * **Windows:** `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Mods\TraducaoPTBR`
    * **Linux:** `~/.config/unity3d/Freehold Games/CavesOfQud/Mods/TraducaoPTBR`
