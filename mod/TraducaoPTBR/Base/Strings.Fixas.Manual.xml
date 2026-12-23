@@ -57,6 +57,28 @@
   <string Context="Mensagem Fixa" ID="*&#10;&#10;You note this piece of information in the {{W|Locations &gt; *}} section of your journal.">{1}&#10;&#10;Você anota esta informação na seção {{W|Locais &gt; {2}}} do seu diário.</string>
   <string Context="Mensagem Fixa" ID="You note this piece of information in the {{W|*}} section of your journal.">Você anota esta informação na seção {{W|{1}}} do seu diário.</string>
   <string Context="Mensagem Fixa" ID="You learn to cook *!">Você aprende a preparar {1}!</string>
+  <string Context="Mensagem Fixa" ID="You taste life as it was distilled by the Eaters, Qud's primordial masons.">Você prova a vida tal como foi destilada pelos Devoradores, os pedreiros primordiais de Qud.</string>
+  <string Context="Mensagem Fixa" ID="You gain * points of Strength!">Você ganha {1} pontos de Força!</string>
+  <string Context="Mensagem Fixa" ID="You gain 1 point of Strength!">Você ganha 1 ponto de Força!</string>
+  <string Context="Mensagem Fixa" ID="You gain * points of Agility!">Você ganha {1} pontos de Agilidade!</string>
+  <string Context="Mensagem Fixa" ID="You gain 1 point of Agility!">Você ganha 1 ponto de Agilidade!</string>
+  <string Context="Mensagem Fixa" ID="You gain * points of Toughness!">Você ganha {1} pontos de Vigor!</string>
+  <string Context="Mensagem Fixa" ID="You gain 1 point of Toughness!">Você ganha 1 ponto de Vigor!</string>
+  <string Context="Mensagem Fixa" ID="You gain * points of Intelligence!">Você ganha {1} pontos de Inteligência!</string>
+  <string Context="Mensagem Fixa" ID="You gain 1 point of Intelligence!">Você ganha 1 ponto de Inteligência!</string>
+  <string Context="Mensagem Fixa" ID="You gain * points of Willpower!">Você ganha {1} pontos de Vontade!</string>
+  <string Context="Mensagem Fixa" ID="You gain 1 point of Willpower!">Você ganha 1 ponto de Vontade!</string>
+  <string Context="Mensagem Fixa" ID="You gain * points of Ego!">Você ganha {1} pontos de Ego!</string>
+  <string Context="Mensagem Fixa" ID="You gain 1 point of Ego!">Você ganha 1 ponto de Ego!</string>
+  <string Context="Mensagem Fixa" ID="You gain * attribute points!">Você ganha {1} pontos de atributo!</string>
+  <string Context="Mensagem Fixa" ID="You gain 1 attribute point!">Você ganha 1 ponto de atributo!</string>
+  <string Context="Mensagem Fixa" ID="You gain * mutation points!">Você ganha {1} pontos de mutação!</string>
+  <string Context="Mensagem Fixa" ID="You gain 1 mutation point!">Você ganha 1 ponto de mutação!</string>
+  <string Context="Mensagem Fixa" ID="Your genome enters an excited state! Would you like to spend {{rules|4}} mutation points to buy a * before rapidly mutating?">Seu genoma entra em um estado de excitação! Gostaria de gastar {{rules|4}} pontos de mutação para adquirir uma {1} antes do avanço rápido?</string>
+  <string Context="Mensagem Fixa" ID="Your genome enters an excited state! Would you like to spend {{rules|4}} mutation points to buy an * before rapidly mutating?">Seu genoma entra em um estado de excitação! Gostaria de gastar {{rules|4}} pontos de mutação para adquirir uma {1} antes do avanço rápido?</string>
+  <string Context="Mensagem Fixa" ID="Your genome enters an excited state! Would you like to spend 4 mutation points to buy a * before rapidly mutating?">Seu genoma entra em um estado de excitação! Gostaria de gastar 4 pontos de mutação para adquirir uma {1} antes do avanço rápido?</string>
+  <string Context="Mensagem Fixa" ID="Your genome enters an excited state! Would you like to spend 4 mutation points to buy an * before rapidly mutating?">Seu genoma entra em um estado de excitação! Gostaria de gastar 4 pontos de mutação para adquirir uma {1} antes do avanço rápido?</string>
+  <string Context="Mensagem Fixa" ID="Choose a physical * to rapidly advance.">Escolha uma {1} física para avançar rapidamente.</string>
   <string Context="Mensagem Fixa" ID="*&#10;&#10;You note this piece of information in the {{W|*}} section of your journal.">{1}&#10;&#10;Você anota esta informação na seção {{W|{2}}} do seu diário.</string>
 
   <!-- Disparo que se perde (MissileWeapon.cs) -->

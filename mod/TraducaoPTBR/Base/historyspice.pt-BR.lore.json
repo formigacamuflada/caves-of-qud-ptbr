@@ -233,7 +233,7 @@
         "names=": [
           "=spice:itemTypes.$itemType.!random|title= de =spice:elements.$element.nouns.!random|title= =spice:adjectives.!random|title=",
           "=spice:itemTypes.$itemType.!random|title= de =spice:nouns.!random|title= =spice:elements.$element.adjectives.!random|title=",
-          "=spice:itemTypes.$itemType.!random|title= de =spice:elements.$element.@professions.!random|title= =spice:adjectives.!random|title=",
+          "=spice:itemTypes.$itemType.!random|title= de =spice:professions.@random.singular|title= =spice:adjectives.!random|title=",
           "=spice:itemTypes.$itemType.!random|title= =spice:elements.$element.adjectives.!random|title= de =person|title=",
           "=spice:itemTypes.$itemType.!random|title= =spice:elements.$element.adjectives.!random|title= de =creature.a.name|strip=",
           "=spice:itemTypes.$itemType.!random|title= de =creature.a.name|strip=",

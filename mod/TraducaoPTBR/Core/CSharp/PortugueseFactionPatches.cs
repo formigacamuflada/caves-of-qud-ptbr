@@ -1,8 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
+using System.Text;
 using System.Text.RegularExpressions;
 using HarmonyLib;
+using HistoryKit;
 using Qud.API;
 using Qud.UI;
 using XRL;
@@ -10,6 +12,8 @@ using XRL.UI;
 using XRL.UI.Framework;
 using XRL.World;
 using XRL.World.Parts;
+using XRL.World.Parts.Skill;
+using XRL.World.Skills;
 using XRL.World.Text;
 using XRL.World.Text.Attributes;
 using XRL.World.Text.Delegates;
@@ -462,6 +466,377 @@ namespace TraducaoPTBR.Language
             if (!string.Equals(updated, cur, StringComparison.Ordinal))
             {
                 __instance.text.SetText(updated);
+            }
+        }
+    }
+
+    /// <summary>
+    /// Traduz pronomes ingleses ("he"/"she"/"they", "him"/"her"/"them", "his"/"their")
+    /// ao expandir `=spice.entity:subjectPronoun=` / `objectPronoun` / `possessivePronoun`
+    /// sem alterar HistoricEntitySnapshot.GetProperty (preserva checagens internas como BornAsHeir).
+    /// </summary>
+    [HarmonyPatch]
+    public static class HistoricStringExpanderPronounPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(
+                typeof(HistoricStringExpander),
+                "DelegateExpandQuery",
+                new[] { typeof(SpiceContext), typeof(string[]) });
+        }
+
+        public static void Postfix(string[] Strings, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result) || Strings == null || Strings.Length < 2)
+                return;
+
+            string key = Strings[Strings.Length - 1];
+            if (key == "subjectPronoun")
+            {
+                if (string.Equals(__result, "he", StringComparison.OrdinalIgnoreCase)) __result = "ele";
+                else if (string.Equals(__result, "she", StringComparison.OrdinalIgnoreCase)) __result = "ela";
+                else if (string.Equals(__result, "they", StringComparison.OrdinalIgnoreCase)) __result = "elu";
+                else if (string.Equals(__result, "ey", StringComparison.OrdinalIgnoreCase)) __result = "ile";
+                else if (string.Equals(__result, "xe", StringComparison.OrdinalIgnoreCase)) __result = "ilu";
+                else if (string.Equals(__result, "it", StringComparison.OrdinalIgnoreCase)) __result = "ilo";
+            }
+            else if (key == "objectPronoun")
+            {
+                if (string.Equals(__result, "him", StringComparison.OrdinalIgnoreCase)) __result = "ele";
+                else if (string.Equals(__result, "her", StringComparison.OrdinalIgnoreCase)) __result = "ela";
+                else if (string.Equals(__result, "them", StringComparison.OrdinalIgnoreCase)) __result = "elu";
+                else if (string.Equals(__result, "em", StringComparison.OrdinalIgnoreCase)) __result = "ile";
+                else if (string.Equals(__result, "xem", StringComparison.OrdinalIgnoreCase)) __result = "ilu";
+                else if (string.Equals(__result, "it", StringComparison.OrdinalIgnoreCase)) __result = "ilo";
+            }
+            else if (key == "possessivePronoun")
+            {
+                if (string.Equals(__result, "his", StringComparison.OrdinalIgnoreCase)) __result = "seu";
+                else if (string.Equals(__result, "her", StringComparison.OrdinalIgnoreCase)) __result = "sua";
+                else if (string.Equals(__result, "their", StringComparison.OrdinalIgnoreCase) ||
+                         string.Equals(__result, "eir", StringComparison.OrdinalIgnoreCase) ||
+                         string.Equals(__result, "xyr", StringComparison.OrdinalIgnoreCase)) __result = "sue";
+                else if (string.Equals(__result, "its", StringComparison.OrdinalIgnoreCase)) __result = "sui";
+            }
+        }
+    }
+
+    /// <summary>
+    /// Localiza MissileWeapon.GetDetailedStats() (hardcoded em inglês no jogo base):
+    /// Weapon Class, Accuracy, Multiple ammo/projectiles, Spray fire, -25 move speed e bônus de penetração.
+    /// </summary>
+    [HarmonyPatch]
+    public static class MissileWeaponDetailedStatsPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(typeof(MissileWeapon), "GetDetailedStats", Type.EmptyTypes);
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+
+            string s = __result;
+            s = s.Replace("\nWeapon Class: Pistol", "\nClasse da Arma: Pistola");
+            s = s.Replace("\nWeapon Class: Bows && Rifles", "\nClasse da Arma: Arco e Fuzil");
+            s = s.Replace("\nWeapon Class: Heavy Weapon", "\nClasse da Arma: Arma Pesada");
+            s = s.Replace("\nWeapon Class: ", "\nClasse da Arma: ");
+
+            s = s.Replace("\nAccuracy: Very High", "\nPrecisão: Muito Alta");
+            s = s.Replace("\nAccuracy: High", "\nPrecisão: Alta");
+            s = s.Replace("\nAccuracy: Medium", "\nPrecisão: Média");
+            s = s.Replace("\nAccuracy: Very Low", "\nPrecisão: Muito Baixa");
+            s = s.Replace("\nAccuracy: Low", "\nPrecisão: Baixa");
+
+            s = s.Replace("\nMultiple ammo used per shot: ", "\nMunição consumida por disparo: ");
+            s = s.Replace("\nMultiple projectiles per shot: ", "\nProjéteis por disparo: ");
+            s = s.Replace(
+                "\nSpray fire: This item can be fired while adjacent to multiple enemies without risk of the shot going wild.",
+                "\nDisparo em leque: este item pode ser disparado adjacente a vários inimigos sem risco de o tiro sair descontrolado.");
+            s = s.Replace("\n-25 move speed", "\n-25 de Velocidade de Movimento");
+            s = s.Replace(
+                "\nProjectiles fired with this weapon receive bonus penetration based on the wielder's Strength.",
+                "\nProjéteis disparados com esta arma recebem bônus de penetração com base na Força do portador.");
+            s = s.Replace(
+                "\nProjectiles fired with this weapon receive bonus penetration based on the wielder's Agility.",
+                "\nProjéteis disparados com esta arma recebem bônus de penetração com base na Agilidade do portador.");
+            s = s.Replace(
+                "\nProjectiles fired with this weapon receive bonus penetration based on the wielder's ",
+                "\nProjéteis disparados com esta arma recebem bônus de penetração com base em ");
+
+            __result = s;
+        }
+    }
+
+    /// <summary>
+    /// Corrige SkillReplacers.SkillName(VariableContext, BaseSkill) para devolver o nome localizado
+    /// de Skills.xml (ex.: "Amputar Membro" em vez de "Amputate Limb" ao aprender perícia por livro/relíquia).
+    /// </summary>
+    [HarmonyPatch]
+    public static class SkillReplacerBaseSkillNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(typeof(SkillReplacers), "SkillName", new[] { typeof(VariableContext), typeof(BaseSkill) });
+        }
+
+        public static void Postfix(BaseSkill Skill, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || Skill == null)
+                return;
+
+            try
+            {
+                string localized = SkillFactory.GetSkillOrPowerName(Skill.Name);
+                if (!string.IsNullOrEmpty(localized) && !string.Equals(localized, Skill.Name, StringComparison.Ordinal))
+                    __result = localized;
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Corrige o DisplayName hardcoded "miner mk I/II/III" e "bomber mk I/II/III" em Miner.SetupMinerConfiguration.
+    /// </summary>
+    [HarmonyPatch]
+    public static class MinerDisplayNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(typeof(Miner), "SetupMinerConfiguration", Type.EmptyTypes);
+        }
+
+        public static void Postfix(Miner __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance?.ParentObject?.Render == null)
+                return;
+
+            string dn = __instance.ParentObject.Render.DisplayName;
+            if (string.IsNullOrEmpty(dn))
+                return;
+
+            if (dn.Contains("miner mk "))
+                __instance.ParentObject.Render.DisplayName = dn.Replace("miner mk ", "minadora Mk ");
+            else if (dn.Contains("bomber mk "))
+                __instance.ParentObject.Render.DisplayName = dn.Replace("bomber mk ", "bombardeira Mk ");
+        }
+    }
+
+    /// <summary>
+    /// Traduz os verbos ingleses passados a GameObject.ConfirmUseImportant
+    /// (ex.: Verb="use", Extra="up" -> "consumir", ""; "drop" -> "largar"; "eat" -> "comer"; "donate" -> "doar").
+    /// </summary>
+    [HarmonyPatch]
+    public static class ConfirmUseImportantVerbPatch
+    {
+        private static readonly Dictionary<string, string> VerbosPT = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            { "use", "usar" },
+            { "drop", "largar" },
+            { "eat", "comer" },
+            { "drink", "beber" },
+            { "donate", "doar" },
+            { "butcher", "esquartejar" },
+            { "load", "carregar" },
+            { "sell", "vender" },
+            { "trade", "trocar" },
+            { "give", "dar" },
+            { "offer", "oferecer" },
+            { "disassemble", "desmontar" },
+            { "apply", "aplicar" },
+            { "equip", "equipar" },
+            { "throw", "arremessar" },
+            { "preserve", "conservar" },
+            { "destroy", "destruir" },
+            { "consume", "consumir" },
+            { "sacrifice", "sacrificar" }
+        };
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(
+                typeof(GameObject),
+                "ConfirmUseImportant",
+                new[] { typeof(GameObject), typeof(string), typeof(string), typeof(int) });
+        }
+
+        public static void Prefix(ref string Verb, ref string Extra)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive)
+                return;
+
+            if (string.Equals(Verb, "use", StringComparison.OrdinalIgnoreCase) &&
+                string.Equals(Extra, "up", StringComparison.OrdinalIgnoreCase))
+            {
+                Verb = "consumir";
+                Extra = null;
+                return;
+            }
+
+            if (!string.IsNullOrEmpty(Verb) && VerbosPT.TryGetValue(Verb, out var pt))
+            {
+                Verb = pt;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Traduz nomes de atributos em inglês em PowerEntryRequirement.Render (ex.: "15 Intelligence" -> "15 Inteligência").
+    /// </summary>
+    [HarmonyPatch]
+    public static class PowerEntryRequirementRenderPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(typeof(PowerEntryRequirement), "Render", new[] { typeof(GameObject), typeof(StringBuilder) });
+        }
+
+        public static void Postfix(StringBuilder sb)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || sb == null || sb.Length == 0)
+                return;
+
+            sb.Replace("Strength", "Força");
+            sb.Replace("Agility", "Agilidade");
+            sb.Replace("Toughness", "Vigor");
+            sb.Replace("Intelligence", "Inteligência");
+            sb.Replace("Willpower", "Vontade");
+        }
+    }
+
+    /// <summary>
+    /// Corrige dois bugs do jogo base na tela de Perícias (SPNode.cs:237 e SkillsAndPowersScreen.cs:179):
+    /// 1. Pré-requisitos de poder em SPNode.ModernUIText usavam Entry.Name em vez de Entry.GetDisplayName() (ex.: "Disassemble" -> "Desmontar").
+    /// 2. O popup de compra passava node.Power.Name em vez de GetDisplayName() (ex.: "Butchery" -> "Açougue").
+    /// </summary>
+    public static class PortugueseSkillDisplayHelper
+    {
+        private static Dictionary<string, string> _englishToPt;
+
+        private static Dictionary<string, string> GetMap()
+        {
+            if (_englishToPt != null)
+                return _englishToPt;
+
+            var map = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            try
+            {
+                var factory = SkillFactory.Factory;
+                if (factory != null)
+                {
+                    foreach (var skill in factory.SkillList.Values)
+                    {
+                        if (skill == null) continue;
+                        string dn = skill.GetDisplayName();
+                        if (!string.IsNullOrEmpty(skill.Name) && !string.IsNullOrEmpty(dn) && !string.Equals(skill.Name, dn, StringComparison.Ordinal))
+                            map[skill.Name] = dn;
+                        if (skill.Powers != null)
+                        {
+                            foreach (var power in skill.Powers.Values)
+                            {
+                                if (power == null) continue;
+                                string pdn = power.GetDisplayName();
+                                if (!string.IsNullOrEmpty(power.Name) && !string.IsNullOrEmpty(pdn) && !string.Equals(power.Name, pdn, StringComparison.Ordinal))
+                                    map[power.Name] = pdn;
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception) { }
+
+            if (map.Count > 0)
+                _englishToPt = map;
+            return map;
+        }
+
+        public static string TranslateSkillOrPowerName(string englishName)
+        {
+            if (string.IsNullOrEmpty(englishName))
+                return englishName;
+            var map = GetMap();
+            return map.TryGetValue(englishName, out var pt) ? pt : englishName;
+        }
+    }
+
+    [HarmonyPatch]
+    public static class SPNodeModernUITextPatch
+    {
+        private static readonly Regex ColoredTokenRegex = new Regex(@"(\{\{[GR]\|)([^{}|]+)(\}\})", RegexOptions.Compiled);
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(typeof(SPNode), "ModernUIText", new[] { typeof(GameObject) });
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+
+            string s = __result;
+            s = s.Replace("Strength", "Força")
+                 .Replace("Agility", "Agilidade")
+                 .Replace("Toughness", "Vigor")
+                 .Replace("Intelligence", "Inteligência")
+                 .Replace("Willpower", "Vontade");
+
+            s = ColoredTokenRegex.Replace(s, m =>
+            {
+                string inner = m.Groups[2].Value;
+                string pt = PortugueseSkillDisplayHelper.TranslateSkillOrPowerName(inner);
+                return m.Groups[1].Value + pt + m.Groups[3].Value;
+            });
+
+            __result = s;
+        }
+    }
+
+    [HarmonyPatch]
+    public static class SkillPurchaseConfirmNamePatch
+    {
+        private static readonly Regex BuyConfirmRegex = new Regex(
+            @"^(Tem certeza de que deseja comprar )(.+?)( por \{\{C\|)",
+            RegexOptions.Compiled);
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(
+                typeof(Popup),
+                "ShowYesNo",
+                new[] { typeof(string), typeof(string), typeof(bool), typeof(DialogResult) });
+        }
+
+        public static void Prefix(ref string Message)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Message))
+                return;
+
+            if (Message.StartsWith("Tem certeza de que deseja comprar ", StringComparison.Ordinal))
+            {
+                Message = BuyConfirmRegex.Replace(Message, m =>
+                    m.Groups[1].Value +
+                    PortugueseSkillDisplayHelper.TranslateSkillOrPowerName(m.Groups[2].Value) +
+                    m.Groups[3].Value);
             }
         }
     }
