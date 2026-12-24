@@ -79,7 +79,7 @@
   <!-- Molusco gigante (dimensão do molusco) -->
   <string Context="Mensagem Fixa" ID="You hear a shloop and then a hitch. Nothing happens.">Você ouve um shloop e depois um engasgo. Nada acontece.</string>
   <string Context="Mensagem Fixa" ID="You hear a shloop, and the world around you warps and shifts violently.">Você ouve um shloop, e o mundo ao seu redor se distorce e se desloca violentamente.</string>
-  <string Context="Mensagem Fixa" ID="One dram of {{neutronic|neutron}} flux evaporates from your inventory.">Uma dracma de fluxo de {{neutronic|nêutrons}} evapora do seu inventário.</string>
+  <string Context="Mensagem Fixa" ID="One dram of {{neutronic|neutron}} flux evaporates from your inventory.">Um dracma de fluxo de {{neutronic|nêutrons}} evapora do seu inventário.</string>
   <string Context="Mensagem Fixa" ID="In the midst of your disorientation, you find a passageway to another dimension.">Em meio à sua desorientação, você encontra uma passagem para outra dimensão.</string>
   <string Context="Mensagem Fixa" ID="You find a passageway back to your home dimension.">Você encontra uma passagem de volta à sua dimensão natal.</string>
   <string Context="Mensagem Fixa" ID="You hear a shloop and the world around you shifts.">Você ouve um shloop e o mundo ao seu redor se desloca.</string>
@@ -137,6 +137,8 @@
   <string Context="Mensagem Fixa" ID="* [fail] to penetrate your armor with *!">{1} {v:não consegue} penetrar sua armadura com {2}!</string>
   <string Context="Mensagem Fixa" ID="* [fail] to penetrate *'s armor*!">{1} {v:não consegue} penetrar a armadura de {2}{3}!</string>
   <string Context="Mensagem Fixa" ID="* [fail] to penetrate your armor*!">{1} {v:não consegue} penetrar sua armadura{2}!</string>
+  <string Context="Mensagem Fixa" ID="* [fail] to penetrate *'s armor!">{1} {v:não consegue} penetrar a armadura de {2}!</string>
+  <string Context="Mensagem Fixa" ID="* [fail] to penetrate your armor!">{1} {v:não consegue} penetrar sua armadura!</string>
   <string Context="Mensagem Fixa" ID="* goes wild!">{1} se perde!</string>
   <!-- Mutações -->
   <string Context="Mensagem Fixa" ID="Your genome enters an excited state!">Seu genoma entra em um estado de excitação!</string>

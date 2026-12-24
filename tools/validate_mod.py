@@ -40,8 +40,10 @@ def normalize_token(key: str) -> str:
     if m:
         return (m.group(1) or "").lower() + "<verbo>"
     # =x.name=, =x.the.name=, =x.a.name= são o mesmo nome com artigo diferente: trocar o artigo é tradução legítima.
-    # |possessive também pode ser removido em PT-BR (trocado por "de =x=").
-    key = re.sub(r"\|possessive\b", "", key.lower())
+    # |possessive pode ser removido ("de =x=") e |article pode migrar do adjetivo para o substantivo em PT-BR.
+    # .makeAndList é bug do jogo base 2.0.213.26 (LibrarianGiveBook); a tradução corrige para .andList.
+    key = re.sub(r"\|(possessive|article)\b", "", key.lower())
+    key = re.sub(r"\.makeandlist\b", ".andlist", key)
     return re.sub(r"\.(the|a|an)\.name\b", ".name", key)
 
 

@@ -18,14 +18,23 @@ namespace TraducaoPTBR.Language
         [VariableReplacer(new string[] { "gen", "genero" })]
         public static string Genero(VariableContext Context, GameObject Object)
         {
-            int n = Context.Parameters.Count;
-            string m = n > 0 ? Context.Parameters[0] : "o";
-            string f = n > 1 ? Context.Parameters[1] : "a";
-            string neu = n > 2 ? Context.Parameters[2] : "e";
-            string pm = n > 3 ? Context.Parameters[3] : m + "s";
-            string pf = n > 4 ? Context.Parameters[4] : f + "s";
-            string pn = n > 5 ? Context.Parameters[5] : PortugueseGender.ParaPluralNeutro(neu, pm);
-            string ilo = n > 6 ? Context.Parameters[6] : PortugueseGender.ParaI(neu);
+            var formas = new string[Context.Parameters.Count];
+            for (int i = 0; i < formas.Length; i++) formas[i] = Context.Parameters[i];
+            return Escolher(formas, Object);
+        }
+
+        /// Escolhe a forma (o, a, e, os, as...) pelo gênero do objeto. Sem objeto: masculino.
+        internal static string Escolher(string[] formas, GameObject Object)
+        {
+            int n = formas.Length;
+            string m = n > 0 ? formas[0] : "o";
+            string f = n > 1 ? formas[1] : "a";
+            string neu = n > 2 ? formas[2] : "e";
+            string pm = n > 3 ? formas[3] : m + "s";
+            string pf = n > 4 ? formas[4] : f + "s";
+            string pn = n > 5 ? formas[5] : PortugueseGender.ParaPluralNeutro(neu, pm);
+            string ilo = n > 6 ? formas[6] : PortugueseGender.ParaI(neu);
+            if (Object == null) return m;
             GeneroPT g;
             try { g = PortugueseGender.Classify(Object); }
             catch (Exception) { g = GeneroPT.Masculino; }

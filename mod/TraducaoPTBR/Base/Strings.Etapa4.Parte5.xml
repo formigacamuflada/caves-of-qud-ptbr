@@ -539,7 +539,7 @@
   <string Context="Shrine choose liquid choice" ID="=liquid.name=">=liquid.name=</string>
   <string Context="Shrine choose liquid popup title" ID="Choose a desecration liquid">Escolha um líquido para a profanação</string>
   <string Context="Shrine desecrate message log" ID="=subject.Does:desecrate= =object.the.name=.">=subject.Does:profana= =object.the.name=.</string>
-  <string Context="Shrine Desecrate needs liquids" ID="You need a dram of =liquids.either.or= to desecrate a shrine.">Você precisa de uma dracma de =liquids.either.or= para profanar um santuário.</string>
+  <string Context="Shrine Desecrate needs liquids" ID="You need a dram of =liquids.either.or= to desecrate a shrine.">Você precisa de um dracma de =liquids.either.or= para profanar um santuário.</string>
   <string Context="Shrine prayer message log" ID="=subject.Does:voice= a short prayer beneath =object.the.name=.">=subject.Does:faz= uma breve oração aos pés de =object.the.name=.</string>
 
   <!-- Encolhimento -->

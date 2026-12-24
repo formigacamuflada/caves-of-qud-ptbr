@@ -148,7 +148,7 @@
   <string Context="ModLanterned Description" ID="Lanterned: This item provides light.">Com lanterna: Este item fornece luz.</string>
   <string Context="ModLanterned Display Adjective" ID="{{lanterned|lanterned}}" OrderAdjust="0">{{lanterned|com lanterna}}</string>
   <string Context="ModLiquidCooled Already Full" ID="=subject.Does:are= already full of =volume.liquid.name=.">=subject.Does:já está= no limite de =volume.liquid.name=.</string>
-  <string Context="ModLiquidCooled Ask Amount Popup" ID="Supply =host.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)">Abastecer =host.the.name= com quantas dracmas de =liquid.name|strip=? (máx.=equals==amount=)</string>
+  <string Context="ModLiquidCooled Ask Amount Popup" ID="Supply =host.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)">Abastecer =host.the.name= com quantos dracmas de =liquid.name|strip=? (máx.=equals==amount=)</string>
   <string Context="ModLiquidCooled Colorful Volume" ID=" [{{=color=|=amount=}}]" Value=" [{{=color=|=amount=}}]" />
   <string Context="ModLiquidCooled Colorless Volume" ID=" [=amount=]" Value=" [=amount=]" />
   <string Context="ModLiquidCooled Description" ID="Liquid-cooled: This weapon's rate of fire is increased, but it requires pure water to function. When fired, there's a one in =chance= chance that 1 dram is consumed.">Refrigerado a líquido: A cadência de tiro desta arma é aumentada, mas ela requer água pura para funcionar. Ao disparar, há uma chance em =chance= de que 1 dracma seja consumida.</string>
@@ -493,6 +493,7 @@
   <string Context="Photosynthetic Skin DV Bonus Description" ID="camouflage">camuflagem</string>
 
   <!-- Categorias do inventário -->
+  <string Context="Physics (Inventory) Category" ID="*All">Tudo</string>
   <string Context="Physics (Inventory) Category" ID="Ammo">Munição</string>
   <string Context="Physics (Inventory) Category" ID="Applicators">Aplicadores</string>
   <string Context="Physics (Inventory) Category" ID="Armor">Armadura</string>
@@ -576,7 +577,7 @@
   <string Context="Physics InventoryActionEvent AddNotes Success" ID="Notes added.">Notas adicionadas.</string>
   <string Context="Physics InventoryActionEvent CleanItem NotOwnedConfirmation" ID="=subject.Does:are|strip= not owned by you. Are you sure you want to pour from =subject.them=?">=subject.Does:não pertence|strip= a você. Tem certeza de que deseja despejar o conteúdo?</string>
   <string Context="Physics InventoryActionEvent CleanItem PlayerDoesn'tHaveLiquid InBaseGameAlwaysWater ModsCouldHaveOrList" ID="You don't have any =cleaningLiquid= to clean =object.them|strip= with.">Você não tem =cleaningLiquid= para fazer a limpeza.</string>
-  <string Context="Physics InventoryActionEvent CleanItem WhereToGetLiquid Popup InBaseGameAlwaysWater ModsCouldHaveOrList" ID="[ {{W|Choose where to use a dram of =cleaningLiquid= from}} ]">[ {{W|Escolha de onde usar uma dracma de =cleaningLiquid=}} ]</string>
+  <string Context="Physics InventoryActionEvent CleanItem WhereToGetLiquid Popup InBaseGameAlwaysWater ModsCouldHaveOrList" ID="[ {{W|Choose where to use a dram of =cleaningLiquid= from}} ]">[ {{W|Escolha de onde usar um dracma de =cleaningLiquid=}} ]</string>
   <string Context="Physics InventoryActionEvent RemoveNotes NoNotes" ID="No notes found.">Nenhuma nota encontrada.</string>
   <string Context="Physics InventoryActionEvent RemoveNotes Success" ID="Notes removed.">Notas removidas.</string>
   <string Context="Physics ObjectEnteringCellEvent Can'tTraverseOnWorldMap" ID="=subject.Does:are= too difficult to traverse via the world map. You'll have to find your way on the surface.">=subject.Does:é= difícil demais de atravessar pelo mapa-múndi. Você terá de encontrar o caminho pela superfície.</string>

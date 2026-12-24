@@ -822,8 +822,8 @@ namespace TraducaoPTBR.Language
         {
             return AccessTools.Method(
                 typeof(Popup),
-                "ShowYesNo",
-                new[] { typeof(string), typeof(string), typeof(bool), typeof(DialogResult) });
+                nameof(Popup.ShowYesNo),
+                new[] { typeof(string), typeof(string), typeof(bool), typeof(DialogResult), typeof(Action<DialogResult>) });
         }
 
         public static void Prefix(ref string Message)
@@ -838,6 +838,143 @@ namespace TraducaoPTBR.Language
                     PortugueseSkillDisplayHelper.TranslateSkillOrPowerName(m.Groups[2].Value) +
                     m.Groups[3].Value);
             }
+        }
+    }
+
+    /// <summary>
+    /// Aplica contrações obrigatórias em português ("por os" -> "pelos", "de o" -> "do", etc.)
+    /// nas inscrições geradas por Tombstone.GetInscription() antes do enquadramento ASCII da lápide
+    /// (=engraving|tombstone=), preservando o alinhamento exato das bordas.
+    /// Também corrige lápides já gravadas em saves antigos ao inspecioná-las.
+    /// </summary>
+    [HarmonyPatch]
+    public static class TombstoneGetInscriptionContractionsPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(typeof(Tombstone), nameof(Tombstone.GetInscription), Type.EmptyTypes);
+        }
+
+        public static void Postfix(Tombstone __instance, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+
+            string updated = PortugueseGrammarHelper.ApplyContractions(__result);
+            if (!string.Equals(updated, __result, StringComparison.Ordinal))
+            {
+                __result = updated;
+                if (__instance != null)
+                    __instance.Inscription = updated;
+            }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class TombstoneShortDescriptionContractionsPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(
+                typeof(Tombstone),
+                nameof(Tombstone.HandleEvent),
+                new[] { typeof(GetShortDescriptionEvent) });
+        }
+
+        public static void Prefix(Tombstone __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null || string.IsNullOrEmpty(__instance.Inscription))
+                return;
+
+            string updated = PortugueseGrammarHelper.ApplyContractions(__instance.Inscription);
+            if (!string.Equals(updated, __instance.Inscription, StringComparison.Ordinal))
+            {
+                __instance.Inscription = updated;
+                __instance.BoxRendered = null;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Traduz o nome hardcoded "shrine to <sultão>" atribuído em SultanShrine.ShrineInitialize()
+    /// e VillageCoda.SetStatueVisuals() para "santuário de <sultão>", incluindo correção de
+    /// santuários já gravados em saves antigos ao atualizar pontos de interesse / inspeção.
+    /// </summary>
+    public static class PortugueseShrineHelper
+    {
+        public static void FixShrineDisplayName(GameObject obj)
+        {
+            if (obj?.Render == null) return;
+            string name = obj.Render.DisplayName;
+            if (!string.IsNullOrEmpty(name) && name.StartsWith("shrine to ", StringComparison.OrdinalIgnoreCase))
+            {
+                obj.Render.DisplayName = "santuário de " + name.Substring("shrine to ".Length);
+            }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class SultanShrineNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(typeof(SultanShrine), nameof(SultanShrine.ShrineInitialize), Type.EmptyTypes);
+        }
+
+        public static void Postfix(SultanShrine __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance?.ParentObject == null)
+                return;
+
+            PortugueseShrineHelper.FixShrineDisplayName(__instance.ParentObject);
+        }
+    }
+
+    [HarmonyPatch]
+    public static class SultanShrinePoiNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(
+                typeof(SultanShrine),
+                nameof(SultanShrine.HandleEvent),
+                new[] { typeof(GetPointsOfInterestEvent) });
+        }
+
+        public static void Prefix(SultanShrine __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance?.ParentObject == null)
+                return;
+
+            PortugueseShrineHelper.FixShrineDisplayName(__instance.ParentObject);
+        }
+    }
+
+    [HarmonyPatch]
+    public static class VillageCodaStatueNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.ZoneBuilders.VillageCoda");
+            return type == null ? null : AccessTools.Method(type, "SetStatueVisuals", new[] { typeof(GameObject) });
+        }
+
+        public static void Postfix(GameObject Object)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || Object == null)
+                return;
+
+            PortugueseShrineHelper.FixShrineDisplayName(Object);
         }
     }
 }

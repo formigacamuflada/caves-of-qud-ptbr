@@ -144,7 +144,7 @@
 
   <!-- Ritual da água, ingredientes e porções -->
   <string Context="WaterRitualDiscount Types TinkerRecipe" ID="learning tinker blueprints">aprender esquemas de artefataria</string>
-  <string Context="Liquid Volume - Cooking effects description appendix" ID="Adds =types.orList= effects to cooked meals.">Adiciona efeitos de =types.orList= às refeições preparadas.</string>
+  <string Context="Liquid Volume - Cooking effects description appendix" ID="Adds =types.orList= effects to cooked meals.">Adiciona efeitos =types.orList= às refeições preparadas.</string>
   <string Context="CookingRecipeComponents Domain ingredientType display name" ID="=amount|color#amountColor= =amount.pluralize:serving= of =ingredientType=">=amount|color#amountColor= =amount.pluralize:porção= de =ingredientType=</string>
   <string Context="CookingRecipeComponents Domain player tries to cook but doesn't have enough" ID="You don't have enough =ingredientType=.">Você não tem =ingredientType= suficiente.</string>
   <string Context="CookingRecipeComponents Blueprint ingredient display name" ID="=amount|color#amountColor= =amount.pluralize:serving= of =ingredientDisplayName=">=amount|color#amountColor= =amount.pluralize:porção= de =ingredientDisplayName=</string>
@@ -154,8 +154,8 @@
   <string Context="CookingRecipeComponents Liquid ingredient display name" ID="=liquid.drams.of.liquid#amount#color=">=liquid.drams.of.liquid#amount#color=</string>
   <string Context="CookingRecipeComponents Liquid player tries to cook but doesn't have enough" ID="You don't have enough =liquid.name=.">Você não tem =liquid.name= suficiente.</string>
   <string Context="PreparedCookingIngredient DisplayName Tag Serving Count" ID="[=charges|color:C= cooking =charges.pluralize:serving=]" OrderAdjust="0">[=charges|color:C= =charges.pluralize:porção= para cozinhar]</string>
-  <string Context="PreparedCookingIngredient Description Postfix" ID="Adds =ingredientTypes.orList= effects to cooked meals.">Adiciona efeitos de =ingredientTypes.orList= às refeições preparadas.</string>
+  <string Context="PreparedCookingIngredient Description Postfix" ID="Adds =ingredientTypes.orList= effects to cooked meals.">Adiciona efeitos =ingredientTypes.orList= às refeições preparadas.</string>
   <string Context="PreparedCookingIngredient Stacker Display" ID="[=servings|color:C= =servings.pluralize:serving=] =times.x.multiple=">[=servings|color:C= =servings.pluralize:porção=] =times.x.multiple=</string>
-  <string Context="Cooking .cookingIngredientName - liquid" ID="a dram of =item.liquid.name=">uma dracma de =item.liquid.name=</string>
-  <string Context="Cooking a.cookingIngredientName - liquid" ID="a dram of =item.liquid.name=">uma dracma de =item.liquid.name=</string>
+  <string Context="Cooking .cookingIngredientName - liquid" ID="a dram of =item.liquid.name=">um dracma de =item.liquid.name=</string>
+  <string Context="Cooking a.cookingIngredientName - liquid" ID="a dram of =item.liquid.name=">um dracma de =item.liquid.name=</string>
 </strings>

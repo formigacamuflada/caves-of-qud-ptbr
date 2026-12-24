@@ -471,7 +471,7 @@
   </object>
   <object Name="Stairs" Load="Merge">
     <part Name="Render" DisplayName="escada" />
-    <xtagGrammar massNoun="false" Gender="F" />
+    <xtagGrammar massNoun="false" Gender="F" adjunctNoun="lance" />
   </object>
   <object Name="StairsUp" Load="Merge">
     <part Name="Render" DisplayName="escada para cima" />
@@ -495,14 +495,14 @@
     <xtagGrammar massNoun="false" Gender="M" />
   </object>
   <object Name="Air" Load="Merge">
-    <part Name="Render" DisplayName="ar livre" />
+    <part Name="Render" DisplayName="céu aberto" />
     <part Name="StairsDown" PullMessage="Você cai!" JumpPrompt="Parece uma queda terrivelmente longa. Tem certeza de que quer pular?" />
     <part Name="Description" Short="O espaço está esvaziado de impedimentos sólidos." />
     <tag Name="FallPreposition" Value="por" />
     <xtagGrammar massNoun="true" Gender="M" />
   </object>
   <object Name="Pit" Load="Merge">
-    <part Name="Render" DisplayName="ar livre" />
+    <part Name="Render" DisplayName="céu aberto" />
     <part Name="StairsDown" PullMessage="Você desce aos tropeços por uma saliência escarpada." JumpPrompt="Parece uma queda terrivelmente longa. Tem certeza de que quer pular?" />
     <part Name="Description" Short="O espaço está esvaziado de impedimentos sólidos." />
     <xtagGrammar massNoun="true" Gender="M" />

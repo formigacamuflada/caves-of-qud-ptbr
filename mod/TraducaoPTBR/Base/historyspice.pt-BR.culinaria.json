@@ -15,15 +15,15 @@
         "=^:pinchOf.!random= =^:terrain.$terrain.someIngredients.!random=",
         "=^:pinchOf.!random= =^:terrain.$terrain.someIngredients.!random= =spice:adjectives.!random=",
         "=^:terrain.$terrain.aIngredients.!random|article=",
-        "=spice:adjectives.!random|article= =^:terrain.$terrain.aIngredients.!random=",
+        "=^:terrain.$terrain.aIngredients.!random|article= =spice:adjectives.!random=",
         "=^:pinchOf.!random= =^:terrain.$terrain.someIngredients.!random=",
         "=^:pinchOf.!random= =^:terrain.$terrain.someIngredients.!random= =spice:adjectives.!random=",
         "=^:terrain.$terrain.aIngredients.!random|article=",
-        "=spice:adjectives.!random|article= =^:terrain.$terrain.aIngredients.!random=",
+        "=^:terrain.$terrain.aIngredients.!random|article= =spice:adjectives.!random=",
         "=^:pinchOf.!random= =^:terrain.General.someIngredients.!random=",
         "=^:pinchOf.!random= =^:terrain.General.someIngredients.!random= =spice:adjectives.!random=",
         "=^:terrain.General.aIngredients.!random|article=",
-        "=spice:adjectives.!random|article= =^:terrain.General.aIngredients.!random="
+        "=^:terrain.General.aIngredients.!random|article= =spice:adjectives.!random="
       ],
       "pinchOf=": [
         "uma pitada de",
@@ -909,12 +909,12 @@
         ],
         "preposition=": [
           "com",
-          "dentro de",
-          "em cima de",
+          "em",
+          "sobre",
           "com",
           "com",
           "em",
-          "sobre"
+          "sob"
         ],
         "suffix=": [
           "recheado",

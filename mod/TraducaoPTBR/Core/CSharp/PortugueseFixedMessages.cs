@@ -31,6 +31,103 @@ namespace TraducaoPTBR.Language
 
         /// Mensagens fixas falam com o jogador: {g:o:a:e} concorda com ele.
         public static string Traduzir(string msg) => Tabela.Traduzir(msg, XRL.The.Player);
+
+        private static readonly Regex DanoDeFonteRegex = new Regex(
+            @"^(.+?) (takes?) (no|\d+) damage from (.+)$",
+            RegexOptions.Compiled);
+
+        // Todas as 25 fontes "from %t ..." de TakeDamage no código do jogo: (substantivo PT, "de+art", "de+poss").
+        private static readonly Dictionary<string, (string Nome, string DeArt, string DeSeu)> FontesDeDano =
+            new Dictionary<string, (string, string, string)>(StringComparer.OrdinalIgnoreCase)
+            {
+                { "adrenal stress!", ("estresse adrenal!", "do", "do seu") },
+                { "attack.", ("ataque.", "do", "do seu") },
+                { "charge!", ("investida!", "da", "da sua") },
+                { "cryokinesis!", ("criocinese!", "da", "da sua") },
+                { "damage reflection!", ("reflexão de dano!", "da", "da sua") },
+                { "digestive enzymes!", ("enzimas digestivas!", "das", "das suas") },
+                { "electrical discharge!", ("descarga elétrica!", "da", "da sua") },
+                { "explosion!", ("explosão!", "da", "da sua") },
+                { "failed assault on the structure of spacetime.", ("investida fracassada contra a estrutura do espaço-tempo.", "da", "da sua") },
+                { "flames!", ("chamas!", "das", "das suas") },
+                { "flaming weapon!", ("arma flamejante!", "da", "da sua") },
+                { "freeze!", ("congelamento!", "do", "do seu") },
+                { "freezing effect!", ("efeito congelante!", "do", "do seu") },
+                { "freezing weapon!", ("arma congelante!", "da", "da sua") },
+                { "impalement.", ("empalamento.", "do", "do seu") },
+                { "passage!", ("passagem!", "da", "da sua") },
+                { "projectile.", ("projétil.", "do", "do seu") },
+                { "pummeling!", ("espancamento!", "do", "do seu") },
+                { "pyrokinesis!", ("pirocinese!", "da", "da sua") },
+                { "scalding steam!", ("vapor escaldante!", "do", "do seu") },
+                { "spores!", ("esporos!", "dos", "dos seus") },
+                { "stunning force!", ("força atordoante!", "da", "da sua") },
+                { "thorns.", ("espinhos.", "dos", "dos seus") },
+                { "tiny spines!", ("espinhos diminutos!", "dos", "dos seus") },
+                { "{{g|poison}}!", ("{{g|veneno}}!", "do", "do seu") },
+            };
+
+        internal static bool TentarTraduzirDanoDeFonte(string s, out string traduzida)
+        {
+            traduzida = null;
+            if (string.IsNullOrEmpty(s) || s.IndexOf(" damage from ", StringComparison.Ordinal) < 0)
+                return false;
+
+            var m = DanoDeFonteRegex.Match(s);
+            if (!m.Success) return false;
+
+            string sujRaw = m.Groups[1].Value;
+            string verbEn = m.Groups[2].Value;
+            string qtd = m.Groups[3].Value;
+            string fonteRaw = m.Groups[4].Value;
+
+            string complemento = null;
+            if (FontesDeDano.TryGetValue(fonteRaw, out var bare))
+            {
+                complemento = bare.DeArt + " " + bare.Nome;
+            }
+            else if (fonteRaw.StartsWith("your ", StringComparison.OrdinalIgnoreCase) &&
+                     FontesDeDano.TryGetValue(fonteRaw.Substring(5), out var seu))
+            {
+                complemento = seu.DeSeu + " " + seu.Nome;
+            }
+            else
+            {
+                int idx = fonteRaw.IndexOf("'s ", StringComparison.Ordinal);
+                int sepLen = 3;
+                if (idx < 0)
+                {
+                    idx = fonteRaw.IndexOf("' ", StringComparison.Ordinal);
+                    sepLen = 2;
+                }
+                if (idx > 0 && FontesDeDano.TryGetValue(fonteRaw.Substring(idx + sepLen), out var deAlguem))
+                {
+                    string dono = fonteRaw.Substring(0, idx);
+                    string nomeSemPont = deAlguem.Nome;
+                    char pont = nomeSemPont[nomeSemPont.Length - 1];
+                    string corpo = (pont == '!' || pont == '.') ? nomeSemPont.Substring(0, nomeSemPont.Length - 1) : nomeSemPont;
+                    string fim = (pont == '!' || pont == '.') ? pont.ToString() : "";
+                    complemento = deAlguem.DeArt + " " + corpo + " de " + dono + fim;
+                }
+            }
+
+            if (complemento == null) return false;
+
+            bool ehVoce = string.Equals(sujRaw, "You", StringComparison.OrdinalIgnoreCase) ||
+                          string.Equals(sujRaw, "Você", StringComparison.OrdinalIgnoreCase);
+            string sujeito = ehVoce ? "Você" : sujRaw;
+            bool plural = !ehVoce && string.Equals(verbEn, "take", StringComparison.OrdinalIgnoreCase);
+
+            if (string.Equals(qtd, "no", StringComparison.OrdinalIgnoreCase))
+            {
+                traduzida = sujeito + (plural ? " não sofrem dano " : " não sofre dano ") + complemento;
+            }
+            else
+            {
+                traduzida = sujeito + (plural ? " sofrem " : " sofre ") + qtd + " de dano " + complemento;
+            }
+            return true;
+        }
     }
 
     /// <summary>
@@ -328,6 +425,22 @@ namespace TraducaoPTBR.Language
         private string TraduzirCorpo(string s, GameObject dono)
         {
             if (Exatas.TryGetValue(s, out string e)) return Genero(e, dono);
+            if (Contexto == PortugueseFixedMessages.Contexto)
+            {
+                const string sepAutoEquip = " You can't auto-equip ";
+                int idxAe = s.IndexOf(sepAutoEquip, StringComparison.Ordinal);
+                if (idxAe > 0)
+                {
+                    string parte1 = s.Substring(0, idxAe);
+                    string parte2 = s.Substring(idxAe + 1);
+                    string t1 = TraduzirCorpo(parte1, dono) ?? parte1;
+                    string t2 = TraduzirCorpo(parte2, dono) ?? parte2;
+                    if (t1 != parte1 || t2 != parte2)
+                        return t1 + " " + t2;
+                }
+                if (PortugueseBodyParts.TentarTraduzirBrotamento(s, out string brot)) return brot;
+                if (PortugueseFixedMessages.TentarTraduzirDanoDeFonte(s, out string dano)) return dano;
+            }
             if (Padroes.Count == 0) return null;
             return TentarPadroes(s, dono);
         }

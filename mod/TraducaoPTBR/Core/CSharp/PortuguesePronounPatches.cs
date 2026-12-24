@@ -4,6 +4,8 @@ using System.Reflection;
 using HarmonyLib;
 using XRL.Language;
 using XRL.World;
+using XRL.World.Text;
+using XRL.World.Text.Delegates;
 
 namespace TraducaoPTBR.Language
 {
@@ -193,6 +195,134 @@ namespace TraducaoPTBR.Language
                         Pick(g, "si mesmo", "si mesma", "si mesmo", "si mesmo", "si mesmi", "si mesmos", "si mesmas", "si mesmos")
                     };
                 default: return null; // JaTraduzido / Jogador: o XML do mod já cuida
+            }
+        }
+
+        public static GeneroPT ClassifyProvider(IPronounProvider provider, string fallbackName = null)
+        {
+            if (provider == null)
+            {
+                if (!string.IsNullOrEmpty(fallbackName))
+                {
+                    TranslatorPortuguese.ResolveGenderAndNumber(null, fallbackName, out bool fem, out bool pl);
+                    if (pl) return fem ? GeneroPT.PluralFeminino : GeneroPT.PluralMasculino;
+                    return fem ? GeneroPT.Feminino : GeneroPT.Masculino;
+                }
+                return GeneroPT.Masculino;
+            }
+            string name = provider.Name?.ToLowerInvariant() ?? string.Empty;
+            switch (name)
+            {
+                case "male":
+                case "hindren male":
+                    return GeneroPT.Masculino;
+                case "female":
+                case "hindren female":
+                    return GeneroPT.Feminino;
+                case "nonspecific":
+                case "hartind":
+                    return GeneroPT.Neutro;
+                case "elverson":
+                    return GeneroPT.NeutroIle;
+                case "plural":
+                case "collective":
+                    return GeneroPT.PluralNeutro;
+                case "males":
+                    return GeneroPT.PluralMasculino;
+                case "females":
+                    return GeneroPT.PluralFeminino;
+                case "neuterperson":
+                    return GeneroPT.NeutroIlo;
+                case "neuter":
+                    if (!string.IsNullOrEmpty(fallbackName))
+                    {
+                        TranslatorPortuguese.ResolveGenderAndNumber(null, fallbackName, out bool fem, out bool pl);
+                        if (pl) return fem ? GeneroPT.PluralFeminino : GeneroPT.PluralMasculino;
+                        return fem ? GeneroPT.Feminino : GeneroPT.Masculino;
+                    }
+                    return GeneroPT.Masculino;
+            }
+
+            if (!(provider is Gender))
+            {
+                switch (KindOf(provider))
+                {
+                    case PronounKind.Divino:
+                    case PronounKind.Masculino: return GeneroPT.Masculino;
+                    case PronounKind.Feminino: return GeneroPT.Feminino;
+                    case PronounKind.Ile: return GeneroPT.NeutroIle;
+                    case PronounKind.Ilo: return GeneroPT.NeutroIlo;
+                    case PronounKind.Plural: return GeneroPT.PluralNeutro;
+                    case PronounKind.Coisa:
+                        if (!string.IsNullOrEmpty(fallbackName))
+                        {
+                            TranslatorPortuguese.ResolveGenderAndNumber(null, fallbackName, out bool fem, out bool pl);
+                            if (pl) return fem ? GeneroPT.PluralFeminino : GeneroPT.PluralMasculino;
+                            return fem ? GeneroPT.Feminino : GeneroPT.Masculino;
+                        }
+                        return GeneroPT.Masculino;
+                    case PronounKind.JaTraduzido:
+                        switch (provider.Subjective?.ToLowerInvariant())
+                        {
+                            case "ele": return GeneroPT.Masculino;
+                            case "ela": return GeneroPT.Feminino;
+                            case "eles": return GeneroPT.PluralMasculino;
+                            case "elas": return GeneroPT.PluralFeminino;
+                            case "elus": return GeneroPT.PluralNeutro;
+                            case "ile": return GeneroPT.NeutroIle;
+                            case "ilo": return GeneroPT.NeutroIlo;
+                            case "elu":
+                                return name.StartsWith("elu/elu/") || name.StartsWith("sie/")
+                                    ? GeneroPT.NeutroLe
+                                    : GeneroPT.Neutro;
+                            default: return GeneroPT.Neutro;
+                        }
+                    case PronounKind.Elu:
+                        return name.StartsWith("sie/") ? GeneroPT.NeutroLe : GeneroPT.Neutro;
+                    default: return GeneroPT.Neutro;
+                }
+            }
+
+            if (provider.Plural) return GeneroPT.PluralNeutro;
+            if (provider.PseudoPlural) return GeneroPT.Neutro;
+            string subj = provider.Subjective?.ToLowerInvariant();
+            if (subj == "she") return GeneroPT.Feminino;
+            if (subj == "he") return GeneroPT.Masculino;
+            return GeneroPT.Masculino;
+        }
+
+        public static string[] FormasForProvider(IPronounProvider p, string fallbackName = null)
+        {
+            if (p == null) return null;
+            if (p is Gender)
+            {
+                GeneroPT g = ClassifyProvider(p, fallbackName);
+                return new[]
+                {
+                    Pick(g, "ele", "ela", "elu", "ile", "ilo", "eles", "elas", "elus"),
+                    Pick(g, "dele", "dela", "delu", "dile", "dilo", "deles", "delas", "delus"),
+                    Pick(g, "si mesmo", "si mesma", "si mesme", "si mesme", "si mesmi", "si mesmos", "si mesmas", "si mesmes")
+                };
+            }
+            switch (KindOf(p))
+            {
+                case PronounKind.Divino: return new[] { "Ele", "Dele", "Si Mesmo" };
+                case PronounKind.Masculino: return new[] { "ele", "dele", "si mesmo" };
+                case PronounKind.Feminino: return new[] { "ela", "dela", "si mesma" };
+                case PronounKind.Plural: return new[] { "elus", "delus", "si mesmes" };
+                case PronounKind.Ilu: return new[] { "ilu", "dilu", "si mesme" };
+                case PronounKind.Ile: return new[] { "ile", "dile", "si mesme" };
+                case PronounKind.Ilo: return new[] { "ilo", "dilo", "si mesmi" };
+                case PronounKind.Elu: return new[] { "elu", "delu", "si mesme" };
+                case PronounKind.Coisa:
+                    GeneroPT g = ClassifyProvider(p, fallbackName);
+                    return new[]
+                    {
+                        Pick(g, "ele", "ela", "ele", "ele", "ilo", "eles", "elas", "eles"),
+                        Pick(g, "dele", "dela", "dele", "dele", "dilo", "deles", "delas", "deles"),
+                        Pick(g, "si mesmo", "si mesma", "si mesmo", "si mesmo", "si mesmi", "si mesmos", "si mesmas", "si mesmos")
+                    };
+                default: return null;
             }
         }
 
@@ -400,7 +530,7 @@ namespace TraducaoPTBR.Language
         }
 
         /// Termos de tratamento do Genders.xml / PronounSets.xml (inglês) → português.
-        private static string TranslateTerm(string english, GeneroPT g)
+        internal static string TranslateTerm(string english, GeneroPT g)
         {
             switch (english.Trim().ToLowerInvariant())
             {
@@ -448,6 +578,133 @@ namespace TraducaoPTBR.Language
                 case "parents":
                 case "progenitors": return "progenitores";
                 default: return null; // termo desconhecido (mod/gerado): mantém o original
+            }
+        }
+    }
+
+    /// <summary>
+    /// Pronomes, artigos e termos de GenderedNounReplacers (=person.Subjective=, =person.objective=,
+    /// =person.possessive=, =person.a.name=, =person.t=, =person.is=...) usados em HistoricEvents
+    /// (como CorruptAdministrator, BecomesKnownFor e FoundAsBabe).
+    /// </summary>
+    [HarmonyPatch]
+    public static class PortugueseGenderedNounReplacerPatch
+    {
+        private static readonly string[] SupportedMethods =
+        {
+            "Subjective", "Objective", "Possessive", "SubstantivePossessive", "Reflexive",
+            "PersonTerm", "ImmaturePersonTerm", "FormalAddressTerm", "OffspringTerm", "SiblingTerm", "ParentTerm",
+            "IndicativeProximal", "IndicativeDistal",
+            "WithDefiniteArticle", "WithIndefiniteArticle", "WithIndefiniteArticleIfPlural", "IndefiniteArticle",
+            "Is", "Itis"
+        };
+
+        public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
+
+        public static IEnumerable<MethodBase> TargetMethods()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Text.Delegates.GenderedNounReplacers");
+            if (type == null) yield break;
+            foreach (var m in type.GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.DeclaredOnly))
+            {
+                if (Array.IndexOf(SupportedMethods, m.Name) < 0) continue;
+                var ps = m.GetParameters();
+                if (m.ReturnType == typeof(string) && ps.Length == 2 && ps[1].ParameterType == typeof(GenderedNoun))
+                    yield return m;
+            }
+        }
+
+        public static void Postfix(MethodBase __originalMethod, VariableContext Context, GenderedNoun Noun, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+            try
+            {
+                string method = __originalMethod.Name;
+                bool capital = (Context != null && Context.Capitalize) || (__result.Length > 0 && char.IsUpper(__result[0]));
+                GeneroPT g = PortugueseGender.ClassifyProvider(Noun.Pronouns, Noun.Name);
+                string[] f = PortugueseGender.FormasForProvider(Noun.Pronouns, Noun.Name);
+                string pt = null;
+
+                switch (method)
+                {
+                    case "Subjective":
+                    case "Objective":
+                        if (f != null) pt = f[0];
+                        break;
+                    case "Possessive":
+                        if (f != null) pt = f[0] == "Ele" ? "Seu" : "seu";
+                        break;
+                    case "SubstantivePossessive":
+                        if (f != null) pt = f[1];
+                        break;
+                    case "Reflexive":
+                        if (f != null) pt = f[2];
+                        break;
+                    case "PersonTerm":
+                    case "ImmaturePersonTerm":
+                    case "FormalAddressTerm":
+                    case "OffspringTerm":
+                    case "SiblingTerm":
+                    case "ParentTerm":
+                        pt = PortuguesePronounReplacerPatch.TranslateTerm(__result, g);
+                        break;
+                    case "IndicativeProximal":
+                        pt = PortugueseGender.Pick(g, "este", "esta", "estu", "estu", "isto", "estes", "estas", "estus");
+                        break;
+                    case "IndicativeDistal":
+                        pt = PortugueseGender.Pick(g, "aquele", "aquela", "aquelu", "aquelu", "aquilo", "aqueles", "aquelas", "aquelus");
+                        break;
+                    case "Is":
+                        pt = PortugueseGender.IsPlural(g) ? "estão" : "está";
+                        break;
+                    case "Itis":
+                        if (f != null)
+                            pt = f[0] + (PortugueseGender.IsPlural(g) ? " estão" : " está");
+                        break;
+                    case "WithDefiniteArticle":
+                        if (!Noun.Proper && !string.IsNullOrEmpty(Noun.Name))
+                        {
+                            TranslatorPortuguese.ResolveGenderAndNumber(null, Noun.Name, out bool fem, out bool wordPl);
+                            bool pl = wordPl || (Noun.Pronouns != null && Noun.Pronouns.Plural);
+                            string art = pl ? (fem ? "as" : "os") : (fem ? "a" : "o");
+                            __result = (Context != null && Context.Capitalize ? PortugueseGender.Capitalize(art) : art) + " " + Noun.Name;
+                        }
+                        return;
+                    case "WithIndefiniteArticle":
+                        if (!Noun.Proper && !string.IsNullOrEmpty(Noun.Name))
+                        {
+                            TranslatorPortuguese.ResolveGenderAndNumber(null, Noun.Name, out bool fem, out bool wordPl);
+                            bool pl = wordPl || (Noun.Pronouns != null && Noun.Pronouns.Plural);
+                            string art = pl ? (fem ? "umas" : "uns") : (fem ? "uma" : "um");
+                            __result = (Context != null && Context.Capitalize ? PortugueseGender.Capitalize(art) : art) + " " + Noun.Name;
+                        }
+                        return;
+                    case "WithIndefiniteArticleIfPlural":
+                        if (!Noun.Proper && !string.IsNullOrEmpty(Noun.Name) &&
+                            !(Noun.Pronouns != null && (Noun.Pronouns.Plural || Noun.Pronouns.PseudoPlural)))
+                        {
+                            TranslatorPortuguese.ResolveGenderAndNumber(null, Noun.Name, out bool fem, out bool wordPl);
+                            string art = wordPl ? (fem ? "umas" : "uns") : (fem ? "uma" : "um");
+                            __result = (Context != null && Context.Capitalize ? PortugueseGender.Capitalize(art) : art) + " " + Noun.Name;
+                        }
+                        return;
+                    case "IndefiniteArticle":
+                        if (!Noun.Proper)
+                        {
+                            TranslatorPortuguese.ResolveGenderAndNumber(null, Noun.Name ?? string.Empty, out bool fem, out bool wordPl);
+                            bool pl = wordPl || (Noun.Pronouns != null && Noun.Pronouns.Plural);
+                            string art = pl ? (fem ? "umas " : "uns ") : (fem ? "uma " : "um ");
+                            __result = Context != null && Context.Capitalize ? PortugueseGender.Capitalize(art) : art;
+                        }
+                        return;
+                }
+
+                if (!string.IsNullOrEmpty(pt))
+                    __result = capital ? PortugueseGender.Capitalize(pt) : pt;
+            }
+            catch (Exception)
+            {
             }
         }
     }

@@ -26,7 +26,30 @@ namespace TraducaoPTBR.Language
         public static void Prefix(ref string Name)
         {
             if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Name)) return;
-            if (PortugueseDidX.BuscarSemLog(null, Name, out string pt)) Name = pt;
+            if (PortugueseDidX.BuscarSemLog(null, Name, out string pt))
+            {
+                Name = pt;
+                return;
+            }
+            if (Name == "Fly")
+            {
+                Name = "Voar";
+                return;
+            }
+            int idxParen = Name.IndexOf(" (", StringComparison.Ordinal);
+            if (idxParen > 0)
+            {
+                string baseName = Name.Substring(0, idxParen);
+                string suffix = Name.Substring(idxParen);
+                if (baseName == "Fly")
+                {
+                    Name = "Voar" + suffix;
+                }
+                else if (PortugueseDidX.BuscarSemLog(null, baseName, out string basePt))
+                {
+                    Name = basePt + suffix;
+                }
+            }
         }
     }
 

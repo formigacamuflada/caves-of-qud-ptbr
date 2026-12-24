@@ -115,8 +115,14 @@
   <string Context="Mensagem Fixa" ID="You are stuck!">Você está pres{g:o:a:e}!</string>
   <string Context="Mensagem Fixa" ID="You are agarrado!">Você está agarrad{g:o:a:e}!</string>
 
-  <!-- Equipar automaticamente (Inventory) -->
+  <!-- Equipar automaticamente (Inventory) e Rusted.cs:129 -->
   <string Context="Mensagem Fixa" ID="You can't auto-equip *.">Você não consegue equipar {1} automaticamente.</string>
+  <string Context="Mensagem Fixa" ID="* You can't auto-equip *.">{1} Você não consegue equipar {2} automaticamente.</string>
+  <string Context="Mensagem Fixa" ID="You can't equip *, ela está badly rusted!">Você não pode equipar {1}, ela está muito enferrujada!</string>
+  <string Context="Mensagem Fixa" ID="You can't equip *, ele está badly rusted!">Você não pode equipar {1}, ele está muito enferrujado!</string>
+  <string Context="Mensagem Fixa" ID="You can't equip *, elas estão badly rusted!">Você não pode equipar {1}, elas estão muito enferrujadas!</string>
+  <string Context="Mensagem Fixa" ID="You can't equip *, eles estão badly rusted!">Você não pode equipar {1}, eles estão muito enferrujados!</string>
+  <string Context="Mensagem Fixa" ID="You can't equip *, * badly rusted!">Você não pode equipar {1}, {2} em estado avançado de ferrugem!</string>
 
   <!-- Janela de nível de mutação e de atributo (StatusScreen.cs / BaseMutation.cs), traduzida linha a linha.
        O "*" inicial das linhas "* This ..." é o próprio asterisco do jogo (casa com o curinga e volta em {1}). -->
@@ -203,13 +209,19 @@
   <string Context="Mensagem Fixa" ID="You rifle through *, but you find nothing.">Você revira {1}, mas não encontra nada.</string>
   <string Context="Mensagem Fixa" ID="Você revira *, but you find nothing.">Você revira {1}, mas não encontra nada.</string>
   <string Context="Mensagem Fixa" ID="You swell with the inspiration to name your *. Do you wish to?">Você sente uma onda de inspiração para dar um nome a {1}. Deseja fazer isso?</string>
-  <string Context="Mensagem Fixa" ID="You select the name '*' for *. Choose a color for it.">Você escolhe o nome '{1}' para {2}. Escolha uma cor para ele.</string>
+  <string Context="Mensagem Fixa" ID="What would you like to name?">O que você gostaria de batizar?</string>
+  <string Context="Mensagem Fixa" ID="Rename *.">Renomear {1}.</string>
+  <string Context="Mensagem Fixa" ID="Enter a new name for *.">Digite um novo nome para {1}.</string>
+  <string Context="Mensagem Fixa" ID="You select the name '*' for *. Choose a color for it.">Você escolhe o nome '{1}' para {2}. Escolha uma cor.</string>
+  <string Context="Mensagem Fixa" ID="You select the name '*' for *. Choose a color for them.">Você escolhe o nome '{1}' para {2}. Escolha uma cor.</string>
   <string Context="Mensagem Fixa" ID="You name * '*'.">Você batiza {1} de '{2}'.</string>
+  <string Context="Mensagem Fixa" ID="Choose one of *'s abilities to forbid or allow.">Escolha uma das habilidades de {1} para proibir ou permitir.</string>
+  <string Context="Mensagem Fixa" ID="Choose one of *' abilities to forbid or allow.">Escolha uma das habilidades de {1} para proibir ou permitir.</string>
   <string Context="Mensagem Fixa" ID="You don't have a high enough reputation with *.">Sua reputação com {1} não é alta o bastante.</string>
 
   <!-- Zelote dos Mecanimistas (SixDayZealot.cs): falas fixas. Nomes de lugar (Argent Well) ficam para a Etapa 6. -->
   <string Context="Mensagem Fixa" ID="The zealot mumbles inaudibly, encased in ice.">O zelote murmura algo inaudível, preso no gelo.</string>
-  <string Context="Mensagem Fixa" ID="The zealot yells {{W|'Make an offering at the Argent Well! Pay homage to your Fathers!'}}">O zelote grita {{W|'Faça uma oferenda no Argent Well! Preste homenagem aos seus Pais!'}}</string>
+  <string Context="Mensagem Fixa" ID="The zealot yells {{W|'Make an offering at the Argent Well! Pay homage to your Fathers!'}}">O zelote grita {{W|'Faça uma oferenda no Poço Argênteo! Preste homenagem aos seus Pais!'}}</string>
   <string Context="Mensagem Fixa" ID="The zealot yells {{W|'Cast down your artifacts! You are not worthy of their make!'}}">O zelote grita {{W|'Abandone seus artefatos! Você não merece obra tão sagrada!'}}</string>
   <string Context="Mensagem Fixa" ID="The zealot yells {{W|'Piety compels you to deliver your sacred relics to the priests in the cathedral! Cleanse them of your filth!'}}">O zelote grita {{W|'A piedade exige que você entregue suas relíquias sagradas aos sacerdotes da catedral! Purifique-as da sua imundície!'}}</string>
   <string Context="Mensagem Fixa" ID="The zealot yells {{W|'The Machine commands that you exorcise robots and bring their sacred husks here!'}}">O zelote grita {{W|'A Máquina ordena que você exorcize os robôs e traga para cá suas carcaças sagradas!'}}</string>
@@ -250,6 +262,7 @@
   <string Context="Mensagem Fixa" ID="* [hit] you (x*) * for * damage!">{1} {v:acerta} você (x{2}) {3}, causando {4} de dano!</string>
   <string Context="Mensagem Fixa" ID="* [slip] on the slime!">{1} {v:escorrega} na gosma!</string>
   <string Context="Mensagem Fixa" ID="You regain your bearings.">Você se reorienta.</string>
+  <string Context="Mensagem Fixa" ID="You recognize the area and stop being lost!">Você reconhece a região e não está mais perdid{g:o:a:e}!</string>
   <string Context="Mensagem Fixa" ID="Spacetime gurgles in the local region.">O espaço-tempo borbulha na região.</string>
 
   <!-- Falas gritadas (Preacher / AmbientConversation) e brilho de efeito Luminous -->
@@ -290,6 +303,30 @@
   <string Context="Mensagem Fixa" ID="You spot a {{w|dromad}} caravan.">Você avista uma caravana de {{w|dromad}}.</string>
   <string Context="Mensagem Fixa" ID="You spot a dromad caravan.">Você avista uma caravana de dromad.</string>
 
+  <!-- Ninhos (Nest.cs / SpawnVessel em Creatures.xml) -->
+  <string Context="Mensagem Fixa" ID="A giant centipede crawls out of the nest.">Uma centopeia gigante rasteja para fora do ninho.</string>
+  <string Context="Mensagem Fixa" ID="A giant beetle crawls out of the nest.">Um besouro gigante rasteja para fora do ninho.</string>
+  <string Context="Mensagem Fixa" ID="A mirror bug crawls out of the mirror.">Um inseto-espelho rasteja para fora do espelho.</string>
+  <string Context="Mensagem Fixa" ID="The crystalline eggs of * swell and pop!">Os ovos cristalinos de {1} incham e estouram!</string>
+
+  <!-- Receitas de assinatura hardcoded (AppleMatz, BoneBabka, GoatAndSweetLeaf, HotandSpiny, MahLahSoup, MushroomCider, ThePorridge, TongueAndCheek) -->
+  <string Context="Mensagem Fixa" ID="+10-15% to natural healing rate">+10-15% na taxa de cura natural</string>
+  <string Context="Mensagem Fixa" ID="You thirst at half rate.">Você sente sede pela metade da taxa normal.</string>
+  <string Context="Mensagem Fixa" ID="Can use Burrowing Claws at rank 5-6. If you already have Burrowing Claws, it's enhanced by 3-4 ranks.">Pode usar Garras Escavadoras no nível 5-6. Se você já tiver Garras Escavadoras, elas são aprimoradas em 3-4 níveis.</string>
+  <string Context="Mensagem Fixa" ID="Whenever you identify an artifact, you gain +6 AV for 50 turns.">Sempre que você identificar um artefato, ganha +6 de AV por 50 turnos.</string>
+  <string Context="Mensagem Fixa" ID="Can use Psychometry at level 4-5.">Pode usar Psicometria no nível 4-5.</string>
+  <string Context="Mensagem Fixa" ID="Whenever you take damage, there's a 12-15% chance you teleport all creatures surrounding you.">Sempre que sofrer dano, há 12-15% de chance de teletransportar todas as criaturas ao seu redor.</string>
+  <string Context="Mensagem Fixa" ID="+10-15 Heat Resist">+10-15 de Resistência a Calor</string>
+  <string Context="Mensagem Fixa" ID="Reflect 3-4% damage back at your attackers, rounded up.">Reflete 3-4% do dano de volta contra os atacantes, arredondado para cima.</string>
+  <string Context="Mensagem Fixa" ID="Whenever you drink freshwater, there's a 25% chance you become immune to fear for 6 hours.">Sempre que beber água fresca, há 25% de chance de ficar imune ao medo por 6 horas.</string>
+  <string Context="Mensagem Fixa" ID="+4-5 Quickness">+4-5 de Rapidez</string>
+  <string Context="Mensagem Fixa" ID="+8-12 to saves vs. bleeding">+8-12 nos testes contra sangramento</string>
+  <string Context="Mensagem Fixa" ID="75% chance that itchy skin doesn't develop into a fungal infection.">75% de chance de a pele com coceira não evoluir para uma infecção fúngica.</string>
+  <string Context="Mensagem Fixa" ID="+3 to saves vs. disease">+3 nos testes contra doenças</string>
+  <string Context="Mensagem Fixa" ID="Whenever you eat an unfermented yuckwheat stem, you release an electrical discharge per Electrical Generation at rank 5-6.">Sempre que comer um talo de trigo-eca não fermentado, libera uma descarga elétrica conforme Geração Elétrica no nível 5-6.</string>
+  <string Context="Mensagem Fixa" ID="Can use Sticky Tongue at rank 4-5.">Pode usar Língua Pegajosa no nível 4-5.</string>
+  <string Context="Mensagem Fixa" ID="Whenever you jump, you beguile a creature as per Beguiling at rank 7-8 for the duration of this effect.">Sempre que saltar, encanta uma criatura conforme Encantamento no nível 7-8 enquanto este efeito durar.</string>
+
   <string Context="Termo" ID="Strength">Força</string>
   <string Context="Termo" ID="Agility">Agilidade</string>
   <string Context="Termo" ID="Toughness">Vigor</string>
@@ -297,4 +334,47 @@
   <string Context="Termo" ID="Willpower">Vontade</string>
   <string Context="Termo" ID="Ego">Ego</string>
   <string Context="Termo" ID="Quickness">Rapidez</string>
+
+  <!-- Regra de Item: linhas de AppendRules fixas no código (Core/CSharp/PortugueseItemRulesPatches.cs). -->
+  <string Context="Regra de Item" ID="This item's AV and DV bonuses are being averaged across all body parts of the same type.">Os bônus de AV e DV deste item são a média de todas as partes do corpo do mesmo tipo.</string>
+  <string Context="Regra de Item" ID="This item's AV and DV penalties are being averaged across all body parts of the same type.">As penalidades de AV e DV deste item são a média de todas as partes do corpo do mesmo tipo.</string>
+  <string Context="Regra de Item" ID="This item's AV and DV modifiers are being averaged across all body parts of the same type.">Os modificadores de AV e DV deste item são a média de todas as partes do corpo do mesmo tipo.</string>
+  <string Context="Regra de Item" ID="This item's AV bonus is being averaged across all body parts of the same type.">O bônus de AV deste item é a média de todas as partes do corpo do mesmo tipo.</string>
+  <string Context="Regra de Item" ID="This item's AV penalty is being averaged across all body parts of the same type.">A penalidade de AV deste item é a média de todas as partes do corpo do mesmo tipo.</string>
+  <string Context="Regra de Item" ID="This item's DV bonus is being averaged across all body parts of the same type.">O bônus de DV deste item é a média de todas as partes do corpo do mesmo tipo.</string>
+  <string Context="Regra de Item" ID="This item's DV penalty is being averaged across all body parts of the same type.">A penalidade de DV deste item é a média de todas as partes do corpo do mesmo tipo.</string>
+  <string Context="Regra de Item" ID="Compute power on the local lattice increases this item's range.">O poder de computação na treliça local aumenta o alcance deste item.</string>
+  <string Context="Regra de Item" ID="Compute power on the local lattice reduces this item's cooldown.">O poder de computação na treliça local reduz a recarga deste item.</string>
+  <string Context="Regra de Item" ID="Integrated power: When equipped, * can be powered by your *.">Energia integrada: quando equipado, este dispositivo pode ser energizado por este implante ({2}).</string>
+  <string Context="Regra de Item" ID="Entering may not succeed, and is a task dependent on *.">Entrar pode falhar e depende de {1}.</string>
+  <string Context="Regra de Item" ID="Entering may not succeed.">Entrar pode falhar.</string>
+  <string Context="Regra de Item" ID="Attempting to enter and failing inflicts damage.">Tentar entrar e falhar causa dano.</string>
+  <string Context="Regra de Item" ID="Attempting to enter inflicts damage.">Tentar entrar causa dano.</string>
+  <string Context="Regra de Item" ID="Entering inflicts damage.">Entrar causa dano.</string>
+  <string Context="Regra de Item" ID="Attempting to enter and failing may inflict damage.">Tentar entrar e falhar pode causar dano.</string>
+  <string Context="Regra de Item" ID="Attempting to enter may inflict damage.">Tentar entrar pode causar dano.</string>
+  <string Context="Regra de Item" ID="Entering may inflict damage.">Entrar pode causar dano.</string>
+  <string Context="Regra de Item" ID="* AV to occupant.">{1} AV para o ocupante.</string>
+  <string Context="Regra de Item" ID="* DV to occupant.">{1} DV para o ocupante.</string>
+  <string Context="Regra de Item" ID="Inflicts periodic damage to occupant.">Causa dano periódico ao ocupante.</string>
+  <string Context="Regra de Item" ID="May inflict periodic damage to occupant.">Pode causar dano periódico ao ocupante.</string>
+  <string Context="Regra de Item" ID="Must spend a turn exiting before moving.">É preciso gastar um turno saindo antes de se mover.</string>
+  <string Context="Regra de Item" ID="Exiting may not succeed, and is a task dependent on *.">Sair pode falhar e depende de {1}.</string>
+  <string Context="Regra de Item" ID="Exiting may not succeed.">Sair pode falhar.</string>
+  <string Context="Regra de Item" ID="Attempting to exit and failing inflicts damage.">Tentar sair e falhar causa dano.</string>
+  <string Context="Regra de Item" ID="Attempting to exit inflicts damage.">Tentar sair causa dano.</string>
+  <string Context="Regra de Item" ID="Exiting inflicts damage.">Sair causa dano.</string>
+  <string Context="Regra de Item" ID="Attempting to exit and failing may inflict damage.">Tentar sair e falhar pode causar dano.</string>
+  <string Context="Regra de Item" ID="Attempting to exit may inflict damage.">Tentar sair pode causar dano.</string>
+  <string Context="Regra de Item" ID="Exiting may inflict damage.">Sair pode causar dano.</string>
+  <string Context="Regra de Item" ID="Hypervelocity: When powered, this weapon matches its penetration to its target's armor and penetrates creatures.">Hipervelocidade: quando energizada, esta arma iguala sua penetração à armadura do alvo e atravessa criaturas.</string>
+  <string Context="Regra de Item" ID="Grants you * at level *.">Concede a você {1} no nível {2}.</string>
+  <string Context="Regra de Item" ID="Grants you *.">Concede a você {1}.</string>
+  <string Context="Regra de Item" ID="When eaten, each activated ability's cooldown is refreshed.">Ao comer este item, a recarga de todas as habilidades ativáveis é zerada.</string>
+  <string Context="Regra de Item" ID="When eaten, there's a *% chance that each activated ability's cooldown is refreshed.">Ao comer este item, cada habilidade ativável tem {1}% de chance de ter a recarga zerada.</string>
+  <string Context="Regra de Item" ID="When eaten, there's an *% chance that each activated ability's cooldown is refreshed.">Ao comer este item, cada habilidade ativável tem {1}% de chance de ter a recarga zerada.</string>
+  <string Context="Regra de Item" ID="For mutants, the first communications interlock allows the use of Rebuke Robot at a level of ability comparable to that of a True Kin with no communications interlock.">Para mutantes, o primeiro implante deste tipo (intertravamento de comunicações) permite usar Repreender Robô com habilidade comparável à de um Sangue-Puro sem o implante.</string>
+  <string Context="Regra de Item" ID="Increases the * of anyone who reads *.">Aumenta o atributo {1} de quem o ler.</string>
+  <string Context="Regra de Item" ID="Teaches * to anyone who reads *.">Ensina {1} a quem o ler.</string>
+  <string Context="Regra de Item" ID="* reputation with *">{1} de reputação com {2}</string>
 </strings>

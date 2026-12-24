@@ -216,6 +216,29 @@ namespace TraducaoPTBR.Language
                     text = PortugueseGrammarHelper.ApplyContractions($"Você leu {livro}.");
                     return;
                 }
+                if (text.StartsWith("You named ", StringComparison.Ordinal) && text.EndsWith("'.", StringComparison.Ordinal))
+                {
+                    int idxQuote = text.IndexOf(" '", 10, StringComparison.Ordinal);
+                    if (idxQuote > 10)
+                    {
+                        string alvo = text.Substring(10, idxQuote - 10);
+                        string nome = text.Substring(idxQuote + 2, text.Length - idxQuote - 4);
+                        text = PortugueseGrammarHelper.ApplyContractions($"Você batizou {alvo} de '{nome}'.");
+                        return;
+                    }
+                }
+                if (text.StartsWith("You started calling ", StringComparison.Ordinal) && text.EndsWith("'.", StringComparison.Ordinal))
+                {
+                    const string sep = " by the name '";
+                    int idxSep = text.IndexOf(sep, 20, StringComparison.Ordinal);
+                    if (idxSep > 20)
+                    {
+                        string alvo = text.Substring(20, idxSep - 20);
+                        string nome = text.Substring(idxSep + sep.Length, text.Length - idxSep - sep.Length - 2);
+                        text = PortugueseGrammarHelper.ApplyContractions($"Você passou a chamar {alvo} pelo nome '{nome}'.");
+                        return;
+                    }
+                }
                 const string prefGenoma = "Your genome destabilized and you gained the ";
                 if (text.StartsWith(prefGenoma, StringComparison.Ordinal) && text.EndsWith(".", StringComparison.Ordinal))
                 {
@@ -261,7 +284,7 @@ namespace TraducaoPTBR.Language
     /// <summary>
     /// PitMaterial.PaintPit sobrescreve em código hardcoded DisplayName="craggy ledge", OverrideIArticle="a"
     /// e Description._Short="Ground material splinters and opens onto a void.".
-    /// Traduzimos após PaintPit para "saliência escarpada" (F).
+    /// Traduzimos após PaintPit para "saliência escarpada" (F); o centro do poço ("open air") vira "céu aberto" (M).
     /// </summary>
     [HarmonyPatch]
     public static class PitMaterialPatch
@@ -287,6 +310,11 @@ namespace TraducaoPTBR.Language
                     go.Render.DisplayName = "saliência escarpada";
                     go.SetStringProperty("PTBR_Gender", "F");
                     go.SetStringProperty("OverrideIArticle", "uma");
+                }
+                else if (go.Render != null && string.Equals(go.Render.DisplayName, "open air", StringComparison.OrdinalIgnoreCase))
+                {
+                    go.Render.DisplayName = "céu aberto";
+                    go.SetStringProperty("PTBR_Gender", "M");
                 }
                 var desc = go.GetPart<Description>();
                 if (desc != null && string.Equals(desc._Short, "Ground material splinters and opens onto a void.", StringComparison.Ordinal))
@@ -432,6 +460,333 @@ namespace TraducaoPTBR.Language
                 tb.Append(novo);
             }
             catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// NavigationBonus.HandleEvent(GetShortDescriptionEvent) monta hardcoded em inglês
+    /// ("Chance of becoming lost reduced by 10%.", "Chance of interesting encounters...", "Speed while traveling...").
+    /// </summary>
+    [HarmonyPatch]
+    public static class NavigationBonusDescriptionPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Parts.NavigationBonus");
+            var ev = AccessTools.TypeByName("XRL.World.GetShortDescriptionEvent");
+            return t == null || ev == null ? null : AccessTools.Method(t, "HandleEvent", new[] { ev });
+        }
+
+        public static void Postfix(object E)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || E == null) return;
+            try
+            {
+                var tb = Traverse.Create(E).Field("Postfix").GetValue<XRL.World.Text.TextBuilder>();
+                if (tb == null || tb.Length == 0) return;
+                string s = tb.ToString();
+                if (s.IndexOf("Chance of becoming lost", StringComparison.Ordinal) < 0 &&
+                    s.IndexOf("Chance of interesting encounters", StringComparison.Ordinal) < 0 &&
+                    s.IndexOf("Chance of encountering ", StringComparison.Ordinal) < 0 &&
+                    s.IndexOf("Speed while traveling on the world map", StringComparison.Ordinal) < 0)
+                {
+                    return;
+                }
+
+                string novo = s
+                    .Replace("Chance of becoming lost in certain terrain ", "Chance de se perder em certos terrenos ")
+                    .Replace("Chance of becoming lost in ", "Chance de se perder em ")
+                    .Replace("Chance of becoming lost ", "Chance de se perder ")
+                    .Replace("Chance of interesting encounters while traveling through certain terrain on the world map", "Chance de encontros interessantes ao viajar por certos terrenos no mapa-múndi ")
+                    .Replace("Chance of interesting encounters while traveling through ", "Chance de encontros interessantes ao viajar por ")
+                    .Replace("Chance of interesting encounters while traveling ", "Chance de encontros interessantes ao viajar ")
+                    .Replace("Chance of encountering ", "Chance de encontrar ")
+                    .Replace(" while traveling through other terrain on the world map ", " ao viajar por outros terrenos no mapa-múndi ")
+                    .Replace(" while traveling on the world map ", " ao viajar no mapa-múndi ")
+                    .Replace(" on the world map ", " no mapa-múndi ")
+                    .Replace("Speed while traveling on the world map in certain terrain ", "Velocidade ao viajar no mapa-múndi em certos terrenos ")
+                    .Replace("Speed while traveling on the world map in ", "Velocidade ao viajar no mapa-múndi em ")
+                    .Replace("Speed while traveling on the world map ", "Velocidade ao viajar no mapa-múndi ")
+                    .Replace(" reduced by ", " reduzida em ")
+                    .Replace(" increased by ", " aumentada em ")
+                    .Replace("  adjusted by ", " ajustada em ")
+                    .Replace(" adjusted by ", " ajustada em ")
+                    .Replace("% to ", "% a ")
+                    // Nomes de terreno vindos de BaseTerrainSurvivalSkill.GetTerrainName()
+                    .Replace("salt marshes", "pântanos salgados")
+                    .Replace("marshes", "pântanos")
+                    .Replace("desert canyons", "cânions desérticos")
+                    .Replace("canyons", "cânions")
+                    .Replace("salt dunes", "dunas de sal")
+                    .Replace("flower fields", "campos floridos")
+                    .Replace("jungles", "selvas")
+                    .Replace("hills and mountains", "colinas e montanhas")
+                    .Replace("the river", "o rio")
+                    .Replace("ruins", "ruínas")
+                    .Replace("the Moon Stair", "a Escadaria da Lua")
+                    .Replace("the Palladium Reef", "o Recife de Paládio")
+                    .Replace("fungal forests", "florestas de fungos");
+
+                novo = PortugueseGrammarHelper.ApplyContractions(novo);
+                if (!string.Equals(novo, s, StringComparison.Ordinal))
+                {
+                    tb.Clear();
+                    tb.Append(novo);
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Helpers e patches para nomes de torretas geradas dinamicamente (IntegratedWeaponHosts / TurretTinker)
+    /// e para torretas já gravadas em saves antigos com TurretName em inglês (ex.: "low-light laser turret").
+    /// </summary>
+    internal static class PortugueseTurretHelper
+    {
+        private static readonly (string En, string Pt)[] NomesFixos = new[]
+        {
+            ("low-dimensionality eigenturret", "eigentorreta de baixa dimensionalidade"),
+            ("blood-gradient vacuum turret", "torreta de vácuo de gradiente sanguíneo"),
+            ("miniature chaingun turret", "torreta de metralhadora em miniatura"),
+            ("low-light laser turret", "torreta de laser de baixa luz"),
+            ("low-vibe spaser turret", "torreta spaser de baixa vibração"),
+            ("di-thermo beam turret", "torreta de feixe ditérmico"),
+            ("space inverter turret", "torreta de inversor espacial"),
+            ("flamethrower turret", "torreta lança-chamas"),
+            ("sixgun turret", "torreta de revólver"),
+        };
+
+        internal static string TraduzirNomeTorreta(string nome)
+        {
+            if (string.IsNullOrEmpty(nome)) return nome;
+            for (int i = 0; i < NomesFixos.Length; i++)
+            {
+                if (string.Equals(nome, NomesFixos[i].En, StringComparison.OrdinalIgnoreCase))
+                    return NomesFixos[i].Pt;
+            }
+            if (nome.EndsWith(" turret", StringComparison.OrdinalIgnoreCase) && nome.Length > " turret".Length)
+            {
+                string arma = nome.Substring(0, nome.Length - " turret".Length).Trim();
+                if (arma.IndexOf("torreta", StringComparison.OrdinalIgnoreCase) >= 0) return arma;
+                return "torreta de " + arma;
+            }
+            return nome;
+        }
+
+        internal static string TraduzirNomeTorretaEmTexto(string texto)
+        {
+            if (string.IsNullOrEmpty(texto)) return texto;
+            for (int i = 0; i < NomesFixos.Length; i++)
+            {
+                int idx = texto.IndexOf(NomesFixos[i].En, StringComparison.OrdinalIgnoreCase);
+                if (idx >= 0)
+                {
+                    string pt = NomesFixos[i].Pt;
+                    if (char.IsUpper(texto[idx]))
+                        pt = char.ToUpper(pt[0]) + pt.Substring(1);
+                    return texto.Substring(0, idx) + pt + texto.Substring(idx + NomesFixos[i].En.Length);
+                }
+            }
+            return texto;
+        }
+    }
+
+    [HarmonyPatch]
+    public static class IntegratedWeaponHostsTurretNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Capabilities.IntegratedWeaponHosts");
+            return t == null ? null : AccessTools.Method(t, "GetTurretNameFromWeapon", new[] { typeof(GameObject) });
+        }
+
+        public static bool Prefix(GameObject weapon, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || weapon == null) return true;
+            try
+            {
+                string tag = weapon.GetTagOrStringProperty("TurretName");
+                if (!string.IsNullOrEmpty(tag))
+                {
+                    __result = PortugueseTurretHelper.TraduzirNomeTorreta(tag);
+                    return false;
+                }
+                string nomeArma = weapon.Render != null ? weapon.Render.DisplayName : null;
+                if (string.IsNullOrEmpty(nomeArma)) return true;
+                if (nomeArma.IndexOf("torreta", StringComparison.OrdinalIgnoreCase) >= 0)
+                {
+                    __result = nomeArma;
+                    return false;
+                }
+                __result = "torreta de " + nomeArma;
+                return false;
+            }
+            catch (Exception)
+            {
+                return true;
+            }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class TurretTinkerReferenceNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Parts.TurretTinker");
+            return t == null ? null : AccessTools.Method(t, "GetTurretReferenceName", Type.EmptyTypes);
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result)) return;
+            try
+            {
+                if (string.Equals(__result, "turret", StringComparison.OrdinalIgnoreCase))
+                    __result = "torreta";
+                else if (string.Equals(__result, "random turret", StringComparison.OrdinalIgnoreCase))
+                    __result = "torreta aleatória";
+                else if (string.Equals(__result, "dynamic turret", StringComparison.OrdinalIgnoreCase))
+                    __result = "torreta dinâmica";
+                else
+                    __result = PortugueseTurretHelper.TraduzirNomeTorreta(__result);
+            }
+            catch (Exception) { }
+        }
+    }
+
+    [HarmonyPatch]
+    public static class TurretTinkerCollectStatsPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Parts.TurretTinker");
+            var sc = AccessTools.TypeByName("XRL.Templates.StatCollector");
+            return t == null || sc == null ? null : AccessTools.Method(t, "CollectStats", new[] { sc });
+        }
+
+        public static void Postfix(XRL.Templates.StatCollector stats)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || stats == null) return;
+            try
+            {
+                stats.Set("An", "uma");
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Cookbook.GenerateCookbook() usa o ID interno inglês do líquido (ex.: "cider", "blood", "honey")
+    /// em títulos focais ("Guisar com Cider"). Este helper traduz qualquer ID de líquido para o nome PT-BR
+    /// definido em Liquids.xml, tanto na geração quanto na exibição de livros já gravados em saves antigos.
+    /// </summary>
+    internal static class PortugueseCookbookHelper
+    {
+        private static readonly System.Text.RegularExpressions.Regex RxLiquidIds =
+            new System.Text.RegularExpressions.Regex(
+                @"\b(acid|algae|asphalt|brainbrine|blood|cider|cloning|convalessence|goo|honey|ink|neutronflux|oil|ooze|proteangunk|putrid|salt|sap|slime|sludge|sunslag|warmstatic|water|wax|wine)\b",
+                System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        internal static string TraduzirLiquidoEmTitulo(string texto)
+        {
+            if (string.IsNullOrEmpty(texto)) return texto;
+            if (!RxLiquidIds.IsMatch(texto)) return texto;
+            return RxLiquidIds.Replace(texto, m =>
+            {
+                try
+                {
+                    var liq = XRL.World.Parts.LiquidVolume.GetLiquid(m.Value.ToLowerInvariant());
+                    if (liq == null) return m.Value;
+                    string nome = ConsoleLib.Console.ColorUtility.StripFormatting(liq.GetName(null));
+                    if (string.IsNullOrEmpty(nome)) return m.Value;
+                    if (char.IsUpper(m.Value[0]))
+                    {
+#pragma warning disable CS0618 // MakeTitleCase já recebe nosso patch GrammarIsLowerCapWordPatch para PT-BR
+                        return XRL.Language.Grammar.MakeTitleCase(nome);
+#pragma warning restore CS0618
+                    }
+                    return nome;
+                }
+                catch (Exception)
+                {
+                    return m.Value;
+                }
+            });
+        }
+    }
+
+    [HarmonyPatch]
+    public static class CookbookGeneratePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Parts.Cookbook");
+            return t == null ? null : AccessTools.Method(t, "GenerateCookbook", Type.EmptyTypes);
+        }
+
+        public static void Postfix(XRL.World.Parts.Cookbook __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance?.ParentObject?.Render == null) return;
+            try
+            {
+                string dn = __instance.ParentObject.Render.DisplayName;
+                if (string.IsNullOrEmpty(dn)) return;
+                string novo = PortugueseCookbookHelper.TraduzirLiquidoEmTitulo(dn);
+                if (!string.Equals(novo, dn, StringComparison.Ordinal))
+                    __instance.ParentObject.Render.DisplayName = novo;
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Corrige retroativamente descriptionPostfix já serializado em saves antigos de ingredientes culinários
+    /// ("Adiciona efeitos de poderosos de plantas..." / "Adiciona efeitos de de artefatos..." -> "Adiciona efeitos ...").
+    /// </summary>
+    [HarmonyPatch]
+    public static class PreparedCookingIngredientDescriptionFixPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.World.Parts.PreparedCookingIngredient");
+            var ev = AccessTools.TypeByName("XRL.World.GetShortDescriptionEvent");
+            return t == null || ev == null ? null : AccessTools.Method(t, "HandleEvent", new[] { ev });
+        }
+
+        private static readonly string[] PrefixosDuplicados = new[]
+        {
+            "de ", "poderosos ", "simples ", "especiais ", "voláteis ", "incertos ", "dissociativos", "aleatórios"
+        };
+
+        public static void Prefix(XRL.World.Parts.PreparedCookingIngredient __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null) return;
+            string s = __instance.descriptionPostfix;
+            const string pref = "Adiciona efeitos de ";
+            if (string.IsNullOrEmpty(s) || !s.StartsWith(pref, StringComparison.Ordinal)) return;
+            string resto = s.Substring(pref.Length);
+            for (int i = 0; i < PrefixosDuplicados.Length; i++)
+            {
+                if (resto.StartsWith(PrefixosDuplicados[i], StringComparison.Ordinal))
+                {
+                    __instance.descriptionPostfix = "Adiciona efeitos " + resto;
+                    return;
+                }
+            }
         }
     }
 }

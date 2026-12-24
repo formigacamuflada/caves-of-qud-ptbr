@@ -20,7 +20,7 @@ namespace TraducaoPTBR.Language
         {
             var targets = new List<MethodBase>();
             AddTargets(targets, AccessTools.TypeByName("XRL.Messages.MessageQueue"), name => name == "AddPlayerMessage");
-            AddTargets(targets, AccessTools.TypeByName("XRL.UI.Popup"), name => name.StartsWith("Show"));
+            AddTargets(targets, AccessTools.TypeByName("XRL.UI.Popup"), name => name.StartsWith("Show") || name == "AskString" || name == "AskStringAsync");
             return targets;
         }
 
@@ -73,6 +73,9 @@ namespace TraducaoPTBR.Language
                 { "Choose variant", "Escolher variante" },
                 { "Species trait rank advancement", "Avanço de nível de traço da espécie" },
                 { "select an action", "selecione uma ação" },
+                { "You swell with the inspiration to name an item.", "Você sente uma onda de inspiração para batizar um item." },
+                { "Rename yourself", "Renomear a si mesmo" },
+                { "Rename your companion", "Renomear companheiro" },
             };
 
         public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
@@ -83,7 +86,8 @@ namespace TraducaoPTBR.Language
             if (type == null) yield break;
             foreach (var m in type.GetMethods(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.DeclaredOnly))
             {
-                if (!m.Name.StartsWith("PickOption") || m.IsGenericMethodDefinition) continue;
+                if (!m.Name.StartsWith("PickOption") && m.Name != "ShowColorPicker") continue;
+                if (m.IsGenericMethodDefinition) continue;
                 bool titulo = false, intro = false;
                 foreach (var p in m.GetParameters())
                 {
@@ -168,18 +172,95 @@ namespace TraducaoPTBR.Language
                     }
                 }
             }
-            if (mapa == null) return;
+
             try
             {
-                var lista = new string[Options.Count];
+                string[] lista = null;
+                bool isItemNamingList = Title == "You swell with the inspiration to name an item."
+                    || Title == "Você sente uma onda de inspiração para batizar um item.";
+
                 for (int i = 0; i < Options.Count; i++)
                 {
                     string item = Options[i];
-                    lista[i] = item != null && mapa.TryGetValue(item, out string pt) ? pt : item;
+                    if (string.IsNullOrEmpty(item)) continue;
+                    string pt = null;
+
+                    if (mapa != null && mapa.TryGetValue(item, out string mapped))
+                    {
+                        pt = mapped;
+                    }
+                    else if (isItemNamingList && item == "nothing")
+                    {
+                        pt = "nada";
+                    }
+                    else
+                    {
+                        pt = TraduzirOpcaoHardcoded(item);
+                    }
+
+                    if (pt != null && pt != item)
+                    {
+                        if (lista == null)
+                        {
+                            lista = new string[Options.Count];
+                            for (int j = 0; j < Options.Count; j++) lista[j] = Options[j];
+                        }
+                        lista[i] = pt;
+                    }
                 }
-                Options = lista;
+
+                if (lista != null)
+                    Options = lista;
             }
             catch (System.Exception) { }
+        }
+
+        private static string TraduzirOpcaoHardcoded(string item)
+        {
+            if (item == "Enter a name.") return "Digitar um nome.";
+            if (item == "Choose a random name from your own culture.") return "Escolher um nome aleatório da sua própria cultura.";
+
+            if (item.StartsWith("Enter a name for ", System.StringComparison.Ordinal) && item.EndsWith(".", System.StringComparison.Ordinal))
+            {
+                string alvo = item.Substring("Enter a name for ".Length, item.Length - "Enter a name for ".Length - 1);
+                return PortugueseGrammarHelper.ApplyContractions("Digitar um nome para " + alvo + ".");
+            }
+
+            if (item.StartsWith("Name ", System.StringComparison.Ordinal) &&
+                item.EndsWith(" qualities.", System.StringComparison.Ordinal) &&
+                item.IndexOf(" based on ", System.StringComparison.Ordinal) > 0)
+            {
+                return "Dar um nome com base em suas qualidades.";
+            }
+
+            const string prefCultura = "Choose a random name from ";
+            if (item.StartsWith(prefCultura, System.StringComparison.Ordinal))
+            {
+                string resto = item.Substring(prefCultura.Length);
+                if (resto.EndsWith("'s culture.", System.StringComparison.Ordinal))
+                {
+                    string dono = resto.Substring(0, resto.Length - "'s culture.".Length);
+                    return PortugueseGrammarHelper.ApplyContractions("Escolher um nome aleatório da cultura de " + dono + ".");
+                }
+                if (resto.EndsWith("' culture.", System.StringComparison.Ordinal))
+                {
+                    string dono = resto.Substring(0, resto.Length - "' culture.".Length);
+                    return PortugueseGrammarHelper.ApplyContractions("Escolher um nome aleatório da cultura de " + dono + ".");
+                }
+            }
+
+            if (item.IndexOf("[toggled ", System.StringComparison.Ordinal) >= 0 ||
+                item.IndexOf("[allowed]", System.StringComparison.Ordinal) >= 0 ||
+                item.IndexOf("[forbidden]", System.StringComparison.Ordinal) >= 0)
+            {
+                return item
+                    .Replace("{{y|[toggled off]}}", "{{y|[desligada]}}")
+                    .Replace("{{g|[toggled on]}}", "{{g|[ligada]}}")
+                    .Replace("{{Y|[allowed]}}", "{{Y|[permitida]}}")
+                    .Replace("{{K|[forbidden]}}", "{{K|[proibida]}}");
+            }
+
+            return null;
         }
     }
 }

@@ -34,7 +34,7 @@
 | **Tinker / Tinkering** | **Artífice / Artefataria** | Vocação, perícia e fabricação de artefatos. |
 | **Eaters** | **Devoradores** | Civilização ancestral (*Os Devoradores da Terra*). |
 | **The Spindle** | **O Fuso** | Elevador espacial colossal. |
-| **Dram (of fresh water)** | **Dracma (de água fresca)** | Unidade de medida líquida e moeda de troca. |
+| **Dram (of fresh water)** | **Dracma (de água fresca)** *(M: um dracma)* | Unidade de medida líquida e moeda de troca. |
 | **Watervine / Brinestalk** | **Vinha-d'água / Talo-salino** | Flora típica dos pântanos salgados e Joppa. |
 | **Snapjaw** | **Snapjaw** *(pl. snapjaws)* | Mantido como nome próprio da espécie humanoide-hiena. |
 | **Moghra'yi, the Great Salt Desert** | **Moghra'yi, o Grande Deserto de Sal** | Região desértica ocidental. |

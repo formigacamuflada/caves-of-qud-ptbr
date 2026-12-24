@@ -124,7 +124,7 @@
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Svardym Scrounge" Load="Merge">
-    <part Name="Render" DisplayName="svardym fuçador" />
+    <part Name="Render" DisplayName="svardym fuçador{g::a:e:es:as}" />
     <part Name="Description" Short="Embora ainda jovem, =pronouns.subjective= =verb:acumulou:afterpronoun= astúcia além da de um filhote e agora também =verb:junta:afterpronoun= bugigangas reluzentes para entesourar. Triturando pólipos de coral na boca e envolvendo os cacos em saliva pegajosa, =pronouns.subjective= =verb:molda:afterpronoun= pelotas de estilhaços afiados feito navalha para lançar contra quem =pronouns.objective= ameaça." />
     <xtagGrammar Gender="M" />
   </object>
@@ -143,7 +143,7 @@
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Svardym Eld" Load="Merge">
-    <part Name="Render" DisplayName="svardym ancião" />
+    <part Name="Render" DisplayName="svardym anci{g:ão:ã:ane:ões:ãs}" />
     <part Name="Description" Short="Este svardym realizou o que tão poucos outros conseguiram: =pronouns.subjective= =verb:envelheceu:afterpronoun=. De cérebro verrugoso e mais corpulento que seus pares, =pronouns.subjective= =verb:percorre:afterpronoun= a região com seus subalternos, envolto em mantos, à procura de presas vulneráveis aos seus desvios psicais." />
     <xtagGrammar Gender="M" />
   </object>

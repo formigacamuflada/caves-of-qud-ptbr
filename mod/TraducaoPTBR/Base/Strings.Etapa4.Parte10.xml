@@ -8,7 +8,7 @@
   <string Context="occupied burrow" ID="=occupant.name's= burrow">toca de =occupant.name=</string>
   <string Context="DecoyHologramEmitter Hologram HologramOf" ID="=subject.a.name:withTitles=">=subject.a.name:withTitles=</string>
   <string Context="QuickenMind SomeCooldowns Success" ID="You are quickened with creative energy! The =cooldowns.pluralize:cooldown= on =cooldowns.andList= =cooldowns.pluralize:is:are= refreshed.">Você se enche de energia criativa! =cooldowns.pluralize:A recarga:As recargas= de =cooldowns.andList= =cooldowns.pluralize:foi renovada:foram renovadas=.</string>
-  <string Context="Liquid Volume - pour popup dialog title" ID="How many drams? (max=equals==pourableVolume=)">Quantas dracmas? (máx=equals==pourableVolume=)</string>
+  <string Context="Liquid Volume - pour popup dialog title" ID="How many drams? (max=equals==pourableVolume=)">Quantos dracmas? (máx=equals==pourableVolume=)</string>
 
   <!-- Descrições de armas: dano elemental, Ego/Acerto e desempenho de armas à distância -->
   <string Context="ElementalDamage RulesPostfix Always" ID="This weapon deals =damageroll= =elementaltype|lower= damage on hit.">Esta arma causa =damageroll= de dano de =elementaltype|lower= ao acertar.</string>

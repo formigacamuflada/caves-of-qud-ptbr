@@ -91,7 +91,7 @@
   </object>
   <object Name="ProjectileFlamingRay" Load="Merge">
     <part Name="Render" DisplayName="{{R|jorro de fogo}}" />
-    <part Name="Projectile" PassByVerb="zunir" />
+    <part Name="Projectile" PassByVerb="zune" />
   </object>
   <object Name="Icy Vapor" Load="Merge">
     <part Name="Render" DisplayName="{{cryogenic|vapor gélido}}" />
@@ -99,11 +99,11 @@
   </object>
   <object Name="ProjectileFreezingRay" Load="Merge">
     <part Name="Render" DisplayName="{{C|jorro de gelo}}" />
-    <part Name="Projectile" PassByVerb="zunir" />
+    <part Name="Projectile" PassByVerb="zune" />
   </object>
   <object Name="ProjectileLightManipulation" Load="Merge">
     <part Name="Render" DisplayName="{{Y|clarão de luz}}" />
-    <part Name="Projectile" PassByVerb="lampejar" />
+    <part Name="Projectile" PassByVerb="lampeja" />
     <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
   </object>
 </objects>

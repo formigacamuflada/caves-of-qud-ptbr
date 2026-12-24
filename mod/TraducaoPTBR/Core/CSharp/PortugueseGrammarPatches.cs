@@ -381,4 +381,200 @@ namespace TraducaoPTBR.Language
             __result = PortugueseGrammarHelper.ApplyContractions(__result);
         }
     }
+
+    /// <summary>
+    /// Reconhece artigos, preposições e conjunções portuguesas em Grammar.IsLowerCapWord
+    /// para que Grammar.MakeTitleCase / =|title= não capitalizem "De", "E", "Em", "Com", "Sobre", etc.
+    /// (ex.: "Mingau sobre Goma e Fagulhas de Luz").
+    /// </summary>
+    [HarmonyPatch(typeof(Grammar), nameof(Grammar.IsLowerCapWord))]
+    public static class GrammarIsLowerCapWordPatch
+    {
+        private static readonly HashSet<string> PortugueseMinorWords = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "o", "a", "os", "as", "um", "uma", "uns", "umas", "ê", "ês", "ume", "umes",
+            "de", "do", "da", "dos", "das",
+            "em", "no", "na", "nos", "nas",
+            "por", "pelo", "pela", "pelos", "pelas",
+            "para", "com", "sem", "sob", "sobre",
+            "ao", "à", "aos", "às",
+            "até", "entre", "ante", "após", "desde", "contra", "perante",
+            "e", "ou", "nem", "mas", "que", "se", "como"
+        };
+
+        public static void Postfix(string Word, ref bool __result)
+        {
+            if (__result || !PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Word))
+                return;
+
+            if (PortugueseMinorWords.Contains(Word))
+                __result = true;
+        }
+    }
+
+    /// <summary>
+    /// Grammar.InitialCap capitaliza todos os segmentos após hífen com Length &gt; 1
+    /// ("Áugures-Dos-Ventos", "Cana-De-Acolá"). Mantém preposições/artigos internos em minúsculas
+    /// ("Áugures-dos-Ventos", "Cana-de-Acolá").
+    /// </summary>
+    [HarmonyPatch(typeof(Grammar), nameof(Grammar.InitialCap))]
+    public static class GrammarInitialCapHyphenPatch
+    {
+        private static readonly HashSet<string> PortugueseHyphenMinorWords = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "o", "a", "os", "as", "de", "do", "da", "dos", "das",
+            "em", "no", "na", "nos", "nas", "por", "pelo", "pela", "pelos", "pelas",
+            "para", "com", "sem", "sob", "sobre", "ao", "à", "aos", "às", "e", "ou"
+        };
+
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+            if (__result.IndexOf('-') < 0)
+                return;
+
+            string[] parts = __result.Split('-');
+            if (parts.Length < 3)
+                return;
+
+            bool changed = false;
+            for (int i = 1; i < parts.Length - 1; i++)
+            {
+                if (parts[i].Length > 0 && PortugueseHyphenMinorWords.Contains(parts[i]))
+                {
+                    string lower = parts[i].ToLowerInvariant();
+                    if (!string.Equals(parts[i], lower, StringComparison.Ordinal))
+                    {
+                        parts[i] = lower;
+                        changed = true;
+                    }
+                }
+            }
+            if (changed)
+                __result = string.Join("-", parts);
+        }
+    }
+
+    /// <summary>
+    /// Impede que títulos procedurais de livros (Markov: Grammar.RemoveBadTitleEndingWords / StartingWords)
+    /// terminem com artigos/preposições/conjunções soltas ("... o Livre os") ou comecem com clíticos ("Se Identificou...").
+    /// </summary>
+    [HarmonyPatch(typeof(Grammar), nameof(Grammar.IsSupportingWord))]
+    public static class GrammarIsSupportingWordPatch
+    {
+        private static readonly HashSet<string> PortugueseEndingStopWords = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "o", "a", "os", "as", "um", "uma", "uns", "umas", "ê", "ês", "ume", "umes",
+            "de", "do", "da", "dos", "das", "em", "no", "na", "nos", "nas",
+            "por", "pelo", "pela", "pelos", "pelas", "para", "com", "sem", "sob", "sobre",
+            "ao", "à", "aos", "às", "até", "entre", "ante", "após", "desde", "contra", "perante",
+            "e", "ou", "nem", "mas", "porém", "contudo", "todavia", "pois", "porque", "que", "se", "como",
+            "quando", "onde", "cujo", "cuja", "cujos", "cujas", "qual", "quais",
+            "seu", "sua", "seus", "suas", "meu", "minha", "meus", "minhas", "nosso", "nossa", "nossos", "nossas",
+            "este", "esta", "estes", "estas", "esse", "essa", "esses", "essas", "aquele", "aquela", "aqueles", "aquelas",
+            "lhe", "lhes", "me", "te", "vos", "não", "já", "mais", "muito", "tão", "ainda", "apenas", "só", "então"
+        };
+
+        public static void Postfix(string Word, ref bool __result)
+        {
+            if (__result || !PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Word))
+                return;
+
+            if (PortugueseEndingStopWords.Contains(Word))
+                __result = true;
+        }
+    }
+
+    [HarmonyPatch(typeof(Grammar), nameof(Grammar.IsBadTitleStartingWord))]
+    public static class GrammarIsBadTitleStartingWordPatch
+    {
+        private static readonly HashSet<string> PortugueseBadStartWords = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "se", "lhe", "lhes", "me", "te", "vos",
+            "e", "ou", "nem", "mas", "porém", "contudo", "todavia", "pois", "porque", "que",
+            "cujo", "cuja", "cujos", "cujas", "então",
+            "de", "do", "da", "dos", "das", "por", "pelo", "pela", "pelos", "pelas", "ao", "à", "aos", "às"
+        };
+
+        public static void Postfix(string Word, ref bool __result)
+        {
+            if (__result || !PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Word))
+                return;
+
+            if (PortugueseBadStartWords.Contains(Word))
+                __result = true;
+        }
+    }
+
+    [HarmonyPatch(typeof(Grammar), nameof(Grammar.MakeTitleCaseWithArticle))]
+    public static class GrammarMakeTitleCaseWithArticlePatch
+    {
+        private static readonly string[] LeadingArticles =
+            { "o ", "a ", "os ", "as ", "um ", "uma ", "uns ", "umas ", "ê ", "ês ", "ume ", "umes " };
+
+        public static void Postfix(string phrase, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(phrase) || string.IsNullOrEmpty(__result))
+                return;
+
+            for (int i = 0; i < LeadingArticles.Length; i++)
+            {
+                if (phrase.StartsWith(LeadingArticles[i], StringComparison.OrdinalIgnoreCase))
+                {
+                    if (__result.Length > 0 && char.IsUpper(__result[0]))
+                        __result = char.ToLower(__result[0]) + __result.Substring(1);
+                    return;
+                }
+            }
+        }
+    }
+
+#pragma warning disable CS0618 // Métodos marcados obsoletos em Grammar, mas ainda chamados por PostProcessors (=|initLowerIfArticle= / =|lowerArticles=)
+    /// <summary>
+    /// Faz =|initLowerIfArticle= reconhecer artigos portugueses ("Uma ", "Um ", "O ", "A ", "Os ", "As ", "Algumas "...),
+    /// corrigindo notas do Diário como "de Uma caravana de dromad" -> "de uma caravana de dromad".
+    /// </summary>
+    [HarmonyPatch(typeof(Grammar), nameof(Grammar.InitLowerIfArticle))]
+    public static class GrammarInitLowerIfArticlePatch
+    {
+        private static readonly string[] PortugueseArticles =
+        {
+            "O ", "A ", "Os ", "As ", "Um ", "Uma ", "Uns ", "Umas ",
+            "Algum ", "Alguma ", "Alguns ", "Algumas ",
+            "Ê ", "Ês ", "Ume ", "Umes "
+        };
+
+        public static void Postfix(string Word, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+
+            for (int i = 0; i < PortugueseArticles.Length; i++)
+            {
+                if (ConsoleLib.Console.ColorUtility.BeginsWithExceptFormatting(__result, PortugueseArticles[i]))
+                {
+                    __result = Grammar.InitLower(__result);
+                    return;
+                }
+            }
+        }
+    }
+
+    [HarmonyPatch(typeof(Grammar), nameof(Grammar.LowerArticles))]
+    public static class GrammarLowerArticlesPatch
+    {
+        private static readonly Regex PtArticlesRe = new Regex(
+            @"\b(O|A|Os|As|Um|Uma|Uns|Umas|Algum|Alguma|Alguns|Algumas)(?=\s)",
+            RegexOptions.Compiled);
+
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+
+            __result = PtArticlesRe.Replace(__result, m => m.Value.ToLowerInvariant());
+        }
+    }
+#pragma warning restore CS0618
 }

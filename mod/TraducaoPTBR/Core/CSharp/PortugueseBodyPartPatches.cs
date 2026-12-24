@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Reflection;
 using System.Text;
+using System.Text.RegularExpressions;
 using HarmonyLib;
 using XRL.Language;
 using XRL.World;
@@ -328,6 +329,81 @@ namespace TraducaoPTBR.Language
 
             string textoBase = comoDescricao ? nomeTitle : ParaMinusculas(nomeTitle);
             resultado = latValida ? AplicarLateralidade(textoBase, lat, genero, comoDescricao) : textoBase;
+            return true;
+        }
+
+        private static readonly Regex BrotamentoRegex = new Regex(
+            @"^(A set of |Some |An |A )(.+?) (grows out of|sprouts from) (your |.+?'s |.+?' )(.+?)!$",
+            RegexOptions.Compiled);
+
+        /// <summary>
+        /// Traduz mensagens hardcoded de brotamento de membro quimérico (Mutations.AddChimericBodyPart):
+        /// "An arm grows out of your mão superior esquerda!" → "Um braço brota em você (mão superior esquerda)!"
+        /// </summary>
+        public static bool TentarTraduzirBrotamento(string msg, out string traduzida)
+        {
+            traduzida = null;
+            if (string.IsNullOrEmpty(msg) ||
+                (msg.IndexOf("grows out of ", StringComparison.Ordinal) < 0 &&
+                 msg.IndexOf("sprouts from ", StringComparison.Ordinal) < 0))
+            {
+                return false;
+            }
+
+            var m = BrotamentoRegex.Match(msg);
+            if (!m.Success) return false;
+
+            string prefix = m.Groups[1].Value;
+            string partEn = m.Groups[2].Value.Trim();
+            string ownerRaw = m.Groups[4].Value;
+            string attachPt = m.Groups[5].Value.Trim();
+
+            if (!Buscar(partEn, out string nomeTitle, out GeneroParte gen))
+                return false;
+
+            string nomePt = ParaMinusculas(nomeTitle);
+            string sujeito;
+            bool verboPlural = false;
+
+            if (string.Equals(prefix, "A set of ", StringComparison.Ordinal))
+            {
+                sujeito = "Um conjunto de " + nomePt;
+            }
+            else if (string.Equals(prefix, "Some ", StringComparison.Ordinal))
+            {
+                switch (gen)
+                {
+                    case GeneroParte.FP: sujeito = "Algumas " + nomePt; verboPlural = true; break;
+                    case GeneroParte.MP: sujeito = "Alguns " + nomePt; verboPlural = true; break;
+                    default: sujeito = "Um pouco de " + nomePt; break;
+                }
+            }
+            else
+            {
+                switch (gen)
+                {
+                    case GeneroParte.F: sujeito = "Uma " + nomePt; break;
+                    case GeneroParte.FP: sujeito = "Umas " + nomePt; verboPlural = true; break;
+                    case GeneroParte.MP: sujeito = "Uns " + nomePt; verboPlural = true; break;
+                    default: sujeito = "Um " + nomePt; break;
+                }
+            }
+
+            string verbo = verboPlural ? "brotam" : "brota";
+            string alvo;
+            if (string.Equals(ownerRaw, "your ", StringComparison.Ordinal))
+            {
+                alvo = "em você";
+            }
+            else
+            {
+                string dono = ownerRaw.TrimEnd();
+                if (dono.EndsWith("'s", StringComparison.Ordinal)) dono = dono.Substring(0, dono.Length - 2);
+                else if (dono.EndsWith("'", StringComparison.Ordinal)) dono = dono.Substring(0, dono.Length - 1);
+                alvo = "em " + dono.Trim();
+            }
+
+            traduzida = sujeito + " " + verbo + " " + alvo + " (" + attachPt + ")!";
             return true;
         }
     }

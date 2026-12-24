@@ -8,7 +8,7 @@ Leia, nesta ordem, antes de tudo:
 3. docs/GLOSSARIO.md (terminologia obrigatória, seções 1–10)
 
 Situação atual:
-- TODAS as 6 etapas (Base v2.0.213.26 + Diaspora + Pets of Harvest Dawn) estão 100% concluídas, validadas (`0` erros), compiladas (`0` erros, `0` avisos), instaladas e sincronizadas no GitHub (`v1.0.0`).
+- TODAS as 6 etapas (Base v2.0.213.26 + Diaspora + Pets of Harvest Dawn) estão 100% concluídas, validadas (`0` erros), compiladas (`0` erros, `0` avisos), instaladas e sincronizadas no GitHub (`v1.0.1`).
 - O código descompilado do jogo está em `.decomp/full/` (fora do Git; ver HANDOFF).
 
 Objetivo desta sessão: [descreva aqui: polimento com prints / revisão de Player.log / adaptação para nova atualização do Caves of Qud / publicação na Oficina da Steam].

@@ -30,6 +30,7 @@
   <string ID="Species traits: Tail, Night Vision, and Thick Fur.">Traços de espécie: Cauda, Visão Noturna e Pelagem Espessa.</string>
   <string ID="6 mutation points">6 pontos de mutação</string>
   <string ID="+1 Toughness">+1 Vigor</string>
+  <string ID="Can roar to knock adjacent enemies prone.">Pode rugir para derrubar inimigos adjacentes.</string>
   <string ID="+1 AV">+1 AV</string>
   <string ID="+20 hitpoints">+20 pontos de vida</string>
 
@@ -74,6 +75,7 @@
   <string ID="Species trait: Muzzle rank 2 with fast progression.">Traço de espécie: Focinho nível 2 com progressão rápida.</string>
   <string ID="+1 Agility">+1 Agilidade</string>
   <string ID="+10 movespeed">+10 velocidade de movimento</string>
+  <string ID="+10 move speed">+10 velocidade de movimento</string>
 
   <string ID="Species trait: Hooves rank 2 with fast progression.">Traço de espécie: Cascos nível 2 com progressão rápida.</string>
   <string ID="+1 Strength">+1 Força</string>

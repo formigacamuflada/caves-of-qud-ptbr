@@ -24,10 +24,10 @@
           "espelhos"
         ],
         "practices=": [
-          "olhando para espelhos",
-          "tingindo vidro",
-          "soprando vidro",
-          "enterrando prismas sob a terra"
+          "olhar para espelhos",
+          "tingir vidro",
+          "soprar vidro",
+          "enterrar prismas sob a terra"
         ],
         "murdermethods=": [
           "prendendo =spice:pronouns.object.!random= em um prisma",
@@ -35,7 +35,7 @@
         ],
         "inspirationsVerbPhrase=": [
           "viu =spice.entity:possessivePronoun= próprio reflexo em um rio",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "semblante transparente",
@@ -46,7 +46,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "estilhaçando todo o vidro das casas"
@@ -113,10 +113,10 @@
           "peridotos"
         ],
         "practices=": [
-          "adornando a si mesmo com joias",
-          "cravando uma joia em =spice:jewelry.!random|article=",
-          "minerando =^:nounsPlural.!random=",
-          "acumulando =^:nounsPlural.!random="
+          "adornar-se com joias",
+          "cravar uma joia em =spice:jewelry.!random|article=",
+          "minerar =^:nounsPlural.!random=",
+          "acumular =^:nounsPlural.!random="
         ],
         "murdermethods=": [
           "prendendo =spice:pronouns.object.!random= em =^:nouns.!random|article=",
@@ -124,7 +124,7 @@
         ],
         "inspirationsVerbPhrase=": [
           "encontrou um tesouro =^:adjectives.!random= de =^:nounsPlural.!random=",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -134,7 +134,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "saqueando todas as joias das casas"
@@ -186,10 +186,10 @@
           "telescópios"
         ],
         "practices=": [
-          "contemplando o céu noturno",
-          "adorando as estrelas",
-          "desenhando as constelações",
-          "acumulando =^:nounsPlural.!random="
+          "contemplar o céu noturno",
+          "adorar as estrelas",
+          "desenhar as constelações",
+          "acumular =^:nounsPlural.!random="
         ],
         "murdermethods=": [
           "prendendo =spice:pronouns.object.!random= em =^:nouns.!random|article=",
@@ -200,7 +200,7 @@
           "avistou um objeto não identificado no céu noturno",
           "testemunhou uma estrela cadente",
           "encontrou um tesouro =^:adjectives.!random= de =^:nounsPlural.!random=",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -210,7 +210,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "fazendo chover meteoros do céu sobre os assentamentos"
@@ -260,10 +260,10 @@
           "relógios atômicos"
         ],
         "practices=": [
-          "observando a areia escorrer por uma ampulheta",
-          "adorando o passado, o presente e o futuro",
-          "parando o tempo",
-          "acumulando =^:nounsPlural.!random="
+          "observar a areia escorrer por uma ampulheta",
+          "adorar o passado, o presente e o futuro",
+          "parar o tempo",
+          "acumular =^:nounsPlural.!random="
         ],
         "murdermethods=": [
           "prendendo =spice:pronouns.object.!random= em =^:nouns.!random|article=",
@@ -274,7 +274,7 @@
           "caiu em um poço e viveu cem vidas",
           "encontrou um rio que corria ao contrário",
           "encontrou um tesouro =^:adjectives.!random= de =^:nounsPlural.!random=",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -284,7 +284,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "realizando incursões à meia-noite contra as aldeias"
@@ -331,8 +331,8 @@
           "folhas"
         ],
         "practices=": [
-          "temperando a comida",
-          "fazendo jejum de água"
+          "temperar a comida",
+          "fazer jejum de água"
         ],
         "murdermethods=": [
           "sorvendo toda a umidade de sua pele",
@@ -341,7 +341,7 @@
         ],
         "inspirationsVerbPhrase=": [
           "atravessou uma salina sem vida e deparou com um monólito misterioso",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -351,7 +351,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "semeando sal nos campos"
@@ -403,11 +403,11 @@
           "pingentes de gelo"
         ],
         "practices=": [
-          "enterrando a si mesmo até o pescoço na neve",
-          "esculpindo gelo",
-          "encerrando coisas no gelo",
-          "fazendo uma peregrinação espiritual pela tundra",
-          "engrossando a pele por viver em meio à neve"
+          "enterrar-se até o pescoço na neve",
+          "esculpir gelo",
+          "encerrar coisas no gelo",
+          "fazer uma peregrinação espiritual pela tundra",
+          "engrossar a pele por viver em meio à neve"
         ],
         "murdermethods=": [
           "prendendo =spice:pronouns.object.!random= em =^:nouns.!random|article=",
@@ -416,7 +416,7 @@
         ],
         "inspirationsVerbPhrase=": [
           "fez uma jornada solitária por uma tundra sem vida",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -426,7 +426,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "roubando o óleo das lamparinas de calor nas aldeias"
@@ -472,8 +472,8 @@
           "pergaminhos"
         ],
         "practices=": [
-          "contemplando o sentido das coisas",
-          "tomando medidas"
+          "contemplar o sentido das coisas",
+          "tomar medidas"
         ],
         "murdermethods=": [
           "enchendo-o de desespero existencial",
@@ -482,7 +482,7 @@
         ],
         "inspirationsVerbPhrase=": [
           "contemplou a natureza das coisas em solidão",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -492,7 +492,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "sequestrando as crianças mais inteligentes das casas"
@@ -560,12 +560,12 @@
           "botas"
         ],
         "practices=": [
-          "esmagando coisas em pedaços",
-          "partindo crânios",
-          "fazendo exigências",
-          "impondo a própria vontade",
-          "ouvindo os lamentos de seus inimigos",
-          "pesando objetos em uma balança e depois quebrando a balança por não gostar do resultado"
+          "esmagar coisas em pedaços",
+          "partir crânios",
+          "fazer exigências",
+          "impor a própria vontade",
+          "ouvir os lamentos de seus inimigos",
+          "pesar objetos em uma balança e depois quebrá-la por não gostar do resultado"
         ],
         "murdermethods=": [
           "com =^:nouns.!random|article= feito de =^:materials.!random=",
@@ -575,7 +575,7 @@
         "inspirationsVerbPhrase=": [
           "meteu-se em uma briga de taverna",
           "atravessou um campo de crânios e ossos",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -585,7 +585,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "arrasando as casas até o chão",
@@ -650,11 +650,11 @@
           "receptáculos das Parcas"
         ],
         "practices=": [
-          "rolando dados de =spice:numbers.!random= lados",
-          "jogando moedas para o alto",
-          "determinando resultados ao acaso",
-          "lançando ossos para pressagiar o futuro",
-          "interpretando presságios pelo voo observado das aves"
+          "rolar dados de =spice:numbers.!random= lados",
+          "jogar moedas para o alto",
+          "determinar resultados ao acaso",
+          "lançar ossos para pressagiar o futuro",
+          "interpretar presságios pelo voo observado das aves"
         ],
         "murdermethods=": [
           "com =^:nouns.!random|article= feito de =^:materials.!random=",
@@ -664,7 +664,7 @@
         "inspirationsVerbPhrase=": [
           "caiu em uma fenda e sobreviveu contra todas as probabilidades",
           "viu uma moeda cair cara dez vezes seguidas",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -674,7 +674,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "rolando dados para decidir o que destruir nas casas"
@@ -742,7 +742,7 @@
           "osciloscópios"
         ],
         "practices=": [
-          "ligando =spice:elements.!random.nounsPlural.!random= a =spice:elements.!random.nounsPlural.!random="
+          "ligar =spice:elements.!random.nounsPlural.!random= a =spice:elements.!random.nounsPlural.!random="
         ],
         "murdermethods=": [
           "com =^:nouns.!random|article= feito de =^:materials.!random=",
@@ -752,7 +752,7 @@
         ],
         "inspirationsVerbPhrase=": [
           "encontrou uma versão computadorizada de =spice.entity:objectPronoun= mesmo",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -762,7 +762,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "soldando as crianças umas às outras"
@@ -833,12 +833,12 @@
           "pares de sandálias"
         ],
         "practices=": [
-          "vagando sem rumo",
-          "fazendo uma peregrinação",
-          "escalando uma montanha",
-          "singrando as estrelas",
-          "abandonando =spice.entity:possessivePronoun= lar para sempre",
-          "partindo em uma aventura para encontrar =spice:elements.!random.nouns.!random= de renome"
+          "vagar sem rumo",
+          "fazer uma peregrinação",
+          "escalar uma montanha",
+          "singrar as estrelas",
+          "abandonar =spice.entity:possessivePronoun= lar para sempre",
+          "partir em uma aventura para encontrar =spice:elements.!random.nouns.!random= de renome"
         ],
         "murdermethods=": [
           "com =^:nouns.!random|article= feito de =^:materials.!random=",
@@ -848,7 +848,7 @@
         "inspirationsVerbPhrase=": [
           "partiu o pão com um peregrino",
           "viajou até um santuário sagrado",
-          "teve um sonho em que =spice.entity:subjectPronoun= estava =^:practices.!random="
+          "sonhou em =^:practices.!random="
         ],
         "quality=": [
           "olhar =^:adjectives.!random=",
@@ -858,7 +858,7 @@
         "babeTrait=": [
           "com a boca cheia de =^:materials.!random=",
           "com =^:nounsPlural.!random= sobre os olhos",
-          "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+          "com =^:nouns.!random|article= =^:adjectives.!random= em cada mão"
         ],
         "ravaging=": [
           "realocando as famílias à força"
@@ -1052,7 +1052,7 @@
         "plural": "joalheiros",
         "training": "aprendiz",
         "actions=": [
-          "cravejou =spice:elements.jewels.adjectives.!random|article= =spice:elements.jewels.nouns.!random= em =spice:jewelry.!random= recém-forjado"
+          "cravejou =spice:elements.jewels.nouns.!random|article= =spice:elements.jewels.adjectives.!random= em =spice:jewelry.!random= recém-forjado"
         ],
         "guildhall": "oficina",
         "forged": "forjou",
@@ -1271,19 +1271,19 @@
       "=spice:commonPhrases.intrepid.!random=",
       "=spice:anatomicalLocation.!random=",
       "=spice:colors.!random=",
-      "=spice:metals.!random=",
+      "de =spice:metals.!random=",
       "=spice:elements.!random.adjectives.!random=",
       "=spice:elements.!random.adjectives.!random=",
       "=spice:commonPhrases.strange.!random=",
-      "=spice:commonPhrases.liberated.!random=",
+      "=spice:commonPhrases.liberatedAdj.!random=",
       "=spice:commonPhrases.rescued.!random=",
       "=spice:commonPhrases.wrapped.!random=",
-      "=spice:commonPhrases.crowned.!random=",
+      "=spice:commonPhrases.crownedAdj.!random=",
       "=spice:commonPhrases.bygone.!random=",
       "=spice:commonPhrases.stamped.!random=",
       "=spice:commonPhrases.eminent.!random=",
       "=spice:commonPhrases.reputable.!random=",
-      "=spice:commonPhrases.traveling.!random=",
+      "=spice:commonPhrases.travelingAdj.!random=",
       "=spice:commonPhrases.despicable.!random=",
       "=spice:commonPhrases.kind.!random=",
       "=spice:commonPhrases.artful.!random=",
@@ -1293,7 +1293,7 @@
       "=spice:commonPhrases.noble.!random=",
       "=spice:instancesOf.bodyPartMaimed.!random=",
       "=spice:commonPhrases.blessed.!random=",
-      "=spice:commonPhrases.betrothed.!random=",
+      "=spice:commonPhrases.betrothedAdj.!random=",
       "=spice:history.gospels.EarlySultanate.adjective.!random=",
       "=spice:history.gospels.LateSultanate.adjective.!random="
     ],
@@ -1518,8 +1518,8 @@
       "unilateral",
       "rostral",
       "cranial",
-      "anteversão",
-      "retroversão",
+      "antevertido",
+      "retrovertido",
       "axial",
       "parietal",
       "terminal"
@@ -1958,9 +1958,9 @@
         "enlaçados"
       ],
       "blessed=": [
-        "abençoados",
-        "exaltados",
-        "sagrados"
+        "abençoado",
+        "exaltado",
+        "sagrado"
       ],
       "betrothed=": [
         "desposados",
@@ -2137,15 +2137,15 @@
         "no aniversário de uma grande batalha"
       ],
       "scion=": [
-        "cria",
+        "filhote",
         "cordeiro",
         "herdeiro",
         "rebento",
-        "semente",
+        "ramo",
         "parente",
         "infante",
-        "herdeira",
-        "progênie",
+        "sucessor",
+        "descendente",
         "broto"
       ],
       "ascended=": [
@@ -2206,6 +2206,27 @@
         "coroou",
         "declarou",
         "proclamou"
+      ],
+      "crownedAdj=": [
+        "coroado",
+        "aclamado",
+        "proclamado"
+      ],
+      "liberatedAdj=": [
+        "liberto",
+        "livre",
+        "resgatado"
+      ],
+      "travelingAdj=": [
+        "viajante",
+        "itinerante",
+        "errante"
+      ],
+      "betrothedAdj=": [
+        "desposado",
+        "noivo",
+        "unido",
+        "enlaçado"
       ],
       "ravaged=": [
         "assolou",
@@ -2277,7 +2298,7 @@
         "atoleiro"
       ],
       "bygone=": [
-        "outrora",
+        "pretérito",
         "antigo",
         "passado",
         "velho"
@@ -3521,7 +3542,7 @@
       ],
       "countered=": [
         "assassinou cada um =spice:elements.entity@elements[random].murdermethods.!random=",
-        "passou o dia =spice:elements.entity@elements[random].practices.!random= e então prosseguiu =spice.entity:possessivePronoun= reinado como se nada tivesse acontecido",
+        "dedicou o dia a =spice:elements.entity@elements[random].practices.!random= e então prosseguiu =spice.entity:possessivePronoun= reinado como se nada tivesse acontecido",
         "tranquilizou =spice.entity:possessivePronoun= conselheiros explicando =spice:commonPhrases.calmly.!random= por que =spice.entity:subjectPronoun= discordava"
       ],
       "forestPlaces=": [
@@ -3871,7 +3892,7 @@
         "rugiram"
       ],
       "marriageBlessing=": [
-        "=spice:commonPhrases.blessed.!random= são os =spice:commonPhrases.betrothed.!random=",
+        "=spice:commonPhrases.blessed.!random|pluralize= são os =spice:commonPhrases.betrothed.!random=",
         "=spice:commonPhrases.voice.!random= uma =spice:commonPhrases.prayer.!random= pelos =spice:commonPhrases.lovers.!random="
       ],
       "warrior=": [

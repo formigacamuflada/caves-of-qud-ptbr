@@ -544,6 +544,209 @@ namespace TraducaoPTBR.Language
     }
 
     /// <summary>
+    /// Traduz títulos e honoríficos hardcoded em subclasses de IBondedCompanion
+    /// (HiredGuard: "hired guard", PsychicThrall: "psychic thrall", DomesticatedSlave: "domesticated")
+    /// na hora de montar o nome da criatura — funciona inclusive em saves já existentes,
+    /// com concordância de gênero pela criatura e posposição do adjetivo "domesticad{o/a/e}".
+    /// </summary>
+    [HarmonyPatch]
+    public static class BondedCompanionDisplayPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.IBondedCompanion");
+            var ev = AccessTools.TypeByName("XRL.World.GetDisplayNameEvent");
+            return type == null || ev == null ? null : AccessTools.Method(type, "HandleEvent", new[] { ev });
+        }
+
+        internal static string TraduzirTituloCompanheiro(string titulo, GameObject obj)
+        {
+            if (string.IsNullOrEmpty(titulo)) return titulo;
+            GeneroPT g = PortugueseGender.Classify(obj);
+
+            if (string.Equals(titulo, "hired guard", StringComparison.OrdinalIgnoreCase))
+                return PortugueseGender.Pick(g, "guarda contratado", "guarda contratada", "guarda contratade", "guarda contratade", "guarda contratadi", "guardas contratados", "guardas contratadas", "guardas contratades");
+            if (string.Equals(titulo, "psychic thrall", StringComparison.OrdinalIgnoreCase))
+                return PortugueseGender.Pick(g, "servo psíquico", "serva psíquica", "serve psíquique", "serve psíquique", "servi psíquiqui", "servos psíquicos", "servas psíquicas", "serves psíquiques");
+            if (string.Equals(titulo, "librarian of the Stilt", StringComparison.OrdinalIgnoreCase))
+                return PortugueseGender.Pick(g, "bibliotecário da Palafita", "bibliotecária da Palafita", "bibliotecárie da Palafita", "bibliotecárie da Palafita", "bibliotecárii da Palafita", "bibliotecários da Palafita", "bibliotecárias da Palafita", "bibliotecáries da Palafita");
+
+            return titulo;
+        }
+
+        public static bool Prefix(XRL.World.Parts.IBondedCompanion __instance, XRL.World.GetDisplayNameEvent E, ref bool __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null || E == null)
+                return true;
+
+            try
+            {
+                if (!E.WithoutTitles && GameObject.Validate(ref __instance.CompanionOf) && E.Understood())
+                {
+                    if (!string.IsNullOrEmpty(__instance.Honorific))
+                    {
+                        if (string.Equals(__instance.Honorific, "domesticated", StringComparison.OrdinalIgnoreCase))
+                        {
+                            GeneroPT g = PortugueseGender.Classify(__instance.ParentObject);
+                            E.AddAdjective(PortugueseGender.Pick(g, "domesticado", "domesticada", "domesticade", "domesticade", "domesticadi", "domesticados", "domesticadas", "domesticades"));
+                        }
+                        else
+                        {
+                            E.AddHonorific(__instance.Honorific);
+                        }
+                    }
+                    if (!string.IsNullOrEmpty(__instance.Title))
+                    {
+                        E.AddTitle(TraduzirTituloCompanheiro(__instance.Title, __instance.ParentObject));
+                    }
+                }
+                __result = true;
+                return false;
+            }
+            catch (Exception)
+            {
+                return true;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Traduz títulos hardcoded em C# gravados no componente Titles (ex.: MechanimistLibrarian -> "librarian of the Stilt")
+    /// na hora de montar o nome — funciona inclusive em saves onde a Palafita dos Seis Dias já foi gerada.
+    /// </summary>
+    [HarmonyPatch]
+    public static class TitlesHardcodedDisplayPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.Titles");
+            var ev = AccessTools.TypeByName("XRL.World.GetDisplayNameEvent");
+            return type == null || ev == null ? null : AccessTools.Method(type, "HandleEvent", new[] { ev });
+        }
+
+        private static bool PrecisaTraduzir(string titleList)
+        {
+            return titleList.IndexOf("librarian of the Stilt", StringComparison.OrdinalIgnoreCase) >= 0
+                || titleList.IndexOf("hired guard", StringComparison.OrdinalIgnoreCase) >= 0
+                || titleList.IndexOf("psychic thrall", StringComparison.OrdinalIgnoreCase) >= 0;
+        }
+
+        public static bool Prefix(XRL.World.Parts.Titles __instance, XRL.World.GetDisplayNameEvent E, ref bool __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null || E == null)
+                return true;
+            if (E.WithoutTitles || string.IsNullOrEmpty(__instance.TitleList) || !PrecisaTraduzir(__instance.TitleList))
+                return true;
+
+            try
+            {
+                if (E.Understood())
+                {
+                    if (string.IsNullOrEmpty(__instance.TitleOrder))
+                    {
+                        foreach (string item in __instance.TitleList.CachedDoubleSemicolonExpansion())
+                        {
+                            string text = BondedCompanionDisplayPatch.TraduzirTituloCompanheiro(item, __instance.ParentObject);
+                            if (text.Contains("="))
+                            {
+                                text = XRL.GameText.VariableReplace(text, __instance.ParentObject, (GameObject)null, E.NoColor);
+                            }
+                            E.AddTitle(text);
+                        }
+                    }
+                    else
+                    {
+                        var dict = __instance.TitleOrder.CachedNumericDictionaryExpansion();
+                        foreach (string item2 in __instance.TitleList.CachedDoubleSemicolonExpansion())
+                        {
+                            dict.TryGetValue(item2, out int order);
+                            string text = BondedCompanionDisplayPatch.TraduzirTituloCompanheiro(item2, __instance.ParentObject);
+                            if (text.Contains("="))
+                            {
+                                text = XRL.GameText.VariableReplace(text, __instance.ParentObject, (GameObject)null, E.NoColor);
+                            }
+                            E.AddTitle(text, order);
+                        }
+                    }
+                }
+                __result = true;
+                return false;
+            }
+            catch (Exception)
+            {
+                return true;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Traduz a descrição curta hardcoded em MechanimistLibrarian.Initialize() (Sheba Hagadias na Palafita),
+    /// sem alterar o valor salvo no objeto — funciona inclusive em saves já existentes.
+    /// </summary>
+    [HarmonyPatch]
+    public static class ShebaDescriptionPatch
+    {
+        private const string PrefixoSheba = "In the narthex of the Stilt, cloistered beneath a marble arch";
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Parts.Description");
+            return type == null ? null : AccessTools.Method(type, "GetShortDescription", new[] { typeof(bool), typeof(bool), typeof(string) });
+        }
+
+        public static void Prefix(XRL.World.Parts.Description __instance, out string __state)
+        {
+            __state = null;
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null)
+                return;
+            string orig = __instance._Short;
+            if (string.IsNullOrEmpty(orig) || !orig.StartsWith(PrefixoSheba, StringComparison.Ordinal))
+                return;
+
+            try
+            {
+                __state = orig;
+                GeneroPT g = PortugueseGender.Classify(__instance.ParentObject);
+                string enclausurada = PortugueseGender.Pick(g, "enclausurado", "enclausurada", "enclausurade", "enclausurade", "enclausuradi", "enclausurados", "enclausuradas", "enclausurades");
+                string proxima = PortugueseGender.Pick(g, "próximo", "próxima", "próxime", "próxime", "próximi", "próximos", "próximas", "próximes");
+                string ela = PortugueseGender.Pick(g, "ele", "ela", "elu", "ile", "ilo", "eles", "elas", "elus");
+                string segura = PortugueseGender.Pick(g, "seguro", "segura", "segure", "segure", "seguri", "seguros", "seguras", "segures");
+                string obj = PortugueseGender.Pick(g, "o", "a", "e", "e", "i", "os", "as", "es");
+                string presenteada = PortugueseGender.Pick(g, "presenteado", "presenteada", "presenteade", "presenteade", "presenteadi", "presenteados", "presenteadas", "presenteades");
+
+                __instance._Short =
+                    "No nártex da Palafita, " + enclausurada + " sob um arco de mármore e " + proxima +
+                    " aos seus Pais Argênteos, " + ela + " medita sobre um códice esfarrapado. Aqui " + ela +
+                    " está " + segura + ", mas nem sempre foi assim. Quando jovem, os de sua própria espécie pouco " +
+                    obj + " compreendiam. Somente quando foi " + presenteada +
+                    " com um exemplar dos Cânticos Cromaicos é que conheceu o consolo, a alegria ou a razão. " +
+                    "Sua jornada até a Palafita levou vários anos, mas agora que está aqui, Sheba busca consolidar " +
+                    "todo o saber das eras oculto nos inúmeros recantos de cromo de Qud. Aqui, " + ela +
+                    " prepara uma morada onde peregrinos possam estudar a sabedoria alheia e aproximar-se da divindade da Kasafescência.";
+            }
+            catch (Exception)
+            {
+                if (__state != null) __instance._Short = __state;
+                __state = null;
+            }
+        }
+
+        public static void Postfix(XRL.World.Parts.Description __instance, string __state)
+        {
+            if (__state != null && __instance != null)
+            {
+                __instance._Short = __state;
+            }
+        }
+    }
+
+    /// <summary>
     /// Traduz falas anexadas hardcoded em ConversationScript.Append (ConvertSpawner: convertidos mecanimistas,
     /// peregrinos e adoradores de Oboroqoru em Kyakukya) antes de iniciar a conversa — funciona em saves antigos.
     /// </summary>

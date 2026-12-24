@@ -355,7 +355,7 @@
   <object Name="Witchwood Wreath" Load="Merge">
     <part Name="Render" DisplayName="grinalda de {{W|pau-de-bruxa}}" />
     <part Name="Description" Short="Ramos da árvore bruxeada são aparados e trançados numa grinalda para o sol poente." />
-    <part Name="Harvestable" HarvestVerb="desmanchar" />
+    <part Name="Harvestable" HarvestVerb="desmancha" />
     <xtagGrammar Gender="F" />
   </object>
   <object Name="Wide-brimmed Hat" Load="Merge">

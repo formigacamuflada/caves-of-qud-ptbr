@@ -391,7 +391,19 @@ namespace TraducaoPTBR.Language
             isFeminine = false;
             isPlural = false;
 
-            if (obj != null)
+            bool usarObj = obj != null;
+            if (usarObj && !string.IsNullOrEmpty(word))
+            {
+                try
+                {
+                    // Artefato não identificado exibe o nome desconhecido ("tubos estranhos", "bugiganga curiosa",
+                    // "artefato esquisito"): usar o gênero da palavra exibida em vez do gênero secreto do item real.
+                    if (!obj.Understood()) usarObj = false;
+                }
+                catch (Exception) { }
+            }
+
+            if (usarObj)
             {
                 string xGender = obj.GetStringProperty("PTBR_Gender");
                 if (string.IsNullOrEmpty(xGender))

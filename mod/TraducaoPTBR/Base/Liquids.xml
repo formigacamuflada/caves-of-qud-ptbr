@@ -155,7 +155,7 @@
     <part Name="AccomplishmentOnDrink">
       <accomplishment>Inexplicavelmente, você bebeu lava.</accomplishment>
       <muralText>Por razões guardadas em segredo pela esfinge da experiência subjetiva, =name= bebeu o chá proibido.</muralText>
-      <gospelText>Viajando por =player.zone.name=, =name= parou numa taverna em =landmark.nearest=. Lá, =player.subjective= perdeu uma aposta e, envergonhad=player.gen:o:a:e=, bebeu uma dracma de lava. Milagrosamente, =player.subjective= saiu da taverna iles=player.gen:o:a:e=.</gospelText>
+      <gospelText>Viajando por =player.zone.name=, =name= parou numa taverna em =landmark.nearest=. Lá, =player.subjective= perdeu uma aposta e, envergonhad=player.gen:o:a:e=, bebeu um dracma de lava. Milagrosamente, =player.subjective= saiu da taverna iles=player.gen:o:a:e=.</gospelText>
     </part>
     <freezeObject Name="SmallBoulder">
       <verb>solidifica</verb>
@@ -299,7 +299,7 @@
       </boostedMessage>
       <accomplishmentText>Você bebeu o creme luminoso do Recife de Paládio e ganhou rapidez.</accomplishmentText>
       <muralText>Vejam =player.name= partir os ossos das pólis e beber seu tutano! Que a seiva vital cívica te apresse, nosso Saad!</muralText>
-      <gospelText>Viajando por =terrain.t=, =player.name= parou numa taverna em =landmark.nearest=. Lá, =player.subjective= ganhou uma aposta e, triunfante, bebeu uma dracma de escória solar. =player.Subjective= =player.verb:ficou= mais rápid=player.gen:o:a:e= e saiu da taverna num passo impossível de acompanhar.</gospelText>
+      <gospelText>Viajando por =terrain.t=, =player.name= parou numa taverna em =landmark.nearest=. Lá, =player.subjective= ganhou uma aposta e, triunfante, bebeu um dracma de escória solar. =player.Subjective= =player.verb:ficou= mais rápid=player.gen:o:a:e= e saiu da taverna num passo impossível de acompanhar.</gospelText>
     </part>
   </liquid>
   <liquid Name="Water">

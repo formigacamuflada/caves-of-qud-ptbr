@@ -815,6 +815,7 @@
   <object Name="Flamethrower" Load="Merge">
     <part Name="Render" DisplayName="lança-chamas" />
     <part Name="Description" Short="Uma bomba de combustível límpida expõe filetes de óleo viscoso e, atrás dela, um voltímetro tiquetaqueia. O escudo térmico inclinado está chamuscado de negro." />
+    <tag Name="TurretName" Value="torreta lança-chamas" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="ProjectileFlamethrower" Load="Merge">
@@ -907,6 +908,7 @@
   <object Name="Borderlands Revolver" Load="Merge">
     <part Name="Render" DisplayName="revólver cromado" />
     <part Name="Description" Short="Um tambor cromado, manchado e salgado, estala no compasso da lua. Logo acima de uma placa de empunhadura de talo-salino, o medalhão do cabo reluz em linhagem délfica." />
+    <tag Name="TurretName" Value="torreta de revólver" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Semi-Automatic Pistol" Load="Merge">
@@ -927,11 +929,13 @@
   <object Name="Chain Pistol" Load="Merge">
     <part Name="Render" DisplayName="pistola de rajada" />
     <part Name="Description" Short="Um carregador fino como lata pende do alojamento cromado e arranhado." />
+    <tag Name="TurretName" Value="torreta de metralhadora em miniatura" />
     <xtagGrammar Gender="F" />
   </object>
   <object Name="Laser Pistol" Load="Merge">
     <part Name="Render" DisplayName="pistola {{C|laser}}" />
     <part Name="Description" Short="A pistola é gravada com cânhamo de vinha-d'água e cingida em pedra-de-sal. Na empunhadura há a imagem de um nômade e um cavaleiro em pedra-de-sal. O cavaleiro está abatendo o nômade." />
+    <tag Name="TurretName" Value="torreta de laser de baixa luz" />
     <xtagGrammar Gender="F" />
   </object>
   <object Name="ProjectileLaserPistol" Load="Merge">
@@ -943,6 +947,7 @@
   <object Name="Eigenpistol" Load="Merge">
     <part Name="Render" DisplayName="eigenpistola" />
     <part Name="Description" Short="Perpendicular ao cano azul-néon há uma luneta de placas quadradas com uma grande lente ocular embutida. A imagem pela lente se distorce quando a arma se inclina, mas o vetor traçado permanece inalterado." />
+    <tag Name="TurretName" Value="eigentorreta de baixa dimensionalidade" />
     <xtagGrammar Gender="F" />
   </object>
   <object Name="ProjectileEigenpistol" Load="Merge">
@@ -985,6 +990,7 @@
     <part Name="Render" DisplayName="feixe {{R|ditérmico}}" />
     <part Name="Description" Short="Um tubo refrigerante e um tubo anticongelante são travados no cano em geometria simétrica. Cliques do polegar giram o mecanismo e invertem sua orientação." />
     <part Name="DiThermoBeam" HeatName="feixe {{R|ditérmico}}" ColdName="feixe {{C|ditérmico}}" />
+    <tag Name="TurretName" Value="torreta de feixe ditérmico" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="ProjectileDiThermoBeamHeat" Load="Merge">
@@ -1002,6 +1008,7 @@
     <part Name="BioAmmoLoader" NameForStatus="Sistema de Transferência de Vitalidade" />
     <part Name="LiquidProducer" NameForStatus="Microtúbulos de Exsanguinação" />
     <part Name="LiquidFueledPowerPlant" NameForStatus="Extrator Biodinâmico" />
+    <tag Name="TurretName" Value="torreta de vácuo de gradiente sanguíneo" />
     <part Name="Description" Short="Sangue peneirado de grumos chapinha dentro de um cilindro de tetraxenonovidro. A pressão de vácuo suga o ar pelo cano, e fendas na trava do ferrolho soltam um arroto metronômico." />
     <xtagGrammar Gender="M" />
   </object>
@@ -1014,6 +1021,7 @@
   <object Name="Spaser Pistol" Load="Merge">
     <part Name="Render" DisplayName="pistola {{spaser|spaser}}" />
     <part Name="Description" Short="Cristaço vaporizado de matiz envolve em casulo o mecanismo de ouro e água que comprime a luz de comprimento de onda a encurtamento de onda. Escória de plásmons borbulha na crista do cano como uma vida-lama superaquecida." />
+    <tag Name="TurretName" Value="torreta spaser de baixa vibração" />
     <xtagGrammar Gender="F" />
   </object>
   <object Name="ProjectileSpaserPistol" Load="Merge">
@@ -1024,6 +1032,7 @@
   <object Name="Space Inverter" Load="Merge">
     <part Name="Render" DisplayName="inversor espacial" />
     <part Name="Description" Short="Atrás da boca do cano, um nimbo envolto em vidro de espaço-tempo instável se enrola num cordão astral. O mecanismo do gatilho corta o cordão e expulsa a anomalia a vácuo para o mundo livre." />
+    <tag Name="TurretName" Value="torreta de inversor espacial" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="High-Voltage Arc Winder" Load="Merge">

@@ -71,6 +71,21 @@ namespace TraducaoPTBR.Language
             {
                 try { s = TabelaDePadroes.GeneroPorTipo(s, GeneroDoNome()); } catch (Exception) { }
             }
+            // Pseudópodes de humores já gravados em saves com o nome inglês fixo no código.
+            s = PortuguesePseudopodNamePatch.Traduzir(s);
+            // Compatibilidade com saves existentes: torretas com TurretName inglês já gravado em Render.DisplayName
+            // e livros de receitas focais gravados com ID de líquido em inglês ("Guisar com Cider").
+            if (Object != null)
+            {
+                try
+                {
+                    if (s.IndexOf("turret", StringComparison.OrdinalIgnoreCase) >= 0 && Object.HasTag("TinkerTurret"))
+                        s = PortugueseTurretHelper.TraduzirNomeTorretaEmTexto(s);
+                    else if (Object.HasPart<XRL.World.Parts.Cookbook>())
+                        s = PortugueseCookbookHelper.TraduzirLiquidoEmTitulo(s);
+                }
+                catch (Exception) { }
+            }
             return s;
         }
     }

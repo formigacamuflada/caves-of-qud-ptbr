@@ -26,8 +26,8 @@ namespace TraducaoPTBR.Language
         {
             pt = null;
             if (string.IsNullOrEmpty(id)) return false;
-            // TryGetString cai na tabela sem contexto se não achar; aceitar só se o resultado mudou
-            return Strings.TryGetString(contexto, id, out pt) && !string.IsNullOrEmpty(pt) && pt != id;
+            // Lookup silencioso (evita "String table miss" quando Aplicar() roda uma segunda vez já traduzido)
+            return TabelaDePadroes.TentarSilencioso(contexto, id, out pt) && !string.IsNullOrEmpty(pt) && pt != id;
         }
 
         /// Idempotente: roda depois da carga de genótipos e de vocações (a ordem entre as duas não é garantida).

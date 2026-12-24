@@ -23,17 +23,17 @@ Mod completo e modular de localização (**100% traduzido na v2.0.213.26**) de *
 
 ---
 
-## 📊 Números da Tradução (v1.0.0 — Jogo v2.0.213.26)
+## 📊 Números da Tradução (v1.0.1 — Jogo v2.0.213.26)
 
 | Métrica | Cobertura |
 | :--- | :--- |
-| Tabelas de strings (`<string>`) | **13.052** entradas (**6.244/6.244** `Strings.example.xml` + **4.572/4.572** diálogos base + *Pets* + *Diaspora* + frases fixas) |
+| Tabelas de strings (`<string>`) | **13.134** entradas (**6.244/6.244** `Strings.example.xml` + **4.572/4.572** diálogos base + *Pets* + *Diaspora* + frases fixas) |
 | Catálogo do mundo material | **3.652** objetos (criaturas, itens, armas, armaduras, líquidos, móveis, terreno, anatomia) |
 | Livros canônicos e de mascotes | **74** livros completos (**53** base + **21** *Pets of Harvest Dawn* + *Heranças de Qud*) |
 | Missões, Tutorial e Manual | **28** missões, **148** blocos de Tutorial e **12** tópicos completos do Manual |
 | Procedural (`HistorySpice`, `Factions`, `Naming`, `Relics`) | **5.820** entradas `HistorySpice` + **150** facções + **364** templates de heróis + **102** relíquias + **8** bétilos |
 | Corpus Markov PT-BR | **35.357** palavras (**28.447** estados, **0** becos sem saída) |
-| Código e arquivos do mod | **112** XMLs (`46.377` linhas), **6** JSONs, **24** scripts C# (`8.670+` linhas) — **0 erros e 0 avisos** |
+| Código e arquivos do mod | **112** XMLs (`46.474` linhas), **7** JSONs, **25** scripts C# (`10.350+` linhas) — **0 erros e 0 avisos** |
 
 ---
 
@@ -49,16 +49,17 @@ caves-of-qud-ptbr/
 │   └── ETAPA{3,5,6}_PLANO_LOTES.md            # Planejamento e registro dos lotes traduzidos
 ├── mod/
 │   └── TraducaoPTBR/                          # Código-fonte do Mod (pronto para deploy na pasta Mods)
-│       ├── manifest.json                      # Metadados do mod (v1.0.0) e suporte condicional a DLCs
+│       ├── manifest.json                      # Metadados do mod (v1.0.1) e suporte condicional a DLCs
 │       ├── preview.png                        # Capa 512×512 para o Gerenciador de Mods / Oficina Steam
-│       ├── Core/                              # Languages.xml + 24 scripts C# (TranslatorPortuguese & Harmony)
+│       ├── Core/                              # Languages.xml + 25 scripts C# (TranslatorPortuguese & Harmony)
 │       ├── Base/                              # Traduções XML/Strings, HistorySpice e Corpus Markov do Jogo Base
 │       ├── DLC_Diaspora/                      # Traduções exclusivas do DLC Diaspora
 │       └── DLC_PetsPack1/                     # Traduções exclusivas do DLC Pets of Harvest Dawn
 └── tools/
     ├── deploy_mod.ps1                         # Instala/atualiza o mod em AppData\LocalLow\...\Mods
+    ├── publish_steam.ps1                      # Atualiza o item da Oficina da Steam via SteamCMD
     ├── validate_mod.py                        # Validador de sintaxe XML/JSON, UTF-8, tags {{cor|...}} e =tokens=
-    └── verify_compile.ps1                     # Compila os 24 scripts C# contra as DLLs do jogo via dotnet
+    └── verify_compile.ps1                     # Compila os 25 scripts C# contra as DLLs do jogo via dotnet
 ```
 
 ---
@@ -73,7 +74,7 @@ caves-of-qud-ptbr/
 3. No Menu Principal (coluna da direita), clique em **Language (en)** → **Português (Brasil)** e reinicie o jogo.
 
 ### Via Pacote de Release (`.zip`)
-1. Baixe `TraducaoPTBR-v1.0.0.zip` na página de **[Releases do GitHub](https://github.com/formigacamuflada/caves-of-qud-ptbr/releases/tag/v1.0.0)**.
+1. Baixe `TraducaoPTBR-v1.0.1.zip` na página de **[Releases do GitHub](https://github.com/formigacamuflada/caves-of-qud-ptbr/releases/tag/v1.0.1)**.
 2. Extraia a pasta `TraducaoPTBR` dentro da pasta de mods do jogo:
    * **Windows:** `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Mods\TraducaoPTBR`
    * **Linux:** `~/.config/unity3d/Freehold Games/CavesOfQud/Mods/TraducaoPTBR`

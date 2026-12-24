@@ -610,15 +610,15 @@
     <part Name="Food" Message="A mordida se desfez em inúmeros fios de tendão." />
   </object>
   <object Name="Snapjaw Scavenger" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw catador" />
+    <part Name="Render" DisplayName="snapjaw catador{g::a:e:es:as}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Snapjaw Hunter" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw caçador" />
+    <part Name="Render" DisplayName="snapjaw caçador{g::a:e:es:as}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Snapjaw Shotgunner" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw escopeteiro" />
+    <part Name="Render" DisplayName="snapjaw escopeteir{g:o:a:e}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Snapjaw Brute" Load="Merge">
@@ -626,19 +626,19 @@
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Snapjaw Warrior" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw guerreiro" />
+    <part Name="Render" DisplayName="snapjaw guerreir{g:o:a:e}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Snapjaw Warlord" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw senhor da guerra" />
+    <part Name="Render" DisplayName="snapjaw senhor{g::a:e:es:as} da guerra" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Snapjaw Hero 0" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw senhor da guerra" />
+    <part Name="Render" DisplayName="snapjaw senhor{g::a:e:es:as} da guerra" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Snapjaw Hero 1" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw senhor da guerra" />
+    <part Name="Render" DisplayName="snapjaw senhor{g::a:e:es:as} da guerra" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Aloe Porta" Load="Merge">
@@ -1093,15 +1093,15 @@
     <part Name="Description" Short="A carne foi abrasada até virar uma papa negra que se esfarela dos ossos largos. Um par de chifres fumegantes desponta por entre ela." />
   </object>
   <object Name="Goatfolk Bully" Load="Merge">
-    <part Name="Render" DisplayName="goatfolk valentão" />
+    <part Name="Render" DisplayName="goatfolk valent{g:ão:ona:one:ões:onas}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Goatfolk Hornblower" Load="Merge">
-    <part Name="Render" DisplayName="goatfolk corneteiro" />
+    <part Name="Render" DisplayName="goatfolk corneteir{g:o:a:e}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Goatfolk Sower" Load="Merge">
-    <part Name="Render" DisplayName="goatfolk semeador" />
+    <part Name="Render" DisplayName="goatfolk semeador{g::a:e:es:as}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Sowers_Seed" Load="Merge">
@@ -1110,7 +1110,7 @@
     <part Name="Description" Short="Uma semente pequena e morna." />
   </object>
   <object Name="Goatfolk Yurtwarden" Load="Merge">
-    <part Name="Render" DisplayName="goatfolk guardião da iurta" />
+    <part Name="Render" DisplayName="goatfolk guardi{g:ão:ã:ane:ões:ãs} da iurta" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Goatfolk Shaman" Load="Merge">
@@ -1118,7 +1118,7 @@
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Goatfolk Thrall" Load="Merge">
-    <part Name="Render" DisplayName="goatfolk servo" />
+    <part Name="Render" DisplayName="goatfolk serv{g:o:a:e}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Snapjaw Troglodyte" Load="Merge">
@@ -1126,7 +1126,7 @@
     <part Name="Description" Short="Os pelos emaranham-se em tufos sujos de sangue sobre a pele; presas longas ultrapassam o plano de seu focinho eriçado. Suas pernas traseiras têm espasmos, e =pronouns.subjective= =verb:busca:afterpronoun= com as patas dianteiras o amparo da terra. Nos recessos sem luz do subsolo, os trogloditas são reclamados pelas forças primordiais que um dia os descascaram rumo à civilização." />
   </object>
   <object Name="Snapjaw Feeder" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw devorador" />
+    <part Name="Render" DisplayName="snapjaw devorador{g::a:e:es:as}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="SnapjawFeeder_Bite" Load="Merge">
@@ -1134,7 +1134,7 @@
     <xtagGrammar Gender="FP" />
   </object>
   <object Name="Snapjaw Spearfiend" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw lanceiro-fera" />
+    <part Name="Render" DisplayName="snapjaw lanceir{g:o:a:e}-fera" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Poison-tipped Spear" Load="Merge">
@@ -1143,11 +1143,11 @@
     <part Name="Description" Short="Um gotejar quente de germes gruda numa ponta de ferro enferrujada." />
   </object>
   <object Name="Snapjaw Trapper" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw armadilheiro" />
+    <part Name="Render" DisplayName="snapjaw armadilheir{g:o:a:e}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Snapjaw Howler" Load="Merge">
-    <part Name="Render" DisplayName="snapjaw uivador" />
+    <part Name="Render" DisplayName="snapjaw uivador{g::a:e:es:as}" />
     <xtagGrammar Gender="M" />
   </object>
   <object Name="Aloe Pyra" Load="Merge">
