@@ -101,7 +101,7 @@
       <text>Atravesse o Grande Deserto de Sal para visitar o bazar de mercadores e a catedral mecanimista, onde um prosélito pediu que você fizesse uma oferenda de uma bugiganga.</text>
     </step>
   </quest>
-  <quest ID="The Earl of Omonporch" Name="O Conde de Omonporch" Accomplishment="Você lidou com Asphodel e garantiu o controle das terras na base do Fuso." Hagiograph="No mês de =month= de =year=, =name= nomeou Asphodel, o Encantador, conde de Omonporch e Protetor do Gjaus do Fuso." Gospel="Em =year=, =name= nomeou o administrador corrupto Asphodel como conde e ministro de Omonporch. Lá ilu instituiu a prática de =spice:elements.entity@elements[random].practices.!random= em nome de =name=.">
+  <quest ID="The Earl of Omonporch" Name="O Conde de Omonporch" Accomplishment="Você lidou com Asphodel e garantiu o controle das terras na base do Fuso." Hagiograph="No mês de =month= de =year=, =name= nomeou Asphodel, ê Adorável, conde de Omonporch e Protetore do Gjaus do Fuso." Gospel="Em =year=, =name= nomeou a autoridade corrupta Asphodel como conde e ministre de Omonporch. Lá ilu instituiu a prática de =spice:elements.entity@elements[random].practices.!random= em nome de =name=.">
     <step ID="Travel to Omonporch" Name="Viaje até Omonporch">
       <text>Viaje ao norte até o Fuso, em Omonporch.</text>
     </step>

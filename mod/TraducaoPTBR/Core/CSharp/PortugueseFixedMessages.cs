@@ -67,6 +67,10 @@ namespace TraducaoPTBR.Language
                 { "{{g|poison}}!", ("{{g|veneno}}!", "do", "do seu") },
             };
 
+        private static readonly Regex SlammedWallsRegex = new Regex(
+            @"^being slammed into (a wall|.+? walls) by (.+?) charge!$",
+            RegexOptions.Compiled | RegexOptions.IgnoreCase);
+
         internal static bool TentarTraduzirDanoDeFonte(string s, out string traduzida)
         {
             traduzida = null;
@@ -82,7 +86,32 @@ namespace TraducaoPTBR.Language
             string fonteRaw = m.Groups[4].Value;
 
             string complemento = null;
-            if (FontesDeDano.TryGetValue(fonteRaw, out var bare))
+            var ms = SlammedWallsRegex.Match(fonteRaw);
+            if (ms.Success)
+            {
+                string alvo = ms.Groups[1].Value;
+                string paredes = string.Equals(alvo, "a wall", StringComparison.OrdinalIgnoreCase)
+                    ? "uma parede"
+                    : alvo.Substring(0, alvo.Length - " walls".Length) + " paredes";
+                string autor = ms.Groups[2].Value.Trim();
+                if (string.Equals(autor, "your", StringComparison.OrdinalIgnoreCase))
+                {
+                    complemento = "por bater contra " + paredes + " com sua investida!";
+                }
+                else
+                {
+                    if (autor.EndsWith("'s", StringComparison.Ordinal))
+                        autor = autor.Substring(0, autor.Length - 2);
+                    else if (autor.EndsWith("'", StringComparison.Ordinal))
+                        autor = autor.Substring(0, autor.Length - 1);
+                    complemento = "por bater contra " + paredes + " com a investida de " + autor + "!";
+                }
+            }
+            else if (string.Equals(fonteRaw, "being crushed under the weight of a thousand suns.", StringComparison.OrdinalIgnoreCase))
+            {
+                complemento = "por esmagamento sob o peso de mil sóis.";
+            }
+            else if (FontesDeDano.TryGetValue(fonteRaw, out var bare))
             {
                 complemento = bare.DeArt + " " + bare.Nome;
             }
@@ -91,7 +120,7 @@ namespace TraducaoPTBR.Language
             {
                 complemento = seu.DeSeu + " " + seu.Nome;
             }
-            else
+            else if (!fonteRaw.StartsWith("being ", StringComparison.OrdinalIgnoreCase))
             {
                 int idx = fonteRaw.IndexOf("'s ", StringComparison.Ordinal);
                 int sepLen = 3;
@@ -203,6 +232,15 @@ namespace TraducaoPTBR.Language
                 {
                     sb.Append("(.+?)"); ordem.Add("*"); i++; continue;
                 }
+                // "*'s " também casa possessivos ingleses de nomes terminados em 's' ("Suculentas' armor!")
+                if (c == '\'' && i > 0 && id[i - 1] == '*' && i + 1 < id.Length && id[i + 1] == 's' &&
+                    (i + 2 == id.Length || !char.IsLetter(id[i + 2])))
+                {
+                    sb.Append("(?:'s|')");
+                    fixo += 2;
+                    i += 2;
+                    continue;
+                }
                 if (c == '[')
                 {
                     int f = id.IndexOf(']', i);
@@ -306,15 +344,39 @@ namespace TraducaoPTBR.Language
             if (string.IsNullOrEmpty(c)) return c;
             try
             {
+                string trimmed = c.Trim();
                 var t = ContextStrings?.Invoke(null, new object[] { "Termo" }) as IDictionary<string, string>;
                 if (t != null && !ReferenceEquals(t, FonteTermos)) { FonteTermos = t; Termos = t; }
-                if (Termos != null && Termos.TryGetValue(c.Trim(), out string pt) && !string.IsNullOrEmpty(pt)) return pt;
+                if (Termos != null && Termos.TryGetValue(trimmed, out string pt) && !string.IsNullOrEmpty(pt)) return pt;
+                if (XRL.MutationFactory.TryGetMutationEntry(trimmed, out var mut) && mut != null)
+                {
+                    string dn = mut.GetDisplayName();
+                    if (!string.IsNullOrEmpty(dn)) return dn;
+                }
             }
             catch (Exception) { }
             return c;
         }
 
         private static readonly Regex VerboPT = new Regex(@"\{v:([^}]+)\}", RegexOptions.Compiled);
+
+        private static readonly HashSet<string> DeterminantesPlurais = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "os", "as", "uns", "umas", "seus", "suas", "meus", "minhas", "nossos", "nossas",
+            "estes", "estas", "esses", "essas", "aqueles", "aquelas", "ambos", "ambas",
+            "todos", "todas", "vários", "várias", "alguns", "algumas", "dois", "duas",
+            "eles", "elas", "elus", "iles", "ilos"
+        };
+
+        private static bool EhSujeitoPlural(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return false;
+            string limpo = ConsoleLib.Console.ColorUtility.StripFormatting(s)?.Trim();
+            if (string.IsNullOrEmpty(limpo)) return false;
+            int esp = limpo.IndexOf(' ');
+            string primeira = esp > 0 ? limpo.Substring(0, esp) : limpo;
+            return DeterminantesPlurais.Contains(primeira);
+        }
 
         private static string Aplicar(Padrao p, Match m, GameObject dono)
         {
@@ -326,18 +388,34 @@ namespace TraducaoPTBR.Language
                 string tipo = p.Ordem[g - 1];
                 string val = m.Groups[g].Value;
                 if (tipo == "*") { capturas.Add(val); anterior = val; continue; }
-                // verbo: forma "base" (1ª das formas) = plural ou "you"
+                // verbo: forma "base" (1ª das formas) = plural ou "you";
+                // modais invariáveis (formas.Length == 1, ex.: "cannot", "can't") checam o sujeito capturado.
                 string baseForm = tipo.Substring(2);
                 var formas = Formas(baseForm);
                 bool formaBase = string.Equals(val, formas[0], StringComparison.OrdinalIgnoreCase) || val == "am";
                 if (anterior != null && EhVoce(anterior)) voce = true;
-                else if (formaBase) plural = true;
+                else if (formas.Length > 1)
+                {
+                    if (formaBase) plural = true;
+                }
+                else if (EhSujeitoPlural(anterior))
+                {
+                    plural = true;
+                }
             }
             string r = p.Valor;
             for (int k = capturas.Count; k >= 1; k--)
             {
                 string c = capturas[k - 1];
                 if (EhVoce(c)) c = c.Trim() == "You" || c.Trim() == "Você" ? "Você" : "você";
+                else if (c.StartsWith("Your ", StringComparison.Ordinal) || c.StartsWith("your ", StringComparison.Ordinal))
+                {
+                    string resto = c.Substring(5);
+                    TranslatorPortuguese.ResolveGenderAndNumber(null, resto, out bool fem, out bool pl);
+                    string pos = fem ? (pl ? "suas " : "sua ") : (pl ? "seus " : "seu ");
+                    if (c[0] == 'Y') pos = PortugueseGender.Capitalize(pos);
+                    c = pos + Termo(resto);
+                }
                 else c = Termo(c);
                 r = r.Replace("{" + k + "}", c);
             }
@@ -389,14 +467,15 @@ namespace TraducaoPTBR.Language
 
         private readonly Dictionary<string, string> Cache = new Dictionary<string, string>();
 
-        // "a {{r|bloody tortoise's}} armor": o possessivo inglês fica dentro da cor; passa para fora ("...}}'s")
-        // para os padrões "*'s armor" casarem.
-        private static readonly Regex PossDentroDaCor = new Regex(@"'s((?:\}\})+)", RegexOptions.Compiled);
+        // "a {{r|bloody tortoise's}} armor" / "{{Y|...Suculentas'}} armor": o possessivo inglês fica dentro da cor;
+        // passa para fora ("...}}'s" / "...}}'") para os padrões "*'s armor" casarem.
+        private static readonly Regex PossDentroDaCor = new Regex(@"('s|')((?:\}\})+)(?=[\s.,!?:;]|$)", RegexOptions.Compiled);
 
         private bool TentarSemCache(string msg, GameObject dono, out string r)
         {
             r = msg;
-            if (msg.IndexOf("'s}}", StringComparison.Ordinal) >= 0) msg = PossDentroDaCor.Replace(msg, "$1's");
+            if (msg.IndexOf("'s}}", StringComparison.Ordinal) >= 0 || msg.IndexOf("'}}", StringComparison.Ordinal) >= 0)
+                msg = PossDentroDaCor.Replace(msg, "$2$1");
             {
                 string t;
                 Match w = Wrapper.Match(msg);

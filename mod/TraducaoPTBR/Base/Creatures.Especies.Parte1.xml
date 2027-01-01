@@ -325,7 +325,7 @@
   <object Name="Bear" Load="Merge">
     <part Name="Render" DisplayName="urso" />
     <xtagGrammar Gender="M" />
-    <part Name="Description" Short="&quot;O Urso-Pardo é vasto e fera brava;&#xA;=pronouns.Subjective= =verb:engoliu:afterpronoun= a criancinha tenra.&#xA;A criancinha nada suspeitava&#xA;Que fora devorada pelo urso.&quot;&#xA;-A.E. Housman" />
+    <part Name="Description" Short="&quot;O Urso-Pardo é selvagem, gigante;&#xA;=pronouns.Subjective= =verb:devorou:afterpronoun= o pequeno infante.&#xA;O infante, alheio ao seu percurso,&#xA;Nem sabe que foi comido pelo urso.&quot;&#xA;-A.E. Housman" />
   </object>
   <object Name="Bear_Claw" Load="Merge">
     <part Name="Render" DisplayName="garra" />

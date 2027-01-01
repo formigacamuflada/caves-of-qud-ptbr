@@ -41,7 +41,7 @@ namespace TraducaoPTBR.Language
             "dilema", "prisma", "diagrama", "holograma", "dia", "sofá", "dracma",
             "monarca", "patriarca", "profeta", "eremita", "nômade", "guarda",
             "cometa", "idioma", "sintoma", "aroma", "axioma", "genoma", "bioma",
-            "estrategista", "artífice", "sacerdote", "chá", "maná", "talismã"
+            "estrategista", "artífice", "sacerdote", "chá", "maná", "talismã", "nada"
         };
 
         // Substantivos femininos não terminados em '-a' frequentes
@@ -56,7 +56,9 @@ namespace TraducaoPTBR.Language
             "carne", "carnes", "torre", "torres", "parede", "paredes", "rede", "redes",
             "sede", "nuvem", "nuvens", "ordem", "ordens", "origem", "origens",
             "viagem", "viagens", "imagem", "imagens", "miragem", "miragens",
-            "ferrugem", "folhagem", "plumagem", "armadura", "adaga"
+            "ferrugem", "folhagem", "plumagem", "armadura", "adaga",
+            "fronde", "frondes", "robomão", "robomãos",
+            "gente", "hoste", "hostes", "progênie", "estirpe", "prole", "corte", "cortes", "falange", "falanges"
         };
 
         public override CultureInfo GetCultureInfo() => PtBrCulture;
@@ -517,6 +519,7 @@ namespace TraducaoPTBR.Language
             if (lower.EndsWith("ção") || lower.EndsWith("ções") ||
                 lower.EndsWith("são") || lower.EndsWith("sões") ||
                 lower.EndsWith("dade") || lower.EndsWith("dades") ||
+                lower.EndsWith("ude") || lower.EndsWith("udes") ||
                 lower.EndsWith("gem") || lower.EndsWith("gens") ||
                 lower.EndsWith("triz") || lower.EndsWith("trizes"))
             {

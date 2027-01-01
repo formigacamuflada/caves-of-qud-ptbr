@@ -94,7 +94,7 @@
   <string Context="FactionDeed Popup Message" ID="You add the following entry into the {{K|Annals of Qud}}.&#xA;&#xA;&quot;On the =date.day= of =date.month=, {{Y|=subject.basename|strip=}} became =positive.if:admired:despised= by =faction.formattedName= for =reason=.&quot;" Value="Você adiciona o seguinte registro aos {{K|Anais de Qud}}.&#xA;&#xA;&quot;No =date.day= de =date.month=, {{Y|=subject.basename|strip=}} passou a ser =positive.if:admirad:desprezad==subject.gen:o:a:e= por =faction.formattedName= por =reason=.&quot;" />
 
   <!-- Diário: notas de localização (JournalMapNote) e categorias. "Locations" (=locationPath=) vem fixo do JournalScreen (Etapa 5). -->
-  <string Context="JournalMapNote ShareText" ID="The location of =note.text|lowerArticles=">A localização de =note.text|lowerArticles=</string>
+  <string Context="JournalMapNote ShareText" ID="The location of =note.text|lowerArticles=">A localização =note.text|lowerArticles|prep:de=</string>
   <string Context="JournalMapNote Artifact Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Artifacts}} section of your journal.">Você anota a localização de =note.text= na seção {{W|=locationPath= &gt; Artefatos}} do seu diário.</string>
   <string Context="JournalMapNote Historic Site Reveal" ID="You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= &gt; Historic Sites}} section of your journal.">Você anota a localização de =note.text.plain|title|initLowerIfArticle= na seção {{W|=locationPath= &gt; Sítios Históricos}} do seu diário.</string>
   <string Context="JournalMapNote Lair Reveal" ID="You note the location of =note.text= in the {{W|=locationPath= &gt; Lairs}} section of your journal.">Você anota a localização de =note.text= na seção {{W|=locationPath= &gt; Covis}} do seu diário.</string>
@@ -144,7 +144,7 @@
   <!-- Reputação (mensagens de mudança e promoção) e criação de personagem (Castas/Vocações) -->
   <string Context="Chargen Subtype Class" ID="Castes">Castas</string>
   <string Context="Chargen Subtype Class" ID="Callings">Vocações</string>
-  <string Context="Reputation SetFactionRank Promoted capitalize" ID="You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=.">Você alcançou o =faction.rankTerm= de =faction.rank#rank|capitalize.if#capitalize=.</string>
+  <string Context="Reputation SetFactionRank Promoted capitalize" ID="You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=.">Você alcançou o =faction.rankTerm= de =faction.rank#rank=.</string>
   <string Context="Reputation Modify NoBecauseTarget" ID="Your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.">Sua reputação com =faction.the.name|color:C= =amount.sign:caiu:aumentou= em =amount.abs|color.sign#amount=, para =newRep|color#repColor=.</string>
   <string Context="Reputation Modify BecameLoved" ID="You are now {{=repColor=|loved}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|amad=player.gen:o:a:e=}} por =faction.the.name|color:C=.</string>
   <string Context="Reputation Modify BecameLiked" ID="You are now {{=repColor=|favored}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|benquist=player.gen:o:a:e=}} por =faction.the.name|color:C=.</string>

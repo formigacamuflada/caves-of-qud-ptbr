@@ -1563,17 +1563,17 @@
         "typeOfDirections": {
           "radius": {
             "intro=": [
-              "ouvimos dizer que fica ao lado de =landmark.text="
+              "ouvimos dizer que fica ao lado de =landmark.text|initLowerIfArticle="
             ]
           },
           "direction": {
             "intro=": [
-              "ouvimos dizer que fica em algum lugar entre =min= e =max= parasangas =direction.expandedDirection= de =landmark.text="
+              "ouvimos dizer que fica em algum lugar entre =min= e =max= parasangas a =direction.expandedDirection= de =landmark.text|initLowerIfArticle="
             ]
           },
           "path": {
             "intro=": [
-              "ouvimos dizer que você pode encontrá-lo seguindo =path= que passa por =landmark.text= =direction.expandedDirection="
+              "ouvimos dizer que você pode encontrá-lo seguindo =path= que passa por =landmark.text|initLowerIfArticle= a =direction.expandedDirection="
             ]
           }
         }

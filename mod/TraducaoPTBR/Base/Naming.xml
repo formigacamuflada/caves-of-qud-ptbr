@@ -486,12 +486,12 @@
     </namestyle>
     <namestyle Name="Tortoise Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="=creatureType= lendário" />
+        <template Name="=creatureType= lendária" />
       </templates>
     </namestyle>
     <namestyle Name="Arachnid Hero Title" Load="Merge">
       <templates Load="Replace">
-        <template Name="=creatureType= lendário e tecelão virtuoso" />
+        <template Name="=creatureType= lendária e tecelã virtuosa" />
       </templates>
     </namestyle>
     <namestyle Name="Bird Hero Epithet" Load="Merge">

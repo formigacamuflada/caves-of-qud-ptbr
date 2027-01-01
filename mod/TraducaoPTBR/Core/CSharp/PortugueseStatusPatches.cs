@@ -10,11 +10,44 @@ using XRL.World;
 namespace TraducaoPTBR.Language
 {
     /// <summary>
-    /// Habilidades registradas com o nome fixo no código, sem passar pela tabela de strings
-    /// (ex.: "Bask" da mutação Photosynthesis das plantas do Diaspora). O nome é procurado na tabela SEM contexto
-    /// (Strings.Etapa2UI.xml / Strings.Etapa4.SemContexto.xml). O nome fica gravado na habilidade: vale para
-    /// personagens criados depois da atualização.
+    /// Nomes de habilidades fixos no código, sem passar pela tabela de strings: nome exato na tabela "Habilidade"
+    /// (Strings.Fixas.Manual.xml) ou na tabela SEM contexto (Strings.Etapa2UI.xml / Strings.Etapa4.SemContexto.xml), "Base (detalhe)" e nomes montados com partes variáveis
+    /// ("Deactivate Óculos de Visão Noturna" de PowerSwitch, "Clone [2 left]", "Recoil to ..."). Nome já em português passa.
     /// </summary>
+    public static class PortugueseAbilityNames
+    {
+        private static readonly Regex Restantes = new Regex(@"^(Clone|Tinker Turret) +\[(-?\d+) (?:left|remaining)\]$", RegexOptions.Compiled);
+
+        public static string Traduzir(string nome)
+        {
+            if (string.IsNullOrEmpty(nome) || !PortugueseGrammarHelper.IsPortugueseActive) return nome;
+            if (PortugueseDidX.BuscarSemLog("Habilidade", nome, out string pt) || PortugueseDidX.BuscarSemLog(null, nome, out pt)) return pt;
+            if (nome == "Fly") return "Voar";
+            if (nome.StartsWith("Deactivate ", StringComparison.Ordinal)) return "Desativar " + nome.Substring("Deactivate ".Length);
+            if (nome.StartsWith("Activate ", StringComparison.Ordinal)) return "Ativar " + nome.Substring("Activate ".Length);
+            if (nome.StartsWith("Recoil to ", StringComparison.Ordinal))
+                return PortugueseGrammarHelper.ApplyContractions("Retornar a " + nome.Substring("Recoil to ".Length));
+
+            Match m = Restantes.Match(nome);
+            if (m.Success)
+            {
+                string n = m.Groups[2].Value;
+                return (m.Groups[1].Value == "Clone" ? "Clonar" : "Implantar Torreta") + " [" + n + (n == "1" ? " restante]" : " restantes]");
+            }
+
+            int idxParen = nome.IndexOf(" (", StringComparison.Ordinal);
+            if (idxParen > 0)
+            {
+                string baseNome = nome.Substring(0, idxParen);
+                string sufixo = nome.Substring(idxParen);
+                if (baseNome == "Fly") return "Voar" + sufixo;
+                if (PortugueseDidX.BuscarSemLog(null, baseNome, out string basePt)) return basePt + sufixo;
+            }
+            return nome;
+        }
+    }
+
+    /// <summary>Habilidade criada ou renomeada (ligar/desligar um item troca o nome).</summary>
     [HarmonyPatch]
     public static class AbilityNamePatch
     {
@@ -23,33 +56,46 @@ namespace TraducaoPTBR.Language
         public static MethodBase TargetMethod() =>
             AccessTools.Method(AccessTools.TypeByName("XRL.World.Parts.ActivatedAbilities"), "AddAbility");
 
-        public static void Prefix(ref string Name)
+        public static void Prefix(ref string Name) => Name = PortugueseAbilityNames.Traduzir(Name);
+    }
+
+    [HarmonyPatch]
+    public static class AbilityRenamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(typeof(GameObject), "SetActivatedAbilityDisplayName", new[] { typeof(Guid), typeof(string) });
+
+        public static void Prefix(ref string DisplayName) => DisplayName = PortugueseAbilityNames.Traduzir(DisplayName);
+    }
+
+    /// <summary>Habilidades gravadas em saves com o nome em inglês.</summary>
+    [HarmonyPatch]
+    public static class AbilitySavedNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(typeof(XRL.World.Parts.ActivatedAbilityEntry), "Read", new[] { typeof(SerializationReader) });
+
+        public static void Postfix(XRL.World.Parts.ActivatedAbilityEntry __instance) =>
+            __instance.DisplayName = PortugueseAbilityNames.Traduzir(__instance.DisplayName);
+    }
+
+    /// <summary>Retornador embutido: atualiza o nome da habilidade direto no campo ("Recoil to ...").</summary>
+    [HarmonyPatch]
+    public static class TetheredRecoilerAbilityNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(typeof(XRL.World.Parts.TetheredOnboardRecoilerTeleporter), "CheckAbility", Type.EmptyTypes);
+
+        public static void Postfix(XRL.World.Parts.TetheredOnboardRecoilerTeleporter __instance)
         {
-            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Name)) return;
-            if (PortugueseDidX.BuscarSemLog(null, Name, out string pt))
-            {
-                Name = pt;
-                return;
-            }
-            if (Name == "Fly")
-            {
-                Name = "Voar";
-                return;
-            }
-            int idxParen = Name.IndexOf(" (", StringComparison.Ordinal);
-            if (idxParen > 0)
-            {
-                string baseName = Name.Substring(0, idxParen);
-                string suffix = Name.Substring(idxParen);
-                if (baseName == "Fly")
-                {
-                    Name = "Voar" + suffix;
-                }
-                else if (PortugueseDidX.BuscarSemLog(null, baseName, out string basePt))
-                {
-                    Name = basePt + suffix;
-                }
-            }
+            var habilidade = __instance.GetActivePartFirstSubject()?.GetActivatedAbility(__instance.AbilityID);
+            if (habilidade != null) habilidade.DisplayName = PortugueseAbilityNames.Traduzir(habilidade.DisplayName);
         }
     }
 
@@ -122,7 +168,7 @@ namespace TraducaoPTBR.Language
     [HarmonyPatch]
     public static class GivesRepDescriptionPatch
     {
-        private static readonly Regex Palavras = new Regex(@"\b(Amad|Admirad|Malvist|Odiad)o por\b", RegexOptions.Compiled);
+        private static readonly Regex Palavras = new Regex(@"\b(Amad|Admirad|Malvist|Odiad)o (por|pel[oa]s?)\b", RegexOptions.Compiled);
 
         public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
 
@@ -142,7 +188,7 @@ namespace TraducaoPTBR.Language
                 string fim = PortugueseGender.Pick(PortugueseGender.Classify(dono), "o", "a", "e", "e", "os", "as");
                 if (fim == "o") return;
                 string trecho = SB.ToString(__state, SB.Length - __state);
-                string novo = Palavras.Replace(trecho, m => m.Groups[1].Value + fim + " por");
+                string novo = Palavras.Replace(trecho, m => m.Groups[1].Value + fim + " " + m.Groups[2].Value);
                 if (novo == trecho) return;
                 SB.Remove(__state, SB.Length - __state);
                 SB.Append(novo);
@@ -212,6 +258,57 @@ namespace TraducaoPTBR.Language
                 string s = data.ToString();
                 string novo = Palavras.Replace(s, m => m.Groups[1].Value + fim);
                 if (novo != s) { data.Clear(); data.Append(novo); }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Desativa useBlockWrap e habilita auto-ajuste suave de fonte (11..16) em ZoneText, TimeText e FoodStatusText
+    /// de PlayerStatusBar, evitando quebras forçadas em 3 linhas e corte vertical no HUD superior
+    /// (ex.: "Criptas Inferiores... 2\nestratos acima" e "Lua do Besouro\nMinguante, 10º de Iyur\nUt").
+    /// </summary>
+    [HarmonyPatch]
+    public static class PlayerStatusBarZoneWrapPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("Qud.UI.PlayerStatusBar");
+            return type == null ? null : AccessTools.Method(type, "Update", Type.EmptyTypes);
+        }
+
+        private static void Ajustar(XRL.UI.UITextSkin skin)
+        {
+            if (skin == null) return;
+            bool mudou = false;
+            if (skin.useBlockWrap)
+            {
+                skin.useBlockWrap = false;
+                mudou = true;
+            }
+            var tmp = skin.GetComponent<TMPro.TextMeshProUGUI>();
+            if (tmp != null && !tmp.enableAutoSizing)
+            {
+                tmp.enableAutoSizing = true;
+                tmp.fontSizeMin = 11f;
+                tmp.fontSizeMax = 16f;
+                mudou = true;
+            }
+            if (mudou)
+                skin.Apply();
+        }
+
+        public static void Postfix(Qud.UI.PlayerStatusBar __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null)
+                return;
+            try
+            {
+                Ajustar(__instance.ZoneText);
+                Ajustar(__instance.TimeText?.GetComponent<XRL.UI.UITextSkin>());
+                Ajustar(__instance.FoodStatusText);
             }
             catch (Exception) { }
         }

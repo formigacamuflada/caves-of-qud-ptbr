@@ -70,6 +70,10 @@
   <string Context="Mensagem Fixa" ID="You eat *.&#10;*You are now {{|*}} and {{|*}}.">Você come {1}.&#10;{2}Seu estado agora: {{|{3}}} e {{|{4}}}.</string>
   <string Context="Mensagem Fixa" ID="Ugh, you feel sick.">Urgh, o enjoo toma conta de você.</string>
   <string Context="Mensagem Fixa" ID="* [are] unresponsive.">{1} {v:não responde}.</string>
+  <string Context="Mensagem Fixa" ID="* [are] utterly unresponsive.">{1} {v:não reage} de forma alguma.</string>
+  <string Context="Mensagem Fixa" ID="You can dimly sense *, but it is unresponsive.">Você sente vagamente {1}, mas não há resposta.</string>
+  <string Context="Mensagem Fixa" ID="* is in disarray.">{1} está em desordem.</string>
+  <string Context="Mensagem Fixa" ID="* [don't] seem to understand you.">{1} {v:não parece} entender você.</string>
   <string Context="Mensagem Fixa" ID="You step on * and vibrate through spacetime.">Você pisa em {1} e vibra através do espaço-tempo.</string>
   <string Context="Mensagem Fixa" ID="* [step] on * and [vibrate] through spacetime.">{1} {v:pisa} em {2} e {v:vibra} através do espaço-tempo.</string>
   <string Context="Mensagem Fixa" ID="You rifle through *, and find *.">Você revira {1} e encontra {2}.</string>

@@ -2,7 +2,7 @@
   "ID": "TraducaoPTBR",
   "Title": "Tradução Português (Brasil)",
   "Description": "Localização completa (100%) para Português Brasileiro (PT-BR) de Caves of Qud (v2.0.213.26), com motor gramatical procedural em C#, corpus Markov em PT-BR, Sistema Elu e suporte automático aos DLCs Diaspora e Pets of Harvest Dawn.",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Author": "formigacamuflada",
   "Tags": "Translation,Localization,PT-BR,Portugues,Brasil",
   "PreviewImage": "preview.png",

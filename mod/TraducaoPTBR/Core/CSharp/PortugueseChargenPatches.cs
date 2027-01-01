@@ -87,4 +87,94 @@ namespace TraducaoPTBR.Language
     {
         public static void Postfix() => PortugueseChargenNames.Aplicar();
     }
+
+    /// <summary>
+    /// QudSubtypeModule.ChoiceFromSelection monta hardcoded em inglês:
+    /// Description = "Choose from " + text.ToLower() + "." (ex.: "Choose from vocações humanoides.").
+    /// </summary>
+    [HarmonyPatch]
+    public static class QudSubtypeSelectionDescriptionPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static System.Reflection.MethodBase TargetMethod()
+        {
+            var mod = AccessTools.TypeByName("XRL.CharacterBuilds.Qud.QudSubtypeModule");
+            var sel = AccessTools.TypeByName("XRL.GenotypeEntry+SubtypeSelection");
+            return mod == null || sel == null ? null : AccessTools.Method(mod, "ChoiceFromSelection", new[] { sel });
+        }
+
+        public static void Postfix(XRL.UI.Framework.ChoiceWithColorIcon __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __result == null || string.IsNullOrEmpty(__result.Description))
+                return;
+            const string pref = "Choose from ";
+            if (!__result.Description.StartsWith(pref, StringComparison.Ordinal))
+                return;
+
+            string resto = __result.Description.Substring(pref.Length);
+            TranslatorPortuguese.ResolveGenderAndNumber(null, resto.TrimEnd('.'), out bool fem, out bool plural);
+            string art = plural ? (fem ? "as " : "os ") : (fem ? "a " : "o ");
+            __result.Description = "Escolha entre " + art + resto;
+        }
+    }
+
+    /// <summary>
+    /// Traduz mensagens hardcoded de pré-requisito anatômico/compatibilidade de mutações na criação de personagem
+    /// (GetMutationCompatibilityEvent.Messages: "Must have at least 2 Floating Nearby slots.", "Must have at least one body.", etc.).
+    /// </summary>
+    [HarmonyPatch]
+    public static class QudMutationCompatibilityMessagesPatch
+    {
+        private static readonly System.Collections.Generic.Dictionary<string, string> Exatas =
+            new System.Collections.Generic.Dictionary<string, string>(StringComparer.Ordinal)
+            {
+                { "Must have at least one body.", "É preciso ter pelo menos um corpo." },
+                { "Must have at least one face.", "É preciso ter pelo menos um rosto." },
+                { "Must have at least one head.", "É preciso ter pelo menos uma cabeça." },
+                { "Must have at least one arm.", "É preciso ter pelo menos um braço." },
+                { "Must have at least one pair of feet.", "É preciso ter pelo menos um par de pés." },
+                { "Must have at least one hand or foot.", "É preciso ter pelo menos uma mão ou um pé." },
+                { "Must have legs or feet.", "É preciso ter pernas ou pés." },
+                { "Must have Tail rank 2.", "É preciso ter Cauda no nível 2." },
+                { "Must have a Floating Nearby slot.", "É preciso ter um espaço Flutuando por Perto." },
+            };
+
+        private static readonly System.Text.RegularExpressions.Regex RxFloatingSlots =
+            new System.Text.RegularExpressions.Regex(@"^Must have at least (\d+) Floating Nearby slots\.$", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static System.Reflection.MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("XRL.CharacterBuilds.Qud.QudMutationsModule+Mutation");
+            var ev = AccessTools.TypeByName("XRL.World.GetMutationCompatibilityEvent");
+            return t == null || ev == null ? null : AccessTools.Method(t, "Validate", new[] { ev });
+        }
+
+        public static void Postfix(object __instance)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null)
+                return;
+            try
+            {
+                var msgs = Traverse.Create(__instance).Field("Messages").GetValue<System.Collections.Generic.IList<string>>();
+                if (msgs == null || msgs.Count == 0) return;
+                for (int i = 0; i < msgs.Count; i++)
+                {
+                    string s = msgs[i];
+                    if (string.IsNullOrEmpty(s)) continue;
+                    if (Exatas.TryGetValue(s, out string pt))
+                    {
+                        msgs[i] = pt;
+                        continue;
+                    }
+                    var m = RxFloatingSlots.Match(s);
+                    if (m.Success)
+                        msgs[i] = "É preciso ter pelo menos " + m.Groups[1].Value + " espaços Flutuando por Perto.";
+                }
+            }
+            catch (Exception) { }
+        }
+    }
 }

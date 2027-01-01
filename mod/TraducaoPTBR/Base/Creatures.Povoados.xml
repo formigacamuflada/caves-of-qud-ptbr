@@ -1531,7 +1531,7 @@
   <object Name="Asphodel" Load="Merge">
     <part Name="Render" DisplayName="Asphodel" />
     <part Name="Titles" Primary="Conde de Omonporch" />
-    <part Name="Description" Short="Asphodel (de alcunha, o Encantador) =subject.verb:inclina= suas anteras pendentes em ângulos sedutores. Todos os dourados vivos do sol da colheita e da casca de musa são adornos à beleza frágil de sua pétala. =pronouns.Subjective= =verb:reivindica:afterpronoun= a linhagem estética de Hegelrut, e desse argumento floresce seu direito sobre Omonporch e toda a Grande Sombra do bananal." />
+    <part Name="Description" Short="Asphodel (de alcunha, ê Adorável) =subject.verb:inclina= suas anteras pendentes em ângulos sedutores. Todos os dourados vivos do sol da colheita e da casca de musa são adornos à beleza frágil de sua pétala. =pronouns.Subjective= =verb:reivindica:afterpronoun= a linhagem estética de Hegelrut, e desse argumento floresce seu direito sobre Omonporch e toda a Grande Sombra do bananal." />
     <xtagGrammar Proper="true" Gender="M" />
     <tag Name="PronounSet" Value="xe/xem/xyr" />
   </object>

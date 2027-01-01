@@ -20,7 +20,7 @@ namespace TraducaoPTBR.Language
         {
             var targets = new List<MethodBase>();
             AddTargets(targets, AccessTools.TypeByName("XRL.Messages.MessageQueue"), name => name == "AddPlayerMessage");
-            AddTargets(targets, AccessTools.TypeByName("XRL.UI.Popup"), name => name.StartsWith("Show") || name == "AskString" || name == "AskStringAsync");
+            AddTargets(targets, AccessTools.TypeByName("XRL.UI.Popup"), name => name.StartsWith("Show") || name.StartsWith("AskString") || name.StartsWith("AskNumber"));
             return targets;
         }
 
@@ -76,6 +76,9 @@ namespace TraducaoPTBR.Language
                 { "You swell with the inspiration to name an item.", "Você sente uma onda de inspiração para batizar um item." },
                 { "Rename yourself", "Renomear a si mesmo" },
                 { "Rename your companion", "Renomear companheiro" },
+                { "Sort by", "Ordenar por" },
+                { "Options", "Opções" },
+                { "Open", "Abrir" },
             };
 
         public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
@@ -103,7 +106,8 @@ namespace TraducaoPTBR.Language
         public static void Prefix(ref string Title, ref string Intro)
         {
             if (!PortugueseGrammarHelper.IsPortugueseActive) return;
-            if (Title != null && Titulos.TryGetValue(Title, out string pt)) Title = pt;
+            if (!string.IsNullOrEmpty(Title))
+                Title = Titulos.TryGetValue(Title, out string pt) ? pt : PortugueseGrammarHelper.ApplyContractions(PortugueseFixedMessages.Traduzir(Title));
             if (!string.IsNullOrEmpty(Intro)) Intro = PortugueseGrammarHelper.ApplyContractions(PortugueseFixedMessages.Traduzir(Intro));
         }
     }
@@ -137,6 +141,30 @@ namespace TraducaoPTBR.Language
                 { "Read", "Ler" },
             };
 
+        // GameObject.HandleEvent ("Instruct X to follow at what distance?"): só nesta lista, por serem palavras comuns.
+        private static readonly System.Collections.Generic.Dictionary<string, string> OpcoesDistancia =
+            new System.Collections.Generic.Dictionary<string, string>(System.StringComparer.Ordinal)
+            {
+                { "close", "perto" },
+                { "medium", "média" },
+                { "far", "longe" },
+            };
+
+        // Modos de tiro (MissileWeapon) e destinos (XRLCore, CmdMoveUp).
+        private static readonly System.Collections.Generic.Dictionary<string, string> OpcoesFixas =
+            new System.Collections.Generic.Dictionary<string, string>(System.StringComparer.Ordinal)
+            {
+                { "mark target", "marcar alvo" },
+                { "Flattening Fire", "Fogo Arrasador" },
+                { "Suppressive Fire", "Fogo de Supressão" },
+                { "Disorienting Fire", "Fogo Desorientador" },
+                { "Wounding Fire", "Fogo Dilacerante" },
+                { "Beacon Fire", "Fogo Sinalizador" },
+                { "Sure Fire", "Tiro Certeiro" },
+                { "Ultra Fire", "Ultrafogo" },
+                { "world map", "mapa-múndi" },
+            };
+
         public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
 
         public static System.Collections.Generic.IEnumerable<System.Reflection.MethodBase> TargetMethods()
@@ -160,6 +188,10 @@ namespace TraducaoPTBR.Language
             if (Title == "select an action" || Title == "selecione uma ação")
             {
                 mapa = OpcoesAcaoComercio;
+            }
+            else if (Options.Count == 3 && Options[0] == "close" && Options[1] == "medium" && Options[2] == "far")
+            {
+                mapa = OpcoesDistancia;
             }
             else if (Options.Count >= 4)
             {
@@ -189,6 +221,10 @@ namespace TraducaoPTBR.Language
                     {
                         pt = mapped;
                     }
+                    else if (i == 0 && item == "none" && (Title == "Select your maker's mark." || Title == "Selecione sua marca de artífice."))
+                    {
+                        pt = "nenhuma";
+                    }
                     else if (isItemNamingList && item == "nothing")
                     {
                         pt = "nada";
@@ -217,6 +253,18 @@ namespace TraducaoPTBR.Language
 
         private static string TraduzirOpcaoHardcoded(string item)
         {
+            if (OpcoesFixas.TryGetValue(item, out string fixa)) return fixa;
+
+            // Bed.AttemptSleep: "Until " + hora do dia (já traduzida).
+            if (item.StartsWith("Until ", System.StringComparison.Ordinal))
+            {
+                string hora = item.Substring("Until ".Length);
+                if (hora.StartsWith("Os ", System.StringComparison.Ordinal) || hora.StartsWith("As ", System.StringComparison.Ordinal))
+                    return "Até " + char.ToLowerInvariant(hora[0]) + hora.Substring(1);
+                TranslatorPortuguese.ResolveGenderAndNumber(null, hora, out bool fem, out bool _);
+                return "Até " + (fem ? "a " : "o ") + hora;
+            }
+
             if (item == "Enter a name.") return "Digitar um nome.";
             if (item == "Choose a random name from your own culture.") return "Escolher um nome aleatório da sua própria cultura.";
 

@@ -180,12 +180,110 @@ namespace TraducaoPTBR.Language
                 return text;
             }
 
-            string result = text;
+            string result = PortugueseLairNames.Corrigir(text);
             for (int i = 0; i < MandatoryContractions.Length; i++)
             {
                 result = MandatoryContractions[i].Pattern.Replace(result, MandatoryContractions[i].Replacement);
             }
-            return PossessivoDeVoce(result);
+            result = PossessivoDeVoce(result);
+            result = ResolverMarcadoresGeneroSoltos(result);
+            return CorrigirGeneroLendario(result);
+        }
+
+        private static readonly Regex RxGeneroSolto = new Regex(@"\{g:[^}]+\}", RegexOptions.Compiled);
+
+        private static readonly HashSet<string> PistasPluralMasc = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "os", "uns", "dos", "nos", "pelos", "aos", "seus", "meus", "nossos", "estes", "esses", "aqueles",
+            "colonos", "aldeões", "guardas", "soldados", "guerreiros", "caçadores", "peregrinos", "convertidos"
+        };
+
+        private static readonly HashSet<string> PistasPluralFem = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "as", "umas", "das", "nas", "pelas", "às", "suas", "minhas", "nossas", "estas", "essas", "aquelas",
+            "colonas", "aldeãs", "guerreiras", "caçadoras", "peregrinas", "convertidas"
+        };
+
+        private static readonly HashSet<string> PistasSingFem = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "a", "uma", "da", "na", "pela", "à", "sua", "minha", "nossa", "esta", "essa", "aquela"
+        };
+
+        /// <summary>
+        /// Rede de segurança para marcadores {g:...} que vazam fora do DescriptionBuilder
+        /// (ex.: DisplayName de blueprint usado direto em história de vila: "os colonos fuzileir{g:o:a:e} issachari").
+        /// Infere gênero/número pelas 1–2 palavras anteriores; padrão: masculino singular.
+        /// </summary>
+        public static string ResolverMarcadoresGeneroSoltos(string text)
+        {
+            if (string.IsNullOrEmpty(text) || text.IndexOf("{g:", StringComparison.Ordinal) < 0)
+                return text;
+
+            return RxGeneroSolto.Replace(text, m =>
+            {
+                GeneroPT g = GeneroPT.Masculino;
+                int inicio = m.Index;
+                // Recua até o início da palavra que contém {g:...}
+                while (inicio > 0 && (char.IsLetter(text[inicio - 1]) || text[inicio - 1] == '-'))
+                    inicio--;
+                string antes = TranslatorPortuguese.StripFormatting(text.Substring(0, inicio)).TrimEnd();
+                if (!string.IsNullOrEmpty(antes))
+                {
+                    string[] palavras = antes.Split(new[] { ' ', '\t', '\n', '\r' }, StringSplitOptions.RemoveEmptyEntries);
+                    int verificar = Math.Min(2, palavras.Length);
+                    for (int k = 1; k <= verificar; k++)
+                    {
+                        string p = palavras[palavras.Length - k].Trim(',', '.', ';', ':', '!', '?', '"', '\'', '(', ')');
+                        if (PistasPluralFem.Contains(p)) { g = GeneroPT.PluralFeminino; break; }
+                        if (PistasPluralMasc.Contains(p)) { g = GeneroPT.PluralMasculino; break; }
+                        if (PistasSingFem.Contains(p)) { g = GeneroPT.Feminino; break; }
+                    }
+                }
+                return TabelaDePadroes.GeneroPorTipo(m.Value, g);
+            });
+        }
+
+        private static readonly Regex RxLendario = new Regex(
+            @"(?<=(?:^|,\s*|\|\s*))(\{\{[^|{}]+\|)?([\p{L}\-']+(?:\s+[\p{L}\-']+)?)(\}\})?\s+(lendário|renomado)\b",
+            RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+        private static readonly HashSet<string> NaoSubstantivoAntesLendario = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "o", "a", "os", "as", "um", "uma", "uns", "umas", "de", "do", "da", "dos", "das",
+            "em", "no", "na", "nos", "nas", "por", "pelo", "pela", "ao", "à", "aos", "às",
+            "e", "ou", "com", "sem", "como", "que", "seu", "sua", "meu", "minha", "este", "esta", "esse", "essa"
+        };
+
+        /// <summary>
+        /// Concorda títulos gerados por Naming.xml ("=creatureType= lendário" / "=creatureType= renomado")
+        /// com o gênero gramatical do substantivo da espécie ("salamandra lendário" → "salamandra lendária",
+        /// "aranha gigante lendário" → "aranha gigante lendária"), inclusive em saves já existentes.
+        /// </summary>
+        public static string CorrigirGeneroLendario(string text)
+        {
+            if (string.IsNullOrEmpty(text)) return text;
+            if (text.IndexOf("lendário", StringComparison.OrdinalIgnoreCase) < 0 &&
+                text.IndexOf("renomado", StringComparison.OrdinalIgnoreCase) < 0)
+                return text;
+
+            return RxLendario.Replace(text, m =>
+            {
+                string abreCor = m.Groups[1].Value;
+                string especie = m.Groups[2].Value;
+                string fechaCor = m.Groups[3].Value;
+                string adj = m.Groups[4].Value;
+                string primeira = especie.Split(' ')[0];
+                if (NaoSubstantivoAntesLendario.Contains(primeira))
+                    return m.Value;
+
+                TranslatorPortuguese.ResolveGenderAndNumber(null, primeira, out bool fem, out bool plural);
+                if (!fem && !plural)
+                    return m.Value;
+
+                string baseAdj = adj.Substring(0, adj.Length - 1); // "lendári" ou "renomad"
+                string sufixo = fem ? (plural ? "as" : "a") : "os";
+                return abreCor + especie + fechaCor + " " + baseAdj + sufixo;
+            });
         }
 
         // "nos espinhos de você" → "nos seus espinhos"; "do feixe de laser de você" → "do seu feixe de laser".
@@ -281,6 +379,11 @@ namespace TraducaoPTBR.Language
             if (string.IsNullOrEmpty(w) || w.Length <= 1)
             {
                 return w;
+            }
+
+            if (w.IndexOf("{g:", StringComparison.Ordinal) >= 0)
+            {
+                return TabelaDePadroes.GeneroPorTipo(w, GeneroPT.PluralMasculino);
             }
 
             if (IrregularPlurals.TryGetValue(w, out string irr))

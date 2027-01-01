@@ -525,9 +525,9 @@
   <string Context="Firefighting No Hands - Different Phase" ID="You have no hands to beat at the flames with, and cannot roll on the ground because you are phased out!">Você não tem mãos para abafar as chamas e não pode rolar no chão porque está fora de fase!</string>
   <string Context="Firefighting No Hands - Flying" ID="You have no hands to beat at the flames with, and cannot roll on the ground because you are flying!">Você não tem mãos para abafar as chamas e não pode rolar no chão porque está voando!</string>
   <string Context="Firefighting No Hands, Roll On Ground Confirmation" ID="You have no hands to beat at the flames with. Do you want to roll on the ground to try to put them out?">Você não tem mãos para abafar as chamas. Deseja rolar no chão para tentar apagá-las?</string>
-  <string Context="Firefighting On Other" ID="=subject.Does:beat= at the flames on =object.the.name= with =subject.its= =hands.name=!">=subject.Does:abafa= as chamas em =object.the.name= com as =hands.name=!</string>
-  <string Context="Firefighting On Self" ID="=subject.Does:beat= at the flames with =subject.its= =hands.name=!">=subject.Does:abafa= as chamas com as =hands.name=!</string>
-  <string Context="Firefighting Phase Difference" ID="=subject.Does:try= to beat at the flames on =object.the.name=, but =subject.their= =hands.name= pass through =object.them=!">=subject.Does:tenta= abafar as chamas em =object.the.name=, mas as =hands.name= passam direto!</string>
+  <string Context="Firefighting On Other" ID="=subject.Does:beat= at the flames on =object.the.name= with =subject.its= =hands.name=!">=subject.Does:abafa= as chamas em =object.the.name= com =hands.name|artigo=!</string>
+  <string Context="Firefighting On Self" ID="=subject.Does:beat= at the flames with =subject.its= =hands.name=!">=subject.Does:abafa= as chamas com =hands.name|artigo=!</string>
+  <string Context="Firefighting Phase Difference" ID="=subject.Does:try= to beat at the flames on =object.the.name=, but =subject.their= =hands.name= pass through =object.them=!">=subject.Does:tenta= abafar as chamas em =object.the.name=, mas =hands.name|artigo= passam direto!</string>
   <string Context="Firefighting Rolling On the Ground" ID="=subject.Does:roll= on the ground!">=subject.Does:rola= no chão!</string>
   <string Context="Firefighting Rolls On Ground" ID="=subject.Does:roll= on the ground!">=subject.Does:rola= no chão!</string>
 

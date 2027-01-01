@@ -23,7 +23,7 @@ namespace TraducaoPTBR.Language
         public static bool Prepare() => PortuguesePatchGuard.OkMany(TargetMethods);
 
         public static IEnumerable<MethodBase> TargetMethods() =>
-            AccessTools.GetDeclaredMethods(typeof(Extensions)).Where(m =>
+            AccessTools.GetDeclaredMethods(typeof(XRL.Extensions)).Where(m =>
             {
                 if (m.Name != "AppendRules") return false;
                 var p = m.GetParameters();

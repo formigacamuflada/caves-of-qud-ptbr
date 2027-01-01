@@ -738,6 +738,14 @@
         <p><stat Name="AttackChance" />% de chance de sua mão psiônica desferir um ataque corpo a corpo adicional sempre que você faz um ataque corpo a corpo</p>
       </leveltext>
     </mutation>
+    <mutation Name="Psionic Hands" DisplayName="Mãos Psiônicas" BearerDescription="os de mãos psíquicas">
+      <description>
+        <p>Você possui múltiplas mãos psiônicas que flutuam ao seu redor.</p>
+      </description>
+      <leveltext>
+        <p><stat Name="AttackChance" />% de chance de cada mão psiônica desferir um ataque corpo a corpo adicional sempre que você faz um ataque corpo a corpo</p>
+      </leveltext>
+    </mutation>
     <mutation Name="Psychometry" DisplayName="Psicometria" BearerDescription="os psicometricamente sensíveis" BiomeAdjective="retrocognitivo">
       <description>
         <p>Você lê a história dos artefatos ao tocá-los, descobrindo o que fazem e como foram feitos.</p>

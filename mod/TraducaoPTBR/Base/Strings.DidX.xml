@@ -125,6 +125,7 @@
   <string Context="DidX" ID="begin leaking from another wound">=verb:começa= a vazar de outro ferimento</string>
   <string Context="DidX" ID="stop leaking">=verb:para= de vazar</string>
   <!-- "are" + nome de efeito já traduzido (ex.: "agarrado por um ..."); o mais genérico, usado só se nada mais casar -->
+  <string Context="DidX" ID="are promoted to the * of *">=verb:alcança= o posto de {2}</string>
   <string Context="DidX" ID="are *">=verb:está= {1}</string>
   <!-- Efeito Stuck: DidX("are", "<adjetivo> <preposição> <objeto>"); adjetivo de agarradores já vem traduzido ("agarrado por") -->
   <string Context="DidX" ID="are agarrado por *">=verb:está= agarrad=subject.gen:o:a:e= por {1}</string>
@@ -148,6 +149,7 @@
   <!-- Hooked/LatchedOnto: "break free from " + quem/arma (nome inglês com possessivo até a Etapa 3) -->
   <string Context="DidX" ID="break free from the hook maneuver">=verb:se liberta= da manobra de gancho</string>
   <string Context="DidX" ID="break free from *">=verb:se liberta= de {1}</string>
+  <string Context="DidX" ID="are held in place by *">=verb:fica= pres=subject.gen:o:a:e= por {1}</string>
   <string Context="DidX" ID="lock in place">=verb:se trava= no lugar</string>
   <string Context="DidX" ID="realize one of your wounds is an illusion">=verb:percebe= que um de seus ferimentos é uma ilusão</string>
   <string Context="DidX" ID="realize your wound is an illusion">=verb:percebe= que seu ferimento é uma ilusão</string>
@@ -371,4 +373,33 @@
   <string Context="DidX" ID="gain the mutation *">=verb:ganha= a mutação {1}</string>
   <string Context="DidX" ID="gain the skill *">=verb:ganha= a perícia {1}</string>
   <string Context="DidX" ID="gain all the skills">=verb:ganha= todas as perícias</string>
+  <!-- Verbos que chegam por variável (Verb="reflect", PassByVerb, PowerSwitch, ItemConvertor, Spawner, Container). -->
+  <string Context="DidX" ID="reflect [obj]">=verb:reflete= [obj]</string>
+  <string Context="DidX" ID="reflete [obj]">=verb:reflete= [obj]</string>
+  <string Context="DidX" ID="refrata [obj]">=verb:refrata= [obj]</string>
+  <string Context="DidX" ID="reflect [obj] !">=verb:reflete= [obj]</string>
+  <string Context="DidX" ID="reflete [obj] !">=verb:reflete= [obj]</string>
+  <string Context="DidX" ID="refract [obj] !">=verb:refrata= [obj]</string>
+  <string Context="DidX" ID="refrata [obj] !">=verb:refrata= [obj]</string>
+  <string Context="DidX" ID="* past [obj]">=verb:{1}= rente a [obj]</string>
+  <string Context="DidX" ID="* past [obj] *">=verb:{1}= rente a [obj], vindo {2}</string>
+  <string Context="DidX" ID="* past * [obj]">=verb:{1}= rente a [obj], vindo {2}</string>
+  <string Context="DidX" ID="press the power button on [obj]">=verb:aperta= o botão de energia de [obj]</string>
+  <string Context="DidX" ID="repair [obj]">=verb:repara= [obj]</string>
+  <string Context="DidX" ID="slough [obj]">=verb:solta= [obj]</string>
+  <string Context="DidX" ID="hatch">=verb:eclode=</string>
+  <string Context="DidX" ID="tumble [obj] into [iobj]">=verb:tamboreia= [obj], produzindo [iobj]</string>
+  <string Context="DidX" ID="tumble [obj] into *">=verb:tamboreia= [obj], produzindo {1}</string>
+  <string Context="DidX" ID="strip [obj] into [iobj]">=verb:desfia= [obj], produzindo [iobj]</string>
+  <string Context="DidX" ID="strip [obj] into *">=verb:desfia= [obj], produzindo {1}</string>
+  <string Context="DidX" ID="spin [obj] [iobj]">=verb:fia= [obj], produzindo [iobj]</string>
+  <string Context="DidX" ID="spin [obj] *">=verb:fia= [obj], produzindo {1}</string>
+  <string Context="DidX" ID="put [obj] dentro [iobj]">=verb:coloca= [obj] dentro de [iobj]</string>
+  <string Context="DidX" ID="put [obj] dentro [iobj] *">=verb:coloca= [obj] dentro de [iobj] {1}</string>
+  <string Context="DidX" ID="put [obj] em cima [iobj]">=verb:coloca= [obj] em cima de [iobj]</string>
+  <string Context="DidX" ID="put [obj] em cima [iobj] *">=verb:coloca= [obj] em cima de [iobj] {1}</string>
+  <string Context="DidX" ID="put [obj] in [iobj]">=verb:coloca= [obj] dentro de [iobj]</string>
+  <string Context="DidX" ID="put [obj] in [iobj] *">=verb:coloca= [obj] dentro de [iobj] {1}</string>
+  <string Context="DidX" ID="put [obj] on [iobj]">=verb:coloca= [obj] em cima de [iobj]</string>
+  <string Context="DidX" ID="put [obj] on [iobj] *">=verb:coloca= [obj] em cima de [iobj] {1}</string>
 </strings>

@@ -675,7 +675,7 @@
   <string ID="Gyl">Gyl</string>
   <string ID="a {{w|dromad}} caravan">uma caravana de {{w|dromad}}</string>
   <string ID="Kindrish, the ancestral bracelet of the hindren">Kindrish, o bracelete ancestral dos hindren</string>
-  <string ID="the =lairname= of =subject.refname:long:withTitles:LairName=">o =lairname= de =subject.refname:long:withTitles:LairName=</string>
+  <string ID="the =lairname= of =subject.refname:long:withTitles:LairName=">=lairname|artigo= de =subject.refname:long:withTitles:LairName=</string>
   <string ID="A sudden butte cuts a dark bevel in the horizon. Would you like to investigate?">Um morro escarpado e repentino talha um chanfro escuro no horizonte. Gostaria de investigar?</string>
   <string ID="the lair of =subject.refname:long:withTitles:LairName|strip=">o covil de =subject.refname:long:withTitles:LairName|strip=</string>
   <string ID="lair">covil</string>

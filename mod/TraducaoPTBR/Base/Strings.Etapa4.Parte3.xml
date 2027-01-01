@@ -685,7 +685,7 @@
   <string Context="MenacingStare Target Label" ID="Menacing Stare">Olhar Ameaçador</string>
   <string Context="MentalMirror Reflect Message" ID="=subject.The.name's:withTitles= mental mirror reflects the attack!">O espelho mental de =subject.the.name:withTitles= reflete o ataque!</string>
   <string Context="MentalMirror Shatter Message" ID="=subject.The.name's:withTitles= mental mirror shatters!">O espelho mental de =subject.the.name:withTitles= se estilhaça!</string>
-  <string Context="MerchantRevealer DisplayName" ID="advertisement for =mapnote.text|initLower=">anúncio de =mapnote.text|initLower=</string>
+  <string Context="MerchantRevealer DisplayName" ID="advertisement for =mapnote.text|initLower=">anúncio =mapnote.text|initLower|prep:de=</string>
   <string Context="Metamorphed Effect DisplayName" ID="metamorphed">metamorfoseado</string>
   <string Context="Metamorphosis assume form" ID="=subject.Does:assume= the form of =newBody.a.shortname:withTitles=.">=subject.Does:toma= a forma de =newBody.a.shortname:withTitles=.</string>
   <string Context="Metamorphosis Error" ID="That creature is of too high a level to duplicate!">Essa criatura tem nível alto demais para ser duplicada!</string>

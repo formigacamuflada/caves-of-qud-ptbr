@@ -335,6 +335,112 @@
   <string Context="Termo" ID="Ego">Ego</string>
   <string Context="Termo" ID="Quickness">Rapidez</string>
 
+  <!-- Receita de Assinatura: nomes fixos no código e pedidos do Ritual da Água (Core/CSharp/PortugueseRecipePatches.cs). -->
+  <string Context="Receita de Assinatura" ID="{{W|Apple Matz}}">{{W|Matz de Maçã}}</string>
+  <string Context="Receita de Assinatura" ID="{{W|Bone Babka}}">{{W|Babka de Osso}}</string>
+  <string Context="Receita de Assinatura" ID="{{W|Cloaca Surprise}}">{{W|Surpresa da Cloaca}}</string>
+  <string Context="Receita de Assinatura" ID="{{W|Crystal Delight}}">{{W|Delícia de Cristal}}</string>
+  <string Context="Receita de Assinatura" ID="{{W|Goat in Sweet Leaf}}">{{W|Cabra em Folha Doce}}</string>
+  <string Context="Receita de Assinatura" ID="{{W|Hot and Spiny}}">{{W|Picante e Espinhento}}</string>
+  <string Context="Receita de Assinatura" ID="{{W|Mah Lah Soup}}">{{W|Sopa Mah Lah}}</string>
+  <string Context="Receita de Assinatura" ID="{{W|Mulled Mushroom Cider}}">{{W|Sidra Quente de Cogumelo}}</string>
+  <string Context="Receita de Assinatura" ID="{{W|The Porridge}}">{{W|O Mingau}}</string>
+  <string Context="Receita de Assinatura" ID="{{W|Tongue and Cheek}}">{{W|Língua e Bochecha}}</string>
+  <string Context="Receita de Assinatura" ID="Would you share the favorite dish of Kyakukya's villagers?">Você compartilharia o prato favorito dos aldeões de Kyakukya?</string>
+  <string Context="Receita de Assinatura" ID="Would you share the favorite dish of Ezra's villagers?">Você compartilharia o prato favorito dos aldeões de Ezra?</string>
+  <string Context="Receita de Assinatura" ID="Would you share the favorite dish of the mopango?">Você compartilharia o prato favorito dos mopango?</string>
+  <string Context="Receita de Assinatura" ID="What a... pungent smell. Would you teach me to cook the Barathrumites' favorite dish?">Que cheiro... pungente. Você me ensinaria a cozinhar o prato favorito dos Barathrumitas?</string>
+  <string Context="Receita de Assinatura" ID="Would you share the favorite dish of the Yd Freehold's denizens?">Você compartilharia o prato favorito dos habitantes da Terra Franca de Yd?</string>
+  <string Context="Receita de Assinatura" ID="Would you share the favorite dish of the entities of Chavvah?">Você compartilharia o prato favorito das entidades de Chavvah?</string>
+  <string Context="Receita de Assinatura" ID="What a savory smell! Teach me to cook the favorite dish of the Stilt pilgrims.">Que cheiro bom! Me ensine a cozinhar o prato favorito dos peregrinos da Palafita.</string>
+  <string Context="Receita de Assinatura" ID="You know why I'm here, Slog.">Você sabe por que estou aqui, Slog.</string>
+
+  <!-- Habilidade: nomes de habilidades ativáveis fixos no código (Core/CSharp/PortugueseStatusPatches.cs). -->
+  <string Context="Habilidade" ID="Anchor Spikes">Cravos de Ancoragem</string>
+  <string Context="Habilidade" ID="Fabricate Force Knife">Fabricar Faca de Força</string>
+  <string Context="Habilidade" ID="Fire Suppression">Supressão de Incêndio</string>
+  <string Context="Habilidade" ID="Glitter Bomb">Bomba Cintilante</string>
+  <string Context="Habilidade" ID="Medassist Module">Módulo Medassistente</string>
+  <string Context="Habilidade" ID="Night Vision">Visão Noturna</string>
+  <string Context="Habilidade" ID="Penetrating Radar">Radar Penetrante</string>
+  <string Context="Habilidade" ID="Phase">Mudar de Fase</string>
+  <string Context="Habilidade" ID="Phase Harmonic Modulator">Modulador Harmônico de Fase</string>
+  <string Context="Habilidade" ID="Phase-Adaptive Projectiles">Projéteis Adaptativos de Fase</string>
+  <string Context="Habilidade" ID="Pyrokinesis Field">Campo de Pirocinese</string>
+  <string Context="Habilidade" ID="Stasis Arena">Arena de Estase</string>
+  <string Context="Habilidade" ID="Stasis Entangler">Entrelaçador de Estase</string>
+  <string Context="Habilidade" ID="Swoop">Mergulhar</string>
+  <string Context="Habilidade" ID="Telekinesis">Telecinese</string>
+  <string Context="Habilidade" ID="Telekinetic Throwing">Arremesso Telecinético</string>
+  <string Context="Habilidade" ID="Wormhole">Buraco de Minhoca</string>
+
+  <!-- Entrega de item em conversa, recrutamento, subida do Fuso e títulos de janelas de escolha. -->
+  <string Context="Mensagem Fixa" ID="* [take] o *.">{1} {v:pega} o {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [take] a *.">{1} {v:pega} a {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [take] os *.">{1} {v:pega} os {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [take] as *.">{1} {v:pega} as {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [join] you!">{1} {v:entra} para o seu grupo!</string>
+  <string Context="Mensagem Fixa" ID="The control pit dissolves to silence.&#10;&#10;Do you want to wait until the ascent is done?">O fosso de controle se dissolve em silêncio.&#10;&#10;Você quer esperar até o fim da subida?</string>
+  <string Context="Mensagem Fixa" ID="Do you want to wait until the ascent is done?">Você quer esperar até o fim da subida?</string>
+  <string Context="Mensagem Fixa" ID="Barathrum is not in the golem. Ascend anyway?">Barathrum não está no golem. Subir mesmo assim?</string>
+  <string Context="Mensagem Fixa" ID="Go to which point of interest?">Ir para qual ponto de interesse?</string>
+  <string Context="Mensagem Fixa" ID="Select a destination">Selecione um destino</string>
+  <string Context="Mensagem Fixa" ID="Pick a filter to change">Escolha um filtro para alterar</string>
+  <string Context="Mensagem Fixa" ID="Entry text">Texto da anotação</string>
+  <string Context="Mensagem Fixa" ID="Enter a name for this location.">Digite um nome para este local.</string>
+  <string Context="Mensagem Fixa" ID="Choose um *.">Escolha um {1}.</string>
+  <string Context="Mensagem Fixa" ID="Choose uma *.">Escolha uma {1}.</string>
+  <string Context="Mensagem Fixa" ID="Choose a mutation.">Escolha uma mutação.</string>
+  <string Context="Mensagem Fixa" ID="Instruct * to follow at what distance?">Instruir {1} a seguir você a que distância?</string>
+  <string Context="Mensagem Fixa" ID="Choose an item to slot a cell into.">Escolha um item para receber uma célula.</string>
+  <string Context="Mensagem Fixa" ID="Choose books to give.">Escolha livros para doar.</string>
+  <string Context="Mensagem Fixa" ID="Choose a secret to share:">Escolha um segredo para compartilhar:</string>
+  <string Context="Mensagem Fixa" ID="Choose some gossip to share:">Escolha um boato para compartilhar:</string>
+  <string Context="Mensagem Fixa" ID="Choose a piece of furniture or other viable object to animate.">Escolha um móvel ou outro objeto viável para animar.</string>
+  <string Context="Mensagem Fixa" ID="How long would you like to sleep?">Por quanto tempo você quer dormir?</string>
+  <string Context="Mensagem Fixa" ID="Choose a model faction for your facial reconstruction.">Escolha uma facção-modelo para a sua reconstrução facial.</string>
+  <string Context="Mensagem Fixa" ID="Choose a model faction for your holographic glamour.">Escolha uma facção-modelo para o seu disfarce holográfico.</string>
+  <string Context="Mensagem Fixa" ID="Select Fire Mode">Selecionar Modo de Tiro</string>
+  <string Context="Mensagem Fixa" ID="Use which recoiler?">Usar qual retornador?</string>
+  <string Context="Mensagem Fixa" ID="Choose a reward">Escolha uma recompensa</string>
+  <string Context="Mensagem Fixa" ID="Choose an item">Escolha um item</string>
+  <string Context="Mensagem Fixa" ID="In return for your service, you receive:">Em retribuição aos seus serviços, você recebe:</string>
+  <string Context="Mensagem Fixa" ID="failed energy relay x*">relé de energia avariado x{1}</string>
+  <string Context="Mensagem Fixa" ID="fried processing core x*">núcleo de processamento torrado x{1}</string>
+  <string Context="Mensagem Fixa" ID="cracked robotics housing x*">carcaça robótica rachada x{1}</string>
+  <!-- Terminal de Ereshkigal (GritGateTerminalScreenRoot / Knowledge) -->
+  <string Context="Mensagem Fixa" ID="[{{R|!!! ERROR: REMOTE MANAGEMENT OFFLINE !!!}}]">[{{R|!!! ERRO: GERENCIAMENTO REMOTO OFFLINE !!!}}]</string>
+  <string Context="Mensagem Fixa" ID="[{{R|!!! CHAIN LASER EMPLACEMENTS MUST BE ACTIVATED MANUALLY !!!}}]">[{{R|!!! POSTOS DE LASER DE RAJADA DEVEM SER ATIVADOS MANUALMENTE !!!}}]</string>
+  <string Context="Mensagem Fixa" ID="[{{R|!!! FORCE PROJECTORS MUST BE ACTIVATED MANUALLY !!!}}]">[{{R|!!! PROJETORES DE FORÇA DEVEM SER ATIVADOS MANUALMENTE !!!}}]</string>
+  <string Context="Mensagem Fixa" ID="The location of *">A localização de {1}</string>
+  <!-- Extração cirúrgica de implantes cibernéticos (CyberneticsButcherableCybernetic.AttemptButcher) -->
+  <string Context="Mensagem Fixa" ID="You butcher * from *.">Você extrai {1} de {2}.</string>
+  <string Context="Mensagem Fixa" ID="* [butcher] * from *.">{1} {v:extrai} {2} de {3}.</string>
+  <string Context="Mensagem Fixa" ID="You rip * out of *, but destroy it in the process.">Você arranca {1} de {2}, mas acaba destruindo a peça no processo.</string>
+  <string Context="Mensagem Fixa" ID="You rip * out of *, but destroy them in the process.">Você arranca {1} de {2}, mas acaba destruindo as peças no processo.</string>
+  <string Context="Mensagem Fixa" ID="* [rip] * out of *, but [destroy] it in the process.">{1} {v:arranca} {2} de {3}, mas {v:acaba} destruindo a peça no processo.</string>
+  <string Context="Mensagem Fixa" ID="* [rip] * out of *, but [destroy] them in the process.">{1} {v:arranca} {2} de {3}, mas {v:acaba} destruindo as peças no processo.</string>
+  <!-- Cura e perda direta de pontos de vida (GameObject.Heal) -->
+  <string Context="Mensagem Fixa" ID="* [heal] for * hit points.">{1} {v:recupera} {2} pontos de vida.</string>
+  <string Context="Mensagem Fixa" ID="* [heal] for * hit point.">{1} {v:recupera} {2} ponto de vida.</string>
+  <string Context="Mensagem Fixa" ID="* [lose] * hit points.">{1} {v:perde} {2} pontos de vida.</string>
+  <string Context="Mensagem Fixa" ID="* [lose] * hit point.">{1} {v:perde} {2} ponto de vida.</string>
+  <!-- Aviso de líquido perigoso durante autocaminho (GameObject.Move) -->
+  <string Context="Mensagem Fixa" ID="Your path would take you into *. Are you sure you want to do this?">Seu caminho passaria por {1}. Tem certeza de que deseja fazer isso?</string>
+  <!-- Imunidade de robôs a tônicos (Robot.FireEvent) -->
+  <string Context="Mensagem Fixa" ID="* [are] robotic and cannot be affected by *.">{1} {v:tem} corpo robótico e não {v:sofre} efeito de {2}.</string>
+  <!-- Salmoura cerebral (BrainBrineOnDrink.Drank) -->
+  <string Context="Mensagem Fixa" ID="It tastes salty. Your mind starts to swim.">Tem gosto salgado. Sua mente começa a girar.</string>
+  <!-- Confirmação de treliça de normalidade (RealityStabilized.OptionToContest) -->
+  <string Context="Mensagem Fixa" ID="A normality lattice prevents you from altering spacetime in the local region. You can try to push through at some risk. You estimate about a * chance of success. Do you want to try?">Uma treliça de normalidade impede você de alterar o espaço-tempo na região local. Você pode tentar atravessá-la correndo algum risco. Você estima cerca de {1} de chance de sucesso. Deseja tentar?</string>
+  <string Context="Mensagem Fixa" ID="A normality lattice prevents you from altering spacetime in the local region. You can try to push through at some risk. You estimate less than a * chance of success. Do you want to try?">Uma treliça de normalidade impede você de alterar o espaço-tempo na região local. Você pode tentar atravessá-la correndo algum risco. Você estima menos de {1} de chance de sucesso. Deseja tentar?</string>
+  <string Context="Mensagem Fixa" ID="A normality lattice prevents you from altering spacetime in that local region. You can try to push through at some risk. You estimate about a * chance of success. Do you want to try?">Uma treliça de normalidade impede você de alterar o espaço-tempo naquela região local. Você pode tentar atravessá-la correndo algum risco. Você estima cerca de {1} de chance de sucesso. Deseja tentar?</string>
+  <string Context="Mensagem Fixa" ID="A normality lattice prevents you from altering spacetime in that local region. You can try to push through at some risk. You estimate less than a * chance of success. Do you want to try?">Uma treliça de normalidade impede você de alterar o espaço-tempo naquela região local. Você pode tentar atravessá-la correndo algum risco. Você estima menos de {1} de chance de sucesso. Deseja tentar?</string>
+  <string Context="Mensagem Fixa" ID="A normality lattice prevents you from altering spacetime in both your local region and the local region you're trying to interact with. You can try to push through at some risk. You estimate about a * chance of success. Do you want to try?">Uma treliça de normalidade impede você de alterar o espaço-tempo tanto na sua região local quanto na região local com a qual tenta interagir. Você pode tentar atravessá-la correndo algum risco. Você estima cerca de {1} de chance de sucesso. Deseja tentar?</string>
+  <string Context="Mensagem Fixa" ID="A normality lattice prevents you from altering spacetime in both your local region and the local region you're trying to interact with. You can try to push through at some risk. You estimate less than a * chance of success. Do you want to try?">Uma treliça de normalidade impede você de alterar o espaço-tempo tanto na sua região local quanto na região local com a qual tenta interagir. Você pode tentar atravessá-la correndo algum risco. Você estima menos de {1} de chance de sucesso. Deseja tentar?</string>
+  <string Context="Mensagem Fixa" ID="For how many rounds would you like to set the timer? (max=10)">Por quantas rodadas você quer ajustar o temporizador? (máx.=10)</string>
+  <string Context="Mensagem Fixa" ID="Select your maker's mark.">Selecione sua marca de artífice.</string>
+  <string Context="Mensagem Fixa" ID="Choose a color for your maker's mark.">Escolha uma cor para a sua marca de artífice.</string>
   <!-- Regra de Item: linhas de AppendRules fixas no código (Core/CSharp/PortugueseItemRulesPatches.cs). -->
   <string Context="Regra de Item" ID="This item's AV and DV bonuses are being averaged across all body parts of the same type.">Os bônus de AV e DV deste item são a média de todas as partes do corpo do mesmo tipo.</string>
   <string Context="Regra de Item" ID="This item's AV and DV penalties are being averaged across all body parts of the same type.">As penalidades de AV e DV deste item são a média de todas as partes do corpo do mesmo tipo.</string>
@@ -377,4 +483,38 @@
   <string Context="Regra de Item" ID="Increases the * of anyone who reads *.">Aumenta o atributo {1} de quem o ler.</string>
   <string Context="Regra de Item" ID="Teaches * to anyone who reads *.">Ensina {1} a quem o ler.</string>
   <string Context="Regra de Item" ID="* reputation with *">{1} de reputação com {2}</string>
+  <!-- Castas de querubins (CherubimSpawner.BestowElement), traduzidas linha a linha. -->
+  <string Context="Regra de Item" ID="This creature belongs to the caste of glass cherubim.">Esta criatura pertence à casta dos querubins de vidro.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of jeweled cherubim.">Esta criatura pertence à casta dos querubins de joias.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of star cherubim.">Esta criatura pertence à casta dos querubins estelares.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of time cherubim.">Esta criatura pertence à casta dos querubins do tempo.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of salt cherubim.">Esta criatura pertence à casta dos querubins de sal.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of ice cherubim.">Esta criatura pertence à casta dos querubins de gelo.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of learned cherubim.">Esta criatura pertence à casta dos querubins eruditos.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of mighty cherubim.">Esta criatura pertence à casta dos querubins poderosos.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of chaotic cherubim.">Esta criatura pertence à casta dos querubins caóticos.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of electric cherubim.">Esta criatura pertence à casta dos querubins elétricos.</string>
+  <string Context="Regra de Item" ID="This creature belongs to the caste of quickened cherubim.">Esta criatura pertence à casta dos querubins acelerados.</string>
+  <string Context="Regra de Item" ID="• Attacks have a 10% chance to dismember.">• Os ataques têm 10% de chance de desmembrar.</string>
+  <string Context="Regra de Item" ID="• Reflects 25% damage back at attackers.">• Reflete 25% do dano de volta contra os atacantes.</string>
+  <string Context="Regra de Item" ID="• +10 Ego.">• +10 de Ego.</string>
+  <string Context="Regra de Item" ID="• Attacks have a small chance to transmute opponents into gemstones.">• Os ataques têm uma pequena chance de transmutar oponentes em pedras preciosas.</string>
+  <string Context="Regra de Item" ID="• Light Manipulation 10">• Manipulação de Luz 10</string>
+  <string Context="Regra de Item" ID="• Temporal Fugue 10">• Fuga Temporal 10</string>
+  <string Context="Regra de Item" ID="• +10 Willpower">• +10 de Vontade</string>
+  <string Context="Regra de Item" ID="• +100% HP">• +100% de HP</string>
+  <string Context="Regra de Item" ID="• +100 Cold Resist">• +100 de Resistência a Frio</string>
+  <string Context="Regra de Item" ID="• Ice Breath 10">• Sopro de Gelo 10</string>
+  <string Context="Regra de Item" ID="• +10 Intelligence">• +10 de Inteligência</string>
+  <string Context="Regra de Item" ID="• Attacks discharge clockwork beetles.">• Os ataques liberam besouros de corda.</string>
+  <string Context="Regra de Item" ID="• +20 Strength">• +20 de Força</string>
+  <string Context="Regra de Item" ID="• Whenever this creature is about to take damage, there's a 25% chance they blink away instead.">• Sempre que esta criatura está prestes a sofrer dano, há 25% de chance de ela se teletransportar para longe em vez disso.</string>
+  <string Context="Regra de Item" ID="• Whenever this creature attacks, 50% of the time the Fates have their way.">• Sempre que esta criatura ataca, em 50% das vezes os Destinos fazem o que querem.</string>
+  <string Context="Regra de Item" ID="• +100 Electrical Resist">• +100 de Resistência Elétrica</string>
+  <string Context="Regra de Item" ID="• Electrical Generation 10">• Geração Elétrica 10</string>
+  <string Context="Regra de Item" ID="• +5 Quickness">• +5 de Rapidez</string>
+  <string Context="Regra de Item" ID="• Teleportation 10">• Teletransporte 10</string>
+  <string Context="Regra de Item" ID="Deactivated: Currently without power.">Desativado: no momento, sem energia.</string>
+  <string Context="Regra de Item" ID="Deactivated: Currently switched off.">Desativado: no momento, desligado.</string>
+  <string Context="Regra de Item" ID="Deactivated: Currently non-functional.">Desativado: no momento, sem funcionar.</string>
 </strings>

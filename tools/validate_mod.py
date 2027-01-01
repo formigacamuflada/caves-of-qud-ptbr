@@ -41,9 +41,13 @@ def normalize_token(key: str) -> str:
         return (m.group(1) or "").lower() + "<verbo>"
     # =x.name=, =x.the.name=, =x.a.name= são o mesmo nome com artigo diferente: trocar o artigo é tradução legítima.
     # |possessive pode ser removido ("de =x=") e |article pode migrar do adjetivo para o substantivo em PT-BR.
-    # .makeAndList é bug do jogo base 2.0.213.26 (LibrarianGiveBook); a tradução corrige para .andList.
+    # .makeAndList e .getFormattedName são bugs do jogo base 2.0.213.26 (LibrarianGiveBook / SpindleNegotiation);
+    # a tradução corrige para .andList e .formattedName.
+    # |artigo e |prep:xx são pós-processadores do próprio mod (PortugueseLairPatches.cs).
     key = re.sub(r"\|(possessive|article)\b", "", key.lower())
+    key = re.sub(r"\|(artigo|prep)\b(:(de|em|a|por)\b)?", "", key)
     key = re.sub(r"\.makeandlist\b", ".andlist", key)
+    key = re.sub(r"\.getformattedname\b", ".formattedname", key)
     return re.sub(r"\.(the|a|an)\.name\b", ".name", key)
 
 

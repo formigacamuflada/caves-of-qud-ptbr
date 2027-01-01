@@ -21,12 +21,22 @@ namespace TraducaoPTBR.Language
 
         public PortugueseDescriptionBuilder(int Cutoff, bool BaseOnly) : base(Cutoff, BaseOnly) { }
 
+        // Nomes gravados em inglês pelo código do jogo ("amaranthine prism").
+        public override void AddBase(string Base, int OrderAdjust = 0, bool Secondary = false) =>
+            base.AddBase(PortugueseHardcodedNames.Traduzir(Base), OrderAdjust, Secondary);
+
+        public override void ReplacePrimaryBase(string Base, int OrderAdjust = 0) =>
+            base.ReplacePrimaryBase(PortugueseHardcodedNames.Traduzir(Base), OrderAdjust);
+
         public override void AddAdjective(string Adjective, int OrderAdjust = 0)
         {
             if (BaseOnly || string.IsNullOrEmpty(Adjective)) return;
             int ajuste = Math.Max(-280, Math.Min(280, OrderAdjust));
-            Add(Adjective.Trim(), PesoAdjetivo + ajuste);
+            Add(PortugueseHardcodedNames.TraduzirAdjetivo(Adjective.Trim()), PesoAdjetivo + ajuste);
         }
+
+        public override void AddTag(string Tag, int OrderAdjust = 0) =>
+            base.AddTag(PortugueseHardcodedNames.TraduzirEtiqueta(Tag), OrderAdjust);
 
         public override void AddHonorific(string Honorific, int OrderAdjust = 0)
         {
@@ -73,6 +83,8 @@ namespace TraducaoPTBR.Language
             }
             // Pseudópodes de humores já gravados em saves com o nome inglês fixo no código.
             s = PortuguesePseudopodNamePatch.Traduzir(s);
+            // Títulos de heróis lendários com espécie feminina ("Yaxonal, salamandra lendário" → "lendária").
+            s = PortugueseGrammarHelper.CorrigirGeneroLendario(s);
             // Compatibilidade com saves existentes: torretas com TurretName inglês já gravado em Render.DisplayName
             // e livros de receitas focais gravados com ID de líquido em inglês ("Guisar com Cider").
             if (Object != null)
@@ -83,6 +95,8 @@ namespace TraducaoPTBR.Language
                         s = PortugueseTurretHelper.TraduzirNomeTorretaEmTexto(s);
                     else if (Object.HasPart<XRL.World.Parts.Cookbook>())
                         s = PortugueseCookbookHelper.TraduzirLiquidoEmTitulo(s);
+                    else if (Object.HasPart<XRL.World.Parts.MerchantRevealer>())
+                        s = PortugueseGrammarHelper.ApplyContractions(s);
                 }
                 catch (Exception) { }
             }

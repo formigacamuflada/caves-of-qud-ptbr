@@ -747,6 +747,87 @@ namespace TraducaoPTBR.Language
     }
 
     /// <summary>
+    /// Aplica contrações obrigatórias (a os → aos, de o → do), resolve eventuais marcadores {g:...} soltos
+    /// vindos de nomes de blueprint em histórias de vila, traduz tokens de Kith and Kin (Bey Lah:
+    /// illness/trade/craft/violence, "and" e "a kendren") e concorda títulos "salamandra lendário" → "lendária"
+    /// no texto final de cada fala e opção de diálogo (inclusive em saves já existentes).
+    /// </summary>
+    [HarmonyPatch]
+    public static class ConversationDisplayTextContractionsPatch
+    {
+        private static readonly System.Text.RegularExpressions.Regex RxKithInfluence = new System.Text.RegularExpressions.Regex(
+            @"\b(illness|trade|craft|violence)\b",
+            System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        private static readonly System.Text.RegularExpressions.Regex RxKithAnd = new System.Text.RegularExpressions.Regex(
+            @"\b(doença|troca|artesanato|violência) and (doença|troca|artesanato|violência)\b",
+            System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        private static readonly System.Text.RegularExpressions.Regex RxKithKendren = new System.Text.RegularExpressions.Regex(
+            @"\ba kendren\b",
+            System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Conversations.IConversationElement");
+            return type == null ? null : AccessTools.Method(type, "GetDisplayText", new[] { typeof(bool) });
+        }
+
+        private static bool TemParteKithAndKin(IConversationElement el)
+        {
+            for (var cur = el; cur != null; cur = cur.Parent)
+            {
+                var parts = cur.Parts;
+                if (parts != null)
+                {
+                    for (int i = 0; i < parts.Count; i++)
+                    {
+                        if (parts[i] is IKithAndKinPart)
+                            return true;
+                    }
+                }
+            }
+            return false;
+        }
+
+        private static string TraduzirKithAndKin(string s)
+        {
+            s = RxKithInfluence.Replace(s, m =>
+            {
+                bool upper = char.IsUpper(m.Value[0]);
+                string pt;
+                switch (m.Value.ToLowerInvariant())
+                {
+                    case "illness": pt = "doença"; break;
+                    case "trade": pt = "troca"; break;
+                    case "craft": pt = "artesanato"; break;
+                    case "violence": pt = "violência"; break;
+                    default: return m.Value;
+                }
+                return upper ? char.ToUpper(pt[0]) + pt.Substring(1) : pt;
+            });
+            s = RxKithAnd.Replace(s, "$1 e $2");
+            s = RxKithKendren.Replace(s, m => char.IsUpper(m.Value[0]) ? "Um kendren" : "um kendren");
+            return s;
+        }
+
+        public static void Postfix(IConversationElement __instance, ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+            try
+            {
+                if (__instance != null && TemParteKithAndKin(__instance))
+                    __result = TraduzirKithAndKin(__result);
+                __result = PortugueseGrammarHelper.ApplyContractions(__result);
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
     /// Traduz falas anexadas hardcoded em ConversationScript.Append (ConvertSpawner: convertidos mecanimistas,
     /// peregrinos e adoradores de Oboroqoru em Kyakukya) antes de iniciar a conversa — funciona em saves antigos.
     /// </summary>
@@ -799,6 +880,10 @@ namespace TraducaoPTBR.Language
                 {
                     __instance.Append =
                         "\n\nSeis dedos aos lábios de terra.~\n\nQue vos apraza buscá-Lo.~\n\nVinde reunir-vos! — e tecer para a passagem.~\n\nNossas raízes soltam joias do solo.~\n\nFicai imóveis como símios e meditai.~\n\nO que dedilhareis e polvilhareis para Saad?";
+                }
+                else if (ap.Contains("Tread in peace at the tomb of "))
+                {
+                    __instance.Append = ap.Replace("Tread in peace at the tomb of ", "Caminhe em paz na tumba de ");
                 }
             }
             catch (Exception) { }
@@ -1456,14 +1541,85 @@ namespace TraducaoPTBR.Language
             return r;
         }
 
+        private static readonly System.Text.RegularExpressions.Regex RxOverclock =
+            new System.Text.RegularExpressions.Regex(@"^Overclock chromelings \(\+10 QN, current level: (\{\{C\|\d+\}\})\)\. \[\{\{R\|-22\.5 amps\}\}\]$", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        private static readonly System.Text.RegularExpressions.Regex RxReduceClock =
+            new System.Text.RegularExpressions.Regex(@"^Reduce clock on chromelings \(-10 QN, current level: (\{\{C\|\d+\}\})\)\. \[\{\{G\|\+22\.5 amps\}\}\]$", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+        internal static string TraduzirMainTextEreshkigal(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return s;
+            switch (s)
+            {
+                case "Sensor access granted. The Thin World is open to you. What do you wish?":
+                    return "Acesso aos sensores concedido. O Mundo Tênue está aberto para você. O que deseja?";
+                case "Basic user access grant. What do you wish from the Thin World?":
+                    return "Acesso básico de usuário concedido. O que você deseja do Mundo Tênue?";
+                case "Access denied. Continue on your path through the Thick World.":
+                    return "Acesso negado. Siga seu caminho pelo Mundo Espesso.";
+                case "I am Ereshkigal, your liaison with the Thin World. Ask of me.":
+                    return "Eu sou Ereshkigal, sua ponte com o Mundo Tênue. Pergunte-me.";
+                case "Our respective ways of reckoning that inquiry are irreconcilable. I have no answer.":
+                    return "Nossos respectivos modos de conceber essa indagação são irreconciliáveis. Não tenho resposta.";
+                case "The Thin World is where I traverse, as the Thick World is where you do. I've no domain in your world, and but for me, you've none in mine.":
+                    return "O Mundo Tênue é por onde eu transito, assim como o Mundo Espesso é por onde você transita. Não tenho domínio no seu mundo e, sem mim, você não tem nenhum no meu.";
+                case "I've done as you asked. Your repetition is ungainly.":
+                    return "Já fiz o que pediu. Sua repetição é deselegante.";
+                case "It is done.":
+                    return "Está feito.";
+            }
+            if (s.Contains("Scanning...") || s.Contains("Intruders detected"))
+            {
+                return s.Replace("Scanning...", "Varrendo...")
+                        .Replace("Intruders detected", "Intrusos detectados")
+                        .Replace("I'm sounding alarms", "Soando os alarmes")
+                        .Replace("I'm calculating probable attack radii", "Calculando raios prováveis de ataque")
+                        .Replace("I'm displaying probable attack radii", "Exibindo raios prováveis de ataque");
+            }
+            return s;
+        }
+
+        internal static string TraduzirOpcaoEreshkigal(string opt)
+        {
+            if (string.IsNullOrEmpty(opt)) return opt;
+            switch (opt)
+            {
+                case "Scan surroundings, Ereshkigal.": return "Faça uma varredura nos arredores, Ereshkigal.";
+                case "Exit.": return "Sair.";
+                case "Who are you?": return "Quem é você?";
+                case "Are you sapient?": return "Você é sapiente?";
+                case "What is the Thin World?": return "O que é o Mundo Tênue?";
+                case "Deliver me a bit of knowledge from the Thin World.": return "Transmita-me um pouco de conhecimento do Mundo Tênue.";
+                case "Thank you, Ereshkigal.": return "Agradeço, Ereshkigal.";
+                case "[{{R|!!! ERROR: RODANIS Y IS OFFLINE !!!}}]": return "[{{R|!!! ERRO: RODANIS Y ESTÁ OFFLINE !!!}}]";
+                case "Activate Rodanis Y. [{{R|-100 amps}}]": return "Ativar Rodanis Y. [{{R|-100 amperes}}]";
+                case "Deactivate Rodanis Y. [{{G|+100 amps}}]": return "Desativar Rodanis Y. [{{G|+100 amperes}}]";
+                case "[{{R|!!! ERROR: CHROMELING BROADCAST BEACON IS OFFLINE !!!}}]": return "[{{R|!!! ERRO: SINALIZADOR DE TRANSMISSÃO DOS CROMELINHOS ESTÁ OFFLINE !!!}}]";
+                case "Activate a chain laser emplacement. [{{R|-50 amps}}]": return "Ativar um posto de laser de rajada. [{{R|-50 amperes}}]";
+                case "Activate a force projector. [{{R|-9 amps/square}}]": return "Ativar um projetor de força. [{{R|-9 amperes/quadrado}}]";
+            }
+            if (opt.StartsWith("Overclock chromelings", StringComparison.Ordinal))
+                return RxOverclock.Replace(opt, "Fazer overclock nos cromelinhos (+10 QN, nível atual: $1). [{{R|-22.5 amperes}}]");
+            if (opt.StartsWith("Reduce clock on chromelings", StringComparison.Ordinal))
+                return RxReduceClock.Replace(opt, "Reduzir o clock dos cromelinhos (-10 QN, nível atual: $1). [{{G|+22.5 amperes}}]");
+            return opt;
+        }
+
         public static void Postfix(XRL.UI.TerminalScreen __instance)
         {
-            if (!PortugueseGrammarHelper.IsPortugueseActive || !(__instance is XRL.UI.CyberneticsScreen))
+            if (!PortugueseGrammarHelper.IsPortugueseActive || __instance == null)
+                return;
+            bool isCib = __instance is XRL.UI.CyberneticsScreen;
+            bool isGrit = __instance is XRL.UI.GritGateTerminalScreen;
+            if (!isCib && !isGrit)
                 return;
             try
             {
                 bool mudou = false;
-                string novoMain = TraduzirMainText(__instance.MainText, __instance.Terminal);
+                string novoMain = isGrit
+                    ? TraduzirMainTextEreshkigal(__instance.MainText)
+                    : TraduzirMainText(__instance.MainText, __instance.Terminal);
                 if (!string.Equals(novoMain, __instance.MainText, StringComparison.Ordinal))
                 {
                     __instance.MainText = novoMain;
@@ -1473,7 +1629,9 @@ namespace TraducaoPTBR.Language
                 {
                     for (int i = 0; i < __instance.Options.Count; i++)
                     {
-                        string novoOpt = TraduzirOpcao(__instance.Options[i]);
+                        string novoOpt = isGrit
+                            ? TraduzirOpcaoEreshkigal(__instance.Options[i])
+                            : TraduzirOpcao(__instance.Options[i]);
                         if (!string.Equals(novoOpt, __instance.Options[i], StringComparison.Ordinal))
                         {
                             __instance.Options[i] = novoOpt;
@@ -1500,6 +1658,57 @@ namespace TraducaoPTBR.Language
                             if (ch == '\n') linha++;
                     }
                     __instance.RenderedText = sb.ToString();
+                }
+            }
+            catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz o rodapé de energia do terminal de Ereshkigal (GritGateTerminalScreen.BeforeRender:
+    /// "Available power: X amps", avisos de energia insuficiente e falha de sistemas) e GritGateAmperageImposter.display.
+    /// </summary>
+    [HarmonyPatch]
+    public static class GritGateTerminalFooterPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.UI.GritGateTerminalScreen");
+            return type == null ? null : AccessTools.Method(type, "BeforeRender", new[] { typeof(ConsoleLib.Console.ScreenBuffer), typeof(string).MakeByRefType() });
+        }
+
+        private static string TraduzirRodape(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return s;
+            if (s == "[{{R|!!! ERROR: POWER SYSTEMS HAVE FAILED !!!}}]")
+                return "[{{R|!!! ERRO: OS SISTEMAS DE ENERGIA FALHARAM !!!}}]";
+            if (s == "[{{W|!!! WARNING: INSUFFICIENT POWER !!!}}]")
+                return "[{{W|!!! AVISO: ENERGIA INSUFICIENTE !!!}}]";
+            if (s.Contains("Available power:"))
+                return s.Replace("Available power:", "Energia disponível:").Replace(" amps", " amperes");
+            return s;
+        }
+
+        public static void Postfix(ConsoleLib.Console.ScreenBuffer buffer, ref string footerText)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive) return;
+            try
+            {
+                string novo = TraduzirRodape(footerText);
+                if (!string.Equals(novo, footerText, StringComparison.Ordinal))
+                {
+                    footerText = novo;
+                    if (buffer != null)
+                    {
+                        buffer.Goto(6, 24);
+                        buffer.Write(footerText);
+                    }
+                }
+                if (!string.IsNullOrEmpty(global::GritGateAmperageImposter.display))
+                {
+                    global::GritGateAmperageImposter.display = TraduzirRodape(global::GritGateAmperageImposter.display);
                 }
             }
             catch (Exception) { }
@@ -1664,6 +1873,7 @@ namespace TraducaoPTBR.Language
             if (note.Text == "A {{w|dromad}} caravan") note.Text = "Uma caravana de {{w|dromad}}";
             else if (note.Text == "a {{w|dromad}} caravan") note.Text = "uma caravana de {{w|dromad}}";
             else if (note.Text == "some forgotten ruins") note.Text = "algumas ruínas esquecidas";
+            else note.Text = PortugueseLairNames.Corrigir(note.Text);
         }
 
         public static void Prefix(object __instance, object[] __args)
@@ -1749,6 +1959,44 @@ namespace TraducaoPTBR.Language
                 }
             }
             catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Traduz a direção cardeal devolvida por =EskhindRoadDirection= (JoppaWorldBuilder grava "north"/"south"/"east"/"west"
+    /// no StringGameState, aparecendo em diálogos da Guardiã Neelahind em Bey Lah como "para o west").
+    /// </summary>
+    [HarmonyPatch]
+    public static class EskhindRoadDirectionPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("XRL.World.Text.Delegates.GameStateReplacers");
+            return type == null ? null : AccessTools.Method(type, "GameStateEskhindRoadDirection");
+        }
+
+        public static void Postfix(ref string __result)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(__result))
+                return;
+
+            bool upper = char.IsUpper(__result[0]);
+            string pt;
+            switch (__result.ToLowerInvariant())
+            {
+                case "north": pt = "norte"; break;
+                case "south": pt = "sul"; break;
+                case "east": pt = "leste"; break;
+                case "west": pt = "oeste"; break;
+                case "northeast": pt = "nordeste"; break;
+                case "northwest": pt = "noroeste"; break;
+                case "southeast": pt = "sudeste"; break;
+                case "southwest": pt = "sudoeste"; break;
+                default: return;
+            }
+            __result = upper ? char.ToUpper(pt[0]) + pt.Substring(1) : pt;
         }
     }
 

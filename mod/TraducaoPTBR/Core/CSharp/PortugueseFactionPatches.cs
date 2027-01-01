@@ -74,6 +74,10 @@ namespace TraducaoPTBR.Language
             if (faction == null || !faction.FormatWithArticle)
                 return "";
 
+            // Facções que mudam de nome no final do jogo: o artigo segue o nome novo, não o da facção.
+            if (PortugueseFactionEndgameNames.TentarArtigo(faction.DisplayName, out var artFinal))
+                return artFinal;
+
             if (!string.IsNullOrEmpty(faction.Name) && ArtigosPorFaccao.TryGetValue(faction.Name, out var art))
                 return art;
 
@@ -187,6 +191,79 @@ namespace TraducaoPTBR.Language
                 }
             }
             catch (Exception) { }
+        }
+    }
+
+    /// <summary>
+    /// Nomes que o final do jogo grava em inglês direto na facção (EndGame.EvaluateSpecific,
+    /// EvaluateVillageFactions e VillageCoda). A tradução é feita na leitura: o save continua
+    /// com o texto original e partidas já salvas também aparecem traduzidas.
+    /// </summary>
+    public static class PortugueseFactionEndgameNames
+    {
+        private static readonly Dictionary<string, string> Nomes = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            { "Synagogue at Grit Gate", "Sinagoga do Portão do Pedrisco" },
+            { "Tabernacle at Grit Gate", "Tabernáculo do Portão do Pedrisco" },
+            { "monastery at Grit Gate", "mosteiro do Portão do Pedrisco" },
+            { "Tinkers' Guild", "Guilda dos Artífices" },
+            { "denizens of the Grit Gate Freehold", "habitantes da Terra Franca do Portão do Pedrisco" },
+            { "Chromaic Church", "Igreja Cromaica" },
+            { "Hindriarchy of Bey Lah", "Hindriarquia de Bey Lah" },
+            { "denizens of the Bey Lah Freehold", "habitantes da Terra Franca de Bey Lah" }
+        };
+
+        private static readonly Dictionary<string, string> Artigos = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            { "Sinagoga do Portão do Pedrisco", "a " },
+            { "Tabernáculo do Portão do Pedrisco", "o " },
+            { "mosteiro do Portão do Pedrisco", "o " },
+            { "Guilda dos Artífices", "a " },
+            { "habitantes da Terra Franca do Portão do Pedrisco", "os " },
+            { "Igreja Cromaica", "a " },
+            { "Hindriarquia de Bey Lah", "a " },
+            { "habitantes da Terra Franca de Bey Lah", "os " }
+        };
+
+        private const string Aldeoes = "villagers of ";
+        private const string Culto = "Cult of ";
+
+        public static string Traduzir(string idFaccao, string nome)
+        {
+            if (string.IsNullOrEmpty(nome))
+                return nome;
+            if (Nomes.TryGetValue(nome, out var pt))
+                return pt;
+            if (nome.StartsWith(Aldeoes, StringComparison.Ordinal))
+                return "aldeões de " + nome.Substring(Aldeoes.Length);
+            if (idFaccao == "PlayerCult" && nome.StartsWith(Culto, StringComparison.Ordinal))
+                return "Culto de " + nome.Substring(Culto.Length);
+            return nome;
+        }
+
+        public static bool TentarArtigo(string nomeExibido, out string artigo)
+        {
+            artigo = null;
+            return !string.IsNullOrEmpty(nomeExibido) && Artigos.TryGetValue(nomeExibido, out artigo);
+        }
+    }
+
+    [HarmonyPatch]
+    public static class FactionDisplayNamePatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.PropertyGetter(typeof(Faction), nameof(Faction.DisplayName));
+        }
+
+        public static void Postfix(Faction __instance, ref string __result)
+        {
+            if (string.IsNullOrEmpty(__result) || !PortugueseGrammarHelper.IsPortugueseActive)
+                return;
+
+            __result = PortugueseFactionEndgameNames.Traduzir(__instance?.Name, __result);
         }
     }
 
@@ -367,6 +444,98 @@ namespace TraducaoPTBR.Language
     }
 
     /// <summary>
+    /// Posto do jogador numa facção (=factionaddress:Barathrumites=, =factionrank:X=, =faction.rank=, =faction.rankTerm=).
+    /// O jogo chama Faction.GetDisplayRank() sem o posto e recebe de volta a palavra "rank" ("Ótimo, rank."), em vez do
+    /// posto do jogador ou do tratamento padrão da facção (DefaultAddress). Aqui a busca é feita na ordem certa.
+    /// </summary>
+    [HasVariableReplacer(Lang = "pt-BR", Override = true)]
+    public static class PortugueseFactionRankReplacers
+    {
+        /// Reserva para saves antigos, em que a facção foi gravada sem os nomes dos postos.
+        private static readonly Dictionary<string, string> Postos = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            { "apprentice", "aprendiz" },
+            { "journeyfriend", "companheire de jornada" },
+            { "disciple", "discípulo" },
+            { "meyvn", "meyvn" }
+        };
+
+        private static string PostoDoJogador(string faccao)
+        {
+            string posto = The.Game?.PlayerReputation?.GetFactionRank(faccao);
+            return string.IsNullOrEmpty(posto) ? null : NomeDoPosto(Factions.GetIfExists(faccao), posto);
+        }
+
+        private static string NomeDoPosto(Faction faccao, string posto)
+        {
+            string nome = null;
+            faccao?.RankDisplayName?.TryGetValue(posto, out nome);
+            if ((string.IsNullOrEmpty(nome) || nome == posto) && Postos.TryGetValue(posto, out var pt)) nome = pt;
+            if (string.IsNullOrEmpty(nome)) nome = posto;
+            // o posto é sempre o do jogador: concorda com o gênero dele
+            return nome == "discípulo" ? NoGeneroDoJogador("discípulo", "discípula", "discípule") : nome;
+        }
+
+        private static string NoGeneroDoJogador(string m, string f, string n) =>
+            PortugueseConcordReplacer.Escolher(new[] { m, f, n, m, f, n, n }, The.Player);
+
+        private static string TratamentoPadrao(string faccao)
+        {
+            string s = Faction.GetDefaultAddress(faccao);
+            switch (s)
+            {
+                case "climber": return NoGeneroDoJogador("escalador", "escaladora", "escaladore");
+                case "delver": return NoGeneroDoJogador("escavador", "escavadora", "escavadore");
+                default: return s;
+            }
+        }
+
+        [VariableReplacer(new string[] { "factionaddress" })]
+        public static string FactionAddress(VariableContext Context)
+        {
+            if (Context.Parameters.Count == 0) return Context.Default;
+            string faccao = Context.Parameters[0];
+            bool singular = Context.Parameters.Remove("singular");
+            bool formal = Context.Parameters.Remove("formal");
+            string text = PostoDoJogador(faccao);
+            if (string.IsNullOrEmpty(text) && Context.Parameters.Count > 1) text = Context.Parameters[1];
+            if (string.IsNullOrEmpty(text)) text = TratamentoPadrao(faccao);
+            if (string.IsNullOrEmpty(text)) text = formal ? The.Player.formalAddressTerm : The.Player.personTerm;
+            if (!singular && The.Player.IsPlural) text = text.Pluralize();
+            return text;
+        }
+
+        [VariableReplacer(new string[] { "factionrank" })]
+        public static string FactionRank(VariableContext Context)
+        {
+            if (Context.Parameters.Count == 0) return Context.Default;
+            string faccao = Context.Parameters[0];
+            bool singular = Context.Parameters.Remove("singular");
+            string text = PostoDoJogador(faccao);
+            if (string.IsNullOrEmpty(text) && Context.Parameters.Count > 1) text = Context.Parameters[1];
+            if (string.IsNullOrEmpty(text)) return "";
+            return !singular && The.Player.IsPlural ? text.Pluralize() : text;
+        }
+
+        [VariableReplacer(new string[] { "rank" }, Capitalization = true)]
+        public static void RankName(VariableContext Context, Faction Faction, string Rank = null)
+        {
+            string s = string.IsNullOrEmpty(Rank) ? PostoDoJogador(Faction.Name) : NomeDoPosto(Faction, Rank);
+            if (string.IsNullOrEmpty(s)) return;
+            Context.Value.Append(Context.Capitalize ? PortugueseGender.Capitalize(s) : s);
+        }
+
+        /// O campo RankTerm da facção já nasce com "rank", então a tradução "posto" da tabela nunca era usada.
+        [VariableReplacer(new string[] { "rankTerm" }, Capitalization = true)]
+        public static void RankTerm(VariableContext Context, Faction Faction)
+        {
+            string s = Faction.GetRankTerm();
+            if (string.IsNullOrEmpty(s) || s == "rank") s = "posto";
+            Context.Value.Append(Context.Capitalize ? PortugueseGender.Capitalize(s) : s);
+        }
+    }
+
+    /// <summary>
     /// Aplica contrações em GivesRep.AppendReputationDescription (inclusive através de tags de cor:
     /// "por {{C|o Consórcio de Phyta}}" -> "pelo {{C|Consórcio de Phyta}}",
     /// "por {{C|os aldeões de Qabakh}}" -> "pelos {{C|aldeões de Qabakh}}").
@@ -462,11 +631,51 @@ namespace TraducaoPTBR.Language
             if (string.IsNullOrEmpty(cur))
                 return;
 
-            string updated = PortugueseGrammarHelper.ApplyContractions(cur);
+            string updated = cur;
+            if (updated.Contains("-learned from "))
+                updated = updated.Replace("-learned from ", "-aprendido com ");
+            if (updated.Contains("-shared with "))
+                updated = updated.Replace("-shared with ", "-compartilhado com ");
+            if (updated.Contains("-known by "))
+                updated = updated.Replace("-known by ", "-conhecido por ");
+            if (updated.Contains("sob um céu um "))
+                updated = updated.Replace("sob um céu um ", "sob um céu ");
+            else if (updated.Contains("sob um céu uma "))
+                updated = updated.Replace("sob um céu uma ", "sob um céu ");
+            updated = PortugueseGrammarHelper.ApplyContractions(updated);
             if (!string.Equals(updated, cur, StringComparison.Ordinal))
             {
                 __instance.text.SetText(updated);
             }
+        }
+    }
+
+    /// <summary>
+    /// Traduz "-learned from ..." e "-shared with ..." gravados diretamente em C# por
+    /// WaterRitualBuySecret / WaterRitualSellSecret via IBaseJournalEntry.AppendHistory.
+    /// </summary>
+    [HarmonyPatch]
+    public static class JournalAppendHistoryPatch
+    {
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod()
+        {
+            var t = AccessTools.TypeByName("Qud.API.IBaseJournalEntry");
+            return t == null ? null : AccessTools.Method(t, "AppendHistory", new[] { typeof(string) });
+        }
+
+        public static void Prefix(ref string Line)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive || string.IsNullOrEmpty(Line))
+                return;
+            if (Line.Contains("-learned from "))
+                Line = Line.Replace("-learned from ", "-aprendido com ");
+            if (Line.Contains("-shared with "))
+                Line = Line.Replace("-shared with ", "-compartilhado com ");
+            if (Line.Contains("-known by "))
+                Line = Line.Replace("-known by ", "-conhecido por ");
+            Line = PortugueseGrammarHelper.ApplyContractions(Line);
         }
     }
 

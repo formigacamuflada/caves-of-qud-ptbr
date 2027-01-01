@@ -200,7 +200,11 @@ namespace TraducaoPTBR.Language
             if (donoSujeito != null) rb.SetArgument("dono", donoSujeito, Silent: true);
             if (donoObj != null) rb.SetArgument("objdono", donoObj, Silent: true);
             if (donoIObj != null) rb.SetArgument("indiretodono", donoIObj, Silent: true);
-            string r = rb.ToString();
+            string r;
+            bool prevForce = PortugueseVerbs.ForcePortuguese;
+            PortugueseVerbs.ForcePortuguese = true;
+            try { r = rb.ToString(); }
+            finally { PortugueseVerbs.ForcePortuguese = prevForce; }
             // maiúscula inicial (o sujeito pode vir depois de uma cor ou ser "seu ...")
             return MaiusculaInicial(r);
         }

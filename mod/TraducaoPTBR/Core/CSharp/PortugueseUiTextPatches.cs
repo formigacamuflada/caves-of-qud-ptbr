@@ -259,4 +259,85 @@ namespace TraducaoPTBR.Language
             if (text == "Back") text = "Voltar";
         }
     }
+
+    /// <summary>
+    /// Traduz o rótulo/dica acima dos botões da barra de filtros de categoria no inventário, comércio, baú,
+    /// diário e artefataria (Qud.UI.FilterBarCategoryButton.SetCategory), mantendo o ID interno em inglês
+    /// em this.category para não quebrar ícones nem filtros.
+    /// </summary>
+    [HarmonyPatch]
+    public static class FilterBarCategoryTooltipPatch
+    {
+        private static readonly Dictionary<string, string> Extras = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            { "Natural Missile Weapons", "Armas Naturais à Distância" },
+            { "Locations", "Locais" },
+            { "Gossip and Lore", "Boatos e Folclore" },
+            { "Sultan Histories", "Histórias de Sultões" },
+            { "Village Histories", "Histórias de Vilas" },
+            { "Chronology", "Cronologia" },
+            { "General Notes", "Anotações Gerais" },
+            { "Recipes", "Receitas" },
+            { "CommonMods", "Modificações Comuns" },
+            { "WeaponMods", "Modificações de Arma" },
+            { "BladeMods", "Modificações de Lâmina" },
+            { "LongBladeMods", "Modificações de Lâmina Longa" },
+            { "CudgelMods", "Modificações de Clava" },
+            { "AxeMods", "Modificações de Machado" },
+            { "ThrownWeaponMods", "Modificações de Arma de Arremesso" },
+            { "GrenadeMods", "Modificações de Granada" },
+            { "MissileWeaponMods", "Modificações de Arma à Distância" },
+            { "BowMods", "Modificações de Arco" },
+            { "FirearmMods", "Modificações de Arma de Fogo" },
+            { "RifleMods", "Modificações de Fuzil" },
+            { "PistolMods", "Modificações de Pistola" },
+            { "BeamWeaponMods", "Modificações de Arma de Feixe" },
+            { "MagazineMods", "Modificações de Carregador" },
+            { "BodyMods", "Modificações de Armadura Corporal" },
+            { "CloakMods", "Modificações de Capa" },
+            { "MaskMods", "Modificações de Máscara" },
+            { "BootMods", "Modificações de Botas" },
+            { "GauntletMods", "Modificações de Manoplas" },
+            { "HeadwearMods", "Modificações de Cabeça" },
+            { "HelmetMods", "Modificações de Elmo" },
+            { "EyewearMods", "Modificações de Visor" },
+            { "ShieldMods", "Modificações de Escudo" },
+            { "GloveMods", "Modificações de Luvas" },
+            { "BracerMods", "Modificações de Braçais" },
+            { "WingsMods", "Modificações de Asas" },
+            { "ExoskeletonMods", "Modificações de Exoesqueleto" },
+            { "EnergyCellMods", "Modificações de Célula de Energia" },
+            { "ElectronicsMods", "Modificações de Eletrônicos" },
+        };
+
+        public static bool Prepare() => PortuguesePatchGuard.Ok(TargetMethod);
+
+        public static MethodBase TargetMethod() =>
+            AccessTools.Method(AccessTools.TypeByName("Qud.UI.FilterBarCategoryButton"), "SetCategory", new[] { typeof(string), typeof(string) });
+
+        public static void Prefix(string category, ref string tooltip)
+        {
+            if (!PortugueseGrammarHelper.IsPortugueseActive) return;
+            string chave = string.IsNullOrEmpty(tooltip) ? category : tooltip;
+            if (string.IsNullOrEmpty(chave)) return;
+            try
+            {
+                if (TabelaDePadroes.TentarSilencioso("Physics (Inventory) Category", chave, out string pt) && !string.IsNullOrEmpty(pt) && pt != chave)
+                {
+                    tooltip = pt;
+                    return;
+                }
+                if (Extras.TryGetValue(chave, out string ex))
+                {
+                    tooltip = ex;
+                    return;
+                }
+                if (PortugueseScreenLabelPatch.Tabela.TentarTraduzir(chave, null, out string rot) && !string.IsNullOrEmpty(rot) && rot != chave)
+                {
+                    tooltip = rot;
+                }
+            }
+            catch (Exception) { }
+        }
+    }
 }

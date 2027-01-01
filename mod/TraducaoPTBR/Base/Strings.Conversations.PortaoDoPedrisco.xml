@@ -1315,7 +1315,7 @@ Você não deveria estar aqui. Mas não vou contar.
   <string Context="Conversation Shem.Start3.ShemPax.Text" ID="What do you think of Klanq's visit?">O que você acha da visita de Klanq?</string>
   <string Context="Conversation Shem.Start3.ShemSpeak.Text" ID="You're a chromeling... that speaks? Can you understand me?">Você é um cromelinho... que fala? Consegue me entender?</string>
   <string Context="Conversation Shem.Start3.Shem-1.Text" ID="Why are you called Shem -1?">Por que você se chama Shem -1?</string>
-  <string Context="Conversation Shem.Start3.ShemFriend.Text" ID="I am your friend, Shem.">Eu sou =player.gen:seu amigo:sua amiga:seu amigue=, Shem.</string>
+  <string Context="Conversation Shem.Start3.ShemFriend.Text" ID="I am your friend, Shem.">Eu sou =player.gen:seu amigo:sua amiga:sue amigue=, Shem.</string>
   <string Context="Conversation Shem.Start3.ShemEnd.Text" ID="Live and... remain ever rustless.">Viva e... permaneça sempre livre da ferrugem.</string>
   <string Context="Conversation Shem.YouAreSafe.Text" ID="I am glad you are safe, =name=.">Que bom que você está a salvo, =name=.</string>
   <string Context="Conversation Shem.Klanq.Text" ID="I wonder if the distributed consciousness of a fungal entity is similar to that of a distributed machine mind. I shall ask Father when he is not so busy.">Pergunto-me se a consciência distribuída de uma entidade fúngica é semelhante à de uma mente maquínica distribuída. Perguntarei ao Pai quando ele não estiver tão ocupado.</string>
@@ -1331,7 +1331,7 @@ Isso aconteceu três vezes.
   </string>
   <string Context="Conversation Shem.-1.WorriedChoice.Text" ID="Are you worried that you're getting further away from your ideal self?">Você não teme estar se afastando cada vez mais do seu eu ideal?</string>
   <string Context="Conversation Shem.Worried.Text" ID="It's unclear to me that I should be.">Não está claro para mim que eu deva temer.</string>
-  <string Context="Conversation Shem.Friend.Text" ID="I am your friend, =name=.">Eu sou seu amigue, =name=.</string>
+  <string Context="Conversation Shem.Friend.Text" ID="I am your friend, =name=.">Eu sou sue amigue, =name=.</string>
   <string Context="Conversation Jacobo.Start.Text" ID="Who are you? What? Please, do not disturb me.">Quem é você? O quê? Por favor, não me perturbe.</string>
   <string Context="Conversation Jacobo.Start2.Text" ID="The Templar are assaulting the enclave? Oh dear, dear...&#xA;&#xA;May our guns' lasers shine with the light of the Kasaphescence.">
 Os Templários estão atacando o enclave? Oh, céus, céus...

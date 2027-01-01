@@ -33,7 +33,6 @@ namespace TraducaoPTBR.Language
             "aren't",
             "ask",
             "asks",
-            "assume",
             "attack",
             "attacks",
             "attempt",
@@ -145,7 +144,6 @@ namespace TraducaoPTBR.Language
             "eat",
             "eats",
             "eject",
-            "emerge",
             "emit",
             "enter",
             "equip",
@@ -154,7 +152,6 @@ namespace TraducaoPTBR.Language
             "exit",
             "expect",
             "expel",
-            "explode",
             "extinguish",
             "extrude",
             "fail",
@@ -322,7 +319,6 @@ namespace TraducaoPTBR.Language
             "release",
             "remain",
             "remember",
-            "remove",
             "report",
             "require",
             "resist",
@@ -467,7 +463,14 @@ namespace TraducaoPTBR.Language
             "would",
             "write",
             "writes",
-            "yell"
+            "yell",
+            // Usados pelo jogo em Does()/GetVerb(): sem eles o "s" some ("Yrame join you!") e o motor de mensagens entende plural.
+            "apply", "arrive", "atomize", "beep", "butcher", "cost",
+            "cure", "descend", "determine", "disorient", "extricate", "flash",
+            "gift", "harvest", "inject", "join", "lack", "materialize",
+            "metabolize", "mill", "piece", "preserve", "provide", "quantum",
+            "reclaim", "recombine", "rip", "share", "shy", "slouch",
+            "snag", "step", "weigh", "wound",
         };
 
         /// Palavras que podem vir antes do verbo e não são flexionadas ("se esquiva", "não consegue").
@@ -494,8 +497,14 @@ namespace TraducaoPTBR.Language
             { "tinha", "tinham" }, { "vinha", "vinham" }, { "punha", "punham" }
         };
 
+        /// Quando true (definido por PortugueseDidX.Montar), os verbos já vêm de templates PT-BR
+        /// e não devem ser tratados como verbos ingleses mesmo quando homógrafos (ex.: "assume", "implode").
+        [ThreadStatic]
+        internal static bool ForcePortuguese;
+
         public static bool LooksEnglish(string verb)
         {
+            if (ForcePortuguese) return false;
             if (string.IsNullOrEmpty(verb)) return true;
             string first = verb.Trim().Split(' ')[0];
             return EnglishVerbs.Contains(first);
