@@ -2,12 +2,17 @@
 # Atualiza os arquivos do mod e a nota de atualizacao. Titulo, capa e tags nao mudam.
 # Com -ComDescricao, tambem troca a descricao da pagina pelo campo Description do workshop.json.
 #
-# Uso:  powershell -ExecutionPolicy Bypass -File .\tools\publish_steam.ps1 -Usuario SEU_LOGIN -Nota "v1.0.2: correcoes"
+# Uso (nota em arquivo UTF-8 com acentos, quebras de linha e BBCode - recomendado):
+#   powershell -ExecutionPolicy Bypass -File .\tools\publish_steam.ps1 -Usuario SEU_LOGIN -ArquivoNota .\dist\nota-steam.txt -ComDescricao
+# Uso (nota curta em linha unica):
+#   powershell -ExecutionPolicy Bypass -File .\tools\publish_steam.ps1 -Usuario SEU_LOGIN -Nota "v1.0.3: resumo"
 #
 # A senha e o codigo do Steam Guard sao pedidos pelo proprio SteamCMD na primeira vez. Este script nao os le nem grava.
+[CmdletBinding(DefaultParameterSetName = "NotaTexto")]
 param(
     [Parameter(Mandatory = $true)][string]$Usuario,
-    [Parameter(Mandatory = $true)][string]$Nota,
+    [Parameter(Mandatory = $true, ParameterSetName = "NotaTexto")][string]$Nota,
+    [Parameter(Mandatory = $true, ParameterSetName = "NotaArquivo")][string]$ArquivoNota,
     [switch]$ComDescricao,
     [string]$SteamCmdDir = (Join-Path $env:LOCALAPPDATA "steamcmd")
 )
@@ -19,6 +24,14 @@ $ModDir = Join-Path $RepoRoot "mod\TraducaoPTBR"
 $manifest = Get-Content (Join-Path $ModDir "manifest.json") -Raw -Encoding UTF8 | ConvertFrom-Json
 $workshop = Get-Content (Join-Path $ModDir "workshop.json") -Raw -Encoding UTF8 | ConvertFrom-Json
 if (-not $workshop.WorkshopId) { throw "WorkshopId ausente em workshop.json." }
+
+if ($PSCmdlet.ParameterSetName -eq "NotaArquivo") {
+    if (-not (Test-Path $ArquivoNota)) { throw "Arquivo de nota nao encontrado: $ArquivoNota" }
+    $textoNota = (Get-Content $ArquivoNota -Raw -Encoding UTF8).Trim()
+} else {
+    $textoNota = $Nota.Trim()
+}
+if ([string]::IsNullOrWhiteSpace($textoNota)) { throw "A nota de atualizacao esta vazia." }
 
 Write-Host "1/3 Validando e compilando o mod..." -ForegroundColor Cyan
 python -I -X utf8 (Join-Path $RepoRoot "tools\validate_mod.py")
@@ -48,7 +61,7 @@ function ConvertTo-TextoVdf([string]$Texto) {
     $fecha = [string][char]0x201D
     ($Texto -replace '"([^"]*)"', ($abre + '$1' + $fecha)).Replace('"', $fecha).Replace("`r`n", "`n")
 }
-$notaVdf = (ConvertTo-TextoVdf $Nota) -replace '\n+', ' '
+$notaVdf = ConvertTo-TextoVdf $textoNota
 $linhaDescricao = ""
 if ($ComDescricao) {
     if (-not $workshop.Description) { throw "Description ausente em workshop.json." }
@@ -68,6 +81,9 @@ $vdfPath = Join-Path $env:TEMP "TraducaoPTBR_workshop.vdf"
 
 Write-Host "Versao $($manifest.Version) -> https://steamcommunity.com/sharedfiles/filedetails/?id=$($workshop.WorkshopId)"
 if ($ComDescricao) { Write-Host "A descricao da pagina tambem sera trocada." }
+Write-Host "`n--- Previa da nota de atualizacao ---" -ForegroundColor Yellow
+Write-Host $textoNota
+Write-Host "-------------------------------------`n" -ForegroundColor Yellow
 if ((Read-Host "Publicar para todos os inscritos? (s/n)") -ne "s") { Write-Host "Cancelado."; exit 0 }
 
 Write-Host "3/3 Enviando..." -ForegroundColor Cyan
